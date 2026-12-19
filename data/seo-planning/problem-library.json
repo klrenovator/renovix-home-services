@@ -1,0 +1,504 @@
+{
+  "source": "Owner brief Section E; preliminary editorial prompts, not verified diagnoses or service claims",
+  "categories": [
+    {
+      "id": "tiling",
+      "items": [
+        {
+          "id": "tiling:hollow-tiles",
+          "name": "Hollow Tiles",
+          "relatedExisting": "/en/problems/hollow-tile-problems/",
+          "assessmentFocus": "Hollow sound or movement underfoot; assess bond and substrate before choosing local repair or replacement.",
+          "reviewStatus": "unreviewed",
+          "researchStatus": "unknown",
+          "solutionStatus": "not_specified"
+        },
+        {
+          "id": "tiling:loose-tiles",
+          "name": "Loose Tiles",
+          "relatedExisting": "/en/problems/loose-tile-repair/",
+          "assessmentFocus": "Movement, lifting edges or unstable tiles; assess adhesion and movement of the base.",
+          "reviewStatus": "unreviewed",
+          "researchStatus": "unknown",
+          "solutionStatus": "not_specified"
+        },
+        {
+          "id": "tiling:cracked-tiles",
+          "name": "Cracked Tiles",
+          "relatedExisting": "/en/problems/cracked-tile-repair/",
+          "assessmentFocus": "Visible fractures; assess impact, substrate movement and nearby loose tiles.",
+          "reviewStatus": "unreviewed",
+          "researchStatus": "unknown",
+          "solutionStatus": "not_specified"
+        },
+        {
+          "id": "tiling:broken-tiles",
+          "name": "Broken Tiles",
+          "relatedExisting": "/en/problems/broken-tile-repair/",
+          "assessmentFocus": "Missing pieces or sharp edges; inspect surrounding tile and suitability of matching replacements.",
+          "reviewStatus": "unreviewed",
+          "researchStatus": "unknown",
+          "solutionStatus": "not_specified"
+        },
+        {
+          "id": "tiling:uneven-tiles",
+          "name": "Uneven Tiles",
+          "relatedExisting": "/en/problems/uneven-tiles/",
+          "assessmentFocus": "Height differences across joints; assess substrate flatness, tile alignment and trip risk.",
+          "reviewStatus": "unreviewed",
+          "researchStatus": "unknown",
+          "solutionStatus": "not_specified"
+        },
+        {
+          "id": "tiling:damaged-grout",
+          "name": "Damaged Grout",
+          "relatedExisting": "/en/problems/tile-grout-problems/",
+          "assessmentFocus": "Crumbling or discoloured joints; check movement and moisture rather than assuming grout alone caused the issue.",
+          "reviewStatus": "unreviewed",
+          "researchStatus": "unknown",
+          "solutionStatus": "not_specified"
+        },
+        {
+          "id": "tiling:missing-grout",
+          "name": "Missing Grout",
+          "relatedExisting": "/en/problems/tile-grout-problems/",
+          "assessmentFocus": "Open joints between tiles; assess the joint condition and reason for loss before regrouting.",
+          "reviewStatus": "unreviewed",
+          "researchStatus": "unknown",
+          "solutionStatus": "not_specified"
+        },
+        {
+          "id": "tiling:water-seepage-under-tiles",
+          "name": "Water Seepage Under Tiles",
+          "relatedExisting": "/en/problems/water-seepage-through-tiles/",
+          "assessmentFocus": "Moisture or stains around tiled surfaces; investigate the source and waterproofing assembly before refinishing.",
+          "reviewStatus": "unreviewed",
+          "researchStatus": "unknown",
+          "solutionStatus": "not_specified"
+        }
+      ]
+    },
+    {
+      "id": "wall",
+      "items": [
+        {
+          "id": "wall:cracked-walls",
+          "name": "Cracked Walls",
+          "relatedExisting": "/en/problems/cracked-walls/",
+          "assessmentFocus": "Crack pattern, width and change over time; assess whether structural expertise is needed.",
+          "reviewStatus": "unreviewed",
+          "researchStatus": "unknown",
+          "solutionStatus": "not_specified"
+        },
+        {
+          "id": "wall:peeling-paint",
+          "name": "Peeling Paint",
+          "relatedExisting": "/en/problems/peeling-paint/",
+          "assessmentFocus": "Lifting or flaking paint; check moisture and surface preparation before refinishing.",
+          "reviewStatus": "unreviewed",
+          "researchStatus": "unknown",
+          "solutionStatus": "not_specified"
+        },
+        {
+          "id": "wall:damp-walls",
+          "name": "Damp Walls",
+          "relatedExisting": "/en/problems/damp-walls/",
+          "assessmentFocus": "Persistent moisture or staining; investigate potential leak, seepage or condensation.",
+          "reviewStatus": "unreviewed",
+          "researchStatus": "unknown",
+          "solutionStatus": "not_specified"
+        },
+        {
+          "id": "wall:mouldy-walls",
+          "name": "Mouldy Walls",
+          "relatedExisting": "/en/problems/mouldy-walls/",
+          "assessmentFocus": "Visible growth or recurring damp; investigate moisture and ventilation and consider safe remediation.",
+          "reviewStatus": "unreviewed",
+          "researchStatus": "unknown",
+          "solutionStatus": "not_specified"
+        },
+        {
+          "id": "wall:water-stains",
+          "name": "Water Stains",
+          "relatedExisting": "/en/problems/water-stains/",
+          "assessmentFocus": "Discolouration that recurs or spreads; locate the moisture source before cosmetic repair.",
+          "reviewStatus": "unreviewed",
+          "researchStatus": "unknown",
+          "solutionStatus": "not_specified"
+        },
+        {
+          "id": "wall:plaster-damage",
+          "name": "Plaster Damage",
+          "relatedExisting": "/en/problems/wall-surface-damage/",
+          "assessmentFocus": "Loose or crumbling plaster; assess the substrate and any active moisture.",
+          "reviewStatus": "unreviewed",
+          "researchStatus": "unknown",
+          "solutionStatus": "not_specified"
+        },
+        {
+          "id": "wall:wall-holes",
+          "name": "Wall Holes",
+          "relatedExisting": "/en/problems/wall-surface-damage/",
+          "assessmentFocus": "Holes or damaged wall finish; assess size, underlying services and repair scope.",
+          "reviewStatus": "unreviewed",
+          "researchStatus": "unknown",
+          "solutionStatus": "not_specified"
+        },
+        {
+          "id": "wall:uneven-wall-surfaces",
+          "name": "Uneven Wall Surfaces",
+          "relatedExisting": "/en/problems/wall-surface-damage/",
+          "assessmentFocus": "Waves or rough patches in the finish; assess preparation needs before repainting.",
+          "reviewStatus": "unreviewed",
+          "researchStatus": "unknown",
+          "solutionStatus": "not_specified"
+        }
+      ]
+    },
+    {
+      "id": "ceiling",
+      "items": [
+        {
+          "id": "ceiling:water-damaged-ceiling",
+          "name": "Water-Damaged Ceiling",
+          "relatedExisting": "/en/problems/water-damaged-ceiling/",
+          "assessmentFocus": "Staining, swelling or damaged boards; identify the water source and safety risks before replacement.",
+          "reviewStatus": "unreviewed",
+          "researchStatus": "unknown",
+          "solutionStatus": "not_specified"
+        },
+        {
+          "id": "ceiling:sagging-ceiling",
+          "name": "Sagging Ceiling",
+          "relatedExisting": "/en/problems/sagging-ceiling/",
+          "assessmentFocus": "Drooping or displaced ceiling sections; avoid the affected area and seek professional assessment.",
+          "reviewStatus": "unreviewed",
+          "researchStatus": "unknown",
+          "solutionStatus": "not_specified"
+        },
+        {
+          "id": "ceiling:cracked-ceiling",
+          "name": "Cracked Ceiling",
+          "relatedExisting": "/en/problems/cracked-ceiling/",
+          "assessmentFocus": "Visible cracks in ceiling finish; assess movement, water damage and supports.",
+          "reviewStatus": "unreviewed",
+          "researchStatus": "unknown",
+          "solutionStatus": "not_specified"
+        },
+        {
+          "id": "ceiling:ceiling-leakage",
+          "name": "Ceiling Leakage",
+          "relatedExisting": "/en/problems/ceiling-stains/",
+          "assessmentFocus": "Active drips or recurring stains; investigate sources above and avoid electrical hazards.",
+          "reviewStatus": "unreviewed",
+          "researchStatus": "unknown",
+          "solutionStatus": "not_specified"
+        },
+        {
+          "id": "ceiling:mouldy-ceiling",
+          "name": "Mouldy Ceiling",
+          "relatedExisting": "/en/problems/water-damaged-ceiling/",
+          "assessmentFocus": "Visible growth on a ceiling; investigate dampness and ventilation before making good.",
+          "reviewStatus": "unreviewed",
+          "researchStatus": "unknown",
+          "solutionStatus": "not_specified"
+        },
+        {
+          "id": "ceiling:damaged-gypsum-boards",
+          "name": "Damaged Gypsum Boards",
+          "relatedExisting": "/en/problems/water-damaged-ceiling/",
+          "assessmentFocus": "Soft, broken or swollen boards; assess moisture, support and extent before repair.",
+          "reviewStatus": "unreviewed",
+          "researchStatus": "unknown",
+          "solutionStatus": "not_specified"
+        }
+      ]
+    },
+    {
+      "id": "plumbing",
+      "items": [
+        {
+          "id": "plumbing:leaking-pipes",
+          "name": "Leaking Pipes",
+          "relatedExisting": "/en/problems/leaking-pipe/",
+          "assessmentFocus": "Dripping, wet patches or unexplained moisture; assess pipe location and access.",
+          "reviewStatus": "unreviewed",
+          "researchStatus": "unknown",
+          "solutionStatus": "not_specified"
+        },
+        {
+          "id": "plumbing:leaking-taps",
+          "name": "Leaking Taps",
+          "relatedExisting": "/en/problems/leaking-tap/",
+          "assessmentFocus": "Persistent drips or water around the fitting; assess tap and connections.",
+          "reviewStatus": "unreviewed",
+          "researchStatus": "unknown",
+          "solutionStatus": "not_specified"
+        },
+        {
+          "id": "plumbing:toilet-leakage",
+          "name": "Toilet Leakage",
+          "relatedExisting": "/en/problems/toilet-problems/",
+          "assessmentFocus": "Water around the toilet or continued running; identify whether the leak is at the fitting or supply.",
+          "reviewStatus": "unreviewed",
+          "researchStatus": "unknown",
+          "solutionStatus": "not_specified"
+        },
+        {
+          "id": "plumbing:blocked-drains",
+          "name": "Blocked Drains",
+          "relatedExisting": "/en/problems/blocked-drain/",
+          "assessmentFocus": "Slow drainage, odour or backing up; assess the blockage and access to drainage lines.",
+          "reviewStatus": "unreviewed",
+          "researchStatus": "unknown",
+          "solutionStatus": "not_specified"
+        },
+        {
+          "id": "plumbing:low-water-pressure",
+          "name": "Low Water Pressure",
+          "relatedExisting": "/en/problems/low-water-pressure/",
+          "assessmentFocus": "Weak flow at one or more fixtures; assess whether the issue is local to a fitting or affects multiple points.",
+          "reviewStatus": "unreviewed",
+          "researchStatus": "unknown",
+          "solutionStatus": "not_specified"
+        },
+        {
+          "id": "plumbing:concealed-pipe-leakage",
+          "name": "Concealed Pipe Leakage",
+          "relatedExisting": "/en/problems/leaking-pipe/",
+          "assessmentFocus": "Moisture without a visible source; professional leak investigation may be needed before opening finishes.",
+          "reviewStatus": "unreviewed",
+          "researchStatus": "unknown",
+          "solutionStatus": "not_specified"
+        },
+        {
+          "id": "plumbing:faulty-flush-systems",
+          "name": "Faulty Flush Systems",
+          "relatedExisting": "/en/problems/toilet-problems/",
+          "assessmentFocus": "Weak flush, continuous running or intermittent operation; assess the cistern and mechanism.",
+          "reviewStatus": "unreviewed",
+          "researchStatus": "unknown",
+          "solutionStatus": "not_specified"
+        }
+      ]
+    },
+    {
+      "id": "electrical",
+      "items": [
+        {
+          "id": "electrical:power-tripping",
+          "name": "Power Tripping",
+          "relatedExisting": "/en/problems/power-tripping/",
+          "assessmentFocus": "Repeated trips or loss of power; seek qualified assessment and do not repeatedly reset a fault.",
+          "reviewStatus": "unreviewed",
+          "researchStatus": "unknown",
+          "solutionStatus": "not_specified"
+        },
+        {
+          "id": "electrical:faulty-sockets",
+          "name": "Faulty Sockets",
+          "relatedExisting": "/en/problems/faulty-socket/",
+          "assessmentFocus": "Heat, damage, smell or unreliable supply at an outlet; stop using it and seek qualified help.",
+          "reviewStatus": "unreviewed",
+          "researchStatus": "unknown",
+          "solutionStatus": "not_specified"
+        },
+        {
+          "id": "electrical:dead-power-points",
+          "name": "Dead Power Points",
+          "relatedExisting": "/en/problems/faulty-socket/",
+          "assessmentFocus": "An outlet no longer supplies power; avoid probing or opening it and ask a qualified person to assess.",
+          "reviewStatus": "unreviewed",
+          "researchStatus": "unknown",
+          "solutionStatus": "not_specified"
+        },
+        {
+          "id": "electrical:flickering-lights",
+          "name": "Flickering Lights",
+          "relatedExisting": "/en/problems/flickering-lights/",
+          "assessmentFocus": "Repeated flicker or changes in brightness; have a qualified person investigate the circuit and fitting.",
+          "reviewStatus": "unreviewed",
+          "researchStatus": "unknown",
+          "solutionStatus": "not_specified"
+        },
+        {
+          "id": "electrical:faulty-switches",
+          "name": "Faulty Switches",
+          "relatedExisting": "/en/problems/faulty-switch/",
+          "assessmentFocus": "A switch operates inconsistently, feels hot or shows damage; stop using it and seek qualified help.",
+          "reviewStatus": "unreviewed",
+          "researchStatus": "unknown",
+          "solutionStatus": "not_specified"
+        },
+        {
+          "id": "electrical:electrical-wiring-issues",
+          "name": "Electrical Wiring Issues",
+          "relatedExisting": "/en/problems/old-house-wiring/",
+          "assessmentFocus": "Ageing or damaged wiring, unusual smells or recurrent faults; seek qualified inspection, not DIY work.",
+          "reviewStatus": "unreviewed",
+          "researchStatus": "unknown",
+          "solutionStatus": "not_specified"
+        }
+      ]
+    },
+    {
+      "id": "waterproofing",
+      "items": [
+        {
+          "id": "waterproofing:bathroom-leakage",
+          "name": "Bathroom Leakage",
+          "relatedExisting": "/en/problems/bathroom-leakage/",
+          "assessmentFocus": "Wet-area moisture or staining below; investigate plumbing and waterproofing before selecting repairs.",
+          "reviewStatus": "unreviewed",
+          "researchStatus": "unknown",
+          "solutionStatus": "not_specified"
+        },
+        {
+          "id": "waterproofing:balcony-leakage",
+          "name": "Balcony Leakage",
+          "relatedExisting": "/en/problems/balcony-leakage/",
+          "assessmentFocus": "Damp patches near or below a balcony; assess drainage, joints and the waterproofing system.",
+          "reviewStatus": "unreviewed",
+          "researchStatus": "unknown",
+          "solutionStatus": "not_specified"
+        },
+        {
+          "id": "waterproofing:roof-leakage",
+          "name": "Roof Leakage",
+          "relatedExisting": "/en/problems/roof-leakage/",
+          "assessmentFocus": "Stains or drips after rain; assess the roof, penetrations and drainage in safe conditions.",
+          "reviewStatus": "unreviewed",
+          "researchStatus": "unknown",
+          "solutionStatus": "not_specified"
+        },
+        {
+          "id": "waterproofing:ceiling-seepage",
+          "name": "Ceiling Seepage",
+          "relatedExisting": "/en/problems/ceiling-stains/",
+          "assessmentFocus": "Stains recurring on a ceiling; investigate possible sources above rather than painting over damage.",
+          "reviewStatus": "unreviewed",
+          "researchStatus": "unknown",
+          "solutionStatus": "not_specified"
+        },
+        {
+          "id": "waterproofing:external-wall-leakage",
+          "name": "External Wall Leakage",
+          "relatedExisting": "/en/problems/wall-seepage/",
+          "assessmentFocus": "Moisture or staining on external-facing walls; inspect potential water entry and relevant access requirements.",
+          "reviewStatus": "unreviewed",
+          "researchStatus": "unknown",
+          "solutionStatus": "not_specified"
+        },
+        {
+          "id": "waterproofing:waterproofing-failure",
+          "name": "Waterproofing Failure",
+          "relatedExisting": "/en/problems/bathroom-leakage/",
+          "assessmentFocus": "Recurring moisture following prior work; investigate system condition and source before specifying a repair.",
+          "reviewStatus": "unreviewed",
+          "researchStatus": "unknown",
+          "solutionStatus": "not_specified"
+        }
+      ]
+    },
+    {
+      "id": "flooring",
+      "items": [
+        {
+          "id": "flooring:damaged-spc-flooring",
+          "name": "Damaged SPC Flooring",
+          "relatedExisting": "/en/problems/lifting-floor-planks/",
+          "assessmentFocus": "Chipped, lifted or displaced boards; inspect the base, moisture exposure and affected area.",
+          "reviewStatus": "unreviewed",
+          "researchStatus": "unknown",
+          "solutionStatus": "not_specified"
+        },
+        {
+          "id": "flooring:loose-floor-tiles",
+          "name": "Loose Floor Tiles",
+          "relatedExisting": "/en/problems/loose-tile-repair/",
+          "assessmentFocus": "Movement or lifting at a tiled floor; assess bonding and substrate conditions.",
+          "reviewStatus": "unreviewed",
+          "researchStatus": "unknown",
+          "solutionStatus": "not_specified"
+        },
+        {
+          "id": "flooring:uneven-flooring",
+          "name": "Uneven Flooring",
+          "relatedExisting": "/en/problems/uneven-tiles/",
+          "assessmentFocus": "Noticeable level differences or rocking; assess substrate, floor type and trip risks.",
+          "reviewStatus": "unreviewed",
+          "researchStatus": "unknown",
+          "solutionStatus": "not_specified"
+        },
+        {
+          "id": "flooring:floor-cracks",
+          "name": "Floor Cracks",
+          "relatedExisting": "/en/problems/cracked-tile-repair/",
+          "assessmentFocus": "Cracking across a floor or finish; assess the affected material and whether professional structural advice is needed.",
+          "reviewStatus": "unreviewed",
+          "researchStatus": "unknown",
+          "solutionStatus": "not_specified"
+        },
+        {
+          "id": "flooring:water-damaged-flooring",
+          "name": "Water-Damaged Flooring",
+          "relatedExisting": "/en/problems/swollen-flooring/",
+          "assessmentFocus": "Swelling, staining or lifting after moisture exposure; identify and address the source before replacement.",
+          "reviewStatus": "unreviewed",
+          "researchStatus": "unknown",
+          "solutionStatus": "not_specified"
+        }
+      ]
+    },
+    {
+      "id": "metal-and-door",
+      "items": [
+        {
+          "id": "metal-and-door:rusty-metal-gates",
+          "name": "Rusty Metal Gates",
+          "relatedExisting": "/en/problems/rusted-gate-repair/",
+          "assessmentFocus": "Corrosion, flaking coating or rough surfaces; assess corrosion extent and whether repair or replacement is appropriate.",
+          "reviewStatus": "unreviewed",
+          "researchStatus": "unknown",
+          "solutionStatus": "not_specified"
+        },
+        {
+          "id": "metal-and-door:damaged-railings",
+          "name": "Damaged Railings",
+          "relatedExisting": "/en/problems/railing-repair/",
+          "assessmentFocus": "Loose fixings, deformation or corrosion; keep the area safe and seek professional assessment.",
+          "reviewStatus": "unreviewed",
+          "researchStatus": "unknown",
+          "solutionStatus": "not_specified"
+        },
+        {
+          "id": "metal-and-door:broken-gate-hinges",
+          "name": "Broken Gate Hinges",
+          "relatedExisting": "/en/problems/gate-alignment-problems/",
+          "assessmentFocus": "Gate sagging or difficult movement; assess hinge, gate weight and support before repair.",
+          "reviewStatus": "unreviewed",
+          "researchStatus": "unknown",
+          "solutionStatus": "not_specified"
+        },
+        {
+          "id": "metal-and-door:faulty-door-locks",
+          "name": "Faulty Door Locks",
+          "relatedExisting": "/en/problems/lock-problems/",
+          "assessmentFocus": "Difficulty locking or inconsistent latch operation; assess lock, door alignment and access needs.",
+          "reviewStatus": "unreviewed",
+          "researchStatus": "unknown",
+          "solutionStatus": "not_specified"
+        },
+        {
+          "id": "metal-and-door:damaged-door-frames",
+          "name": "Damaged Door Frames",
+          "relatedExisting": "/en/problems/door-problems/",
+          "assessmentFocus": "Loose, cracked or distorted frame; assess material and door function before selecting repair.",
+          "reviewStatus": "unreviewed",
+          "researchStatus": "unknown",
+          "solutionStatus": "not_specified"
+        }
+      ]
+    }
+  ]
+}

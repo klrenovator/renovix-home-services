@@ -1,0 +1,233 @@
+{
+  "source": "User brief property-type section and local sitemap; unverified editorial research candidates",
+  "topics": [
+    {
+      "id": "condo-approval",
+      "title": "Condominium renovation approval planning",
+      "propertyGroup": "residential",
+      "relatedExisting": [
+        "/en/blog/condo-renovation-approval-checklist/",
+        "/en/problems/renovation-permit-approval/"
+      ],
+      "decisionFactors": [
+        "Building management rules",
+        "Common-property boundaries",
+        "Professional and authority approvals where applicable"
+      ],
+      "overlapNotes": "High overlap with existing approval guide; evaluate improving it before a separate page.",
+      "searchDemand": null,
+      "researchStatus": "unknown",
+      "businessApproval": "unverified",
+      "status": "planned"
+    },
+    {
+      "id": "condo-bathroom",
+      "title": "Condominium bathroom leak and repair planning",
+      "propertyGroup": "residential",
+      "relatedExisting": [
+        "/en/problems/bathroom-leakage/",
+        "/en/services/general-renovation/bathroom-renovation/"
+      ],
+      "decisionFactors": [
+        "Neighbouring units and access",
+        "Leak-source assessment",
+        "Management coordination and waterproofing"
+      ],
+      "overlapNotes": "Strong overlap with existing leakage and bathroom pages; review incremental value.",
+      "searchDemand": null,
+      "researchStatus": "unknown",
+      "businessApproval": "unverified",
+      "status": "planned"
+    },
+    {
+      "id": "landed-house-refresh",
+      "title": "Landed house refresh planning",
+      "propertyGroup": "residential",
+      "relatedExisting": [
+        "/en/services/general-renovation/minor-refresh/",
+        "/en/services/general-renovation/"
+      ],
+      "decisionFactors": [
+        "Occupied-home access",
+        "Existing condition and staging",
+        "Scope, waste and site protection"
+      ],
+      "overlapNotes": "Check whether existing refresh guide already serves this intent.",
+      "searchDemand": null,
+      "researchStatus": "unknown",
+      "businessApproval": "unverified",
+      "status": "planned"
+    },
+    {
+      "id": "terrace-extension",
+      "title": "Terrace house extension assessment",
+      "propertyGroup": "residential",
+      "relatedExisting": [
+        "/en/services/general-renovation/house-extension/",
+        "/en/problems/renovation-permit-approval/"
+      ],
+      "decisionFactors": [
+        "Boundary and site constraints",
+        "Structural professional assessment",
+        "Authority approvals and neighbour considerations"
+      ],
+      "overlapNotes": "May overlap with house extension and permit pages; verify actual scope and expertise.",
+      "searchDemand": null,
+      "researchStatus": "unknown",
+      "businessApproval": "unverified",
+      "status": "planned"
+    },
+    {
+      "id": "rental-handover",
+      "title": "Rental property maintenance handover",
+      "propertyGroup": "residential",
+      "relatedExisting": [
+        "/en/problems/minor-home-repairs/",
+        "/en/services/handyman/"
+      ],
+      "decisionFactors": [
+        "Entry arrangements and tenancy terms",
+        "Condition record and privacy",
+        "Safety and repair prioritization"
+      ],
+      "overlapNotes": "Overlaps existing handyman material and the unpublished rental checklist draft.",
+      "searchDemand": null,
+      "researchStatus": "unknown",
+      "businessApproval": "unverified",
+      "status": "planned"
+    },
+    {
+      "id": "older-home-moisture",
+      "title": "Older home moisture before repainting",
+      "propertyGroup": "residential",
+      "relatedExisting": [
+        "/en/problems/water-stains/",
+        "/en/services/painting/"
+      ],
+      "decisionFactors": [
+        "Investigating moisture source",
+        "Surface condition",
+        "Occupied-home protection and staging"
+      ],
+      "overlapNotes": "Water stains page may already answer the intent; do not assume property age caused moisture.",
+      "searchDemand": null,
+      "researchStatus": "unknown",
+      "businessApproval": "unverified",
+      "status": "planned"
+    },
+    {
+      "id": "apartment-flooring",
+      "title": "Apartment flooring replacement planning",
+      "propertyGroup": "residential",
+      "relatedExisting": [
+        "/en/blog/flooring-subfloor-preparation/",
+        "/en/services/flooring/"
+      ],
+      "decisionFactors": [
+        "Management and noise rules",
+        "Subfloor condition and floor levels",
+        "Lift access and waste removal"
+      ],
+      "overlapNotes": "Compare with existing subfloor guide and condo approval guide.",
+      "searchDemand": null,
+      "researchStatus": "unknown",
+      "businessApproval": "unverified",
+      "status": "planned"
+    },
+    {
+      "id": "office-maintenance",
+      "title": "Occupied office maintenance coordination",
+      "propertyGroup": "commercial",
+      "relatedExisting": [
+        "/en/services/handyman/",
+        "/en/problems/minor-home-repairs/"
+      ],
+      "decisionFactors": [
+        "Occupancy and permitted work hours",
+        "Workplace access and protection",
+        "Scope and qualified trade coordination"
+      ],
+      "overlapNotes": "Business capability and demand unverified; existing repair pages may suffice.",
+      "searchDemand": null,
+      "researchStatus": "unknown",
+      "businessApproval": "unverified",
+      "status": "planned"
+    },
+    {
+      "id": "office-refresh",
+      "title": "Office interior refresh planning",
+      "propertyGroup": "commercial",
+      "relatedExisting": [
+        "/en/services/general-renovation/minor-refresh/",
+        "/en/services/painting/"
+      ],
+      "decisionFactors": [
+        "Operational interruptions",
+        "Building management approvals",
+        "Scope, access and finish selection"
+      ],
+      "overlapNotes": "No verified office fit-out capability; compare existing refresh guidance.",
+      "searchDemand": null,
+      "researchStatus": "unknown",
+      "businessApproval": "unverified",
+      "status": "planned"
+    },
+    {
+      "id": "retail-maintenance",
+      "title": "Retail unit maintenance while trading",
+      "propertyGroup": "commercial",
+      "relatedExisting": [
+        "/en/services/handyman/",
+        "/en/problems/minor-home-repairs/"
+      ],
+      "decisionFactors": [
+        "Customer and staff safety",
+        "Trading hours and access",
+        "Landlord and management requirements"
+      ],
+      "overlapNotes": "Do not imply supported commercial response times or repair capability.",
+      "searchDemand": null,
+      "researchStatus": "unknown",
+      "businessApproval": "unverified",
+      "status": "planned"
+    },
+    {
+      "id": "shop-unit-refresh",
+      "title": "Shop unit refresh and handover planning",
+      "propertyGroup": "commercial",
+      "relatedExisting": [
+        "/en/services/general-renovation/minor-refresh/",
+        "/en/problems/renovation-permit-approval/"
+      ],
+      "decisionFactors": [
+        "Landlord consent and approvals",
+        "Existing services and condition",
+        "Handover schedule and scope"
+      ],
+      "overlapNotes": "Overlaps existing refresh and permit content; approvals and business capability require review.",
+      "searchDemand": null,
+      "researchStatus": "unknown",
+      "businessApproval": "unverified",
+      "status": "planned"
+    },
+    {
+      "id": "commercial-wet-area",
+      "title": "Commercial wet-area leak assessment",
+      "propertyGroup": "commercial",
+      "relatedExisting": [
+        "/en/problems/water-leakage/",
+        "/en/services/waterproofing/"
+      ],
+      "decisionFactors": [
+        "Source and extent of leak",
+        "Occupied premises and access",
+        "Building-management responsibilities"
+      ],
+      "overlapNotes": "Do not assume specialist commercial waterproofing capability; compare existing leak guidance.",
+      "searchDemand": null,
+      "researchStatus": "unknown",
+      "businessApproval": "unverified",
+      "status": "planned"
+    }
+  ]
+}

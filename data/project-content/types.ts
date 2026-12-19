@@ -38,21 +38,20 @@ export type ProjectBeforeAfter = {
   after: ProjectImage;
 };
 
-/**
- * A project location, as attributed by the business.
- *
- * Owner-directed approximation (2026-10-10): the owner personally instructed
- * that the published portfolio be tagged with big cities / well-known
- * localities from the business's real KL & Selangor coverage for SEO, accepting
- * that the tags are not per-job client-record-verified. When a location is set
- * it links through to the matching page in the existing area architecture
- * (`/areas/{region}/` or `/areas/{region}/{area}/`).
+/** A project location, supported by records for that specific job.
+ * Use a non-sensitive evidence reference; never commit customer details.
  */
 export type ProjectLocation = {
-  /** Region hub id from the area architecture. */
   region: AreaRegionId;
-  /** Area slug within the region; omit for a region-wide location. */
   area?: string;
+  verification: {
+    /** Non-sensitive reference to the privately held job record. */
+    source: string;
+    /** Name or role of the person who checked the record. */
+    reviewer: string;
+    /** Actual review date, YYYY-MM-DD. */
+    reviewedOn: string;
+  };
 };
 
 /**
@@ -121,8 +120,10 @@ export type Project = {
   gallery?: ProjectImage[];
   /** Before / after frames of the same job, when both exist. */
   beforeAfter?: ProjectBeforeAfter;
-  /** Confirmed location; omitted when none has been supplied. */
+  /** Confirmed job location; omitted without job-specific evidence. */
   location?: ProjectLocation;
+  /** Preserved historical approximation for internal review, not a job-location claim. */
+  legacyLocationHint?: { region: AreaRegionId; area?: string };
 };
 
 /**

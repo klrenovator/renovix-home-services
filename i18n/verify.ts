@@ -135,6 +135,20 @@ function assertProjectDataIsSound() {
     }
     seen.add(project.slug);
 
+    if (project.location) {
+      const { region, area, verification } = project.location;
+      const reviewedOn = verification?.reviewedOn;
+      const parsed = typeof reviewedOn === "string" ? Date.parse(reviewedOn) : NaN;
+      if (!verification?.source?.trim() || !verification?.reviewer?.trim() ||
+          !reviewedOn || !/^\d{4}-\d{2}-\d{2}$/.test(reviewedOn) ||
+          !Number.isFinite(parsed) || new Date(parsed).toISOString().slice(0, 10) !== reviewedOn) {
+        throw new Error(`[i18n/verify] project ${project.slug} location needs job-specific verification`);
+      }
+      if (!getAreaRegion(region, "en") || (area && !getAreaDetail(region, area, "en"))) {
+        throw new Error(`[i18n/verify] project ${project.slug} location does not resolve to a published area`);
+      }
+    }
+
     if (project.status !== "published") {
       continue;
     }

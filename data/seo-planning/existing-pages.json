@@ -1,0 +1,1815 @@
+{
+  "source": "Local Next.js build sitemap; not a live-site or indexing check",
+  "urlCount": 678,
+  "masterGroups": 226,
+  "records": [
+    {
+      "category": "site",
+      "paths": {
+        "en": "/en/",
+        "ms": "/ms/",
+        "zh": "/zh/"
+      }
+    },
+    {
+      "category": "site",
+      "paths": {
+        "en": "/en/about/",
+        "ms": "/ms/about/",
+        "zh": "/zh/about/"
+      }
+    },
+    {
+      "category": "site",
+      "paths": {
+        "en": "/en/areas/",
+        "ms": "/ms/areas/",
+        "zh": "/zh/areas/"
+      }
+    },
+    {
+      "category": "region",
+      "paths": {
+        "en": "/en/areas/kuala-lumpur/",
+        "ms": "/ms/areas/kuala-lumpur/",
+        "zh": "/zh/areas/kuala-lumpur/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/kuala-lumpur/ampang/",
+        "ms": "/ms/areas/kuala-lumpur/ampang/",
+        "zh": "/zh/areas/kuala-lumpur/ampang/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/kuala-lumpur/bangsar/",
+        "ms": "/ms/areas/kuala-lumpur/bangsar/",
+        "zh": "/zh/areas/kuala-lumpur/bangsar/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/kuala-lumpur/brickfields-mid-valley/",
+        "ms": "/ms/areas/kuala-lumpur/brickfields-mid-valley/",
+        "zh": "/zh/areas/kuala-lumpur/brickfields-mid-valley/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/kuala-lumpur/bukit-jalil/",
+        "ms": "/ms/areas/kuala-lumpur/bukit-jalil/",
+        "zh": "/zh/areas/kuala-lumpur/bukit-jalil/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/kuala-lumpur/cheras/",
+        "ms": "/ms/areas/kuala-lumpur/cheras/",
+        "zh": "/zh/areas/kuala-lumpur/cheras/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/kuala-lumpur/damansara-heights/",
+        "ms": "/ms/areas/kuala-lumpur/damansara-heights/",
+        "zh": "/zh/areas/kuala-lumpur/damansara-heights/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/kuala-lumpur/desa-parkcity/",
+        "ms": "/ms/areas/kuala-lumpur/desa-parkcity/",
+        "zh": "/zh/areas/kuala-lumpur/desa-parkcity/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/kuala-lumpur/kampung-baru/",
+        "ms": "/ms/areas/kuala-lumpur/kampung-baru/",
+        "zh": "/zh/areas/kuala-lumpur/kampung-baru/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/kuala-lumpur/kepong/",
+        "ms": "/ms/areas/kuala-lumpur/kepong/",
+        "zh": "/zh/areas/kuala-lumpur/kepong/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/kuala-lumpur/kl-city-centre/",
+        "ms": "/ms/areas/kuala-lumpur/kl-city-centre/",
+        "zh": "/zh/areas/kuala-lumpur/kl-city-centre/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/kuala-lumpur/mont-kiara/",
+        "ms": "/ms/areas/kuala-lumpur/mont-kiara/",
+        "zh": "/zh/areas/kuala-lumpur/mont-kiara/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/kuala-lumpur/old-klang-road/",
+        "ms": "/ms/areas/kuala-lumpur/old-klang-road/",
+        "zh": "/zh/areas/kuala-lumpur/old-klang-road/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/kuala-lumpur/segambut/",
+        "ms": "/ms/areas/kuala-lumpur/segambut/",
+        "zh": "/zh/areas/kuala-lumpur/segambut/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/kuala-lumpur/sentul/",
+        "ms": "/ms/areas/kuala-lumpur/sentul/",
+        "zh": "/zh/areas/kuala-lumpur/sentul/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/kuala-lumpur/setapak/",
+        "ms": "/ms/areas/kuala-lumpur/setapak/",
+        "zh": "/zh/areas/kuala-lumpur/setapak/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/kuala-lumpur/sri-hartamas/",
+        "ms": "/ms/areas/kuala-lumpur/sri-hartamas/",
+        "zh": "/zh/areas/kuala-lumpur/sri-hartamas/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/kuala-lumpur/sri-petaling/",
+        "ms": "/ms/areas/kuala-lumpur/sri-petaling/",
+        "zh": "/zh/areas/kuala-lumpur/sri-petaling/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/kuala-lumpur/taman-desa/",
+        "ms": "/ms/areas/kuala-lumpur/taman-desa/",
+        "zh": "/zh/areas/kuala-lumpur/taman-desa/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/kuala-lumpur/taman-melawati/",
+        "ms": "/ms/areas/kuala-lumpur/taman-melawati/",
+        "zh": "/zh/areas/kuala-lumpur/taman-melawati/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/kuala-lumpur/taman-tun-dr-ismail/",
+        "ms": "/ms/areas/kuala-lumpur/taman-tun-dr-ismail/",
+        "zh": "/zh/areas/kuala-lumpur/taman-tun-dr-ismail/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/kuala-lumpur/wangsa-maju/",
+        "ms": "/ms/areas/kuala-lumpur/wangsa-maju/",
+        "zh": "/zh/areas/kuala-lumpur/wangsa-maju/"
+      }
+    },
+    {
+      "category": "region",
+      "paths": {
+        "en": "/en/areas/selangor/",
+        "ms": "/ms/areas/selangor/",
+        "zh": "/zh/areas/selangor/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/selangor/ampang-jaya/",
+        "ms": "/ms/areas/selangor/ampang-jaya/",
+        "zh": "/zh/areas/selangor/ampang-jaya/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/selangor/ara-damansara/",
+        "ms": "/ms/areas/selangor/ara-damansara/",
+        "zh": "/zh/areas/selangor/ara-damansara/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/selangor/balakong/",
+        "ms": "/ms/areas/selangor/balakong/",
+        "zh": "/zh/areas/selangor/balakong/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/selangor/bandar-baru-klang/",
+        "ms": "/ms/areas/selangor/bandar-baru-klang/",
+        "zh": "/zh/areas/selangor/bandar-baru-klang/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/selangor/bandar-kinrara/",
+        "ms": "/ms/areas/selangor/bandar-kinrara/",
+        "zh": "/zh/areas/selangor/bandar-kinrara/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/selangor/bandar-mahkota-cheras/",
+        "ms": "/ms/areas/selangor/bandar-mahkota-cheras/",
+        "zh": "/zh/areas/selangor/bandar-mahkota-cheras/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/selangor/bandar-sri-damansara/",
+        "ms": "/ms/areas/selangor/bandar-sri-damansara/",
+        "zh": "/zh/areas/selangor/bandar-sri-damansara/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/selangor/bandar-sunway/",
+        "ms": "/ms/areas/selangor/bandar-sunway/",
+        "zh": "/zh/areas/selangor/bandar-sunway/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/selangor/bandar-utama/",
+        "ms": "/ms/areas/selangor/bandar-utama/",
+        "zh": "/zh/areas/selangor/bandar-utama/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/selangor/bangi/",
+        "ms": "/ms/areas/selangor/bangi/",
+        "zh": "/zh/areas/selangor/bangi/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/selangor/batu-caves/",
+        "ms": "/ms/areas/selangor/batu-caves/",
+        "zh": "/zh/areas/selangor/batu-caves/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/selangor/cyberjaya/",
+        "ms": "/ms/areas/selangor/cyberjaya/",
+        "zh": "/zh/areas/selangor/cyberjaya/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/selangor/damansara-perdana/",
+        "ms": "/ms/areas/selangor/damansara-perdana/",
+        "zh": "/zh/areas/selangor/damansara-perdana/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/selangor/gombak/",
+        "ms": "/ms/areas/selangor/gombak/",
+        "zh": "/zh/areas/selangor/gombak/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/selangor/kajang/",
+        "ms": "/ms/areas/selangor/kajang/",
+        "zh": "/zh/areas/selangor/kajang/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/selangor/klang/",
+        "ms": "/ms/areas/selangor/klang/",
+        "zh": "/zh/areas/selangor/klang/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/selangor/kota-damansara/",
+        "ms": "/ms/areas/selangor/kota-damansara/",
+        "zh": "/zh/areas/selangor/kota-damansara/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/selangor/mutiara-damansara/",
+        "ms": "/ms/areas/selangor/mutiara-damansara/",
+        "zh": "/zh/areas/selangor/mutiara-damansara/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/selangor/petaling-jaya/",
+        "ms": "/ms/areas/selangor/petaling-jaya/",
+        "zh": "/zh/areas/selangor/petaling-jaya/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/selangor/puchong/",
+        "ms": "/ms/areas/selangor/puchong/",
+        "zh": "/zh/areas/selangor/puchong/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/selangor/putrajaya/",
+        "ms": "/ms/areas/selangor/putrajaya/",
+        "zh": "/zh/areas/selangor/putrajaya/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/selangor/rawang/",
+        "ms": "/ms/areas/selangor/rawang/",
+        "zh": "/zh/areas/selangor/rawang/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/selangor/selayang/",
+        "ms": "/ms/areas/selangor/selayang/",
+        "zh": "/zh/areas/selangor/selayang/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/selangor/semenyih/",
+        "ms": "/ms/areas/selangor/semenyih/",
+        "zh": "/zh/areas/selangor/semenyih/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/selangor/sepang/",
+        "ms": "/ms/areas/selangor/sepang/",
+        "zh": "/zh/areas/selangor/sepang/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/selangor/serdang/",
+        "ms": "/ms/areas/selangor/serdang/",
+        "zh": "/zh/areas/selangor/serdang/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/selangor/seri-kembangan/",
+        "ms": "/ms/areas/selangor/seri-kembangan/",
+        "zh": "/zh/areas/selangor/seri-kembangan/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/selangor/setia-alam/",
+        "ms": "/ms/areas/selangor/setia-alam/",
+        "zh": "/zh/areas/selangor/setia-alam/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/selangor/shah-alam/",
+        "ms": "/ms/areas/selangor/shah-alam/",
+        "zh": "/zh/areas/selangor/shah-alam/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/selangor/subang-jaya/",
+        "ms": "/ms/areas/selangor/subang-jaya/",
+        "zh": "/zh/areas/selangor/subang-jaya/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/selangor/sungai-buloh/",
+        "ms": "/ms/areas/selangor/sungai-buloh/",
+        "zh": "/zh/areas/selangor/sungai-buloh/"
+      }
+    },
+    {
+      "category": "location",
+      "paths": {
+        "en": "/en/areas/selangor/usj/",
+        "ms": "/ms/areas/selangor/usj/",
+        "zh": "/zh/areas/selangor/usj/"
+      }
+    },
+    {
+      "category": "site",
+      "paths": {
+        "en": "/en/blog/",
+        "ms": "/ms/blog/",
+        "zh": "/zh/blog/"
+      }
+    },
+    {
+      "category": "article",
+      "paths": {
+        "en": "/en/blog/bathroom-rebuild-cost-guide/",
+        "ms": "/ms/blog/bathroom-rebuild-cost-guide/",
+        "zh": "/zh/blog/bathroom-rebuild-cost-guide/"
+      }
+    },
+    {
+      "category": "article",
+      "paths": {
+        "en": "/en/blog/ceiling-partition-material-choice/",
+        "ms": "/ms/blog/ceiling-partition-material-choice/",
+        "zh": "/zh/blog/ceiling-partition-material-choice/"
+      }
+    },
+    {
+      "category": "article",
+      "paths": {
+        "en": "/en/blog/ceiling-stain-vs-active-leak/",
+        "ms": "/ms/blog/ceiling-stain-vs-active-leak/",
+        "zh": "/zh/blog/ceiling-stain-vs-active-leak/"
+      }
+    },
+    {
+      "category": "article",
+      "paths": {
+        "en": "/en/blog/condo-renovation-approval-checklist/",
+        "ms": "/ms/blog/condo-renovation-approval-checklist/",
+        "zh": "/zh/blog/condo-renovation-approval-checklist/"
+      }
+    },
+    {
+      "category": "article",
+      "paths": {
+        "en": "/en/blog/flooring-subfloor-preparation/",
+        "ms": "/ms/blog/flooring-subfloor-preparation/",
+        "zh": "/zh/blog/flooring-subfloor-preparation/"
+      }
+    },
+    {
+      "category": "article",
+      "paths": {
+        "en": "/en/blog/house-painting-cost-by-property-type/",
+        "ms": "/ms/blog/house-painting-cost-by-property-type/",
+        "zh": "/zh/blog/house-painting-cost-by-property-type/"
+      }
+    },
+    {
+      "category": "article",
+      "paths": {
+        "en": "/en/blog/metal-grille-gate-buying-guide/",
+        "ms": "/ms/blog/metal-grille-gate-buying-guide/",
+        "zh": "/zh/blog/metal-grille-gate-buying-guide/"
+      }
+    },
+    {
+      "category": "article",
+      "paths": {
+        "en": "/en/blog/old-house-wiring-warning-signs/",
+        "ms": "/ms/blog/old-house-wiring-warning-signs/",
+        "zh": "/zh/blog/old-house-wiring-warning-signs/"
+      }
+    },
+    {
+      "category": "article",
+      "paths": {
+        "en": "/en/blog/plumbing-water-pressure-diagnosis/",
+        "ms": "/ms/blog/plumbing-water-pressure-diagnosis/",
+        "zh": "/zh/blog/plumbing-water-pressure-diagnosis/"
+      }
+    },
+    {
+      "category": "article",
+      "paths": {
+        "en": "/en/blog/regrout-silicone-maintenance/",
+        "ms": "/ms/blog/regrout-silicone-maintenance/",
+        "zh": "/zh/blog/regrout-silicone-maintenance/"
+      }
+    },
+    {
+      "category": "article",
+      "paths": {
+        "en": "/en/blog/spc-vinyl-laminate-tile-comparison/",
+        "ms": "/ms/blog/spc-vinyl-laminate-tile-comparison/",
+        "zh": "/zh/blog/spc-vinyl-laminate-tile-comparison/"
+      }
+    },
+    {
+      "category": "article",
+      "paths": {
+        "en": "/en/blog/waterproofing-systems-compared/",
+        "ms": "/ms/blog/waterproofing-systems-compared/",
+        "zh": "/zh/blog/waterproofing-systems-compared/"
+      }
+    },
+    {
+      "category": "site",
+      "paths": {
+        "en": "/en/contact/",
+        "ms": "/ms/contact/",
+        "zh": "/zh/contact/"
+      }
+    },
+    {
+      "category": "site",
+      "paths": {
+        "en": "/en/faq/",
+        "ms": "/ms/faq/",
+        "zh": "/zh/faq/"
+      }
+    },
+    {
+      "category": "site",
+      "paths": {
+        "en": "/en/privacy/",
+        "ms": "/ms/privacy/",
+        "zh": "/zh/privacy/"
+      }
+    },
+    {
+      "category": "site",
+      "paths": {
+        "en": "/en/problems/",
+        "ms": "/ms/problems/",
+        "zh": "/zh/problems/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/balcony-leakage/",
+        "ms": "/ms/problems/balcony-leakage/",
+        "zh": "/zh/problems/balcony-leakage/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/bathroom-leakage/",
+        "ms": "/ms/problems/bathroom-leakage/",
+        "zh": "/zh/problems/bathroom-leakage/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/bathroom-tile-problems/",
+        "ms": "/ms/problems/bathroom-tile-problems/",
+        "zh": "/zh/problems/bathroom-tile-problems/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/blocked-drain/",
+        "ms": "/ms/problems/blocked-drain/",
+        "zh": "/zh/problems/blocked-drain/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/broken-tile-repair/",
+        "ms": "/ms/problems/broken-tile-repair/",
+        "zh": "/zh/problems/broken-tile-repair/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/broken-weld-joint/",
+        "ms": "/ms/problems/broken-weld-joint/",
+        "zh": "/zh/problems/broken-weld-joint/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/ceiling-fan-wiring-problems/",
+        "ms": "/ms/problems/ceiling-fan-wiring-problems/",
+        "zh": "/zh/problems/ceiling-fan-wiring-problems/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/ceiling-stains/",
+        "ms": "/ms/problems/ceiling-stains/",
+        "zh": "/zh/problems/ceiling-stains/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/cracked-ceiling/",
+        "ms": "/ms/problems/cracked-ceiling/",
+        "zh": "/zh/problems/cracked-ceiling/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/cracked-tile-repair/",
+        "ms": "/ms/problems/cracked-tile-repair/",
+        "zh": "/zh/problems/cracked-tile-repair/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/cracked-walls/",
+        "ms": "/ms/problems/cracked-walls/",
+        "zh": "/zh/problems/cracked-walls/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/curtain-installation/",
+        "ms": "/ms/problems/curtain-installation/",
+        "zh": "/zh/problems/curtain-installation/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/damp-walls/",
+        "ms": "/ms/problems/damp-walls/",
+        "zh": "/zh/problems/damp-walls/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/door-problems/",
+        "ms": "/ms/problems/door-problems/",
+        "zh": "/zh/problems/door-problems/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/faded-paint/",
+        "ms": "/ms/problems/faded-paint/",
+        "zh": "/zh/problems/faded-paint/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/faulty-socket/",
+        "ms": "/ms/problems/faulty-socket/",
+        "zh": "/zh/problems/faulty-socket/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/faulty-switch/",
+        "ms": "/ms/problems/faulty-switch/",
+        "zh": "/zh/problems/faulty-switch/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/flickering-lights/",
+        "ms": "/ms/problems/flickering-lights/",
+        "zh": "/zh/problems/flickering-lights/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/gate-alignment-problems/",
+        "ms": "/ms/problems/gate-alignment-problems/",
+        "zh": "/zh/problems/gate-alignment-problems/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/hollow-flooring/",
+        "ms": "/ms/problems/hollow-flooring/",
+        "zh": "/zh/problems/hollow-flooring/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/hollow-tile-problems/",
+        "ms": "/ms/problems/hollow-tile-problems/",
+        "zh": "/zh/problems/hollow-tile-problems/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/insufficient-power-points/",
+        "ms": "/ms/problems/insufficient-power-points/",
+        "zh": "/zh/problems/insufficient-power-points/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/kitchen-tile-problems/",
+        "ms": "/ms/problems/kitchen-tile-problems/",
+        "zh": "/zh/problems/kitchen-tile-problems/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/leaking-pipe/",
+        "ms": "/ms/problems/leaking-pipe/",
+        "zh": "/zh/problems/leaking-pipe/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/leaking-tap/",
+        "ms": "/ms/problems/leaking-tap/",
+        "zh": "/zh/problems/leaking-tap/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/lifting-floor-planks/",
+        "ms": "/ms/problems/lifting-floor-planks/",
+        "zh": "/zh/problems/lifting-floor-planks/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/lock-problems/",
+        "ms": "/ms/problems/lock-problems/",
+        "zh": "/zh/problems/lock-problems/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/loose-tile-repair/",
+        "ms": "/ms/problems/loose-tile-repair/",
+        "zh": "/zh/problems/loose-tile-repair/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/low-water-pressure/",
+        "ms": "/ms/problems/low-water-pressure/",
+        "zh": "/zh/problems/low-water-pressure/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/minor-home-repairs/",
+        "ms": "/ms/problems/minor-home-repairs/",
+        "zh": "/zh/problems/minor-home-repairs/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/mouldy-walls/",
+        "ms": "/ms/problems/mouldy-walls/",
+        "zh": "/zh/problems/mouldy-walls/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/old-house-wiring/",
+        "ms": "/ms/problems/old-house-wiring/",
+        "zh": "/zh/problems/old-house-wiring/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/old-plaster-ceiling/",
+        "ms": "/ms/problems/old-plaster-ceiling/",
+        "zh": "/zh/problems/old-plaster-ceiling/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/peeling-paint/",
+        "ms": "/ms/problems/peeling-paint/",
+        "zh": "/zh/problems/peeling-paint/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/power-tripping/",
+        "ms": "/ms/problems/power-tripping/",
+        "zh": "/zh/problems/power-tripping/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/railing-repair/",
+        "ms": "/ms/problems/railing-repair/",
+        "zh": "/zh/problems/railing-repair/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/renovation-delays/",
+        "ms": "/ms/problems/renovation-delays/",
+        "zh": "/zh/problems/renovation-delays/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/renovation-permit-approval/",
+        "ms": "/ms/problems/renovation-permit-approval/",
+        "zh": "/zh/problems/renovation-permit-approval/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/renovation-scope-creep/",
+        "ms": "/ms/problems/renovation-scope-creep/",
+        "zh": "/zh/problems/renovation-scope-creep/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/roof-leakage/",
+        "ms": "/ms/problems/roof-leakage/",
+        "zh": "/zh/problems/roof-leakage/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/rusted-gate-repair/",
+        "ms": "/ms/problems/rusted-gate-repair/",
+        "zh": "/zh/problems/rusted-gate-repair/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/sagging-ceiling/",
+        "ms": "/ms/problems/sagging-ceiling/",
+        "zh": "/zh/problems/sagging-ceiling/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/shelf-installation/",
+        "ms": "/ms/problems/shelf-installation/",
+        "zh": "/zh/problems/shelf-installation/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/short-circuit/",
+        "ms": "/ms/problems/short-circuit/",
+        "zh": "/zh/problems/short-circuit/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/squeaky-flooring/",
+        "ms": "/ms/problems/squeaky-flooring/",
+        "zh": "/zh/problems/squeaky-flooring/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/swollen-flooring/",
+        "ms": "/ms/problems/swollen-flooring/",
+        "zh": "/zh/problems/swollen-flooring/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/tile-grout-problems/",
+        "ms": "/ms/problems/tile-grout-problems/",
+        "zh": "/zh/problems/tile-grout-problems/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/toilet-problems/",
+        "ms": "/ms/problems/toilet-problems/",
+        "zh": "/zh/problems/toilet-problems/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/tv-mounting/",
+        "ms": "/ms/problems/tv-mounting/",
+        "zh": "/zh/problems/tv-mounting/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/uneven-paint/",
+        "ms": "/ms/problems/uneven-paint/",
+        "zh": "/zh/problems/uneven-paint/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/uneven-tiles/",
+        "ms": "/ms/problems/uneven-tiles/",
+        "zh": "/zh/problems/uneven-tiles/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/wall-seepage/",
+        "ms": "/ms/problems/wall-seepage/",
+        "zh": "/zh/problems/wall-seepage/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/wall-surface-damage/",
+        "ms": "/ms/problems/wall-surface-damage/",
+        "zh": "/zh/problems/wall-surface-damage/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/water-damaged-ceiling/",
+        "ms": "/ms/problems/water-damaged-ceiling/",
+        "zh": "/zh/problems/water-damaged-ceiling/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/water-leakage/",
+        "ms": "/ms/problems/water-leakage/",
+        "zh": "/zh/problems/water-leakage/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/water-seepage-through-tiles/",
+        "ms": "/ms/problems/water-seepage-through-tiles/",
+        "zh": "/zh/problems/water-seepage-through-tiles/"
+      }
+    },
+    {
+      "category": "problem",
+      "paths": {
+        "en": "/en/problems/water-stains/",
+        "ms": "/ms/problems/water-stains/",
+        "zh": "/zh/problems/water-stains/"
+      }
+    },
+    {
+      "category": "site",
+      "paths": {
+        "en": "/en/projects/",
+        "ms": "/ms/projects/",
+        "zh": "/zh/projects/"
+      }
+    },
+    {
+      "category": "project",
+      "paths": {
+        "en": "/en/projects/awning-lighting-installation/",
+        "ms": "/ms/projects/awning-lighting-installation/",
+        "zh": "/zh/projects/awning-lighting-installation/"
+      }
+    },
+    {
+      "category": "project",
+      "paths": {
+        "en": "/en/projects/black-ceiling-fan-installation/",
+        "ms": "/ms/projects/black-ceiling-fan-installation/",
+        "zh": "/zh/projects/black-ceiling-fan-installation/"
+      }
+    },
+    {
+      "category": "project",
+      "paths": {
+        "en": "/en/projects/ceiling-fan-and-light-installation/",
+        "ms": "/ms/projects/ceiling-fan-and-light-installation/",
+        "zh": "/zh/projects/ceiling-fan-and-light-installation/"
+      }
+    },
+    {
+      "category": "project",
+      "paths": {
+        "en": "/en/projects/chandelier-and-ceiling-fan-installation/",
+        "ms": "/ms/projects/chandelier-and-ceiling-fan-installation/",
+        "zh": "/zh/projects/chandelier-and-ceiling-fan-installation/"
+      }
+    },
+    {
+      "category": "project",
+      "paths": {
+        "en": "/en/projects/electrical-cable-wiring-installation/",
+        "ms": "/ms/projects/electrical-cable-wiring-installation/",
+        "zh": "/zh/projects/electrical-cable-wiring-installation/"
+      }
+    },
+    {
+      "category": "project",
+      "paths": {
+        "en": "/en/projects/electrical-db-panel-installation/",
+        "ms": "/ms/projects/electrical-db-panel-installation/",
+        "zh": "/zh/projects/electrical-db-panel-installation/"
+      }
+    },
+    {
+      "category": "project",
+      "paths": {
+        "en": "/en/projects/electrical-distribution-board-wiring/",
+        "ms": "/ms/projects/electrical-distribution-board-wiring/",
+        "zh": "/zh/projects/electrical-distribution-board-wiring/"
+      }
+    },
+    {
+      "category": "project",
+      "paths": {
+        "en": "/en/projects/floor-tile-removal-hacking/",
+        "ms": "/ms/projects/floor-tile-removal-hacking/",
+        "zh": "/zh/projects/floor-tile-removal-hacking/"
+      }
+    },
+    {
+      "category": "project",
+      "paths": {
+        "en": "/en/projects/high-ceiling-light-installation/",
+        "ms": "/ms/projects/high-ceiling-light-installation/",
+        "zh": "/zh/projects/high-ceiling-light-installation/"
+      }
+    },
+    {
+      "category": "project",
+      "paths": {
+        "en": "/en/projects/instant-shower-heater-installation/",
+        "ms": "/ms/projects/instant-shower-heater-installation/",
+        "zh": "/zh/projects/instant-shower-heater-installation/"
+      }
+    },
+    {
+      "category": "project",
+      "paths": {
+        "en": "/en/projects/marble-look-floor-tiling/",
+        "ms": "/ms/projects/marble-look-floor-tiling/",
+        "zh": "/zh/projects/marble-look-floor-tiling/"
+      }
+    },
+    {
+      "category": "project",
+      "paths": {
+        "en": "/en/projects/metal-awning-frame-installation/",
+        "ms": "/ms/projects/metal-awning-frame-installation/",
+        "zh": "/zh/projects/metal-awning-frame-installation/"
+      }
+    },
+    {
+      "category": "project",
+      "paths": {
+        "en": "/en/projects/office-renovation-ceiling-and-tiling/",
+        "ms": "/ms/projects/office-renovation-ceiling-and-tiling/",
+        "zh": "/zh/projects/office-renovation-ceiling-and-tiling/"
+      }
+    },
+    {
+      "category": "project",
+      "paths": {
+        "en": "/en/projects/on-site-metal-frame-welding/",
+        "ms": "/ms/projects/on-site-metal-frame-welding/",
+        "zh": "/zh/projects/on-site-metal-frame-welding/"
+      }
+    },
+    {
+      "category": "project",
+      "paths": {
+        "en": "/en/projects/outdoor-switch-socket-wiring/",
+        "ms": "/ms/projects/outdoor-switch-socket-wiring/",
+        "zh": "/zh/projects/outdoor-switch-socket-wiring/"
+      }
+    },
+    {
+      "category": "project",
+      "paths": {
+        "en": "/en/projects/pendant-lamp-installation/",
+        "ms": "/ms/projects/pendant-lamp-installation/",
+        "zh": "/zh/projects/pendant-lamp-installation/"
+      }
+    },
+    {
+      "category": "project",
+      "paths": {
+        "en": "/en/projects/pipe-and-valve-welding-works/",
+        "ms": "/ms/projects/pipe-and-valve-welding-works/",
+        "zh": "/zh/projects/pipe-and-valve-welding-works/"
+      }
+    },
+    {
+      "category": "project",
+      "paths": {
+        "en": "/en/projects/plaster-ceiling-cove-lighting/",
+        "ms": "/ms/projects/plaster-ceiling-cove-lighting/",
+        "zh": "/zh/projects/plaster-ceiling-cove-lighting/"
+      }
+    },
+    {
+      "category": "project",
+      "paths": {
+        "en": "/en/projects/plaster-ceiling-design-downlights/",
+        "ms": "/ms/projects/plaster-ceiling-design-downlights/",
+        "zh": "/zh/projects/plaster-ceiling-design-downlights/"
+      }
+    },
+    {
+      "category": "project",
+      "paths": {
+        "en": "/en/projects/plaster-ceiling-pendant-lighting/",
+        "ms": "/ms/projects/plaster-ceiling-pendant-lighting/",
+        "zh": "/zh/projects/plaster-ceiling-pendant-lighting/"
+      }
+    },
+    {
+      "category": "project",
+      "paths": {
+        "en": "/en/projects/porcelain-floor-tile-installation/",
+        "ms": "/ms/projects/porcelain-floor-tile-installation/",
+        "zh": "/zh/projects/porcelain-floor-tile-installation/"
+      }
+    },
+    {
+      "category": "project",
+      "paths": {
+        "en": "/en/projects/structural-metal-welding-fabrication/",
+        "ms": "/ms/projects/structural-metal-welding-fabrication/",
+        "zh": "/zh/projects/structural-metal-welding-fabrication/"
+      }
+    },
+    {
+      "category": "project",
+      "paths": {
+        "en": "/en/projects/suspended-ceiling-grid/",
+        "ms": "/ms/projects/suspended-ceiling-grid/",
+        "zh": "/zh/projects/suspended-ceiling-grid/"
+      }
+    },
+    {
+      "category": "project",
+      "paths": {
+        "en": "/en/projects/timber-look-ceiling-beams/",
+        "ms": "/ms/projects/timber-look-ceiling-beams/",
+        "zh": "/zh/projects/timber-look-ceiling-beams/"
+      }
+    },
+    {
+      "category": "project",
+      "paths": {
+        "en": "/en/projects/timber-switch-socket-installation/",
+        "ms": "/ms/projects/timber-switch-socket-installation/",
+        "zh": "/zh/projects/timber-switch-socket-installation/"
+      }
+    },
+    {
+      "category": "project",
+      "paths": {
+        "en": "/en/projects/toilet-and-basin-installation/",
+        "ms": "/ms/projects/toilet-and-basin-installation/",
+        "zh": "/zh/projects/toilet-and-basin-installation/"
+      }
+    },
+    {
+      "category": "project",
+      "paths": {
+        "en": "/en/projects/wall-mounted-fan-installation/",
+        "ms": "/ms/projects/wall-mounted-fan-installation/",
+        "zh": "/zh/projects/wall-mounted-fan-installation/"
+      }
+    },
+    {
+      "category": "project",
+      "paths": {
+        "en": "/en/projects/wall-switch-installation/",
+        "ms": "/ms/projects/wall-switch-installation/",
+        "zh": "/zh/projects/wall-switch-installation/"
+      }
+    },
+    {
+      "category": "site",
+      "paths": {
+        "en": "/en/quote/",
+        "ms": "/ms/quote/",
+        "zh": "/zh/quote/"
+      }
+    },
+    {
+      "category": "site",
+      "paths": {
+        "en": "/en/search/",
+        "ms": "/ms/search/",
+        "zh": "/zh/search/"
+      }
+    },
+    {
+      "category": "site",
+      "paths": {
+        "en": "/en/services/",
+        "ms": "/ms/services/",
+        "zh": "/zh/services/"
+      }
+    },
+    {
+      "category": "service",
+      "paths": {
+        "en": "/en/services/ceiling-partition/",
+        "ms": "/ms/services/ceiling-partition/",
+        "zh": "/zh/services/ceiling-partition/"
+      }
+    },
+    {
+      "category": "sub-service",
+      "paths": {
+        "en": "/en/services/ceiling-partition/ceiling-repair/",
+        "ms": "/ms/services/ceiling-partition/ceiling-repair/",
+        "zh": "/zh/services/ceiling-partition/ceiling-repair/"
+      }
+    },
+    {
+      "category": "sub-service",
+      "paths": {
+        "en": "/en/services/ceiling-partition/drywall-partition/",
+        "ms": "/ms/services/ceiling-partition/drywall-partition/",
+        "zh": "/zh/services/ceiling-partition/drywall-partition/"
+      }
+    },
+    {
+      "category": "sub-service",
+      "paths": {
+        "en": "/en/services/ceiling-partition/flat-plaster-ceiling/",
+        "ms": "/ms/services/ceiling-partition/flat-plaster-ceiling/",
+        "zh": "/zh/services/ceiling-partition/flat-plaster-ceiling/"
+      }
+    },
+    {
+      "category": "sub-service",
+      "paths": {
+        "en": "/en/services/ceiling-partition/l-box-ceiling/",
+        "ms": "/ms/services/ceiling-partition/l-box-ceiling/",
+        "zh": "/zh/services/ceiling-partition/l-box-ceiling/"
+      }
+    },
+    {
+      "category": "service",
+      "paths": {
+        "en": "/en/services/electrical/",
+        "ms": "/ms/services/electrical/",
+        "zh": "/zh/services/electrical/"
+      }
+    },
+    {
+      "category": "sub-service",
+      "paths": {
+        "en": "/en/services/electrical/db-box/",
+        "ms": "/ms/services/electrical/db-box/",
+        "zh": "/zh/services/electrical/db-box/"
+      }
+    },
+    {
+      "category": "sub-service",
+      "paths": {
+        "en": "/en/services/electrical/fan-installation/",
+        "ms": "/ms/services/electrical/fan-installation/",
+        "zh": "/zh/services/electrical/fan-installation/"
+      }
+    },
+    {
+      "category": "sub-service",
+      "paths": {
+        "en": "/en/services/electrical/full-house-wiring/",
+        "ms": "/ms/services/electrical/full-house-wiring/",
+        "zh": "/zh/services/electrical/full-house-wiring/"
+      }
+    },
+    {
+      "category": "sub-service",
+      "paths": {
+        "en": "/en/services/electrical/lighting-point/",
+        "ms": "/ms/services/electrical/lighting-point/",
+        "zh": "/zh/services/electrical/lighting-point/"
+      }
+    },
+    {
+      "category": "sub-service",
+      "paths": {
+        "en": "/en/services/electrical/socket-installation/",
+        "ms": "/ms/services/electrical/socket-installation/",
+        "zh": "/zh/services/electrical/socket-installation/"
+      }
+    },
+    {
+      "category": "sub-service",
+      "paths": {
+        "en": "/en/services/electrical/troubleshooting/",
+        "ms": "/ms/services/electrical/troubleshooting/",
+        "zh": "/zh/services/electrical/troubleshooting/"
+      }
+    },
+    {
+      "category": "service",
+      "paths": {
+        "en": "/en/services/flooring/",
+        "ms": "/ms/services/flooring/",
+        "zh": "/zh/services/flooring/"
+      }
+    },
+    {
+      "category": "sub-service",
+      "paths": {
+        "en": "/en/services/flooring/floor-hacking/",
+        "ms": "/ms/services/flooring/floor-hacking/",
+        "zh": "/zh/services/flooring/floor-hacking/"
+      }
+    },
+    {
+      "category": "sub-service",
+      "paths": {
+        "en": "/en/services/flooring/floor-repair/",
+        "ms": "/ms/services/flooring/floor-repair/",
+        "zh": "/zh/services/flooring/floor-repair/"
+      }
+    },
+    {
+      "category": "sub-service",
+      "paths": {
+        "en": "/en/services/flooring/laminate-flooring/",
+        "ms": "/ms/services/flooring/laminate-flooring/",
+        "zh": "/zh/services/flooring/laminate-flooring/"
+      }
+    },
+    {
+      "category": "sub-service",
+      "paths": {
+        "en": "/en/services/flooring/spc-flooring/",
+        "ms": "/ms/services/flooring/spc-flooring/",
+        "zh": "/zh/services/flooring/spc-flooring/"
+      }
+    },
+    {
+      "category": "sub-service",
+      "paths": {
+        "en": "/en/services/flooring/vinyl-flooring/",
+        "ms": "/ms/services/flooring/vinyl-flooring/",
+        "zh": "/zh/services/flooring/vinyl-flooring/"
+      }
+    },
+    {
+      "category": "service",
+      "paths": {
+        "en": "/en/services/general-renovation/",
+        "ms": "/ms/services/general-renovation/",
+        "zh": "/zh/services/general-renovation/"
+      }
+    },
+    {
+      "category": "sub-service",
+      "paths": {
+        "en": "/en/services/general-renovation/bathroom-renovation/",
+        "ms": "/ms/services/general-renovation/bathroom-renovation/",
+        "zh": "/zh/services/general-renovation/bathroom-renovation/"
+      }
+    },
+    {
+      "category": "sub-service",
+      "paths": {
+        "en": "/en/services/general-renovation/house-extension/",
+        "ms": "/ms/services/general-renovation/house-extension/",
+        "zh": "/zh/services/general-renovation/house-extension/"
+      }
+    },
+    {
+      "category": "sub-service",
+      "paths": {
+        "en": "/en/services/general-renovation/kitchen-renovation/",
+        "ms": "/ms/services/general-renovation/kitchen-renovation/",
+        "zh": "/zh/services/general-renovation/kitchen-renovation/"
+      }
+    },
+    {
+      "category": "sub-service",
+      "paths": {
+        "en": "/en/services/general-renovation/mid-range-renovation/",
+        "ms": "/ms/services/general-renovation/mid-range-renovation/",
+        "zh": "/zh/services/general-renovation/mid-range-renovation/"
+      }
+    },
+    {
+      "category": "sub-service",
+      "paths": {
+        "en": "/en/services/general-renovation/minor-refresh/",
+        "ms": "/ms/services/general-renovation/minor-refresh/",
+        "zh": "/zh/services/general-renovation/minor-refresh/"
+      }
+    },
+    {
+      "category": "service",
+      "paths": {
+        "en": "/en/services/handyman/",
+        "ms": "/ms/services/handyman/",
+        "zh": "/zh/services/handyman/"
+      }
+    },
+    {
+      "category": "sub-service",
+      "paths": {
+        "en": "/en/services/handyman/door-repair/",
+        "ms": "/ms/services/handyman/door-repair/",
+        "zh": "/zh/services/handyman/door-repair/"
+      }
+    },
+    {
+      "category": "sub-service",
+      "paths": {
+        "en": "/en/services/handyman/grout-silicone/",
+        "ms": "/ms/services/handyman/grout-silicone/",
+        "zh": "/zh/services/handyman/grout-silicone/"
+      }
+    },
+    {
+      "category": "sub-service",
+      "paths": {
+        "en": "/en/services/handyman/hourly-service/",
+        "ms": "/ms/services/handyman/hourly-service/",
+        "zh": "/zh/services/handyman/hourly-service/"
+      }
+    },
+    {
+      "category": "sub-service",
+      "paths": {
+        "en": "/en/services/handyman/minor-repairs/",
+        "ms": "/ms/services/handyman/minor-repairs/",
+        "zh": "/zh/services/handyman/minor-repairs/"
+      }
+    },
+    {
+      "category": "sub-service",
+      "paths": {
+        "en": "/en/services/handyman/mounting-installation/",
+        "ms": "/ms/services/handyman/mounting-installation/",
+        "zh": "/zh/services/handyman/mounting-installation/"
+      }
+    },
+    {
+      "category": "service",
+      "paths": {
+        "en": "/en/services/painting/",
+        "ms": "/ms/services/painting/",
+        "zh": "/zh/services/painting/"
+      }
+    },
+    {
+      "category": "sub-service",
+      "paths": {
+        "en": "/en/services/painting/exterior-painting/",
+        "ms": "/ms/services/painting/exterior-painting/",
+        "zh": "/zh/services/painting/exterior-painting/"
+      }
+    },
+    {
+      "category": "sub-service",
+      "paths": {
+        "en": "/en/services/painting/full-house-painting/",
+        "ms": "/ms/services/painting/full-house-painting/",
+        "zh": "/zh/services/painting/full-house-painting/"
+      }
+    },
+    {
+      "category": "sub-service",
+      "paths": {
+        "en": "/en/services/painting/interior-painting/",
+        "ms": "/ms/services/painting/interior-painting/",
+        "zh": "/zh/services/painting/interior-painting/"
+      }
+    },
+    {
+      "category": "sub-service",
+      "paths": {
+        "en": "/en/services/painting/wall-repair-painting/",
+        "ms": "/ms/services/painting/wall-repair-painting/",
+        "zh": "/zh/services/painting/wall-repair-painting/"
+      }
+    },
+    {
+      "category": "service",
+      "paths": {
+        "en": "/en/services/plumbing/",
+        "ms": "/ms/services/plumbing/",
+        "zh": "/zh/services/plumbing/"
+      }
+    },
+    {
+      "category": "sub-service",
+      "paths": {
+        "en": "/en/services/plumbing/callout-inspection/",
+        "ms": "/ms/services/plumbing/callout-inspection/",
+        "zh": "/zh/services/plumbing/callout-inspection/"
+      }
+    },
+    {
+      "category": "sub-service",
+      "paths": {
+        "en": "/en/services/plumbing/concealed-leak-repair/",
+        "ms": "/ms/services/plumbing/concealed-leak-repair/",
+        "zh": "/zh/services/plumbing/concealed-leak-repair/"
+      }
+    },
+    {
+      "category": "sub-service",
+      "paths": {
+        "en": "/en/services/plumbing/drain-unblock/",
+        "ms": "/ms/services/plumbing/drain-unblock/",
+        "zh": "/zh/services/plumbing/drain-unblock/"
+      }
+    },
+    {
+      "category": "sub-service",
+      "paths": {
+        "en": "/en/services/plumbing/pipe-leak-repair/",
+        "ms": "/ms/services/plumbing/pipe-leak-repair/",
+        "zh": "/zh/services/plumbing/pipe-leak-repair/"
+      }
+    },
+    {
+      "category": "sub-service",
+      "paths": {
+        "en": "/en/services/plumbing/tap-replacement/",
+        "ms": "/ms/services/plumbing/tap-replacement/",
+        "zh": "/zh/services/plumbing/tap-replacement/"
+      }
+    },
+    {
+      "category": "sub-service",
+      "paths": {
+        "en": "/en/services/plumbing/toilet-repair/",
+        "ms": "/ms/services/plumbing/toilet-repair/",
+        "zh": "/zh/services/plumbing/toilet-repair/"
+      }
+    },
+    {
+      "category": "sub-service",
+      "paths": {
+        "en": "/en/services/plumbing/water-heater-installation/",
+        "ms": "/ms/services/plumbing/water-heater-installation/",
+        "zh": "/zh/services/plumbing/water-heater-installation/"
+      }
+    },
+    {
+      "category": "service",
+      "paths": {
+        "en": "/en/services/tiling/",
+        "ms": "/ms/services/tiling/",
+        "zh": "/zh/services/tiling/"
+      }
+    },
+    {
+      "category": "sub-service",
+      "paths": {
+        "en": "/en/services/tiling/bathroom-tiling/",
+        "ms": "/ms/services/tiling/bathroom-tiling/",
+        "zh": "/zh/services/tiling/bathroom-tiling/"
+      }
+    },
+    {
+      "category": "sub-service",
+      "paths": {
+        "en": "/en/services/tiling/floor-tile-installation/",
+        "ms": "/ms/services/tiling/floor-tile-installation/",
+        "zh": "/zh/services/tiling/floor-tile-installation/"
+      }
+    },
+    {
+      "category": "sub-service",
+      "paths": {
+        "en": "/en/services/tiling/porcelain-tile-installation/",
+        "ms": "/ms/services/tiling/porcelain-tile-installation/",
+        "zh": "/zh/services/tiling/porcelain-tile-installation/"
+      }
+    },
+    {
+      "category": "sub-service",
+      "paths": {
+        "en": "/en/services/tiling/tile-hacking/",
+        "ms": "/ms/services/tiling/tile-hacking/",
+        "zh": "/zh/services/tiling/tile-hacking/"
+      }
+    },
+    {
+      "category": "sub-service",
+      "paths": {
+        "en": "/en/services/tiling/tile-repair/",
+        "ms": "/ms/services/tiling/tile-repair/",
+        "zh": "/zh/services/tiling/tile-repair/"
+      }
+    },
+    {
+      "category": "service",
+      "paths": {
+        "en": "/en/services/waterproofing/",
+        "ms": "/ms/services/waterproofing/",
+        "zh": "/zh/services/waterproofing/"
+      }
+    },
+    {
+      "category": "sub-service",
+      "paths": {
+        "en": "/en/services/waterproofing/balcony-waterproofing/",
+        "ms": "/ms/services/waterproofing/balcony-waterproofing/",
+        "zh": "/zh/services/waterproofing/balcony-waterproofing/"
+      }
+    },
+    {
+      "category": "sub-service",
+      "paths": {
+        "en": "/en/services/waterproofing/bathroom-waterproofing/",
+        "ms": "/ms/services/waterproofing/bathroom-waterproofing/",
+        "zh": "/zh/services/waterproofing/bathroom-waterproofing/"
+      }
+    },
+    {
+      "category": "sub-service",
+      "paths": {
+        "en": "/en/services/waterproofing/flat-roof-waterproofing/",
+        "ms": "/ms/services/waterproofing/flat-roof-waterproofing/",
+        "zh": "/zh/services/waterproofing/flat-roof-waterproofing/"
+      }
+    },
+    {
+      "category": "sub-service",
+      "paths": {
+        "en": "/en/services/waterproofing/pu-injection/",
+        "ms": "/ms/services/waterproofing/pu-injection/",
+        "zh": "/zh/services/waterproofing/pu-injection/"
+      }
+    },
+    {
+      "category": "sub-service",
+      "paths": {
+        "en": "/en/services/waterproofing/wall-seepage/",
+        "ms": "/ms/services/waterproofing/wall-seepage/",
+        "zh": "/zh/services/waterproofing/wall-seepage/"
+      }
+    },
+    {
+      "category": "service",
+      "paths": {
+        "en": "/en/services/welding-metal-works/",
+        "ms": "/ms/services/welding-metal-works/",
+        "zh": "/zh/services/welding-metal-works/"
+      }
+    },
+    {
+      "category": "sub-service",
+      "paths": {
+        "en": "/en/services/welding-metal-works/awning-structure/",
+        "ms": "/ms/services/welding-metal-works/awning-structure/",
+        "zh": "/zh/services/welding-metal-works/awning-structure/"
+      }
+    },
+    {
+      "category": "sub-service",
+      "paths": {
+        "en": "/en/services/welding-metal-works/main-gate/",
+        "ms": "/ms/services/welding-metal-works/main-gate/",
+        "zh": "/zh/services/welding-metal-works/main-gate/"
+      }
+    },
+    {
+      "category": "sub-service",
+      "paths": {
+        "en": "/en/services/welding-metal-works/railing-fencing/",
+        "ms": "/ms/services/welding-metal-works/railing-fencing/",
+        "zh": "/zh/services/welding-metal-works/railing-fencing/"
+      }
+    },
+    {
+      "category": "sub-service",
+      "paths": {
+        "en": "/en/services/welding-metal-works/welding-repair/",
+        "ms": "/ms/services/welding-metal-works/welding-repair/",
+        "zh": "/zh/services/welding-metal-works/welding-repair/"
+      }
+    },
+    {
+      "category": "sub-service",
+      "paths": {
+        "en": "/en/services/welding-metal-works/window-grille/",
+        "ms": "/ms/services/welding-metal-works/window-grille/",
+        "zh": "/zh/services/welding-metal-works/window-grille/"
+      }
+    },
+    {
+      "category": "site",
+      "paths": {
+        "en": "/en/terms/",
+        "ms": "/ms/terms/",
+        "zh": "/zh/terms/"
+      }
+    }
+  ]
+}

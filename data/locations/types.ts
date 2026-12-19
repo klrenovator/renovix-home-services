@@ -73,7 +73,9 @@ export type LocationEntity = {
   name: string;
   level: LocationLevel;
   country: "Malaysia";
-  state: "Kuala Lumpur" | "Selangor" | "Penang" | "Johor" | "Negeri Sembilan" | "Perak" | string;
+  /** Administrative state or federal territory; not necessarily the URL group. */
+  state: "Kuala Lumpur" | "Selangor" | "Putrajaya" | "Penang" | "Johor" | "Negeri Sembilan" | "Perak" | string;
+  /** Legacy navigation and URL grouping; it is not always an administrative boundary. */
   regionId: "kuala-lumpur" | "selangor" | string;
   district: string;
   city?: string;

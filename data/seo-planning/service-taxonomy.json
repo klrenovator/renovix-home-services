@@ -1,0 +1,1433 @@
+{
+  "source": "User-provided enterprise SEO brief, section B; candidate planning taxonomy, not verified service availability",
+  "categories": [
+    {
+      "id": "tiling",
+      "name": "Tile & Tiling Services",
+      "existingPillar": "/en/services/tiling/",
+      "items": [
+        {
+          "id": "tiling:floor-tile-installation",
+          "name": "Floor Tile Installation",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/tiling/floor-tile-installation/",
+          "mappingBasis": "Exact slug match only; editorial review required"
+        },
+        {
+          "id": "tiling:wall-tile-installation",
+          "name": "Wall Tile Installation",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "tiling:bathroom-tiling",
+          "name": "Bathroom Tiling",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/tiling/bathroom-tiling/",
+          "mappingBasis": "Exact slug match only; editorial review required"
+        },
+        {
+          "id": "tiling:kitchen-tiling",
+          "name": "Kitchen Tiling",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "tiling:balcony-tiling",
+          "name": "Balcony Tiling",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "tiling:outdoor-tiling",
+          "name": "Outdoor Tiling",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "tiling:tile-replacement",
+          "name": "Tile Replacement",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "tiling:broken-tile-repair",
+          "name": "Broken Tile Repair",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "tiling:cracked-tile-repair",
+          "name": "Cracked Tile Repair",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "tiling:hollow-tile-repair",
+          "name": "Hollow Tile Repair",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "tiling:loose-tile-repair",
+          "name": "Loose Tile Repair",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "tiling:tile-regrouting",
+          "name": "Tile Regrouting",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "tiling:epoxy-grouting",
+          "name": "Epoxy Grouting",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "tiling:grout-replacement",
+          "name": "Grout Replacement",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "tiling:tile-removal",
+          "name": "Tile Removal",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "tiling:floor-hacking",
+          "name": "Floor Hacking",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "tiling:tile-levelling",
+          "name": "Tile Levelling",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "tiling:floor-screeding",
+          "name": "Floor Screeding",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "tiling:tile-skirting",
+          "name": "Tile Skirting",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "tiling:porcelain-tile-installation",
+          "name": "Porcelain Tile Installation",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/tiling/porcelain-tile-installation/",
+          "mappingBasis": "Exact slug match only; editorial review required"
+        },
+        {
+          "id": "tiling:ceramic-tile-installation",
+          "name": "Ceramic Tile Installation",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "tiling:homogeneous-tile-installation",
+          "name": "Homogeneous Tile Installation",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "tiling:mosaic-tile-installation",
+          "name": "Mosaic Tile Installation",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "tiling:large-format-tile-installation",
+          "name": "Large Format Tile Installation",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "tiling:swimming-pool-tiling",
+          "name": "Swimming Pool Tiling",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": true
+        }
+      ]
+    },
+    {
+      "id": "welding-metal-works",
+      "name": "Welding & Metal Works",
+      "existingPillar": "/en/services/welding-metal-works/",
+      "items": [
+        {
+          "id": "welding-metal-works:gate-fabrication",
+          "name": "Gate Fabrication",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "welding-metal-works:metal-gate-installation",
+          "name": "Metal Gate Installation",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "welding-metal-works:gate-repair",
+          "name": "Gate Repair",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "welding-metal-works:stainless-steel-welding",
+          "name": "Stainless Steel Welding",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "welding-metal-works:mild-steel-welding",
+          "name": "Mild Steel Welding",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "welding-metal-works:aluminium-fabrication",
+          "name": "Aluminium Fabrication",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": true
+        },
+        {
+          "id": "welding-metal-works:metal-grille-installation",
+          "name": "Metal Grille Installation",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "welding-metal-works:window-grilles",
+          "name": "Window Grilles",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "welding-metal-works:security-grilles",
+          "name": "Security Grilles",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "welding-metal-works:staircase-railings",
+          "name": "Staircase Railings",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "welding-metal-works:balcony-railings",
+          "name": "Balcony Railings",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "welding-metal-works:handrails",
+          "name": "Handrails",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "welding-metal-works:metal-fencing",
+          "name": "Metal Fencing",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "welding-metal-works:awning-structures",
+          "name": "Awning Structures",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "welding-metal-works:metal-frames",
+          "name": "Metal Frames",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "welding-metal-works:custom-metal-fabrication",
+          "name": "Custom Metal Fabrication",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "welding-metal-works:metal-door-frames",
+          "name": "Metal Door Frames",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "welding-metal-works:fire-door-frame-installation",
+          "name": "Fire Door Frame Installation",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "welding-metal-works:welding-repairs",
+          "name": "Welding Repairs",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "welding-metal-works:metal-rust-treatment",
+          "name": "Metal Rust Treatment",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "welding-metal-works:metal-structure-maintenance",
+          "name": "Metal Structure Maintenance",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        }
+      ]
+    },
+    {
+      "id": "electrical",
+      "name": "Electrical Services",
+      "existingPillar": "/en/services/electrical/",
+      "items": [
+        {
+          "id": "electrical:electrical-wiring",
+          "name": "Electrical Wiring",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "electrical:house-rewiring",
+          "name": "House Rewiring",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "electrical:partial-rewiring",
+          "name": "Partial Rewiring",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "electrical:electrical-installation",
+          "name": "Electrical Installation",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "electrical:lighting-installation",
+          "name": "Lighting Installation",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "electrical:led-downlight-installation",
+          "name": "LED Downlight Installation",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "electrical:ceiling-light-installation",
+          "name": "Ceiling Light Installation",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "electrical:pendant-light-installation",
+          "name": "Pendant Light Installation",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "electrical:chandelier-installation",
+          "name": "Chandelier Installation",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "electrical:outdoor-lighting",
+          "name": "Outdoor Lighting",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "electrical:socket-installation",
+          "name": "Socket Installation",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/electrical/socket-installation/",
+          "mappingBasis": "Exact slug match only; editorial review required"
+        },
+        {
+          "id": "electrical:power-point-installation",
+          "name": "Power Point Installation",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "electrical:switch-replacement",
+          "name": "Switch Replacement",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "electrical:distribution-board-upgrades",
+          "name": "Distribution Board Upgrades",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "electrical:db-box-installation",
+          "name": "DB Box Installation",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "electrical:mcb-installation",
+          "name": "MCB Installation",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "electrical:rccb-and-elcb-protection",
+          "name": "RCCB and ELCB Protection",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "electrical:electrical-fault-finding",
+          "name": "Electrical Fault Finding",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "electrical:power-tripping-problems",
+          "name": "Power Tripping Problems",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "electrical:short-circuit-troubleshooting",
+          "name": "Short Circuit Troubleshooting",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "electrical:electrical-maintenance",
+          "name": "Electrical Maintenance",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        }
+      ]
+    },
+    {
+      "id": "painting",
+      "name": "Painting Services",
+      "existingPillar": "/en/services/painting/",
+      "items": [
+        {
+          "id": "painting:interior-house-painting",
+          "name": "Interior House Painting",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "painting:exterior-house-painting",
+          "name": "Exterior House Painting",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "painting:whole-house-repainting",
+          "name": "Whole House Repainting",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "painting:condo-painting",
+          "name": "Condo Painting",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "painting:apartment-painting",
+          "name": "Apartment Painting",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "painting:office-painting",
+          "name": "Office Painting",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "painting:shop-painting",
+          "name": "Shop Painting",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "painting:ceiling-painting",
+          "name": "Ceiling Painting",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "painting:wall-painting",
+          "name": "Wall Painting",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "painting:feature-wall-painting",
+          "name": "Feature Wall Painting",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "painting:fence-painting",
+          "name": "Fence Painting",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "painting:gate-painting",
+          "name": "Gate Painting",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "painting:roof-painting",
+          "name": "Roof Painting",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": true
+        },
+        {
+          "id": "painting:waterproof-paint",
+          "name": "Waterproof Paint",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "painting:anti-mould-paint",
+          "name": "Anti-Mould Paint",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "painting:peeling-paint-repair",
+          "name": "Peeling Paint Repair",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "painting:cracked-paint-repair",
+          "name": "Cracked Paint Repair",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "painting:wall-preparation",
+          "name": "Wall Preparation",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "painting:putty-work",
+          "name": "Putty Work",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "painting:surface-sanding",
+          "name": "Surface Sanding",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "painting:primer-application",
+          "name": "Primer Application",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "painting:paint-finishing",
+          "name": "Paint Finishing",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        }
+      ]
+    },
+    {
+      "id": "ceiling-partition",
+      "name": "Ceiling & Partition Services",
+      "existingPillar": "/en/services/ceiling-partition/",
+      "items": [
+        {
+          "id": "ceiling-partition:plaster-ceiling-installation",
+          "name": "Plaster Ceiling Installation",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "ceiling-partition:plaster-ceiling-repair",
+          "name": "Plaster Ceiling Repair",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "ceiling-partition:plaster-ceiling-replacement",
+          "name": "Plaster Ceiling Replacement",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "ceiling-partition:gypsum-ceiling",
+          "name": "Gypsum Ceiling",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "ceiling-partition:false-ceiling",
+          "name": "False Ceiling",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "ceiling-partition:suspended-ceiling",
+          "name": "Suspended Ceiling",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "ceiling-partition:l-box-ceiling",
+          "name": "L-Box Ceiling",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/ceiling-partition/l-box-ceiling/",
+          "mappingBasis": "Exact slug match only; editorial review required"
+        },
+        {
+          "id": "ceiling-partition:cove-lighting-ceiling",
+          "name": "Cove Lighting Ceiling",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "ceiling-partition:bulkhead-ceiling",
+          "name": "Bulkhead Ceiling",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "ceiling-partition:modern-ceiling-design",
+          "name": "Modern Ceiling Design",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "ceiling-partition:ceiling-crack-repair",
+          "name": "Ceiling Crack Repair",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "ceiling-partition:sagging-ceiling-repair",
+          "name": "Sagging Ceiling Repair",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "ceiling-partition:water-damaged-ceiling-repair",
+          "name": "Water-Damaged Ceiling Repair",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "ceiling-partition:drywall-partition",
+          "name": "Drywall Partition",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/ceiling-partition/drywall-partition/",
+          "mappingBasis": "Exact slug match only; editorial review required"
+        },
+        {
+          "id": "ceiling-partition:gypsum-partition",
+          "name": "Gypsum Partition",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "ceiling-partition:glass-partition",
+          "name": "Glass Partition",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "ceiling-partition:office-partition",
+          "name": "Office Partition",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "ceiling-partition:room-partition",
+          "name": "Room Partition",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "ceiling-partition:sound-insulation",
+          "name": "Sound Insulation",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": true
+        },
+        {
+          "id": "ceiling-partition:ceiling-access-panels",
+          "name": "Ceiling Access Panels",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "ceiling-partition:ceiling-renovation",
+          "name": "Ceiling Renovation",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        }
+      ]
+    },
+    {
+      "id": "general-renovation",
+      "name": "General Renovation Services",
+      "existingPillar": "/en/services/general-renovation/",
+      "items": [
+        {
+          "id": "general-renovation:full-house-renovation",
+          "name": "Full House Renovation",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "general-renovation:partial-house-renovation",
+          "name": "Partial House Renovation",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "general-renovation:home-improvement",
+          "name": "Home Improvement",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "general-renovation:residential-renovation",
+          "name": "Residential Renovation",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "general-renovation:condo-renovation",
+          "name": "Condo Renovation",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "general-renovation:apartment-renovation",
+          "name": "Apartment Renovation",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "general-renovation:terrace-house-renovation",
+          "name": "Terrace House Renovation",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "general-renovation:semi-d-renovation",
+          "name": "Semi-D Renovation",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "general-renovation:bungalow-renovation",
+          "name": "Bungalow Renovation",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "general-renovation:kitchen-renovation",
+          "name": "Kitchen Renovation",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/general-renovation/kitchen-renovation/",
+          "mappingBasis": "Exact slug match only; editorial review required"
+        },
+        {
+          "id": "general-renovation:bathroom-renovation",
+          "name": "Bathroom Renovation",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/general-renovation/bathroom-renovation/",
+          "mappingBasis": "Exact slug match only; editorial review required"
+        },
+        {
+          "id": "general-renovation:toilet-renovation",
+          "name": "Toilet Renovation",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "general-renovation:office-renovation",
+          "name": "Office Renovation",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "general-renovation:shop-renovation",
+          "name": "Shop Renovation",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "general-renovation:commercial-renovation",
+          "name": "Commercial Renovation",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "general-renovation:wall-hacking",
+          "name": "Wall Hacking",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "general-renovation:wall-removal",
+          "name": "Wall Removal",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "general-renovation:floor-hacking",
+          "name": "Floor Hacking",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "general-renovation:brickwork",
+          "name": "Brickwork",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "general-renovation:masonry-work",
+          "name": "Masonry Work",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "general-renovation:plastering",
+          "name": "Plastering",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "general-renovation:cement-work",
+          "name": "Cement Work",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "general-renovation:concrete-repair",
+          "name": "Concrete Repair",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "general-renovation:wall-repair",
+          "name": "Wall Repair",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "general-renovation:crack-repair",
+          "name": "Crack Repair",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "general-renovation:floor-screeding",
+          "name": "Floor Screeding",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "general-renovation:skirting-installation",
+          "name": "Skirting Installation",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "general-renovation:renovation-finishing",
+          "name": "Renovation Finishing",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "general-renovation:house-extension",
+          "name": "House Extension",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": true,
+          "existingPage": "/en/services/general-renovation/house-extension/",
+          "mappingBasis": "Exact slug match only; editorial review required"
+        }
+      ]
+    },
+    {
+      "id": "plumbing",
+      "name": "Plumbing Services",
+      "existingPillar": "/en/services/plumbing/",
+      "items": [
+        {
+          "id": "plumbing:plumbing-installation",
+          "name": "Plumbing Installation",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "plumbing:plumbing-repair",
+          "name": "Plumbing Repair",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "plumbing:pipe-replacement",
+          "name": "Pipe Replacement",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "plumbing:water-pipe-leakage",
+          "name": "Water Pipe Leakage",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "plumbing:concealed-pipe-leakage",
+          "name": "Concealed Pipe Leakage",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "plumbing:tap-installation",
+          "name": "Tap Installation",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "plumbing:tap-replacement",
+          "name": "Tap Replacement",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/plumbing/tap-replacement/",
+          "mappingBasis": "Exact slug match only; editorial review required"
+        },
+        {
+          "id": "plumbing:sink-installation",
+          "name": "Sink Installation",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "plumbing:kitchen-sink-repair",
+          "name": "Kitchen Sink Repair",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "plumbing:toilet-installation",
+          "name": "Toilet Installation",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "plumbing:toilet-replacement",
+          "name": "Toilet Replacement",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "plumbing:toilet-bowl-repair",
+          "name": "Toilet Bowl Repair",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "plumbing:flush-system-repair",
+          "name": "Flush System Repair",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "plumbing:shower-installation",
+          "name": "Shower Installation",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "plumbing:shower-repair",
+          "name": "Shower Repair",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "plumbing:water-heater-installation",
+          "name": "Water Heater Installation",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": true,
+          "existingPage": "/en/services/plumbing/water-heater-installation/",
+          "mappingBasis": "Exact slug match only; editorial review required"
+        },
+        {
+          "id": "plumbing:drainage-repair",
+          "name": "Drainage Repair",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "plumbing:blocked-drain-repair",
+          "name": "Blocked Drain Repair",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "plumbing:water-pressure-problems",
+          "name": "Water Pressure Problems",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "plumbing:bathroom-plumbing",
+          "name": "Bathroom Plumbing",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "plumbing:kitchen-plumbing",
+          "name": "Kitchen Plumbing",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "plumbing:commercial-plumbing",
+          "name": "Commercial Plumbing",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        }
+      ]
+    },
+    {
+      "id": "waterproofing",
+      "name": "Waterproofing Services",
+      "existingPillar": "/en/services/waterproofing/",
+      "items": [
+        {
+          "id": "waterproofing:bathroom-waterproofing",
+          "name": "Bathroom Waterproofing",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/waterproofing/bathroom-waterproofing/",
+          "mappingBasis": "Exact slug match only; editorial review required"
+        },
+        {
+          "id": "waterproofing:toilet-waterproofing",
+          "name": "Toilet Waterproofing",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "waterproofing:balcony-waterproofing",
+          "name": "Balcony Waterproofing",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/waterproofing/balcony-waterproofing/",
+          "mappingBasis": "Exact slug match only; editorial review required"
+        },
+        {
+          "id": "waterproofing:roof-waterproofing",
+          "name": "Roof Waterproofing",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "waterproofing:concrete-roof-waterproofing",
+          "name": "Concrete Roof Waterproofing",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "waterproofing:flat-roof-waterproofing",
+          "name": "Flat Roof Waterproofing",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/waterproofing/flat-roof-waterproofing/",
+          "mappingBasis": "Exact slug match only; editorial review required"
+        },
+        {
+          "id": "waterproofing:wall-waterproofing",
+          "name": "Wall Waterproofing",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "waterproofing:basement-waterproofing",
+          "name": "Basement Waterproofing",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": true
+        },
+        {
+          "id": "waterproofing:shower-area-waterproofing",
+          "name": "Shower Area Waterproofing",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "waterproofing:water-leakage-treatment",
+          "name": "Water Leakage Treatment",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "waterproofing:ceiling-leakage-solutions",
+          "name": "Ceiling Leakage Solutions",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "waterproofing:roof-leakage-repair",
+          "name": "Roof Leakage Repair",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "waterproofing:external-wall-seepage",
+          "name": "External Wall Seepage",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "waterproofing:waterproof-membrane",
+          "name": "Waterproof Membrane",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "waterproofing:cementitious-waterproofing",
+          "name": "Cementitious Waterproofing",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "waterproofing:pu-waterproofing",
+          "name": "PU Waterproofing",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "waterproofing:torch-on-membrane",
+          "name": "Torch-On Membrane",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "waterproofing:waterproofing-before-tiling",
+          "name": "Waterproofing Before Tiling",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "waterproofing:waterproofing-inspection",
+          "name": "Waterproofing Inspection",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "waterproofing:waterproofing-maintenance",
+          "name": "Waterproofing Maintenance",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        }
+      ]
+    },
+    {
+      "id": "flooring",
+      "name": "Flooring Services",
+      "existingPillar": "/en/services/flooring/",
+      "items": [
+        {
+          "id": "flooring:spc-flooring",
+          "name": "SPC Flooring",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/flooring/spc-flooring/",
+          "mappingBasis": "Exact slug match only; editorial review required"
+        },
+        {
+          "id": "flooring:vinyl-flooring",
+          "name": "Vinyl Flooring",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/flooring/vinyl-flooring/",
+          "mappingBasis": "Exact slug match only; editorial review required"
+        },
+        {
+          "id": "flooring:laminate-flooring",
+          "name": "Laminate Flooring",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/flooring/laminate-flooring/",
+          "mappingBasis": "Exact slug match only; editorial review required"
+        },
+        {
+          "id": "flooring:homogeneous-flooring",
+          "name": "Homogeneous Flooring",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "flooring:ceramic-flooring",
+          "name": "Ceramic Flooring",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "flooring:porcelain-flooring",
+          "name": "Porcelain Flooring",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "flooring:floor-tile-replacement",
+          "name": "Floor Tile Replacement",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "flooring:floor-installation",
+          "name": "Floor Installation",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "flooring:floor-repair",
+          "name": "Floor Repair",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/flooring/floor-repair/",
+          "mappingBasis": "Exact slug match only; editorial review required"
+        },
+        {
+          "id": "flooring:floor-levelling",
+          "name": "Floor Levelling",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "flooring:floor-screeding",
+          "name": "Floor Screeding",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "flooring:wooden-flooring",
+          "name": "Wooden Flooring",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": true
+        },
+        {
+          "id": "flooring:office-flooring",
+          "name": "Office Flooring",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "flooring:commercial-flooring",
+          "name": "Commercial Flooring",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "flooring:hostel-flooring",
+          "name": "Hostel Flooring",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "flooring:apartment-flooring",
+          "name": "Apartment Flooring",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "flooring:condo-flooring",
+          "name": "Condo Flooring",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "flooring:floor-skirting",
+          "name": "Floor Skirting",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "flooring:flooring-removal",
+          "name": "Flooring Removal",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "flooring:flooring-maintenance",
+          "name": "Flooring Maintenance",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        }
+      ]
+    },
+    {
+      "id": "handyman",
+      "name": "Handyman Services",
+      "existingPillar": "/en/services/handyman/",
+      "items": [
+        {
+          "id": "handyman:door-installation",
+          "name": "Door Installation",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "handyman:door-repair",
+          "name": "Door Repair",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/handyman/door-repair/",
+          "mappingBasis": "Exact slug match only; editorial review required"
+        },
+        {
+          "id": "handyman:lock-installation",
+          "name": "Lock Installation",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "handyman:lock-replacement",
+          "name": "Lock Replacement",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "handyman:curtain-rod-installation",
+          "name": "Curtain Rod Installation",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "handyman:blind-installation",
+          "name": "Blind Installation",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "handyman:tv-wall-mounting",
+          "name": "TV Wall Mounting",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "handyman:furniture-assembly",
+          "name": "Furniture Assembly",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "handyman:shelf-installation",
+          "name": "Shelf Installation",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "handyman:mirror-mounting",
+          "name": "Mirror Mounting",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "handyman:wall-drilling",
+          "name": "Wall Drilling",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "handyman:picture-hanging",
+          "name": "Picture Hanging",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "handyman:household-fixture-installation",
+          "name": "Household Fixture Installation",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "handyman:minor-wall-repair",
+          "name": "Minor Wall Repair",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "handyman:minor-plumbing-repairs",
+          "name": "Minor Plumbing Repairs",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "handyman:minor-electrical-repairs",
+          "name": "Minor Electrical Repairs",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "handyman:general-home-maintenance",
+          "name": "General Home Maintenance",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "handyman:rental-property-maintenance",
+          "name": "Rental Property Maintenance",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        },
+        {
+          "id": "handyman:multiple-small-jobs-in-one-visit",
+          "name": "Multiple Small Jobs in One Visit",
+          "capabilityStatus": "unverified",
+          "explicitlyConditional": false
+        }
+      ]
+    }
+  ]
+}

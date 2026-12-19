@@ -1,5 +1,7 @@
 # Renovix Home Services — Project Area Tagging & Local Proof Guide
 
+> **Current policy, 2026-12-09:** At the owner's request, all 28 historical approximate locality tags have been restored in the registry as `legacyLocationHint` for preservation. They are not verified against individual job records and are not displayed as local project proof in the working-tree build. The historical claims and examples below do not establish verified coverage. Add a public `location` only after a human verifies the specific job record and permission; include `verification: { source, reviewer, reviewedOn }` within `location` using a non-sensitive record reference. See `docs/enterprise-seo/PROJECT_LOCATION_REVIEW.md`. Production is unchanged until a deployment.
+
 > **Document Status:** Active Owner Runbook (Lead-Generation Roadmap Task 3.4)  
 > **Target Outcome:** Transform https://renovixhomeservices.my into a high-converting, locally dominant home-services lead generation engine in Kuala Lumpur & Selangor by attaching verified local proof to township searches.
 
