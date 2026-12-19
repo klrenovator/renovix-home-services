@@ -1,0 +1,631 @@
+{
+  "source": "User brief Sections C–D and business profile; local built sitemap",
+  "note": "Candidates for editorial review, not proof of coverage or a reason to create a new page. Route grouping is not necessarily administrative geography.",
+  "locations": [
+    {
+      "id": "kuala-lumpur:mont-kiara",
+      "name": "Mont Kiara",
+      "planningGroup": "kuala-lumpur",
+      "relatedExisting": [
+        "/en/areas/kuala-lumpur/mont-kiara/"
+      ],
+      "mappingStatus": "review_required",
+      "coverageStatus": "unverified",
+      "intentEvidence": null,
+      "uniqueLocalEvidence": null,
+      "notes": []
+    },
+    {
+      "id": "kuala-lumpur:sri-hartamas",
+      "name": "Sri Hartamas",
+      "planningGroup": "kuala-lumpur",
+      "relatedExisting": [
+        "/en/areas/kuala-lumpur/sri-hartamas/"
+      ],
+      "mappingStatus": "review_required",
+      "coverageStatus": "unverified",
+      "intentEvidence": null,
+      "uniqueLocalEvidence": null,
+      "notes": []
+    },
+    {
+      "id": "kuala-lumpur:bangsar",
+      "name": "Bangsar",
+      "planningGroup": "kuala-lumpur",
+      "relatedExisting": [
+        "/en/areas/kuala-lumpur/bangsar/"
+      ],
+      "mappingStatus": "review_required",
+      "coverageStatus": "unverified",
+      "intentEvidence": null,
+      "uniqueLocalEvidence": null,
+      "notes": []
+    },
+    {
+      "id": "kuala-lumpur:ttdi",
+      "name": "TTDI",
+      "planningGroup": "kuala-lumpur",
+      "relatedExisting": [
+        "/en/areas/kuala-lumpur/taman-tun-dr-ismail/"
+      ],
+      "mappingStatus": "review_required",
+      "coverageStatus": "unverified",
+      "intentEvidence": null,
+      "uniqueLocalEvidence": null,
+      "notes": []
+    },
+    {
+      "id": "kuala-lumpur:damansara-heights",
+      "name": "Damansara Heights",
+      "planningGroup": "kuala-lumpur",
+      "relatedExisting": [
+        "/en/areas/kuala-lumpur/damansara-heights/"
+      ],
+      "mappingStatus": "review_required",
+      "coverageStatus": "unverified",
+      "intentEvidence": null,
+      "uniqueLocalEvidence": null,
+      "notes": []
+    },
+    {
+      "id": "kuala-lumpur:desa-parkcity",
+      "name": "Desa ParkCity",
+      "planningGroup": "kuala-lumpur",
+      "relatedExisting": [
+        "/en/areas/kuala-lumpur/desa-parkcity/"
+      ],
+      "mappingStatus": "review_required",
+      "coverageStatus": "unverified",
+      "intentEvidence": null,
+      "uniqueLocalEvidence": null,
+      "notes": []
+    },
+    {
+      "id": "kuala-lumpur:cheras",
+      "name": "Cheras",
+      "planningGroup": "kuala-lumpur",
+      "relatedExisting": [
+        "/en/areas/kuala-lumpur/cheras/"
+      ],
+      "mappingStatus": "review_required",
+      "coverageStatus": "unverified",
+      "intentEvidence": null,
+      "uniqueLocalEvidence": null,
+      "notes": []
+    },
+    {
+      "id": "kuala-lumpur:setapak",
+      "name": "Setapak",
+      "planningGroup": "kuala-lumpur",
+      "relatedExisting": [
+        "/en/areas/kuala-lumpur/setapak/"
+      ],
+      "mappingStatus": "review_required",
+      "coverageStatus": "unverified",
+      "intentEvidence": null,
+      "uniqueLocalEvidence": null,
+      "notes": []
+    },
+    {
+      "id": "kuala-lumpur:wangsa-maju",
+      "name": "Wangsa Maju",
+      "planningGroup": "kuala-lumpur",
+      "relatedExisting": [
+        "/en/areas/kuala-lumpur/wangsa-maju/"
+      ],
+      "mappingStatus": "review_required",
+      "coverageStatus": "unverified",
+      "intentEvidence": null,
+      "uniqueLocalEvidence": null,
+      "notes": []
+    },
+    {
+      "id": "kuala-lumpur:ampang",
+      "name": "Ampang",
+      "planningGroup": "kuala-lumpur",
+      "relatedExisting": [
+        "/en/areas/kuala-lumpur/ampang/",
+        "/en/areas/selangor/ampang-jaya/"
+      ],
+      "mappingStatus": "review_required",
+      "coverageStatus": "unverified",
+      "intentEvidence": null,
+      "uniqueLocalEvidence": null,
+      "notes": [
+        "Two existing pages; clarify intent and boundary before selecting a target."
+      ]
+    },
+    {
+      "id": "kuala-lumpur:kepong",
+      "name": "Kepong",
+      "planningGroup": "kuala-lumpur",
+      "relatedExisting": [
+        "/en/areas/kuala-lumpur/kepong/"
+      ],
+      "mappingStatus": "review_required",
+      "coverageStatus": "unverified",
+      "intentEvidence": null,
+      "uniqueLocalEvidence": null,
+      "notes": []
+    },
+    {
+      "id": "kuala-lumpur:segambut",
+      "name": "Segambut",
+      "planningGroup": "kuala-lumpur",
+      "relatedExisting": [
+        "/en/areas/kuala-lumpur/segambut/"
+      ],
+      "mappingStatus": "review_required",
+      "coverageStatus": "unverified",
+      "intentEvidence": null,
+      "uniqueLocalEvidence": null,
+      "notes": []
+    },
+    {
+      "id": "kuala-lumpur:sentul",
+      "name": "Sentul",
+      "planningGroup": "kuala-lumpur",
+      "relatedExisting": [
+        "/en/areas/kuala-lumpur/sentul/"
+      ],
+      "mappingStatus": "review_required",
+      "coverageStatus": "unverified",
+      "intentEvidence": null,
+      "uniqueLocalEvidence": null,
+      "notes": []
+    },
+    {
+      "id": "kuala-lumpur:bukit-jalil",
+      "name": "Bukit Jalil",
+      "planningGroup": "kuala-lumpur",
+      "relatedExisting": [
+        "/en/areas/kuala-lumpur/bukit-jalil/"
+      ],
+      "mappingStatus": "review_required",
+      "coverageStatus": "unverified",
+      "intentEvidence": null,
+      "uniqueLocalEvidence": null,
+      "notes": []
+    },
+    {
+      "id": "kuala-lumpur:sri-petaling",
+      "name": "Sri Petaling",
+      "planningGroup": "kuala-lumpur",
+      "relatedExisting": [
+        "/en/areas/kuala-lumpur/sri-petaling/"
+      ],
+      "mappingStatus": "review_required",
+      "coverageStatus": "unverified",
+      "intentEvidence": null,
+      "uniqueLocalEvidence": null,
+      "notes": []
+    },
+    {
+      "id": "kuala-lumpur:old-klang-road",
+      "name": "Old Klang Road",
+      "planningGroup": "kuala-lumpur",
+      "relatedExisting": [
+        "/en/areas/kuala-lumpur/old-klang-road/"
+      ],
+      "mappingStatus": "review_required",
+      "coverageStatus": "unverified",
+      "intentEvidence": null,
+      "uniqueLocalEvidence": null,
+      "notes": []
+    },
+    {
+      "id": "kuala-lumpur:taman-desa",
+      "name": "Taman Desa",
+      "planningGroup": "kuala-lumpur",
+      "relatedExisting": [
+        "/en/areas/kuala-lumpur/taman-desa/"
+      ],
+      "mappingStatus": "review_required",
+      "coverageStatus": "unverified",
+      "intentEvidence": null,
+      "uniqueLocalEvidence": null,
+      "notes": []
+    },
+    {
+      "id": "kuala-lumpur:brickfields",
+      "name": "Brickfields",
+      "planningGroup": "kuala-lumpur",
+      "relatedExisting": [
+        "/en/areas/kuala-lumpur/brickfields-mid-valley/"
+      ],
+      "mappingStatus": "review_required",
+      "coverageStatus": "unverified",
+      "intentEvidence": null,
+      "uniqueLocalEvidence": null,
+      "notes": [
+        "Existing guide covers a broader named area; review scope before treating it as an exact match."
+      ]
+    },
+    {
+      "id": "kuala-lumpur:klcc",
+      "name": "KLCC",
+      "planningGroup": "kuala-lumpur",
+      "relatedExisting": [
+        "/en/areas/kuala-lumpur/kl-city-centre/"
+      ],
+      "mappingStatus": "review_required",
+      "coverageStatus": "unverified",
+      "intentEvidence": null,
+      "uniqueLocalEvidence": null,
+      "notes": [
+        "Existing guide covers a broader named area; review scope before treating it as an exact match."
+      ]
+    },
+    {
+      "id": "kuala-lumpur:kampung-baru",
+      "name": "Kampung Baru",
+      "planningGroup": "kuala-lumpur",
+      "relatedExisting": [
+        "/en/areas/kuala-lumpur/kampung-baru/"
+      ],
+      "mappingStatus": "review_required",
+      "coverageStatus": "unverified",
+      "intentEvidence": null,
+      "uniqueLocalEvidence": null,
+      "notes": []
+    },
+    {
+      "id": "selangor:petaling-jaya",
+      "name": "Petaling Jaya",
+      "planningGroup": "selangor",
+      "relatedExisting": [
+        "/en/areas/selangor/petaling-jaya/"
+      ],
+      "mappingStatus": "review_required",
+      "coverageStatus": "unverified",
+      "intentEvidence": null,
+      "uniqueLocalEvidence": null,
+      "notes": []
+    },
+    {
+      "id": "selangor:subang-jaya",
+      "name": "Subang Jaya",
+      "planningGroup": "selangor",
+      "relatedExisting": [
+        "/en/areas/selangor/subang-jaya/"
+      ],
+      "mappingStatus": "review_required",
+      "coverageStatus": "unverified",
+      "intentEvidence": null,
+      "uniqueLocalEvidence": null,
+      "notes": []
+    },
+    {
+      "id": "selangor:shah-alam",
+      "name": "Shah Alam",
+      "planningGroup": "selangor",
+      "relatedExisting": [
+        "/en/areas/selangor/shah-alam/"
+      ],
+      "mappingStatus": "review_required",
+      "coverageStatus": "unverified",
+      "intentEvidence": null,
+      "uniqueLocalEvidence": null,
+      "notes": []
+    },
+    {
+      "id": "selangor:puchong",
+      "name": "Puchong",
+      "planningGroup": "selangor",
+      "relatedExisting": [
+        "/en/areas/selangor/puchong/"
+      ],
+      "mappingStatus": "review_required",
+      "coverageStatus": "unverified",
+      "intentEvidence": null,
+      "uniqueLocalEvidence": null,
+      "notes": []
+    },
+    {
+      "id": "selangor:klang",
+      "name": "Klang",
+      "planningGroup": "selangor",
+      "relatedExisting": [
+        "/en/areas/selangor/klang/"
+      ],
+      "mappingStatus": "review_required",
+      "coverageStatus": "unverified",
+      "intentEvidence": null,
+      "uniqueLocalEvidence": null,
+      "notes": []
+    },
+    {
+      "id": "selangor:kota-damansara",
+      "name": "Kota Damansara",
+      "planningGroup": "selangor",
+      "relatedExisting": [
+        "/en/areas/selangor/kota-damansara/"
+      ],
+      "mappingStatus": "review_required",
+      "coverageStatus": "unverified",
+      "intentEvidence": null,
+      "uniqueLocalEvidence": null,
+      "notes": []
+    },
+    {
+      "id": "selangor:sungai-buloh",
+      "name": "Sungai Buloh",
+      "planningGroup": "selangor",
+      "relatedExisting": [
+        "/en/areas/selangor/sungai-buloh/"
+      ],
+      "mappingStatus": "review_required",
+      "coverageStatus": "unverified",
+      "intentEvidence": null,
+      "uniqueLocalEvidence": null,
+      "notes": []
+    },
+    {
+      "id": "selangor:rawang",
+      "name": "Rawang",
+      "planningGroup": "selangor",
+      "relatedExisting": [
+        "/en/areas/selangor/rawang/"
+      ],
+      "mappingStatus": "review_required",
+      "coverageStatus": "unverified",
+      "intentEvidence": null,
+      "uniqueLocalEvidence": null,
+      "notes": []
+    },
+    {
+      "id": "selangor:kajang",
+      "name": "Kajang",
+      "planningGroup": "selangor",
+      "relatedExisting": [
+        "/en/areas/selangor/kajang/"
+      ],
+      "mappingStatus": "review_required",
+      "coverageStatus": "unverified",
+      "intentEvidence": null,
+      "uniqueLocalEvidence": null,
+      "notes": []
+    },
+    {
+      "id": "selangor:seri-kembangan",
+      "name": "Seri Kembangan",
+      "planningGroup": "selangor",
+      "relatedExisting": [
+        "/en/areas/selangor/seri-kembangan/"
+      ],
+      "mappingStatus": "review_required",
+      "coverageStatus": "unverified",
+      "intentEvidence": null,
+      "uniqueLocalEvidence": null,
+      "notes": []
+    },
+    {
+      "id": "selangor:cyberjaya",
+      "name": "Cyberjaya",
+      "planningGroup": "selangor",
+      "relatedExisting": [
+        "/en/areas/selangor/cyberjaya/"
+      ],
+      "mappingStatus": "review_required",
+      "coverageStatus": "unverified",
+      "intentEvidence": null,
+      "uniqueLocalEvidence": null,
+      "notes": []
+    },
+    {
+      "id": "selangor:semenyih",
+      "name": "Semenyih",
+      "planningGroup": "selangor",
+      "relatedExisting": [
+        "/en/areas/selangor/semenyih/"
+      ],
+      "mappingStatus": "review_required",
+      "coverageStatus": "unverified",
+      "intentEvidence": null,
+      "uniqueLocalEvidence": null,
+      "notes": []
+    },
+    {
+      "id": "selangor:usj",
+      "name": "USJ",
+      "planningGroup": "selangor",
+      "relatedExisting": [
+        "/en/areas/selangor/usj/"
+      ],
+      "mappingStatus": "review_required",
+      "coverageStatus": "unverified",
+      "intentEvidence": null,
+      "uniqueLocalEvidence": null,
+      "notes": []
+    },
+    {
+      "id": "selangor:bandar-sunway",
+      "name": "Bandar Sunway",
+      "planningGroup": "selangor",
+      "relatedExisting": [
+        "/en/areas/selangor/bandar-sunway/"
+      ],
+      "mappingStatus": "review_required",
+      "coverageStatus": "unverified",
+      "intentEvidence": null,
+      "uniqueLocalEvidence": null,
+      "notes": []
+    },
+    {
+      "id": "selangor:bandar-utama",
+      "name": "Bandar Utama",
+      "planningGroup": "selangor",
+      "relatedExisting": [
+        "/en/areas/selangor/bandar-utama/"
+      ],
+      "mappingStatus": "review_required",
+      "coverageStatus": "unverified",
+      "intentEvidence": null,
+      "uniqueLocalEvidence": null,
+      "notes": []
+    },
+    {
+      "id": "selangor:mutiara-damansara",
+      "name": "Mutiara Damansara",
+      "planningGroup": "selangor",
+      "relatedExisting": [
+        "/en/areas/selangor/mutiara-damansara/"
+      ],
+      "mappingStatus": "review_required",
+      "coverageStatus": "unverified",
+      "intentEvidence": null,
+      "uniqueLocalEvidence": null,
+      "notes": []
+    },
+    {
+      "id": "selangor:damansara-perdana",
+      "name": "Damansara Perdana",
+      "planningGroup": "selangor",
+      "relatedExisting": [
+        "/en/areas/selangor/damansara-perdana/"
+      ],
+      "mappingStatus": "review_required",
+      "coverageStatus": "unverified",
+      "intentEvidence": null,
+      "uniqueLocalEvidence": null,
+      "notes": []
+    },
+    {
+      "id": "selangor:ara-damansara",
+      "name": "Ara Damansara",
+      "planningGroup": "selangor",
+      "relatedExisting": [
+        "/en/areas/selangor/ara-damansara/"
+      ],
+      "mappingStatus": "review_required",
+      "coverageStatus": "unverified",
+      "intentEvidence": null,
+      "uniqueLocalEvidence": null,
+      "notes": []
+    },
+    {
+      "id": "selangor:setia-alam",
+      "name": "Setia Alam",
+      "planningGroup": "selangor",
+      "relatedExisting": [
+        "/en/areas/selangor/setia-alam/"
+      ],
+      "mappingStatus": "review_required",
+      "coverageStatus": "unverified",
+      "intentEvidence": null,
+      "uniqueLocalEvidence": null,
+      "notes": []
+    },
+    {
+      "id": "selangor:bangi",
+      "name": "Bangi",
+      "planningGroup": "selangor",
+      "relatedExisting": [
+        "/en/areas/selangor/bangi/"
+      ],
+      "mappingStatus": "review_required",
+      "coverageStatus": "unverified",
+      "intentEvidence": null,
+      "uniqueLocalEvidence": null,
+      "notes": []
+    },
+    {
+      "id": "selangor:serdang",
+      "name": "Serdang",
+      "planningGroup": "selangor",
+      "relatedExisting": [
+        "/en/areas/selangor/serdang/"
+      ],
+      "mappingStatus": "review_required",
+      "coverageStatus": "unverified",
+      "intentEvidence": null,
+      "uniqueLocalEvidence": null,
+      "notes": []
+    },
+    {
+      "id": "selangor:balakong",
+      "name": "Balakong",
+      "planningGroup": "selangor",
+      "relatedExisting": [
+        "/en/areas/selangor/balakong/"
+      ],
+      "mappingStatus": "review_required",
+      "coverageStatus": "unverified",
+      "intentEvidence": null,
+      "uniqueLocalEvidence": null,
+      "notes": []
+    },
+    {
+      "id": "selangor:batu-caves",
+      "name": "Batu Caves",
+      "planningGroup": "selangor",
+      "relatedExisting": [
+        "/en/areas/selangor/batu-caves/"
+      ],
+      "mappingStatus": "review_required",
+      "coverageStatus": "unverified",
+      "intentEvidence": null,
+      "uniqueLocalEvidence": null,
+      "notes": []
+    },
+    {
+      "id": "selangor:gombak",
+      "name": "Gombak",
+      "planningGroup": "selangor",
+      "relatedExisting": [
+        "/en/areas/selangor/gombak/"
+      ],
+      "mappingStatus": "review_required",
+      "coverageStatus": "unverified",
+      "intentEvidence": null,
+      "uniqueLocalEvidence": null,
+      "notes": []
+    },
+    {
+      "id": "selangor:selayang",
+      "name": "Selayang",
+      "planningGroup": "selangor",
+      "relatedExisting": [
+        "/en/areas/selangor/selayang/"
+      ],
+      "mappingStatus": "review_required",
+      "coverageStatus": "unverified",
+      "intentEvidence": null,
+      "uniqueLocalEvidence": null,
+      "notes": []
+    },
+    {
+      "id": "selangor:bandar-kinrara",
+      "name": "Bandar Kinrara",
+      "planningGroup": "selangor",
+      "relatedExisting": [
+        "/en/areas/selangor/bandar-kinrara/"
+      ],
+      "mappingStatus": "review_required",
+      "coverageStatus": "unverified",
+      "intentEvidence": null,
+      "uniqueLocalEvidence": null,
+      "notes": []
+    },
+    {
+      "id": "putrajaya:putrajaya",
+      "name": "Putrajaya",
+      "planningGroup": "putrajaya",
+      "relatedExisting": [
+        "/en/areas/selangor/putrajaya/"
+      ],
+      "mappingStatus": "review_required",
+      "coverageStatus": "unverified",
+      "intentEvidence": null,
+      "uniqueLocalEvidence": null,
+      "notes": [
+        "Putrajaya is a federal territory. Working-tree registry and Service schema have been corrected; the historic /selangor/ URL and navigation group remain. Audit remaining directory and breadcrumb wording without deleting URLs."
+      ],
+      "administrativeFact": {
+        "value": "Federal Territory",
+        "source": "https://www.malaysia.gov.my/en/government/kenali-malaysia/flag-of-malaysia",
+        "observedOn": "2026-12-09"
+      }
+    }
+  ]
+}

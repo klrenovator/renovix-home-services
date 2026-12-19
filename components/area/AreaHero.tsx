@@ -9,6 +9,7 @@ import { localizedHref } from "@/i18n/hrefs";
 import { getAreaRegion } from "@/data/area-content";
 import { getDistrictName } from "@/data/i18n";
 import { getDistrictForLocation } from "@/data/locations";
+import { isNavigationRegionAdministrative } from "@/data/locations/administration";
 import type { AreaDetail } from "@/data/area-content/types";
 
 type AreaHeroProps = {
@@ -72,7 +73,7 @@ export function AreaHero({ area, lang }: AreaHeroProps) {
         <ul className="mt-8 flex flex-wrap gap-2">
           <li className="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/10 px-3 py-1.5 text-xs font-medium text-white/90">
             <IconMapPin className="h-3.5 w-3.5 text-accent" />
-            {region?.name ?? t.common.klangValley}
+            {isNavigationRegionAdministrative(area) ? (region?.name ?? t.common.klangValley) : area.name}
           </li>
           {district ? (
             <li className="rounded-full border border-white/15 bg-white/10 px-3 py-1.5 text-xs font-medium text-white/90">

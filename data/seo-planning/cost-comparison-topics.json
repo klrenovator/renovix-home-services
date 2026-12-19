@@ -1,0 +1,537 @@
+{
+  "source": "User brief Section F and local built sitemap; editorial candidates without price verification",
+  "topics": [
+    {
+      "id": "cost:house-renovation-cost-malaysia",
+      "kind": "cost",
+      "title": "House Renovation Cost Malaysia",
+      "relatedExisting": [
+        "/en/services/general-renovation/"
+      ],
+      "decisionFactors": [
+        "Scope and staging",
+        "Property condition",
+        "Permits and professional assessment",
+        "Waste removal"
+      ],
+      "searchDemand": null,
+      "researchStatus": "unknown",
+      "status": "planned",
+      "priceStatus": "no_new_price",
+      "notes": "Related route requires intent and scope review; service capability and any prices require owner verification."
+    },
+    {
+      "id": "cost:bathroom-renovation-cost",
+      "kind": "cost",
+      "title": "Bathroom Renovation Cost",
+      "relatedExisting": [
+        "/en/blog/bathroom-rebuild-cost-guide/"
+      ],
+      "decisionFactors": [
+        "Wet-area condition",
+        "Waterproofing and testing",
+        "Plumbing and fittings",
+        "Tiling and waste removal"
+      ],
+      "searchDemand": null,
+      "researchStatus": "unknown",
+      "status": "planned",
+      "priceStatus": "no_new_price",
+      "notes": "Related route requires intent and scope review; service capability and any prices require owner verification."
+    },
+    {
+      "id": "cost:kitchen-renovation-cost",
+      "kind": "cost",
+      "title": "Kitchen Renovation Cost",
+      "relatedExisting": [
+        "/en/services/general-renovation/kitchen-renovation/"
+      ],
+      "decisionFactors": [
+        "Existing layout",
+        "Plumbing and electrical changes",
+        "Finishes and fixtures",
+        "Site access"
+      ],
+      "searchDemand": null,
+      "researchStatus": "unknown",
+      "status": "planned",
+      "priceStatus": "no_new_price",
+      "notes": "Related route requires intent and scope review; service capability and any prices require owner verification."
+    },
+    {
+      "id": "cost:office-renovation-cost",
+      "kind": "cost",
+      "title": "Office Renovation Cost",
+      "relatedExisting": [
+        "/en/services/general-renovation/"
+      ],
+      "decisionFactors": [
+        "Fit-out scope",
+        "Working-hour restrictions",
+        "Access and logistics",
+        "Coordination with building management"
+      ],
+      "searchDemand": null,
+      "researchStatus": "unknown",
+      "status": "planned",
+      "priceStatus": "no_new_price",
+      "notes": "Related route requires intent and scope review; service capability and any prices require owner verification."
+    },
+    {
+      "id": "cost:condo-renovation-cost",
+      "kind": "cost",
+      "title": "Condo Renovation Cost",
+      "relatedExisting": [
+        "/en/blog/condo-renovation-approval-checklist/"
+      ],
+      "decisionFactors": [
+        "Building rules",
+        "Lift and waste access",
+        "Deposit or approvals where required",
+        "Scope and finishing"
+      ],
+      "searchDemand": null,
+      "researchStatus": "unknown",
+      "status": "planned",
+      "priceStatus": "no_new_price",
+      "notes": "Related route requires intent and scope review; service capability and any prices require owner verification."
+    },
+    {
+      "id": "cost:terrace-house-renovation-cost",
+      "kind": "cost",
+      "title": "Terrace House Renovation Cost",
+      "relatedExisting": [
+        "/en/services/general-renovation/"
+      ],
+      "decisionFactors": [
+        "Existing structure and condition",
+        "Work scope",
+        "Access and waste",
+        "Professional assessment where needed"
+      ],
+      "searchDemand": null,
+      "researchStatus": "unknown",
+      "status": "planned",
+      "priceStatus": "no_new_price",
+      "notes": "Related route requires intent and scope review; service capability and any prices require owner verification."
+    },
+    {
+      "id": "cost:tile-installation-cost",
+      "kind": "cost",
+      "title": "Tile Installation Cost",
+      "relatedExisting": [
+        "/en/services/tiling/floor-tile-installation/"
+      ],
+      "decisionFactors": [
+        "Area and tile format",
+        "Substrate preparation",
+        "Pattern and cuts",
+        "Adhesive and grout"
+      ],
+      "searchDemand": null,
+      "researchStatus": "unknown",
+      "status": "planned",
+      "priceStatus": "no_new_price",
+      "notes": "Related route requires intent and scope review; service capability and any prices require owner verification."
+    },
+    {
+      "id": "cost:tile-replacement-cost",
+      "kind": "cost",
+      "title": "Tile Replacement Cost",
+      "relatedExisting": [
+        "/en/services/tiling/tile-repair/"
+      ],
+      "decisionFactors": [
+        "Number of damaged tiles",
+        "Matching tile availability",
+        "Removal and substrate repair",
+        "Accessibility"
+      ],
+      "searchDemand": null,
+      "researchStatus": "unknown",
+      "status": "planned",
+      "priceStatus": "no_new_price",
+      "notes": "Related route requires intent and scope review; service capability and any prices require owner verification."
+    },
+    {
+      "id": "cost:hollow-tile-repair-cost",
+      "kind": "cost",
+      "title": "Hollow Tile Repair Cost",
+      "relatedExisting": [
+        "/en/problems/hollow-tile-problems/"
+      ],
+      "decisionFactors": [
+        "Extent and cause",
+        "Inspection and access",
+        "Matching materials",
+        "Repair or replacement scope"
+      ],
+      "searchDemand": null,
+      "researchStatus": "unknown",
+      "status": "planned",
+      "priceStatus": "no_new_price",
+      "notes": "Related route requires intent and scope review; service capability and any prices require owner verification."
+    },
+    {
+      "id": "cost:epoxy-grouting-cost",
+      "kind": "cost",
+      "title": "Epoxy Grouting Cost",
+      "relatedExisting": [
+        "/en/blog/regrout-silicone-maintenance/"
+      ],
+      "decisionFactors": [
+        "Joint width and area",
+        "Existing grout removal",
+        "Product selection",
+        "Cleaning and access"
+      ],
+      "searchDemand": null,
+      "researchStatus": "unknown",
+      "status": "planned",
+      "priceStatus": "no_new_price",
+      "notes": "Related route requires intent and scope review; service capability and any prices require owner verification."
+    },
+    {
+      "id": "cost:waterproofing-cost",
+      "kind": "cost",
+      "title": "Waterproofing Cost",
+      "relatedExisting": [
+        "/en/services/waterproofing/"
+      ],
+      "decisionFactors": [
+        "Water source assessment",
+        "Surface preparation",
+        "System selection",
+        "Access and reinstatement"
+      ],
+      "searchDemand": null,
+      "researchStatus": "unknown",
+      "status": "planned",
+      "priceStatus": "no_new_price",
+      "notes": "Related route requires intent and scope review; service capability and any prices require owner verification."
+    },
+    {
+      "id": "cost:roof-waterproofing-cost",
+      "kind": "cost",
+      "title": "Roof Waterproofing Cost",
+      "relatedExisting": [
+        "/en/services/waterproofing/flat-roof-waterproofing/"
+      ],
+      "decisionFactors": [
+        "Roof type and condition",
+        "Surface preparation",
+        "Access and safety",
+        "Membrane and reinstatement"
+      ],
+      "searchDemand": null,
+      "researchStatus": "unknown",
+      "status": "planned",
+      "priceStatus": "no_new_price",
+      "notes": "Related route requires intent and scope review; service capability and any prices require owner verification."
+    },
+    {
+      "id": "cost:painting-cost-per-square-foot",
+      "kind": "cost",
+      "title": "Painting Cost Per Square Foot",
+      "relatedExisting": [
+        "/en/blog/house-painting-cost-by-property-type/"
+      ],
+      "decisionFactors": [
+        "Paintable area",
+        "Surface condition",
+        "Coats and paint selection",
+        "Access and protection"
+      ],
+      "searchDemand": null,
+      "researchStatus": "unknown",
+      "status": "planned",
+      "priceStatus": "no_new_price",
+      "notes": "Related route requires intent and scope review; service capability and any prices require owner verification."
+    },
+    {
+      "id": "cost:plaster-ceiling-cost",
+      "kind": "cost",
+      "title": "Plaster Ceiling Cost",
+      "relatedExisting": [
+        "/en/services/ceiling-partition/flat-plaster-ceiling/"
+      ],
+      "decisionFactors": [
+        "Ceiling area and height",
+        "Design complexity",
+        "Access and preparation",
+        "Lighting coordination"
+      ],
+      "searchDemand": null,
+      "researchStatus": "unknown",
+      "status": "planned",
+      "priceStatus": "no_new_price",
+      "notes": "Related route requires intent and scope review; service capability and any prices require owner verification."
+    },
+    {
+      "id": "cost:drywall-partition-cost",
+      "kind": "cost",
+      "title": "Drywall Partition Cost",
+      "relatedExisting": [
+        "/en/services/ceiling-partition/drywall-partition/"
+      ],
+      "decisionFactors": [
+        "Partition dimensions",
+        "Board and frame selection",
+        "Openings and finishes",
+        "Site access"
+      ],
+      "searchDemand": null,
+      "researchStatus": "unknown",
+      "status": "planned",
+      "priceStatus": "no_new_price",
+      "notes": "Related route requires intent and scope review; service capability and any prices require owner verification."
+    },
+    {
+      "id": "cost:electrical-rewiring-cost",
+      "kind": "cost",
+      "title": "Electrical Rewiring Cost",
+      "relatedExisting": [
+        "/en/services/electrical/full-house-wiring/"
+      ],
+      "decisionFactors": [
+        "Circuit and point requirements",
+        "Access to existing wiring",
+        "Distribution board scope",
+        "Qualified testing and reinstatement"
+      ],
+      "searchDemand": null,
+      "researchStatus": "unknown",
+      "status": "planned",
+      "priceStatus": "no_new_price",
+      "notes": "Related route requires intent and scope review; service capability and any prices require owner verification."
+    },
+    {
+      "id": "cost:plumbing-repair-cost",
+      "kind": "cost",
+      "title": "Plumbing Repair Cost",
+      "relatedExisting": [
+        "/en/services/plumbing/"
+      ],
+      "decisionFactors": [
+        "Fault location and access",
+        "Parts and pipe material",
+        "Extent of opening",
+        "Reinstatement of finishes"
+      ],
+      "searchDemand": null,
+      "researchStatus": "unknown",
+      "status": "planned",
+      "priceStatus": "no_new_price",
+      "notes": "Related route requires intent and scope review; service capability and any prices require owner verification."
+    },
+    {
+      "id": "cost:spc-flooring-installation-cost",
+      "kind": "cost",
+      "title": "SPC Flooring Installation Cost",
+      "relatedExisting": [
+        "/en/services/flooring/spc-flooring/"
+      ],
+      "decisionFactors": [
+        "Floor area",
+        "Subfloor condition",
+        "Product and underlay",
+        "Skirting and removal"
+      ],
+      "searchDemand": null,
+      "researchStatus": "unknown",
+      "status": "planned",
+      "priceStatus": "no_new_price",
+      "notes": "Related route requires intent and scope review; service capability and any prices require owner verification."
+    },
+    {
+      "id": "cost:vinyl-flooring-cost",
+      "kind": "cost",
+      "title": "Vinyl Flooring Cost",
+      "relatedExisting": [
+        "/en/services/flooring/vinyl-flooring/"
+      ],
+      "decisionFactors": [
+        "Floor area",
+        "Subfloor preparation",
+        "Product selection",
+        "Removal and edge finishing"
+      ],
+      "searchDemand": null,
+      "researchStatus": "unknown",
+      "status": "planned",
+      "priceStatus": "no_new_price",
+      "notes": "Related route requires intent and scope review; service capability and any prices require owner verification."
+    },
+    {
+      "id": "cost:metal-gate-installation-cost",
+      "kind": "cost",
+      "title": "Metal Gate Installation Cost",
+      "relatedExisting": [
+        "/en/services/welding-metal-works/main-gate/"
+      ],
+      "decisionFactors": [
+        "Gate dimensions and design",
+        "Metal and finish",
+        "Site access and supports",
+        "Fabrication and installation scope"
+      ],
+      "searchDemand": null,
+      "researchStatus": "unknown",
+      "status": "planned",
+      "priceStatus": "no_new_price",
+      "notes": "Related route requires intent and scope review; service capability and any prices require owner verification."
+    },
+    {
+      "id": "cost:handyman-service-cost",
+      "kind": "cost",
+      "title": "Handyman Service Cost",
+      "relatedExisting": [
+        "/en/services/handyman/"
+      ],
+      "decisionFactors": [
+        "Number and type of jobs",
+        "Parts and fixings",
+        "Access and travel",
+        "Time and safety requirements"
+      ],
+      "searchDemand": null,
+      "researchStatus": "unknown",
+      "status": "planned",
+      "priceStatus": "no_new_price",
+      "notes": "Related route requires intent and scope review; service capability and any prices require owner verification."
+    },
+    {
+      "id": "comparison:spc-vs-vinyl-flooring",
+      "kind": "comparison",
+      "title": "SPC vs Vinyl Flooring",
+      "relatedExisting": [
+        "/en/blog/spc-vinyl-laminate-tile-comparison/"
+      ],
+      "decisionFactors": [
+        "Subfloor needs",
+        "Wear and maintenance",
+        "Moisture suitability",
+        "Product-specific installation"
+      ],
+      "searchDemand": null,
+      "researchStatus": "unknown",
+      "status": "planned",
+      "priceStatus": "no_new_price",
+      "notes": "Related route requires intent and scope review; service capability and any prices require owner verification."
+    },
+    {
+      "id": "comparison:ceramic-vs-porcelain-tiles",
+      "kind": "comparison",
+      "title": "Ceramic vs Porcelain Tiles",
+      "relatedExisting": [
+        "/en/services/tiling/porcelain-tile-installation/"
+      ],
+      "decisionFactors": [
+        "Product specifications",
+        "Application and wear",
+        "Tile size and finish",
+        "Preparation and fitting"
+      ],
+      "searchDemand": null,
+      "researchStatus": "unknown",
+      "status": "planned",
+      "priceStatus": "no_new_price",
+      "notes": "Related route requires intent and scope review; service capability and any prices require owner verification."
+    },
+    {
+      "id": "comparison:epoxy-grout-vs-cement-grout",
+      "kind": "comparison",
+      "title": "Epoxy Grout vs Cement Grout",
+      "relatedExisting": [
+        "/en/blog/regrout-silicone-maintenance/"
+      ],
+      "decisionFactors": [
+        "Joint suitability",
+        "Cleaning and maintenance",
+        "Product compatibility",
+        "Installation complexity"
+      ],
+      "searchDemand": null,
+      "researchStatus": "unknown",
+      "status": "planned",
+      "priceStatus": "no_new_price",
+      "notes": "Related route requires intent and scope review; service capability and any prices require owner verification."
+    },
+    {
+      "id": "comparison:plaster-ceiling-vs-pvc-ceiling",
+      "kind": "comparison",
+      "title": "Plaster Ceiling vs PVC Ceiling",
+      "relatedExisting": [
+        "/en/services/ceiling-partition/"
+      ],
+      "decisionFactors": [
+        "Site suitability",
+        "Appearance and access",
+        "Product-specific moisture performance",
+        "Installation and maintenance"
+      ],
+      "searchDemand": null,
+      "researchStatus": "unknown",
+      "status": "planned",
+      "priceStatus": "no_new_price",
+      "notes": "Related route requires intent and scope review; service capability and any prices require owner verification."
+    },
+    {
+      "id": "comparison:interior-paint-types-comparison",
+      "kind": "comparison",
+      "title": "Interior Paint Types Comparison",
+      "relatedExisting": [
+        "/en/services/painting/interior-painting/"
+      ],
+      "decisionFactors": [
+        "Surface preparation",
+        "Room conditions",
+        "Finish and cleaning",
+        "Product specification"
+      ],
+      "searchDemand": null,
+      "researchStatus": "unknown",
+      "status": "planned",
+      "priceStatus": "no_new_price",
+      "notes": "Related route requires intent and scope review; service capability and any prices require owner verification."
+    },
+    {
+      "id": "comparison:waterproofing-methods-comparison",
+      "kind": "comparison",
+      "title": "Waterproofing Methods Comparison",
+      "relatedExisting": [
+        "/en/blog/waterproofing-systems-compared/"
+      ],
+      "decisionFactors": [
+        "Water source",
+        "Substrate and exposure",
+        "System compatibility",
+        "Preparation and reinstatement"
+      ],
+      "searchDemand": null,
+      "researchStatus": "unknown",
+      "status": "planned",
+      "priceStatus": "no_new_price",
+      "notes": "Related route requires intent and scope review; service capability and any prices require owner verification."
+    },
+    {
+      "id": "comparison:full-renovation-vs-partial-renovation",
+      "kind": "comparison",
+      "title": "Full Renovation vs Partial Renovation",
+      "relatedExisting": [
+        "/en/services/general-renovation/"
+      ],
+      "decisionFactors": [
+        "Existing condition",
+        "Project scope and staging",
+        "Disruption and access",
+        "Approvals and coordination"
+      ],
+      "searchDemand": null,
+      "researchStatus": "unknown",
+      "status": "planned",
+      "priceStatus": "no_new_price",
+      "notes": "Related route requires intent and scope review; service capability and any prices require owner verification."
+    }
+  ]
+}

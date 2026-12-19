@@ -4,6 +4,7 @@ import { getServiceCategories } from "@/data/i18n";
 import { format, getDictionary } from "@/i18n";
 import { hasTranslation } from "@/i18n/coverage";
 import { getAreaRegion } from "@/data/area-content";
+import { isNavigationRegionAdministrative } from "@/data/locations/administration";
 import type { ServiceDetail } from "@/data/service-content/types";
 import type { ProblemDetail } from "@/data/problem-content/types";
 import type { AreaDetail } from "@/data/area-content/types";
@@ -327,11 +328,15 @@ export function areaServiceNode(area: AreaDetail, lang: string) {
   const region = getAreaRegion(area.region, lang);
   const categories = getServiceCategories(lang);
 
+  // Navigation groups can span administrative boundaries (e.g. Putrajaya
+  // retains its historical /selangor/ URL). Never turn a URL group into a
+  // false geographic containment claim in structured data.
+  const administrativeRegion = region && isNavigationRegionAdministrative(area) ? region : undefined;
   const place = {
     "@type": "Place",
-    name: `${area.name}${region ? `, ${region.name}` : ""}`,
-    ...(region
-      ? { containedInPlace: { "@type": "Place", name: region.name } }
+    name: `${area.name}${administrativeRegion ? `, ${administrativeRegion.name}` : ""}`,
+    ...(administrativeRegion
+      ? { containedInPlace: { "@type": "Place", name: administrativeRegion.name } }
       : {}),
   };
 

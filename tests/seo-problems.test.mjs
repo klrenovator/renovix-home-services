@@ -1,0 +1,8 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { validateProblems, summarizeProblems } from '../lib/seo-planning/problem-library.mjs';
+const sitemap = {records:[{category:'problem',paths:{en:'/en/problems/example/'}}]};
+function sample(){return {source:'brief',categories:[{id:'tiling',items:[{id:'tiling:example',name:'Example',relatedExisting:'/en/problems/example/',assessmentFocus:'Check conditions',reviewStatus:'unreviewed',researchStatus:'unknown',solutionStatus:'not_specified'}]}]};}
+test('unreviewed topics do not count as reviewed',()=>{const data=sample(); assert.deepEqual(validateProblems(data,sitemap),[]); assert.equal(summarizeProblems(data)[0].reviewed,0);});
+test('reject invalid related routes, IDs and claims of unspecified solutions',()=>{const data=sample(), item=data.categories[0].items[0]; item.relatedExisting='/en/problems/nonexistent/'; item.solutionStatus='approved'; data.categories[0].items.push({...item}); const errors=validateProblems(data,sitemap).join('\n'); assert.match(errors,/related existing/); assert.match(errors,/duplicate/); assert.match(errors,/solution is not specified/);});
+test('review and research statuses require named evidence and valid dates',()=>{const data=sample(), item=data.categories[0].items[0]; item.reviewStatus='reviewed'; item.researchStatus='researched'; assert.match(validateProblems(data,sitemap).join('\n'),/review needs/); assert.match(validateProblems(data,sitemap).join('\n'),/research needs/); item.review={reviewer:'editor',reviewedOn:'2026-12-09'};item.research={source:'customer records',observedOn:'2026-12-09'}; assert.deepEqual(validateProblems(data,sitemap),[]);});

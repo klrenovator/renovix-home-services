@@ -1,0 +1,493 @@
+[
+  {
+    "id": "bathroom-leakage-triage",
+    "category": "problem",
+    "title": "Bathroom leakage: diagnosis and repair assessment",
+    "searchIntent": "informational",
+    "source": "Existing problem guide and initiating project brief",
+    "existingTarget": "/en/problems/bathroom-leakage/",
+    "distinctValue": null,
+    "intentEvidence": null,
+    "status": "planned",
+    "indexingStatus": "unknown",
+    "research": {
+      "searchVolume": null,
+      "keywordDifficulty": null,
+      "competition": null
+    },
+    "locales": {},
+    "notes": "Map this intent to the existing guide first; do not create a competing page without distinct evidence."
+  },
+  {
+    "id": "terrace-house-rewiring-planning",
+    "category": "property-service",
+    "title": "Electrical rewiring considerations for terrace houses",
+    "searchIntent": "commercial",
+    "source": "Initiating project brief; existing electrical service and wiring problem guides",
+    "existingTarget": "/en/problems/old-house-wiring/",
+    "distinctValue": null,
+    "intentEvidence": null,
+    "status": "planned",
+    "indexingStatus": "unknown",
+    "research": {
+      "searchVolume": null,
+      "keywordDifficulty": null,
+      "competition": null
+    },
+    "locales": {},
+    "notes": "Assess overlap with existing guide and commercial pages; qualified professional work only. No standalone route approved."
+  },
+  {
+    "id": "condo-bathroom-renovation-planning",
+    "category": "property-service",
+    "title": "Bathroom renovation planning for condominiums",
+    "searchIntent": "commercial",
+    "source": "Initiating project brief; existing condo approval and bathroom cost guides",
+    "existingTarget": "/en/blog/condo-renovation-approval-checklist/",
+    "distinctValue": null,
+    "intentEvidence": null,
+    "status": "draft",
+    "indexingStatus": "unknown",
+    "research": {
+      "searchVolume": null,
+      "keywordDifficulty": null,
+      "competition": null
+    },
+    "locales": {
+      "en": {
+        "contentRef": "data/seo-planning/drafts/condo-bathroom-renovation.en.md",
+        "reviewed": false
+      }
+    },
+    "notes": "English draft prepared; evaluate overlap, technical claims and independent professional localization before any publication."
+  },
+  {
+    "id": "epoxy-vs-cement-grout",
+    "category": "comparison",
+    "title": "Epoxy grout versus cement grout",
+    "searchIntent": "commercial",
+    "source": "Initiating project brief; existing regrouting and tile-grout guides",
+    "existingTarget": "/en/blog/regrout-silicone-maintenance/",
+    "distinctValue": null,
+    "intentEvidence": null,
+    "status": "draft",
+    "indexingStatus": "unknown",
+    "research": {
+      "searchVolume": null,
+      "keywordDifficulty": null,
+      "competition": null
+    },
+    "locales": {
+      "en": {
+        "contentRef": "data/seo-planning/drafts/epoxy-vs-cement-grout.en.md",
+        "reviewed": false
+      }
+    },
+    "notes": "Comparison draft for human review; assess overlap and approved service capability before proposing a new URL."
+  },
+  {
+    "id": "hollow-tiles-repair-options",
+    "category": "problem",
+    "title": "Hollow tile repair: assess repair options",
+    "searchIntent": "informational",
+    "source": "User brief and existing local sitemap; demand not yet researched",
+    "existingTarget": "/en/problems/hollow-tile-problems/",
+    "distinctValue": null,
+    "intentEvidence": null,
+    "status": "planned",
+    "indexingStatus": "unknown",
+    "research": {
+      "searchVolume": null,
+      "keywordDifficulty": null,
+      "competition": null
+    },
+    "locales": {},
+    "notes": "Review whether repair options are already sufficiently covered before creating a separate guide."
+  },
+  {
+    "id": "tile-grout-damage-maintenance",
+    "category": "problem",
+    "title": "Damaged tile grout and maintenance",
+    "searchIntent": "informational",
+    "source": "User brief and existing local sitemap; demand not yet researched",
+    "existingTarget": "/en/problems/tile-grout-problems/",
+    "distinctValue": null,
+    "intentEvidence": null,
+    "status": "planned",
+    "indexingStatus": "unknown",
+    "research": {
+      "searchVolume": null,
+      "keywordDifficulty": null,
+      "competition": null
+    },
+    "locales": {},
+    "notes": "Map to the current problem guide and regrouting article; avoid a duplicate page."
+  },
+  {
+    "id": "ceramic-versus-porcelain-selection",
+    "category": "comparison",
+    "title": "Ceramic versus porcelain tiles for different rooms",
+    "searchIntent": "commercial",
+    "source": "User brief and existing local sitemap; demand not yet researched",
+    "existingTarget": "/en/services/tiling/porcelain-tile-installation/",
+    "distinctValue": null,
+    "intentEvidence": null,
+    "status": "draft",
+    "indexingStatus": "unknown",
+    "research": {
+      "searchVolume": null,
+      "keywordDifficulty": null,
+      "competition": null
+    },
+    "locales": {
+      "en": {
+        "contentRef": "data/seo-planning/drafts/ceramic-vs-porcelain-tiles.en.md",
+        "reviewed": false
+      }
+    },
+    "notes": "English draft only. Verify existing-page overlap, technical claims, business capability and professional translations before considering publication."
+  },
+  {
+    "id": "metal-gate-rust-prevention",
+    "category": "maintenance",
+    "title": "Metal gate rust prevention and repair",
+    "searchIntent": "informational",
+    "source": "User brief and existing local sitemap; demand not yet researched",
+    "existingTarget": "/en/problems/rusted-gate-repair/",
+    "distinctValue": null,
+    "intentEvidence": null,
+    "status": "planned",
+    "indexingStatus": "unknown",
+    "research": {
+      "searchVolume": null,
+      "keywordDifficulty": null,
+      "competition": null
+    },
+    "locales": {},
+    "notes": "Distinguish ongoing maintenance from the existing rust repair guide."
+  },
+  {
+    "id": "staircase-railing-repair-safety",
+    "category": "problem",
+    "title": "Staircase railing repair and safety assessment",
+    "searchIntent": "informational",
+    "source": "User brief and existing local sitemap; demand not yet researched",
+    "existingTarget": "/en/problems/railing-repair/",
+    "distinctValue": null,
+    "intentEvidence": null,
+    "status": "planned",
+    "indexingStatus": "unknown",
+    "research": {
+      "searchVolume": null,
+      "keywordDifficulty": null,
+      "competition": null
+    },
+    "locales": {},
+    "notes": "Avoid assumptions about load capacity, approval requirements or scope."
+  },
+  {
+    "id": "rewiring-safety-warning-signs",
+    "category": "guide",
+    "title": "When old house wiring needs professional assessment",
+    "searchIntent": "informational",
+    "source": "User brief and existing local sitemap; demand not yet researched",
+    "existingTarget": "/en/blog/old-house-wiring-warning-signs/",
+    "distinctValue": null,
+    "intentEvidence": null,
+    "status": "planned",
+    "indexingStatus": "unknown",
+    "research": {
+      "searchVolume": null,
+      "keywordDifficulty": null,
+      "competition": null
+    },
+    "locales": {},
+    "notes": "Existing educational guide may already satisfy this intent; qualified work only."
+  },
+  {
+    "id": "power-trip-assessment",
+    "category": "problem",
+    "title": "Recurring power trips: when to seek qualified help",
+    "searchIntent": "informational",
+    "source": "User brief and existing local sitemap; demand not yet researched",
+    "existingTarget": "/en/problems/power-tripping/",
+    "distinctValue": null,
+    "intentEvidence": null,
+    "status": "planned",
+    "indexingStatus": "unknown",
+    "research": {
+      "searchVolume": null,
+      "keywordDifficulty": null,
+      "competition": null
+    },
+    "locales": {},
+    "notes": "Compare current guide before drafting; never provide unsafe DIY electrical instructions."
+  },
+  {
+    "id": "paint-peeling-and-damp",
+    "category": "problem",
+    "title": "Peeling paint and damp: identifying the cause",
+    "searchIntent": "informational",
+    "source": "User brief and existing local sitemap; demand not yet researched",
+    "existingTarget": "/en/problems/peeling-paint/",
+    "distinctValue": null,
+    "intentEvidence": null,
+    "status": "planned",
+    "indexingStatus": "unknown",
+    "research": {
+      "searchVolume": null,
+      "keywordDifficulty": null,
+      "competition": null
+    },
+    "locales": {},
+    "notes": "Compare damp-wall and peeling-paint pages and consolidate overlapping intent."
+  },
+  {
+    "id": "interior-paint-choice",
+    "category": "material",
+    "title": "Choosing interior paint for damp-prone rooms",
+    "searchIntent": "commercial",
+    "source": "User brief and existing local sitemap; demand not yet researched",
+    "existingTarget": "/en/services/painting/interior-painting/",
+    "distinctValue": null,
+    "intentEvidence": null,
+    "status": "planned",
+    "indexingStatus": "unknown",
+    "research": {
+      "searchVolume": null,
+      "keywordDifficulty": null,
+      "competition": null
+    },
+    "locales": {},
+    "notes": "Research distinct intent and suitable product evidence; do not claim brands are partners."
+  },
+  {
+    "id": "sagging-ceiling-assessment",
+    "category": "problem",
+    "title": "Sagging ceiling: signs and professional assessment",
+    "searchIntent": "informational",
+    "source": "User brief and existing local sitemap; demand not yet researched",
+    "existingTarget": "/en/problems/sagging-ceiling/",
+    "distinctValue": null,
+    "intentEvidence": null,
+    "status": "planned",
+    "indexingStatus": "unknown",
+    "research": {
+      "searchVolume": null,
+      "keywordDifficulty": null,
+      "competition": null
+    },
+    "locales": {},
+    "notes": "Review existing ceiling guide and safety guidance."
+  },
+  {
+    "id": "drywall-partition-office-planning",
+    "category": "property-service",
+    "title": "Office drywall partition planning",
+    "searchIntent": "commercial",
+    "source": "User brief and existing local sitemap; demand not yet researched",
+    "existingTarget": "/en/services/ceiling-partition/drywall-partition/",
+    "distinctValue": null,
+    "intentEvidence": null,
+    "status": "planned",
+    "indexingStatus": "unknown",
+    "research": {
+      "searchVolume": null,
+      "keywordDifficulty": null,
+      "competition": null
+    },
+    "locales": {},
+    "notes": "Check separate office intent and business capability; review existing service first."
+  },
+  {
+    "id": "concealed-pipe-leak-investigation",
+    "category": "problem",
+    "title": "Concealed water leak investigation",
+    "searchIntent": "informational",
+    "source": "User brief and existing local sitemap; demand not yet researched",
+    "existingTarget": "/en/services/plumbing/concealed-leak-repair/",
+    "distinctValue": null,
+    "intentEvidence": null,
+    "status": "planned",
+    "indexingStatus": "unknown",
+    "research": {
+      "searchVolume": null,
+      "keywordDifficulty": null,
+      "competition": null
+    },
+    "locales": {},
+    "notes": "Compare with existing leaking pipe and leak-detection content."
+  },
+  {
+    "id": "water-pressure-diagnosis",
+    "category": "problem",
+    "title": "Low water pressure: common causes to discuss with a plumber",
+    "searchIntent": "informational",
+    "source": "User brief and existing local sitemap; demand not yet researched",
+    "existingTarget": "/en/blog/plumbing-water-pressure-diagnosis/",
+    "distinctValue": null,
+    "intentEvidence": null,
+    "status": "planned",
+    "indexingStatus": "unknown",
+    "research": {
+      "searchVolume": null,
+      "keywordDifficulty": null,
+      "competition": null
+    },
+    "locales": {},
+    "notes": "Existing guide may answer this intent; check low-water-pressure problem page too."
+  },
+  {
+    "id": "balcony-waterproofing-assessment",
+    "category": "guide",
+    "title": "Balcony waterproofing assessment before tiling",
+    "searchIntent": "commercial",
+    "source": "User brief and existing local sitemap; demand not yet researched",
+    "existingTarget": "/en/services/waterproofing/balcony-waterproofing/",
+    "distinctValue": null,
+    "intentEvidence": null,
+    "status": "draft",
+    "indexingStatus": "unknown",
+    "research": {
+      "searchVolume": null,
+      "keywordDifficulty": null,
+      "competition": null
+    },
+    "locales": {
+      "en": {
+        "contentRef": "data/seo-planning/drafts/balcony-waterproofing-assessment.en.md",
+        "reviewed": false
+      }
+    },
+    "notes": "English draft only. Verify existing-page overlap, technical claims, business capability and professional translations before considering publication."
+  },
+  {
+    "id": "floor-preparation-before-spc",
+    "category": "guide",
+    "title": "Subfloor preparation before SPC installation",
+    "searchIntent": "informational",
+    "source": "User brief and existing local sitemap; demand not yet researched",
+    "existingTarget": "/en/blog/flooring-subfloor-preparation/",
+    "distinctValue": null,
+    "intentEvidence": null,
+    "status": "planned",
+    "indexingStatus": "unknown",
+    "research": {
+      "searchVolume": null,
+      "keywordDifficulty": null,
+      "competition": null
+    },
+    "locales": {},
+    "notes": "Map to existing flooring guide and SPC service; investigate overlap."
+  },
+  {
+    "id": "rental-property-maintenance-checklist",
+    "category": "property-service",
+    "title": "Rental property maintenance checklist",
+    "searchIntent": "informational",
+    "source": "User brief and existing local sitemap; demand not yet researched",
+    "existingTarget": "/en/services/handyman/",
+    "distinctValue": null,
+    "intentEvidence": null,
+    "status": "draft",
+    "indexingStatus": "unknown",
+    "research": {
+      "searchVolume": null,
+      "keywordDifficulty": null,
+      "competition": null
+    },
+    "locales": {
+      "en": {
+        "contentRef": "data/seo-planning/drafts/rental-property-maintenance-checklist.en.md",
+        "reviewed": false
+      }
+    },
+    "notes": "English draft only. Verify existing-page overlap, technical claims, business capability and professional translations before considering publication."
+  },
+  {
+    "id": "kitchen-renovation-scope-planning",
+    "category": "guide",
+    "title": "Planning a kitchen renovation scope",
+    "searchIntent": "commercial",
+    "source": "User brief and existing local sitemap; demand not yet researched",
+    "existingTarget": "/en/services/general-renovation/kitchen-renovation/",
+    "distinctValue": null,
+    "intentEvidence": null,
+    "status": "planned",
+    "indexingStatus": "unknown",
+    "research": {
+      "searchVolume": null,
+      "keywordDifficulty": null,
+      "competition": null
+    },
+    "locales": {},
+    "notes": "Review existing service and cost content; establish unique value before a new page."
+  },
+  {
+    "id": "condo-renovation-approvals",
+    "category": "guide",
+    "title": "Condominium renovation permissions and building rules",
+    "searchIntent": "informational",
+    "source": "User brief and existing local sitemap; demand not yet researched",
+    "existingTarget": "/en/blog/condo-renovation-approval-checklist/",
+    "distinctValue": null,
+    "intentEvidence": null,
+    "status": "planned",
+    "indexingStatus": "unknown",
+    "research": {
+      "searchVolume": null,
+      "keywordDifficulty": null,
+      "competition": null
+    },
+    "locales": {},
+    "notes": "Existing approvals guide is primary target; rules depend on management and authorities."
+  },
+  {
+    "id": "gate-hinge-assessment",
+    "category": "problem",
+    "title": "Gate hinge problems and repair assessment",
+    "searchIntent": "informational",
+    "source": "User brief Section E and existing gate alignment guide",
+    "existingTarget": "/en/problems/gate-alignment-problems/",
+    "distinctValue": null,
+    "intentEvidence": null,
+    "status": "draft",
+    "indexingStatus": "unknown",
+    "research": {
+      "searchVolume": null,
+      "keywordDifficulty": null,
+      "competition": null
+    },
+    "locales": {
+      "en": {
+        "contentRef": "data/seo-planning/drafts/gate-hinge-assessment.en.md",
+        "reviewed": false
+      }
+    },
+    "notes": "Draft only; review overlap, safety, service availability and professional localizations before publication."
+  },
+  {
+    "id": "house-renovation-cost-planning",
+    "category": "pricing",
+    "title": "House renovation cost planning in Malaysia",
+    "searchIntent": "commercial",
+    "source": "User brief Section F; existing renovation and cost guides",
+    "existingTarget": "/en/services/general-renovation/",
+    "distinctValue": null,
+    "intentEvidence": null,
+    "status": "draft",
+    "indexingStatus": "unknown",
+    "research": {
+      "searchVolume": null,
+      "keywordDifficulty": null,
+      "competition": null
+    },
+    "locales": {
+      "en": {
+        "contentRef": "data/seo-planning/drafts/house-renovation-cost-malaysia.en.md",
+        "reviewed": false
+      }
+    },
+    "notes": "Draft without prices; verify overlap, scope, pricing sources and professional localizations before publishing."
+  }
+]

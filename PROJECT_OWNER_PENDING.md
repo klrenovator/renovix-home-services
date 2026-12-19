@@ -22,7 +22,9 @@ wording where it conflicts.
   are uploaded to the Google Business Profile (Task 3.1 row 4 DONE;
   `LOCAL_SEO_SETUP.md` §10).
 
-### Latest owner decisions (2026-10-10)
+> **Update 2026-12-09:** At the owner's request, the 28 previously approximate project tags are preserved in the working tree as internal `legacyLocationHint` data. They are not verified per-job locations and are not displayed as local project proof in the working-tree build pending evidence. The historic October status below is superseded; see `docs/enterprise-seo/PROJECT_LOCATION_REVIEW.md`. Production remains unchanged until deployed.
+
+### Latest owner decisions (2026-10-10; historical)
 
 - **Project locations — DONE, owner-attributed.** After the 2026-10-09
   fabrication refusal was explained ("missing details create nahi karni" was

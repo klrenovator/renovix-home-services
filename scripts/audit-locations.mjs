@@ -101,6 +101,12 @@ function parseRegistry(source) {
 const registry = parseRegistry(registrySource);
 const published = registry.filter((entity) => entity.published);
 
+// The historical route group must never be mistaken for administrative state.
+const putrajaya = registry.find((entity) => entity.id === "selangor/putrajaya");
+if (!putrajaya || putrajaya.level !== "federal_territory" || !/\n\s*state: "Putrajaya"/.test(putrajaya.raw) || putrajaya.publicPath !== "/areas/selangor/putrajaya") {
+  fail("Putrajaya must retain its existing route while being recorded as a federal territory.");
+}
+
 if (registry.length === 0) {
   fail("Could not parse any location entities from data/locations/registry.ts.");
 }
@@ -111,7 +117,7 @@ const SEL_COUNT = byRegion("selangor").length;
 
 note(
   `OK  Location registry parsed: ${published.length} published locations ` +
-    `(${KL_COUNT} Kuala Lumpur, ${SEL_COUNT} Selangor).`,
+    `(${KL_COUNT} Kuala Lumpur route group, ${SEL_COUNT} Selangor route group).`,
 );
 
 /* ------------------------------------------------------------------------ */
@@ -239,9 +245,9 @@ if (declaredKl !== KL_COUNT) {
   fail(`stateCoverage declares ${declaredKl} Kuala Lumpur guides, registry publishes ${KL_COUNT}.`);
 }
 if (declaredSel !== SEL_COUNT) {
-  fail(`stateCoverage declares ${declaredSel} Selangor guides, registry publishes ${SEL_COUNT}.`);
+  fail(`stateCoverage declares ${declaredSel} Selangor route-group guides, registry publishes ${SEL_COUNT}.`);
 }
-note(`OK  stateCoverage guide counts match the registry (${KL_COUNT} KL / ${SEL_COUNT} Selangor).`);
+note(`OK  stateCoverage route-group counts match the registry (${KL_COUNT} KL / ${SEL_COUNT} Selangor group).`);
 
 /* ------------------------------------------------------------------------ */
 /* 4. Quality gate — no thin or doorway pages                                */
@@ -797,6 +803,6 @@ if (failures.length > 0) {
 
 console.log(
   `\nPASS — One authoritative location model: ${published.length} published locations ` +
-    `(${KL_COUNT} Kuala Lumpur, ${SEL_COUNT} Selangor), reconciled across registry, guides, ` +
+    `(${KL_COUNT} Kuala Lumpur route group, ${SEL_COUNT} Selangor route group), reconciled across registry, guides, ` +
     "hierarchy, intent matrix, pricing, translations, link graph and sitemap coverage.\n",
 );

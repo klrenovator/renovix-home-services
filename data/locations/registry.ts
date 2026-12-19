@@ -1272,9 +1272,12 @@ export const locationsRegistry: LocationEntity[] = [
     id: "selangor/putrajaya",
     slug: "putrajaya",
     name: "Putrajaya",
-    level: "city",
+    level: "federal_territory",
     country: "Malaysia",
-    state: "Selangor",
+    // Putrajaya is a federal territory. The Selangor regionId is the legacy
+    // navigation/URL group, not its administrative state; preserve the URL.
+    // Source: https://www.malaysia.gov.my/en/government/kenali-malaysia/flag-of-malaysia
+    state: "Putrajaya",
     regionId: "selangor",
     district: "Sepang & Putrajaya",
     city: "Putrajaya",

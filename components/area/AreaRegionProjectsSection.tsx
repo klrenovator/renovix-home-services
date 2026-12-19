@@ -100,6 +100,7 @@ export function AreaRegionProjectsSection({
                     {href ? (
                       <Link
                         href={href}
+                        aria-label={`${t.areaRegion.viewProject}: ${content.title}`}
                         className="inline-flex items-center gap-1.5 text-sm font-semibold text-brand transition-colors hover:text-navy focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
                       >
                         {t.areaRegion.viewProject}

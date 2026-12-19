@@ -158,6 +158,7 @@ export default async function ServicesPage({ params }: ServicesPageProps) {
                   {href ? (
                     <a
                       href={href}
+                      aria-label={`${t.cta.viewService}: ${service.name}`}
                       className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-brand hover:text-navy focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
                     >
                       {t.cta.viewService}
