@@ -135,9 +135,9 @@ export const translations: ProblemTranslations = {
       "在吉隆坡与雪兰莪为渗漏的阳台重做防水，保护楼下空间。了解成因、警示迹象与解决方式。",
     h1: "阳台渗漏",
     subtitle:
-      "阳台渗水到楼下，是防水问题。Renovix 会规范地做好封堵，保护下方房间。",
+      "阳台附近出现水渍或潮湿可能有多种原因。选择维修方法前，可先检查并查找源头。",
     whatItMeans: [
-      "阳台渗漏是指雨水穿过阳台地面渗入楼板，进而影响下方空间。",
+      "阳台下方或附近出现潮湿，可能与阳台地面、边缘、相邻墙体、水管或其他来源有关。单凭表面迹象无法确定原因。",
       "阳台常年日晒雨淋，防水层与边缘密封的老化速度，比室内区域快得多。",
     ],
     commonCauses: [
@@ -156,7 +156,7 @@ export const translations: ProblemTranslations = {
     ],
     solutions: [
       { title: "定位渗漏", description: "检查地面、边缘与地漏。" },
-      { title: "重做阳台防水", description: "以正确坡度施作新的防水层。" },
+      { title: "重做阳台防水", description: "若检查显示需要重做防水，方法与范围取决于现场状况。" },
       { title: "修复瓷砖与密封", description: "更换破损瓷砖并重新打胶。" },
       { title: "修复排水", description: "疏通或改善地漏，确保排水顺畅。" },
     ],
@@ -172,11 +172,11 @@ export const translations: ProblemTranslations = {
     processSteps: [
       { title: "检查阳台", description: "查看瓷砖、边缘与排水情况。" },
       { title: "处理基面", description: "拆除破损瓷砖并整理基层。" },
-      { title: "施作防水", description: "施作防水层，边缘一并上翻。" },
+      { title: "施作防水", description: "如检查后确定需要，按所选产品的要求施作防水系统。" },
       { title: "密封收口", description: "重铺瓷砖并做好接缝密封。" },
     ],
     faqs: [
-      { question: "阳台瓷砖一定要敲掉吗？", answer: "做完整防水需要。若只是局部损坏，有时表面处理即可。" },
+      { question: "阳台瓷砖一定要敲掉吗？", answer: "不一定。是否需要拆除瓷砖，要根据检查后的漏水原因、现场状况及维修范围决定。" },
       { question: "为什么新阳台也会渗漏？", answer: "常见原因是坡度不对、地漏堵塞，或原防水层没有做到边缘上翻。" },
       { question: "施工期间阳台能用吗？", answer: "防水层养护期间不行，我们会说明需要等待的时间。" },
       { question: "防水层需要定期翻新吗？", answer: "需要。它长期暴露在户外，应定期检查与维护。" },

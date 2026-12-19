@@ -37,13 +37,13 @@ export const condoRenovationApprovalChecklist: ArticleDefinition = {
       "Every building sets its own renovation rules. Here is what to ask your management corporation, what they will normally want from your contractor, and how to sequence it so approval is not what delays you.",
     question: "What approvals do I need before renovating a condo in KL or Selangor?",
     answer:
-      "Almost every stratified building in Kuala Lumpur and Selangor requires you to apply to the management corporation or joint management body for renovation approval before work starts, and most also require a refundable deposit, a set of drawings or a scope description, and your contractor's details and workers' particulars. Rules differ from building to building — hours, permitted works, lift access and debris disposal are all set locally — so the first step is always to request your building's current renovation guidelines in writing. Structural alterations and anything affecting common property are a separate matter and may also need local authority consent.",
+      "Before setting dates, ask the management body for the current written renovation rules and the approvals required for your proposed scope. Ask whether a scope description, drawings, contractor details, deposit or other documents are needed, and check the rules for access, working hours and waste. Structural changes or work affecting common property may also require appropriate professional assessment or authority approval; confirm the applicable requirements before work starts.",
     keyPoints: [
       "Ask management for the current renovation guidelines in writing before you plan anything — every building's rules differ.",
       "Approval usually needs a scope or drawing, contractor and worker details, and a refundable deposit.",
       "Hacking hours, lift use and debris removal are almost always restricted; plan the noisy work around them.",
       "Anything touching structure, the façade, common pipes or the external wall is a different conversation from an internal refresh.",
-      "Apply early. Waiting for approval is the most common avoidable delay in a condominium project.",
+      "Ask about the expected review process and allow time for any required approvals before setting a start date.",
     ],
     sections: [
       {
@@ -65,7 +65,7 @@ export const condoRenovationApprovalChecklist: ArticleDefinition = {
               {
                 title: "Check what is common property",
                 description:
-                  "In stratified housing the boundary between your parcel and common property is not always obvious. Risers, main pipes, the façade, external windows and sometimes the slab and balcony are common. Work that touches them needs management's involvement, not just their permission.",
+                  "The boundary between a parcel and common property is not always obvious. Risers, pipes, façades, windows, slabs and balconies may involve shared or restricted elements. Ask management to confirm the applicable boundaries and requirements for the specific work; seek professional or authority advice where needed.",
               },
               {
                 title: "Submit the application and pay the deposit",
@@ -141,7 +141,7 @@ export const condoRenovationApprovalChecklist: ArticleDefinition = {
               ],
               [
                 "Balcony, window or façade changes",
-                "Almost always common property and uniform appearance rules",
+                "May affect shared elements or appearance rules; confirm the applicable boundary",
                 "Written management position before ordering anything",
               ],
             ],
@@ -159,7 +159,7 @@ export const condoRenovationApprovalChecklist: ArticleDefinition = {
             type: "list",
             items: [
               "Tell your immediate neighbours before the noisy phase, not after the first complaint.",
-              "Keep the corridor clear and clean at the end of every working day — most deposit deductions are for common-area damage and mess, not for the work itself.",
+              "Keep shared corridors clear and clean, and ask management about the written conditions for any deposit deductions.",
               "Keep the approval letter and your contractor's contact details where security can see them.",
               "Photograph the lift lobby, corridor and your entrance before work starts, so any pre-existing damage is not attributed to your project.",
               "If your unit has one bathroom and it is being rebuilt, plan where you will shower before the hacking starts.",
@@ -242,13 +242,13 @@ export const condoRenovationApprovalChecklist: ArticleDefinition = {
       "Setiap bangunan menetapkan peraturan renovasinya sendiri. Inilah apa yang perlu ditanya kepada pengurusan, apa yang biasanya diminta daripada kontraktor anda, dan cara menyusun jadual supaya kelulusan bukan punca kelewatan.",
     question: "Kelulusan apa yang diperlukan sebelum merenovasi kondo di KL atau Selangor?",
     answer:
-      "Hampir setiap bangunan strata di Kuala Lumpur dan Selangor menghendaki anda memohon kelulusan renovasi daripada perbadanan pengurusan atau badan pengurusan bersama sebelum kerja bermula, dan kebanyakannya juga memerlukan deposit boleh dikembalikan, lukisan atau penerangan skop kerja, serta butiran kontraktor dan pekerja. Peraturan berbeza antara bangunan — waktu kerja, jenis kerja yang dibenarkan, akses lif dan pelupusan sisa semuanya ditetapkan secara tempatan — jadi langkah pertama sentiasa meminta garis panduan renovasi semasa bangunan anda secara bertulis. Pengubahsuaian struktur dan apa-apa yang melibatkan harta bersama ialah perkara berasingan dan mungkin memerlukan kebenaran pihak berkuasa tempatan.",
+      "Sebelum menetapkan tarikh, minta badan pengurusan memberikan peraturan renovasi semasa secara bertulis dan nyatakan skop kerja yang dicadangkan. Tanya sama ada penerangan skop, lukisan, butiran kontraktor, deposit atau dokumen lain diperlukan, serta semak peraturan akses, waktu kerja dan sisa. Perubahan struktur atau kerja melibatkan harta bersama mungkin juga memerlukan penilaian profesional atau kelulusan pihak berkuasa; sahkan keperluan yang berkenaan sebelum kerja bermula.",
     keyPoints: [
       "Minta garis panduan renovasi semasa secara bertulis daripada pengurusan sebelum merancang apa-apa — peraturan setiap bangunan berbeza.",
       "Kelulusan biasanya memerlukan skop atau lukisan, butiran kontraktor dan pekerja, serta deposit boleh dikembalikan.",
       "Waktu memecah, penggunaan lif dan pembuangan sisa hampir sentiasa terhad; rancang kerja bising mengikutnya.",
       "Apa-apa yang menyentuh struktur, fasad, paip bersama atau dinding luar ialah perbincangan berbeza daripada pembaharuan dalaman.",
-      "Mohon awal. Menunggu kelulusan ialah kelewatan paling biasa yang boleh dielakkan dalam projek kondominium.",
+      "Tanya tentang proses semakan dan peruntukkan masa untuk kelulusan yang diperlukan sebelum menetapkan tarikh mula.",
     ],
     sections: [
       {
@@ -270,7 +270,7 @@ export const condoRenovationApprovalChecklist: ArticleDefinition = {
               {
                 title: "Semak apa yang harta bersama",
                 description:
-                  "Dalam perumahan strata, sempadan antara petak anda dan harta bersama tidak selalu jelas. Ruang paip, paip utama, fasad, tingkap luar dan kadangkala lantai konkrit serta balkoni ialah harta bersama. Kerja yang menyentuhnya memerlukan penglibatan pengurusan, bukan sekadar kebenaran mereka.",
+                  "Sempadan antara petak dan harta bersama tidak selalu jelas. Ruang paip, paip, fasad, tingkap, lantai konkrit dan balkoni mungkin melibatkan bahagian bersama atau terhad. Minta pengurusan mengesahkan sempadan dan keperluan untuk kerja tersebut; dapatkan nasihat profesional atau pihak berkuasa jika perlu.",
               },
               {
                 title: "Hantar permohonan dan bayar deposit",
@@ -346,7 +346,7 @@ export const condoRenovationApprovalChecklist: ArticleDefinition = {
               ],
               [
                 "Perubahan balkoni, tingkap atau fasad",
-                "Hampir sentiasa harta bersama dan tertakluk peraturan rupa seragam",
+                "Mungkin melibatkan bahagian bersama atau peraturan rupa; sahkan sempadan yang berkenaan",
                 "Pendirian bertulis pengurusan sebelum memesan apa-apa",
               ],
             ],
@@ -364,7 +364,7 @@ export const condoRenovationApprovalChecklist: ArticleDefinition = {
             type: "list",
             items: [
               "Beritahu jiran terdekat sebelum fasa bising bermula, bukan selepas aduan pertama.",
-              "Pastikan koridor lapang dan bersih pada penghujung setiap hari kerja — kebanyakan potongan deposit disebabkan kerosakan dan kekotoran kawasan bersama, bukan kerja itu sendiri.",
+              "Pastikan koridor bersama lapang dan bersih, dan tanya pengurusan tentang syarat bertulis bagi sebarang potongan deposit.",
               "Simpan surat kelulusan dan butiran kontraktor di tempat yang boleh dilihat pihak keselamatan.",
               "Ambil gambar lobi lif, koridor dan pintu masuk anda sebelum kerja bermula, supaya kerosakan sedia ada tidak dikaitkan dengan projek anda.",
               "Jika unit anda hanya ada satu bilik air dan ia sedang dibina semula, rancang di mana anda akan mandi sebelum kerja memecah bermula.",
@@ -447,13 +447,13 @@ export const condoRenovationApprovalChecklist: ArticleDefinition = {
       "每栋大楼的装修规定都不一样。以下是该向管理处询问的内容、他们通常会要求承包商提供什么，以及如何安排流程，让审批不成为拖延原因。",
     question: "在吉隆坡或雪兰莪装修公寓前需要哪些批准？",
     answer:
-      "吉隆坡与雪兰莪几乎所有分层地契大楼，都要求业主在开工前向管理机构或联合管理机构申请装修批准，多数还需缴付可退还按金、提交图纸或工程范围说明，以及承包商与工人的资料。各大楼规定不同 —— 施工时段、允许的工程类型、电梯使用与垃圾清运都由大楼自行规定 —— 因此第一步永远是以书面索取贵大楼现行的装修指南。涉及结构改动或共有产业的工程属另一回事，可能还需地方政府的许可。",
+      "敲定日期前，请向管理机构索取现行书面装修规定，并说明拟进行的工程范围。询问是否需要范围说明、图纸、承包商资料、按金或其他文件，并确认出入、施工时段和废料处理的规定。涉及结构改动或共有产业的工程，也可能需要适当的专业评估或当局批准；开工前请确认适用要求。",
     keyPoints: [
       "在做任何规划之前，先以书面向管理处索取现行装修指南 —— 每栋大楼规定都不同。",
       "申请通常需要工程范围或图纸、承包商与工人资料，以及可退还按金。",
       "打拆时段、电梯使用与垃圾清运几乎都有限制；把噪音工序安排在允许时段内。",
       "凡涉及结构、外立面、公共管道或外墙的，都与室内翻新是两回事。",
-      "尽早申请。等待审批是公寓装修项目中最常见、也最可避免的延误。",
+      "询问预计的审核流程，并在确定开工日期前预留取得所需批准的时间。",
     ],
     sections: [
       {
@@ -475,7 +475,7 @@ export const condoRenovationApprovalChecklist: ArticleDefinition = {
               {
                 title: "确认哪些属于共有产业",
                 description:
-                  "在分层住宅中，自有单位与共有产业的界线并不总是明显。管道井、主管道、外立面、外窗，有时连楼板与阳台都属共有。涉及这些的工程需要管理处参与，而不只是获得许可。",
+                  "自有单位与共有产业的界线并不总是明显。管道井、管道、外立面、窗户、楼板和阳台可能涉及共有或受限制部分。请管理处确认具体工程适用的界线与要求；必要时咨询专业人员或主管当局。",
               },
               {
                 title: "递交申请并缴付按金",
@@ -551,7 +551,7 @@ export const condoRenovationApprovalChecklist: ArticleDefinition = {
               ],
               [
                 "阳台、窗户或外立面改动",
-                "几乎必属共有产业，并受外观统一规定约束",
+                "可能涉及共有部分或外观规定；请确认适用界线",
                 "在下单前取得管理处的书面立场",
               ],
             ],
@@ -569,7 +569,7 @@ export const condoRenovationApprovalChecklist: ArticleDefinition = {
             type: "list",
             items: [
               "在噪音阶段开始前先告知相邻住户，而不是等第一封投诉之后。",
-              "每个工作日结束时保持走廊畅通清洁 —— 多数按金扣款来自公共区域的损坏与脏乱，而不是工程本身。",
+              "保持共用走廊畅通清洁，并向管理处询问任何按金扣款的书面条件。",
               "把批准函与承包商联络资料放在保安可查看的地方。",
               "开工前拍下电梯厅、走廊与您家门口的照片，避免既有损坏被算到您的项目上。",
               "若单位只有一间浴室且正在重建，请在打拆前安排好洗澡的地方。",

@@ -15,7 +15,7 @@ Snapshot: 2026-12-09. Counts below describe the local working branch, not the li
 | Official technical-context observations | 8 | Not evidence of search volume or demand |
 | Recorded overlap decisions | 0 | Shared-target cases need editorial investigation |
 
-The 25 examples are 1.25% of 2,000 as a **raw inventory count**, but 0% of the goal is established as validated, approved or published. There is no defensible completion percentage for genuinely distinct, evidence-backed opportunities until validation is done. One master topic is not three language URLs. The 220 taxonomy topics, 51 problem topics, 47 locality entries, 28 cost/comparison topics and 12 property topics overlap each other and the 25 records: they must not be summed or presented as unique approved pages. The overlap command currently reports 383 candidate entries across its inputs and 41 exact shared-route clusters; these are review workloads, not unique demand or a complete semantic-duplicate audit.
+The 25 examples are 1.25% of 2,000 as a **raw inventory count**, but 0% of the goal is established as validated, approved or published. There is no defensible completion percentage for genuinely distinct, evidence-backed opportunities until validation is done. One master topic is not three language URLs. The 220 taxonomy topics, 51 problem topics, 47 locality entries, 28 cost/comparison topics and 12 property topics overlap each other and the 25 records: they must not be summed or presented as unique approved pages. The overlap command currently reports 383 candidate entries across its inputs and 69 exact shared-route clusters; these are review workloads, not unique demand or a complete semantic-duplicate audit.
 
 ## Work completed so far
 
@@ -38,7 +38,7 @@ The programme is being done in phases, but some safety and existing-page improve
 
 ## Next practical batches
 
-1. Resolve the 41 shared-route clusters and other semantic overlaps with human decisions. Initial assistant triage for three clusters (condo approvals, grout and bathroom leaks) is in `OVERLAP_TRIAGE_BATCH_01.md`; it is not a signed human decision. Keep existing pages and drafts; decisions are planning only.
+1. Resolve the 69 shared-route clusters and other semantic overlaps with human decisions. Initial assistant triage for three clusters (condo approvals, grout and bathroom leaks) is in `OVERLAP_TRIAGE_BATCH_01.md`; it is not a signed human decision. Keep existing pages and drafts; decisions are planning only.
 2. Obtain real, dated search evidence. A read-only Search Console export can show observed performance of existing pages and queries, not total market search volume; access-controlled keyword tools or first-party research can supplement it. Do not upload private data into Git.
 3. Owner confirms which services and locations are actually offered, current pricing/quote policy, personnel qualifications and project permissions. No inference from existing copy is sufficient.
 4. Select a first cohort only after those checks. For each: existing-page enhancement versus distinct new page, sources and reader value, verified claims, technical review, EN/MS/ZH professional review, score at least 85/100 and all critical checks. The number of approved pages may be smaller than the candidate batch.
@@ -48,4 +48,10 @@ The programme is being done in phases, but some safety and existing-page improve
 
 Run `npm run seo:planning`, `npm run seo:overlap-review`, `npm run seo:research-evidence`, `npm run audit:seo-claim-review`, and `npm run audit:seo-drafts`. Rebuild before `npm run seo:existing-inventory` and regenerate `npm run seo:dashboard` if inventory inputs change. Automated checks inspect local declarations and structure, not factual truth, professional quality or actual live indexing.
 
-Latest workload snapshot: 383 candidate records form 33 shared-route connected groups, 87 singly linked groups and 201 unmapped candidates. They are not validated unique opportunities; see `WORK_BATCHES.md`.
+Latest workload snapshot: 383 candidate records form 60 shared-route connected groups, 84 singly linked groups and 5 unmapped candidates. They are not validated unique opportunities; see `WORK_BATCHES.md`.
+
+Latest mapping batches: 196 previously unmapped service terms now reference related existing source pages for comparison only. All 220 taxonomy terms remain capability-unverified. No new pages or owner approvals resulted.
+
+Some new comparison references are broad pillars or related articles/problems; they signal further review, not identical intent or verified capability.
+
+Five taxonomy terms remain without a comparison reference; see `SERVICE_TAXONOMY.md`. Comparisons are not validated demand or approved pages.

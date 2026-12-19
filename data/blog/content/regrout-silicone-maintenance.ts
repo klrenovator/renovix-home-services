@@ -40,7 +40,7 @@ export const regroutSiliconeMaintenance: ArticleDefinition = {
       "Silicone is a consumable seal at movement joints; grout is a rigid filler between tiles. They are not interchangeable.",
       "Inspect annually and act on condition — mould, lifting, splitting, crumbling or missing joints.",
       "Regrouting is cheap, quick maintenance. It is not a repair for a leaking floor.",
-      "If the ceiling below is stained, or tiles sound hollow, the problem is under the tiles and regrouting will not fix it.",
+      "A stained ceiling or hollow-sounding tiles can have different causes. Have the situation assessed; regrouting alone may not address an underlying leak or loose tile.",
       "Ventilation is the single biggest factor in how long silicone stays clean in a Malaysian bathroom.",
     ],
     sections: [
@@ -181,7 +181,7 @@ export const regroutSiliconeMaintenance: ArticleDefinition = {
           {
             type: "callout",
             title: "Regrouting a leaking floor buys weeks, not years",
-            text: "If water is reaching the slab, the membrane under the tiles is the problem. New grout on top of it hides the evidence for a short while and lets the damage continue underneath. It is cheaper in the long run to diagnose it properly the first time.",
+            text: "Water reaching the slab may have several possible paths and causes. Regrouting alone is not a substitute for investigating an active leak and assessing the underlying assembly.",
           },
         ],
       },
@@ -245,7 +245,7 @@ export const regroutSiliconeMaintenance: ArticleDefinition = {
       "Silikon ialah pengedap guna habis pada sambungan pergerakan; grout ialah pengisi tegar antara jubin. Kedua-duanya tidak boleh ditukar ganti.",
       "Periksa setiap tahun dan bertindak mengikut keadaan — kulat, terangkat, pecah, hancur atau sambungan hilang.",
       "Grout semula ialah penyelenggaraan murah dan cepat. Ia bukan pembaikan untuk lantai yang bocor.",
-      "Jika siling di bawah bernoda, atau jubin berbunyi kosong, masalahnya di bawah jubin dan grout semula tidak akan menyelesaikannya.",
+      "Siling bernoda atau jubin yang berbunyi kosong boleh mempunyai punca yang berbeza. Dapatkan pemeriksaan; grout semula sahaja mungkin tidak menangani kebocoran atau jubin longgar.",
       "Pengudaraan ialah faktor terbesar yang menentukan berapa lama silikon kekal bersih di bilik air di Malaysia.",
     ],
     sections: [
@@ -386,7 +386,7 @@ export const regroutSiliconeMaintenance: ArticleDefinition = {
           {
             type: "callout",
             title: "Grout semula pada lantai bocor membeli minggu, bukan tahun",
-            text: "Jika air sampai ke lantai konkrit, membran di bawah jubin itulah masalahnya. Grout baharu di atasnya hanya menyembunyikan buktinya buat seketika sambil kerosakan terus berlaku di bawah. Lebih jimat dalam jangka panjang untuk membuat diagnosis yang betul pada kali pertama.",
+            text: "Air yang sampai ke lantai konkrit mungkin melalui beberapa laluan dan mempunyai punca yang berbeza. Grout semula sahaja tidak menggantikan siasatan kebocoran aktif dan pemeriksaan lapisan di bawahnya.",
           },
         ],
       },
@@ -450,7 +450,7 @@ export const regroutSiliconeMaintenance: ArticleDefinition = {
       "玻璃胶是用于变形缝的易耗密封材；填缝剂是瓷砖之间的刚性填充材。两者不能互换。",
       "每年检查，按状况处理 —— 发霉、翘起、开裂、粉化或缺失。",
       "重做填缝是便宜快速的保养，不是漏水地面的维修方案。",
-      "如果楼下天花有水渍，或瓷砖敲起来空鼓，问题在瓷砖之下，重做填缝解决不了。",
+      "楼下天花水渍或瓷砖空鼓可能有不同原因。请先检查；单纯重做填缝可能无法解决潜在漏水或瓷砖松动。",
       "在马来西亚，通风是决定玻璃胶能保持洁净多久的最大因素。",
     ],
     sections: [
@@ -591,7 +591,7 @@ export const regroutSiliconeMaintenance: ArticleDefinition = {
           {
             type: "callout",
             title: "在漏水地面上重做填缝，买到的是几周而不是几年",
-            text: "如果水已到达楼板，问题就在瓷砖下的防水层。在其上重做填缝，只是短暂掩盖证据，让下方的破坏继续进行。长远来看，第一次就把诊断做对反而更省钱。",
+            text: "水到达楼板可能有不同路径和原因。单纯重做填缝不能代替对持续漏水及下方结构层的检查。",
           },
         ],
       },

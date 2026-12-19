@@ -78,7 +78,8 @@
     "seo:research-evidence": "node scripts/seo-research-evidence.mjs",
     "test:seo-research-evidence": "node --test tests/seo-research-evidence.test.mjs",
     "seo:work-batches": "node scripts/seo-work-batches.mjs",
-    "test:seo-work-batches": "node --test tests/seo-work-batches.test.mjs"
+    "test:seo-work-batches": "node --test tests/seo-work-batches.test.mjs",
+    "test:seo-editorial-revisions": "node --test tests/seo-editorial-revisions.test.mjs tests/seo-editorial-revisions-batch-02.test.mjs tests/seo-editorial-revisions-batch-03.test.mjs"
   },
   "dependencies": {
     "next": "16.5.1",

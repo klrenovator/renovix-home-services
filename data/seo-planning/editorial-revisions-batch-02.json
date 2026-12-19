@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-09",
+  "status": "local changes; specialist and professional language review pending",
+  "revisions": [
+    {
+      "sourceFile": "data/problem-content/welding.ts",
+      "previousText": "A gate that drags on the ground or refuses to latch is telling you something has moved — a hinge, a post, a roller or the ground itself.",
+      "revisedText": "A dragging or misaligned gate may involve its hinges, post, rollers or frame. Do not force it; keep people clear if it appears unstable and arrange a professional assessment."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/welding.ts",
+      "previousText": "Pagar yang menyeret di lantai atau enggan berselak sedang memberitahu anda sesuatu telah bergerak — engsel, tiang, roda atau tanah itu sendiri.",
+      "revisedText": "Pagar yang menyeret atau tersasar mungkin melibatkan engsel, tiang, roda atau rangka. Jangan paksa pagar; jika kelihatan tidak stabil, jauhkan orang dan aturkan pemeriksaan profesional."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/welding.ts",
+      "previousText": "拖地或无法上闩的铁门，是在告诉您某个东西移位了——铰链、立柱、滑轮，或是地面本身。",
+      "revisedText": "铁门拖地或错位可能与铰链、立柱、滑轮或门框有关。不要强行推动；如果铁门看起来不稳，请让人员远离并安排专业检查。"
+    },
+    {
+      "sourceFile": "data/problem-content/welding.ts",
+      "previousText": "Rarely suddenly — it usually creeps up over months and reaches the point where it catches. The common causes are hinge wear, a sagging gate frame or a hinge post that has leaned because the ground at its base has settled. A quick check is to look at the gap along the closing edge: if it is wedge-shaped rather than parallel, the gate has dropped.",
+      "revisedText": "A gate may start dragging for several reasons, including worn hinges, a distorted frame, a leaning post or a track problem. A change in the closing gap is a useful detail to describe, but it does not confirm the cause. Avoid forcing the gate and request a professional assessment."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/welding.ts",
+      "previousText": "Jarang benar-benar tiba-tiba — ia biasanya berlaku beransur selama berbulan dan sampai ke tahap tersangkut. Punca biasa ialah engsel haus, rangka pagar melendut, atau tiang engsel senget kerana tanah di dasarnya mendap. Pemeriksaan cepat ialah lihat ruang di tepi penutup: jika ia berbentuk baji dan bukan selari, pagar sudah jatuh.",
+      "revisedText": "Pagar boleh mula menyeret atas beberapa sebab, termasuk engsel haus, rangka berubah bentuk, tiang senget atau masalah landasan. Perubahan pada ruang penutup boleh diterangkan semasa membuat pertanyaan, tetapi tidak mengesahkan puncanya. Jangan paksa pagar dan dapatkan pemeriksaan profesional."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/welding.ts",
+      "previousText": "很少是真的突然——通常是几个月内慢慢发生，到了某个程度才卡住。常见原因是铰链磨损、门框下垂，或铰链柱因底部地面沉降而倾斜。一个快速判断法是看关闭边的缝隙：若呈楔形而非平行，表示门已经下沉。",
+      "revisedText": "铁门开始拖地可能有多种原因，包括铰链磨损、门框变形、立柱倾斜或轨道问题。关闭边缝隙的变化可作为报修时的描述，但不能据此确定原因。不要强行推动，请安排专业检查。"
+    }
+  ]
+}
