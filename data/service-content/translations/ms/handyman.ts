@@ -21,7 +21,7 @@ export const translation: ServiceTranslation = {
     { title: "Pemasangan & lekapan", description: "TV, rak, cermin, langsir dan kelengkapan dinding dipasang kukuh." },
     { title: "Pintu & kunci", description: "Pintu yang tersangkut dilaraskan, kunci dipasang atau digantikan." },
     { title: "Pemasangan & pembaikan kecil", description: "Perabot dipasang dan kerosakan kecil dibaiki dengan kemas." },
-    { title: "Kerja kecil digabungkan", description: "Beberapa kerja kecil diselesaikan dalam satu lawatan yang sama." },
+    { title: "Kerja kecil digabungkan", description: "Beberapa kerja kecil boleh dibincangkan bersama; bilangan lawatan bergantung pada skop dan keadaan tapak." },
   ],
   subServicesIntro: "Kerja handyman yang paling kerap diminta disenaraikan di bawah.",
   subServices: [
@@ -34,7 +34,7 @@ export const translation: ServiceTranslation = {
     { name: "Pembaikan Dinding Kecil", description: "Lubang paku dan kerosakan kecil ditampal dan diratakan." },
     { name: "Menggerudi & Melekapkan", description: "Kerja gerudi dan lekapan untuk pelbagai kelengkapan rumah." },
     { name: "Kerja Paip Kecil", description: "Pembaikan kecil seperti menukar pili atau paip sinki." },
-    { name: "Kerja Elektrik Kecil", description: "Menukar suis, soket atau lekapan lampu yang mudah." },
+    { name: "Kerja Elektrik Kecil", description: "Permintaan kerja elektrik perlu dinilai dan dikendalikan oleh pihak yang berkelayakan sewajarnya." },
     { name: "Pembaikan Rumah Am", description: "Senarai kerja pembaikan kecil di sekitar rumah." },
     { name: "Penyelenggaraan Am", description: "Kerja penyelenggaraan berkala untuk rumah dan unit sewa." },
   ],
@@ -170,7 +170,7 @@ export const translation: ServiceTranslation = {
     "Kos kerja dan alat asas untuk tugas yang dinyatakan",
     "Pemasangan, pembaikan, penjajaran dan ujian",
     "Pembersihan asas selepas kerja",
-    "Sebut harga tetap daripada gambar di WhatsApp untuk kebanyakan kerja",
+    "Minta sebut harga bertulis berdasarkan skop, keadaan tapak dan bahan yang diperlukan",
   ],
   excludes: [
     "Bahan, bracket, kunci dan grout kecuali dinyatakan",

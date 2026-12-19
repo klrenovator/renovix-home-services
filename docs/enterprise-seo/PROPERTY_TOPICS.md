@@ -1,6 +1,6 @@
 # Property-type research topics
 
-`data/seo-planning/property-topics.json` contains 12 initial research subjects: seven residential and five commercial. These are **not** approved master pages, a complete property taxonomy, evidence of demand or a claim that Renovix serves those properties. They overlap with the 24 planning records and with the service, problem and cost datasets; their counts must not be added together. The offline dashboard shows their count separately.
+`data/seo-planning/property-topics.json` contains 12 initial research subjects: seven residential and five commercial. These are **not** approved master pages, a complete property taxonomy, evidence of demand or a claim that Renovix serves those properties. They overlap with the planning records and with the service, problem and cost datasets; their counts must not be added together. The offline dashboard shows their count separately.
 
 Each topic lists decision factors, related routes in the local sitemap and a preliminary overlap note. Related routes are comparison starting points, not proof the pages already answer the intent. Examples: the condominium approval candidate overlaps an existing approval checklist; rental handover overlaps the handyman content and unpublished rental checklist; terrace extension needs structural and authority review; office and shop topics need business capability confirmation.
 

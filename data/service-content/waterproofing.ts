@@ -345,7 +345,7 @@ export const waterproofing: ServiceDetail = {
     {
       question: "Can you repair ceiling leakage from upstairs bathroom?",
       answer:
-        "Yes, but repair must be at source upstairs, not just painting your ceiling. For active leaks, PU injection at RM350–RM900 can seal ceiling cracks temporarily. For permanent fix, upstairs bathroom needs re-waterproofing. We diagnose water path, advise on strata Form 28 process for inter-floor leaks and quote the full sequence.",
+        "A ceiling stain can have several causes. Have the source assessed before choosing a repair; repainting alone does not address an active leak. Depending on the findings, plumbing or waterproofing work may be needed. For strata properties, ask building management about access and the applicable inspection process. Request a quotation for the assessed scope.",
     },
     {
       question: "Which waterproofing system is best for flat roof?",

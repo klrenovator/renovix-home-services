@@ -72,7 +72,7 @@ export const translations: ProblemTranslations = {
       { question: "Bahayakah jika saya asyik reset breaker yang trip?", answer: "Ya. Breaker trip kerana ada sebab. Reset berulang kali tanpa memeriksa boleh menyebabkan kabel menjadi panas dan meningkatkan risiko kebakaran." },
       { question: "Kenapa RCCB trip tetapi breaker utama tidak?", answer: "RCCB mengesan kebocoran arus ke bumi, biasanya daripada peralatan yang lembap atau rosak, manakala breaker biasa hanya bertindak terhadap beban berlebihan dan litar pintas." },
       { question: "Boleh terlalu banyak peralatan menyebabkan trip?", answer: "Boleh. Jika jumlah beban pada satu litar melebihi kadarnya, breaker akan memutuskan bekalan. Penyelesaiannya ialah mengagihkan beban atau menambah litar." },
-      { question: "Apa yang patut saya buat sementara menunggu juruelektrik?", answer: "Cabut peralatan pada litar berkenaan, jangan reset berulang kali, dan elakkan menggunakan soket yang panas atau berbau hangus." },
+      { question: "Apa yang patut saya buat sementara menunggu juruelektrik?", answer: "Elakkan menggunakan litar yang terlibat dan jangan set semula breaker berulang kali. Jangan sentuh peralatan yang panas, rosak atau basah. Hubungi kontraktor elektrik berdaftar untuk pemeriksaan; jika ada bahaya segera, jauhi kawasan itu dan hubungi perkhidmatan kecemasan." },
     ],
   },
   "faulty-socket": {

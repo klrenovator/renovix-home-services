@@ -195,7 +195,7 @@ export const translation: ServiceTranslation = {
     {
       question: "Boleh baiki kebocoran siling dari bilik air tingkat atas?",
       answer:
-        "Boleh, tetapi pembaikan mesti dibuat di punca iaitu di tingkat atas, bukan sekadar mengecat siling anda. Untuk kebocoran aktif, suntikan PU pada RM350–RM900 boleh menutup retak siling buat sementara. Untuk penyelesaian kekal, bilik air di atas perlu dikalis air semula. Kami mengesan laluan air, menerangkan proses Borang 28 strata untuk kebocoran antara tingkat dan menyebut harga keseluruhan urutan kerja.",
+        "Kesan pada siling boleh mempunyai beberapa punca. Dapatkan pemeriksaan punca sebelum memilih pembaikan; mengecat sahaja tidak menyelesaikan kebocoran yang masih aktif. Kerja paip atau kalis air mungkin diperlukan bergantung pada hasil pemeriksaan. Bagi hartanah strata, tanya pengurusan tentang akses dan proses pemeriksaan yang berkenaan. Minta sebut harga berdasarkan skop yang diperiksa.",
     },
     {
       question: "Sistem kalis air mana terbaik untuk bumbung rata?",

@@ -4,10 +4,11 @@ import { resolve, relative, isAbsolute, extname } from 'node:path';
 import { auditEnglishDraft } from '../lib/seo-planning/draft-audit.mjs';
 import { validateInventory } from '../lib/seo-planning/workflow.mjs';
 import { checkExistingTargets } from '../lib/seo-planning/sitemap-inventory.mjs';
+import { validateRouteCollisions } from '../lib/seo-planning/route-collisions.mjs';
 try {
   const records=JSON.parse(await readFile('data/seo-planning/opportunities.json','utf8'));
   const snapshot=JSON.parse(await readFile('data/seo-planning/existing-pages.json','utf8'));
-  const errors=[...validateInventory(records),...checkExistingTargets(records,snapshot)];
+  const errors=[...validateInventory(records),...checkExistingTargets(records,snapshot),...validateRouteCollisions(records,snapshot)];
   const paths=new Set(snapshot.records.flatMap(r=>Object.values(r.paths)));
   const root=await realpath(resolve('data/seo-planning/drafts')); let count=0;
   for(const record of records) {

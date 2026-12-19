@@ -69,7 +69,16 @@
     "seo:property-topics": "node scripts/seo-property-topics.mjs",
     "test:seo-property-topics": "node --test tests/seo-property-topics.test.mjs",
     "seo:overlap-review": "node scripts/seo-overlap-review.mjs",
-    "test:seo-overlap-review": "node --test tests/seo-overlap-review.test.mjs"
+    "test:seo-overlap-review": "node --test tests/seo-overlap-review.test.mjs",
+    "test:seo-route-collisions": "node --test tests/seo-route-collisions.test.mjs",
+    "audit:seo-claim-review": "node scripts/audit-claim-review.mjs",
+    "test:seo-claim-review": "node --test tests/seo-claim-review.test.mjs tests/seo-claim-localization.test.mjs tests/seo-claim-revisions.test.mjs",
+    "audit:seo-testimonials": "node scripts/audit-testimonial-inventory.mjs",
+    "test:seo-testimonials": "node --test tests/seo-testimonial-inventory.test.mjs",
+    "seo:research-evidence": "node scripts/seo-research-evidence.mjs",
+    "test:seo-research-evidence": "node --test tests/seo-research-evidence.test.mjs",
+    "seo:work-batches": "node scripts/seo-work-batches.mjs",
+    "test:seo-work-batches": "node --test tests/seo-work-batches.test.mjs"
   },
   "dependencies": {
     "next": "16.5.1",

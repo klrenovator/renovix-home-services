@@ -186,7 +186,7 @@ export const ceilingStainVsActiveLeak: ArticleDefinition = {
             items: [
               "Photograph the stain with the date visible and keep the record as it develops.",
               "Notify building management in writing and ask them to log the complaint.",
-              "Ask politely for access to inspect the floor above — most leaks are found in minutes once someone can look.",
+              "Ask management to help arrange access for an appropriate professional to inspect the area above. Finding the source may require further investigation.",
               "Do not repair your ceiling while the source is still upstairs; you will simply pay twice.",
             ],
           },
@@ -381,7 +381,7 @@ export const ceilingStainVsActiveLeak: ArticleDefinition = {
             items: [
               "Ambil gambar kesan itu dengan tarikh yang jelas dan simpan rekod perkembangannya.",
               "Maklumkan kepada pengurusan bangunan secara bertulis dan minta aduan itu direkodkan.",
-              "Minta akses dengan sopan untuk memeriksa lantai di atas — kebanyakan kebocoran ditemui dalam beberapa minit sebaik sahaja seseorang dapat melihatnya.",
+              "Minta pihak pengurusan membantu mengatur akses untuk pemeriksaan kawasan di atas oleh profesional yang sesuai. Mencari punca mungkin memerlukan siasatan lanjut.",
               "Jangan baiki siling anda sementara puncanya masih di tingkat atas; anda hanya akan membayar dua kali.",
             ],
           },
@@ -564,7 +564,7 @@ export const ceilingStainVsActiveLeak: ArticleDefinition = {
             items: [
               "拍下带有日期的水渍照片，并持续记录其变化。",
               "以书面方式通知大楼管理处，并要求登记投诉。",
-              "礼貌地请求进入楼上单位查看 —— 多数漏水在有人能上去看的那一刻就几分钟内找到了。",
+              "请管理处协助安排适当的专业人员进入上方区域检查。查找漏水源头可能需要进一步调查。",
               "在源头仍在楼上时不要先修自家天花；那只会让您付两次钱。",
             ],
           },
