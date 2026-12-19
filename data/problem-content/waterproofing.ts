@@ -286,9 +286,9 @@ export const waterproofingProblems: ProblemDetail[] = [
       "Balcony leakage in KL & Selangor — water seeping to the room below, stained ceilings and failed membranes. Learn the causes, warning signs and solutions.",
     h1: "Balcony Leakage",
     subtitle:
-      "A wet balcony that leaks through to the floor below is a waterproofing problem. Renovix seals it properly and protects the rooms beneath.",
+      "A stain or damp patch near a balcony can have several causes. An assessment can help identify the source before a repair is selected.",
     whatItMeans: [
-      "Balcony leakage is water from a balcony floor that finds its way through to the space below — into the room or the ceiling below. Balconies are exposed to heavy rain, sun and temperature swings, which is hard on any waterproofing. Over time, the membrane can fail, the tiles can hollow, or the edge and drains can develop gaps, and water filters through to the floor below.",
+      "Moisture below or near a balcony can have several sources. Exposure to rain, drainage issues, joints, adjoining walls or concealed services may all warrant investigation; a visible stain alone does not establish the entry point.",
       "Balcony leakage is common in apartments and condos, where a balcony sits above another unit, and in landed homes where a balcony can be above a living area. Because a balcony is a wet area exposed to the elements, the fix is about a durable waterproofing system, sound tiles and a properly sealed edge and drain. Simply resealing the surface often is not enough if the membrane has failed.",
     ],
     commonCauses: [
@@ -314,7 +314,7 @@ export const waterproofingProblems: ProblemDetail[] = [
       {
         title: "Re-waterproof the balcony",
         description:
-          "The surface is prepared and a durable waterproofing membrane applied, including the edges and drains.",
+          "If the assessment identifies a need for waterproofing renewal, the system and extent depend on the substrate, exposure and agreed scope.",
       },
       {
         title: "Repair tiles and sealant",
@@ -342,22 +342,22 @@ export const waterproofingProblems: ProblemDetail[] = [
       {
         title: "Inspect the balcony",
         description:
-          "We check the membrane, tiles, edges, skirting and drain to find the entry point.",
+          "The assessment may consider accessible tiles, edges, skirting and drainage. A concealed membrane may need further investigation before its condition can be established.",
       },
       {
         title: "Repair the surface",
         description:
-          "Hollow or cracked tiles are repaired and the substrate prepared.",
+          "Where required by the assessed scope, damaged finishes are removed or repaired and the substrate prepared.",
       },
       {
         title: "Apply waterproofing",
         description:
-          "A durable membrane is applied across the balcony, including the edges and around the drain.",
+          "If a new waterproofing system is needed, its extent and details should follow the assessed scope and the selected product instructions.",
       },
       {
         title: "Seal and finish",
         description:
-          "The joints and edges are sealed, the drain cleared, and the surface finished to match.",
+          "Finishes, joints and drainage are addressed as required by the agreed scope.",
       },
     ],
     propertyTypesIntro:
@@ -366,12 +366,12 @@ export const waterproofingProblems: ProblemDetail[] = [
       {
         question: "Why is there a stain on the ceiling below my balcony?",
         answer:
-          "That is usually water seeping through the balcony floor, often from a failed membrane or hollow tiles. The entry point needs to be found and the balcony re-waterproofed.",
+          "A stain below a balcony may be associated with the balcony, an adjoining wall, plumbing or another source. Have the source assessed before deciding whether waterproofing or another repair is needed.",
       },
       {
         question: "Can I reseal the balcony tiles instead of re-waterproofing?",
         answer:
-          "If the membrane is sound, resealing the joints and edges can help. If the membrane has failed, resealing only slows the leak and the membrane needs renewing.",
+          "The appropriate repair depends on the source and the condition of the balcony assembly. Resealing joints alone may not address an underlying leak; discuss options after a professional assessment.",
       },
       {
         question: "Why do balcony tiles crack and hollow?",

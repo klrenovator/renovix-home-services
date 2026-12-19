@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-09",
+  "status": "local editorial changes; local legal, technical and professional language review pending",
+  "revisions": [
+    {
+      "sourceFile": "data/blog/content/condo-renovation-approval-checklist.ts",
+      "previousText": "Almost every stratified building in Kuala Lumpur and Selangor requires you to apply to the management corporation or joint management body for renovation approval before work starts, and most also require a refundable deposit, a set of drawings or a scope description, and your contractor's details and workers' particulars. Rules differ from building to building — hours, permitted works, lift access and debris disposal are all set locally — so the first step is always to request your building's current renovation guidelines in writing. Structural alterations and anything affecting common property are a separate matter and may also need local authority consent.",
+      "revisedText": "Before setting dates, ask the management body for the current written renovation rules and the approvals required for your proposed scope. Ask whether a scope description, drawings, contractor details, deposit or other documents are needed, and check the rules for access, working hours and waste. Structural changes or work affecting common property may also require appropriate professional assessment or authority approval; confirm the applicable requirements before work starts."
+    },
+    {
+      "sourceFile": "data/blog/content/condo-renovation-approval-checklist.ts",
+      "previousText": "Hampir setiap bangunan strata di Kuala Lumpur dan Selangor menghendaki anda memohon kelulusan renovasi daripada perbadanan pengurusan atau badan pengurusan bersama sebelum kerja bermula, dan kebanyakannya juga memerlukan deposit boleh dikembalikan, lukisan atau penerangan skop kerja, serta butiran kontraktor dan pekerja. Peraturan berbeza antara bangunan — waktu kerja, jenis kerja yang dibenarkan, akses lif dan pelupusan sisa semuanya ditetapkan secara tempatan — jadi langkah pertama sentiasa meminta garis panduan renovasi semasa bangunan anda secara bertulis. Pengubahsuaian struktur dan apa-apa yang melibatkan harta bersama ialah perkara berasingan dan mungkin memerlukan kebenaran pihak berkuasa tempatan.",
+      "revisedText": "Sebelum menetapkan tarikh, minta badan pengurusan memberikan peraturan renovasi semasa secara bertulis dan nyatakan skop kerja yang dicadangkan. Tanya sama ada penerangan skop, lukisan, butiran kontraktor, deposit atau dokumen lain diperlukan, serta semak peraturan akses, waktu kerja dan sisa. Perubahan struktur atau kerja melibatkan harta bersama mungkin juga memerlukan penilaian profesional atau kelulusan pihak berkuasa; sahkan keperluan yang berkenaan sebelum kerja bermula."
+    },
+    {
+      "sourceFile": "data/blog/content/condo-renovation-approval-checklist.ts",
+      "previousText": "吉隆坡与雪兰莪几乎所有分层地契大楼，都要求业主在开工前向管理机构或联合管理机构申请装修批准，多数还需缴付可退还按金、提交图纸或工程范围说明，以及承包商与工人的资料。各大楼规定不同 —— 施工时段、允许的工程类型、电梯使用与垃圾清运都由大楼自行规定 —— 因此第一步永远是以书面索取贵大楼现行的装修指南。涉及结构改动或共有产业的工程属另一回事，可能还需地方政府的许可。",
+      "revisedText": "敲定日期前，请向管理机构索取现行书面装修规定，并说明拟进行的工程范围。询问是否需要范围说明、图纸、承包商资料、按金或其他文件，并确认出入、施工时段和废料处理的规定。涉及结构改动或共有产业的工程，也可能需要适当的专业评估或当局批准；开工前请确认适用要求。"
+    },
+    {
+      "sourceFile": "data/blog/content/condo-renovation-approval-checklist.ts",
+      "previousText": "Apply early. Waiting for approval is the most common avoidable delay in a condominium project.",
+      "revisedText": "Ask about the expected review process and allow time for any required approvals before setting a start date."
+    },
+    {
+      "sourceFile": "data/blog/content/condo-renovation-approval-checklist.ts",
+      "previousText": "Mohon awal. Menunggu kelulusan ialah kelewatan paling biasa yang boleh dielakkan dalam projek kondominium.",
+      "revisedText": "Tanya tentang proses semakan dan peruntukkan masa untuk kelulusan yang diperlukan sebelum menetapkan tarikh mula."
+    },
+    {
+      "sourceFile": "data/blog/content/condo-renovation-approval-checklist.ts",
+      "previousText": "尽早申请。等待审批是公寓装修项目中最常见、也最可避免的延误。",
+      "revisedText": "询问预计的审核流程，并在确定开工日期前预留取得所需批准的时间。"
+    },
+    {
+      "sourceFile": "data/blog/content/condo-renovation-approval-checklist.ts",
+      "previousText": "In stratified housing the boundary between your parcel and common property is not always obvious. Risers, main pipes, the façade, external windows and sometimes the slab and balcony are common. Work that touches them needs management's involvement, not just their permission.",
+      "revisedText": "The boundary between a parcel and common property is not always obvious. Risers, pipes, façades, windows, slabs and balconies may involve shared or restricted elements. Ask management to confirm the applicable boundaries and requirements for the specific work; seek professional or authority advice where needed."
+    },
+    {
+      "sourceFile": "data/blog/content/condo-renovation-approval-checklist.ts",
+      "previousText": "Dalam perumahan strata, sempadan antara petak anda dan harta bersama tidak selalu jelas. Ruang paip, paip utama, fasad, tingkap luar dan kadangkala lantai konkrit serta balkoni ialah harta bersama. Kerja yang menyentuhnya memerlukan penglibatan pengurusan, bukan sekadar kebenaran mereka.",
+      "revisedText": "Sempadan antara petak dan harta bersama tidak selalu jelas. Ruang paip, paip, fasad, tingkap, lantai konkrit dan balkoni mungkin melibatkan bahagian bersama atau terhad. Minta pengurusan mengesahkan sempadan dan keperluan untuk kerja tersebut; dapatkan nasihat profesional atau pihak berkuasa jika perlu."
+    },
+    {
+      "sourceFile": "data/blog/content/condo-renovation-approval-checklist.ts",
+      "previousText": "在分层住宅中，自有单位与共有产业的界线并不总是明显。管道井、主管道、外立面、外窗，有时连楼板与阳台都属共有。涉及这些的工程需要管理处参与，而不只是获得许可。",
+      "revisedText": "自有单位与共有产业的界线并不总是明显。管道井、管道、外立面、窗户、楼板和阳台可能涉及共有或受限制部分。请管理处确认具体工程适用的界线与要求；必要时咨询专业人员或主管当局。"
+    },
+    {
+      "sourceFile": "data/blog/content/condo-renovation-approval-checklist.ts",
+      "previousText": "Almost always common property and uniform appearance rules",
+      "revisedText": "May affect shared elements or appearance rules; confirm the applicable boundary"
+    },
+    {
+      "sourceFile": "data/blog/content/condo-renovation-approval-checklist.ts",
+      "previousText": "Hampir sentiasa harta bersama dan tertakluk peraturan rupa seragam",
+      "revisedText": "Mungkin melibatkan bahagian bersama atau peraturan rupa; sahkan sempadan yang berkenaan"
+    },
+    {
+      "sourceFile": "data/blog/content/condo-renovation-approval-checklist.ts",
+      "previousText": "几乎必属共有产业，并受外观统一规定约束",
+      "revisedText": "可能涉及共有部分或外观规定；请确认适用界线"
+    },
+    {
+      "sourceFile": "data/blog/content/condo-renovation-approval-checklist.ts",
+      "previousText": "Keep the corridor clear and clean at the end of every working day — most deposit deductions are for common-area damage and mess, not for the work itself.",
+      "revisedText": "Keep shared corridors clear and clean, and ask management about the written conditions for any deposit deductions."
+    },
+    {
+      "sourceFile": "data/blog/content/condo-renovation-approval-checklist.ts",
+      "previousText": "Pastikan koridor lapang dan bersih pada penghujung setiap hari kerja — kebanyakan potongan deposit disebabkan kerosakan dan kekotoran kawasan bersama, bukan kerja itu sendiri.",
+      "revisedText": "Pastikan koridor bersama lapang dan bersih, dan tanya pengurusan tentang syarat bertulis bagi sebarang potongan deposit."
+    },
+    {
+      "sourceFile": "data/blog/content/condo-renovation-approval-checklist.ts",
+      "previousText": "每个工作日结束时保持走廊畅通清洁 —— 多数按金扣款来自公共区域的损坏与脏乱，而不是工程本身。",
+      "revisedText": "保持共用走廊畅通清洁，并向管理处询问任何按金扣款的书面条件。"
+    }
+  ]
+}

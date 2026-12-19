@@ -139,9 +139,9 @@ export const translations: ProblemTranslations = {
       "Balkoni bocor dikalis air semula di Kuala Lumpur & Selangor untuk melindungi ruang di bawahnya. Punca, tanda dan penyelesaian.",
     h1: "Balkoni Bocor",
     subtitle:
-      "Balkoni yang bocor ke tingkat bawah ialah masalah kalis air. Renovix mengedapnya dengan betul dan melindungi bilik di bawahnya.",
+      "Tompok atau kelembapan berhampiran balkoni boleh mempunyai beberapa punca. Pemeriksaan dapat membantu mengenal pasti punca sebelum pembaikan dipilih.",
     whatItMeans: [
-      "Balkoni bocor bermaksud air hujan meresap melalui lantai balkoni ke slab dan seterusnya ke ruang di bawah.",
+      "Kelembapan di bawah atau berhampiran balkoni mungkin berkaitan dengan lantai, tepi balkoni, dinding bersebelahan, paip atau punca lain. Tanda yang kelihatan sahaja tidak memastikan puncanya.",
       "Kerana balkoni terdedah kepada panas dan hujan sepanjang tahun, lapisan kalis air dan pengedap di tepinya merosot lebih cepat daripada kawasan dalaman.",
     ],
     commonCauses: [
@@ -160,7 +160,7 @@ export const translations: ProblemTranslations = {
     ],
     solutions: [
       { title: "Kesan kebocoran", description: "Kami memeriksa lantai, tepi dan longkang balkoni." },
-      { title: "Kalis air semula balkoni", description: "Membran baharu dipasang dengan cerun yang betul." },
+      { title: "Kalis air semula balkoni", description: "Jika pemeriksaan menunjukkan pembaharuan kalis air diperlukan, kaedah dan skop bergantung pada keadaan tapak." },
       { title: "Baiki jubin dan pengedap", description: "Jubin yang rosak diganti dan sambungan dikedap semula." },
       { title: "Baiki longkang", description: "Longkang lantai dibersihkan atau dibaiki supaya air mengalir keluar." },
     ],
@@ -177,11 +177,11 @@ export const translations: ProblemTranslations = {
     processSteps: [
       { title: "Periksa balkoni", description: "Kami menyemak jubin, tepi dan aliran air." },
       { title: "Baiki permukaan", description: "Jubin rosak dibuka dan permukaan disediakan." },
-      { title: "Sapu kalis air", description: "Membran disapu termasuk pada bahagian tepi." },
+      { title: "Sapu kalis air", description: "Jika diperlukan mengikut skop, sistem kalis air dipasang mengikut spesifikasi produk." },
       { title: "Kedap dan kemas", description: "Jubin dipasang semula dan sambungan dikedap." },
     ],
     faqs: [
-      { question: "Perlukah jubin balkoni dibuka?", answer: "Untuk kalis air penuh, ya. Untuk kerosakan setempat, kadangkala rawatan permukaan sudah memadai." },
+      { question: "Perlukah jubin balkoni dibuka?", answer: "Tidak semestinya. Keperluan membuka jubin bergantung pada punca, keadaan dan skop pembaikan selepas pemeriksaan." },
       { question: "Kenapa balkoni bocor walaupun baharu?", answer: "Selalunya kerana cerun tidak betul, longkang tersumbat, atau kalis air asal tidak menutup bahagian tepi." },
       { question: "Bolehkah balkoni digunakan semasa kerja?", answer: "Tidak semasa membran mengering. Kami akan memberitahu tempoh yang diperlukan." },
       { question: "Adakah lapisan kalis air perlu diperbaharui?", answer: "Ya, ia terdedah kepada cuaca dan perlu diperiksa secara berkala." },

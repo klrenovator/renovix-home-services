@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-09",
+  "status": "local changes; technical and professional language review pending",
+  "revisions": [
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "previousText": "A wet balcony that leaks through to the floor below is a waterproofing problem. Renovix seals it properly and protects the rooms beneath.",
+      "revisedText": "A stain or damp patch near a balcony can have several causes. An assessment can help identify the source before a repair is selected."
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "previousText": "That is usually water seeping through the balcony floor, often from a failed membrane or hollow tiles. The entry point needs to be found and the balcony re-waterproofed.",
+      "revisedText": "A stain below a balcony may be associated with the balcony, an adjoining wall, plumbing or another source. Have the source assessed before deciding whether waterproofing or another repair is needed."
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "previousText": "If the membrane is sound, resealing the joints and edges can help. If the membrane has failed, resealing only slows the leak and the membrane needs renewing.",
+      "revisedText": "The appropriate repair depends on the source and the condition of the balcony assembly. Resealing joints alone may not address an underlying leak; discuss options after a professional assessment."
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "previousText": "We check the membrane, tiles, edges, skirting and drain to find the entry point.",
+      "revisedText": "The assessment may consider accessible tiles, edges, skirting and drainage. A concealed membrane may need further investigation before its condition can be established."
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "previousText": "Hollow or cracked tiles are repaired and the substrate prepared.",
+      "revisedText": "Where required by the assessed scope, damaged finishes are removed or repaired and the substrate prepared."
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "previousText": "A durable membrane is applied across the balcony, including the edges and around the drain.",
+      "revisedText": "If a new waterproofing system is needed, its extent and details should follow the assessed scope and the selected product instructions."
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "previousText": "The joints and edges are sealed, the drain cleared, and the surface finished to match.",
+      "revisedText": "Finishes, joints and drainage are addressed as required by the agreed scope."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/waterproofing.ts",
+      "previousText": "Balkoni yang bocor ke tingkat bawah ialah masalah kalis air. Renovix mengedapnya dengan betul dan melindungi bilik di bawahnya.",
+      "revisedText": "Tompok atau kelembapan berhampiran balkoni boleh mempunyai beberapa punca. Pemeriksaan dapat membantu mengenal pasti punca sebelum pembaikan dipilih."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/waterproofing.ts",
+      "previousText": "Balkoni bocor bermaksud air hujan meresap melalui lantai balkoni ke slab dan seterusnya ke ruang di bawah.",
+      "revisedText": "Kelembapan di bawah atau berhampiran balkoni mungkin berkaitan dengan lantai, tepi balkoni, dinding bersebelahan, paip atau punca lain. Tanda yang kelihatan sahaja tidak memastikan puncanya."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/waterproofing.ts",
+      "previousText": "Untuk kalis air penuh, ya. Untuk kerosakan setempat, kadangkala rawatan permukaan sudah memadai.",
+      "revisedText": "Tidak semestinya. Keperluan membuka jubin bergantung pada punca, keadaan dan skop pembaikan selepas pemeriksaan."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/waterproofing.ts",
+      "previousText": "阳台渗水到楼下，是防水问题。Renovix 会规范地做好封堵，保护下方房间。",
+      "revisedText": "阳台附近出现水渍或潮湿可能有多种原因。选择维修方法前，可先检查并查找源头。"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/waterproofing.ts",
+      "previousText": "阳台渗漏是指雨水穿过阳台地面渗入楼板，进而影响下方空间。",
+      "revisedText": "阳台下方或附近出现潮湿，可能与阳台地面、边缘、相邻墙体、水管或其他来源有关。单凭表面迹象无法确定原因。"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/waterproofing.ts",
+      "previousText": "做完整防水需要。若只是局部损坏，有时表面处理即可。",
+      "revisedText": "不一定。是否需要拆除瓷砖，要根据检查后的漏水原因、现场状况及维修范围决定。"
+    },
+    {
+      "sourceFile": "data/blog/content/regrout-silicone-maintenance.ts",
+      "previousText": "If the ceiling below is stained, or tiles sound hollow, the problem is under the tiles and regrouting will not fix it.",
+      "revisedText": "A stained ceiling or hollow-sounding tiles can have different causes. Have the situation assessed; regrouting alone may not address an underlying leak or loose tile."
+    },
+    {
+      "sourceFile": "data/blog/content/regrout-silicone-maintenance.ts",
+      "previousText": "Jika siling di bawah bernoda, atau jubin berbunyi kosong, masalahnya di bawah jubin dan grout semula tidak akan menyelesaikannya.",
+      "revisedText": "Siling bernoda atau jubin yang berbunyi kosong boleh mempunyai punca yang berbeza. Dapatkan pemeriksaan; grout semula sahaja mungkin tidak menangani kebocoran atau jubin longgar."
+    },
+    {
+      "sourceFile": "data/blog/content/regrout-silicone-maintenance.ts",
+      "previousText": "如果楼下天花有水渍，或瓷砖敲起来空鼓，问题在瓷砖之下，重做填缝解决不了。",
+      "revisedText": "楼下天花水渍或瓷砖空鼓可能有不同原因。请先检查；单纯重做填缝可能无法解决潜在漏水或瓷砖松动。"
+    },
+    {
+      "sourceFile": "data/blog/content/regrout-silicone-maintenance.ts",
+      "previousText": "If water is reaching the slab, the membrane under the tiles is the problem. New grout on top of it hides the evidence for a short while and lets the damage continue underneath. It is cheaper in the long run to diagnose it properly the first time.",
+      "revisedText": "Water reaching the slab may have several possible paths and causes. Regrouting alone is not a substitute for investigating an active leak and assessing the underlying assembly."
+    },
+    {
+      "sourceFile": "data/blog/content/regrout-silicone-maintenance.ts",
+      "previousText": "Jika air sampai ke lantai konkrit, membran di bawah jubin itulah masalahnya. Grout baharu di atasnya hanya menyembunyikan buktinya buat seketika sambil kerosakan terus berlaku di bawah. Lebih jimat dalam jangka panjang untuk membuat diagnosis yang betul pada kali pertama.",
+      "revisedText": "Air yang sampai ke lantai konkrit mungkin melalui beberapa laluan dan mempunyai punca yang berbeza. Grout semula sahaja tidak menggantikan siasatan kebocoran aktif dan pemeriksaan lapisan di bawahnya."
+    },
+    {
+      "sourceFile": "data/blog/content/regrout-silicone-maintenance.ts",
+      "previousText": "如果水已到达楼板，问题就在瓷砖下的防水层。在其上重做填缝，只是短暂掩盖证据，让下方的破坏继续进行。长远来看，第一次就把诊断做对反而更省钱。",
+      "revisedText": "水到达楼板可能有不同路径和原因。单纯重做填缝不能代替对持续漏水及下方结构层的检查。"
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "previousText": "Balcony leakage is water from a balcony floor that finds its way through to the space below — into the room or the ceiling below. Balconies are exposed to heavy rain, sun and temperature swings, which is hard on any waterproofing. Over time, the membrane can fail, the tiles can hollow, or the edge and drains can develop gaps, and water filters through to the floor below.",
+      "revisedText": "Moisture below or near a balcony can have several sources. Exposure to rain, drainage issues, joints, adjoining walls or concealed services may all warrant investigation; a visible stain alone does not establish the entry point."
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "previousText": "The surface is prepared and a durable waterproofing membrane applied, including the edges and drains.",
+      "revisedText": "If the assessment identifies a need for waterproofing renewal, the system and extent depend on the substrate, exposure and agreed scope."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/waterproofing.ts",
+      "previousText": "Membran baharu dipasang dengan cerun yang betul.",
+      "revisedText": "Jika pemeriksaan menunjukkan pembaharuan kalis air diperlukan, kaedah dan skop bergantung pada keadaan tapak."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/waterproofing.ts",
+      "previousText": "以正确坡度施作新的防水层。",
+      "revisedText": "若检查显示需要重做防水，方法与范围取决于现场状况。"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/waterproofing.ts",
+      "previousText": "Membran disapu termasuk pada bahagian tepi.",
+      "revisedText": "Jika diperlukan mengikut skop, sistem kalis air dipasang mengikut spesifikasi produk."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/waterproofing.ts",
+      "previousText": "施作防水层，边缘一并上翻。",
+      "revisedText": "如检查后确定需要，按所选产品的要求施作防水系统。"
+    }
+  ]
+}

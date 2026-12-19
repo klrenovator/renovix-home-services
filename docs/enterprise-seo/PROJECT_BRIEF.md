@@ -93,3 +93,17 @@ See `BASELINE_AUDIT.md` for evidence and immediate next actions. Update the chan
 - Revised the remaining 17 queued localized claim excerpts and selected adjacent coverage/safety wording; prior copy retained in claim revision history. All 29 queue entries still require owner, technical and language review. No deployment; homepage testimonials untouched.
 
 - Added offline connected-route review batching for all candidate datasets, an escaped HTML report and a 10,000-record synthetic scale test. This does not create, approve or publish pages. See `WORK_BATCHES.md`.
+
+- Mapped 23 additional service taxonomy topics to related existing source pages for editorial comparison. These references do not verify capabilities or intent. Refreshed the offline workload report; no public pages or approvals added.
+
+- Mapped a further 26 service topics to source-inspected related existing pages for comparison. Scope, intent and capability remain unverified; no public content was changed.
+
+- Added 75 source-inspected comparison references, including 23 same-category sub-service pages and 52 wider pillar/article/problem references. Extended validation and overlap aggregation for the new field. No candidate is approved and no public content changed.
+
+- Added 72 more source-inspected broad/related comparisons and documented five still-unmapped terms. Route matches, including broad pillars, are triage references only and do not establish service capability, search demand or a new-page decision.
+
+- Reviewed balcony leakage and grout overlap and revised 25 EN/MS/ZH source excerpts to avoid selected premature diagnostic and repair assumptions. Retained drafts and original wording in editorial revision history. Specialist and professional language review remain pending; no deployment.
+
+- Reviewed gate-hinge and ceramic/porcelain overlap; revised six EN/MS/ZH gate excerpts with cautious safety and diagnostic wording, retaining originals. Specialist and language review pending; no deployment.
+
+- Reviewed condo approval/bathroom overlap and revised 15 EN/MS/ZH existing-guide excerpts to avoid blanket approval, common-property and deposit-deduction assumptions. Local legal and language review remain pending; no deployment.

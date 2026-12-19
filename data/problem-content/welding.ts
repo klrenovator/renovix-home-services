@@ -302,7 +302,7 @@ export const weldingProblems: ProblemDetail[] = [
       "Gates that drag, jam or will not latch in Kuala Lumpur & Selangor. Learn why swing and sliding gates fall out of alignment, what can be adjusted, and what needs welding.",
     h1: "Gate Not Closing or Aligning",
     subtitle:
-      "A gate that drags on the ground or refuses to latch is telling you something has moved — a hinge, a post, a roller or the ground itself.",
+      "A dragging or misaligned gate may involve its hinges, post, rollers or frame. Do not force it; keep people clear if it appears unstable and arrange a professional assessment.",
     whatItMeans: [
       "A gate is a heavy moving assembly hung off a small number of points, so a very small change anywhere in that assembly shows up as a large problem at the latch. A hinge that has worn a couple of millimetres, or a post that has leaned slightly, is enough to make a gate drag on the floor or leave a gap at the closing edge.",
       "It is worth separating the symptom from the cause. Dragging, jamming, a gap at the top or bottom of the closing edge, and a latch that no longer lines up are all different signs of the same underlying issue: the gate is no longer sitting where it was designed to sit. Forcing it closed accelerates the damage, because the strain then goes into the hinges and the welds.",
@@ -409,7 +409,7 @@ export const weldingProblems: ProblemDetail[] = [
       {
         question: "Why has my gate suddenly started dragging?",
         answer:
-          "Rarely suddenly — it usually creeps up over months and reaches the point where it catches. The common causes are hinge wear, a sagging gate frame or a hinge post that has leaned because the ground at its base has settled. A quick check is to look at the gap along the closing edge: if it is wedge-shaped rather than parallel, the gate has dropped.",
+          "A gate may start dragging for several reasons, including worn hinges, a distorted frame, a leaning post or a track problem. A change in the closing gap is a useful detail to describe, but it does not confirm the cause. Avoid forcing the gate and request a professional assessment.",
       },
       {
         question: "Can you just grind the bottom of the gate so it stops scraping?",

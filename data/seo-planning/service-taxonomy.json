@@ -18,7 +18,13 @@
           "id": "tiling:wall-tile-installation",
           "name": "Wall Tile Installation",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/tiling/",
+              "basis": "Local source data/service-content/tiling.ts mentions “Wall Tile Installation”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "tiling:bathroom-tiling",
@@ -32,97 +38,169 @@
           "id": "tiling:kitchen-tiling",
           "name": "Kitchen Tiling",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/tiling/",
+              "basis": "Local source data/service-content/tiling.ts mentions “Kitchen Tiling”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "tiling:balcony-tiling",
           "name": "Balcony Tiling",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/tiling/",
+              "basis": "Local source data/service-content/tiling.ts mentions “balcony tiling”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "tiling:outdoor-tiling",
           "name": "Outdoor Tiling",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/tiling/",
+              "basis": "Local source data/service-content/tiling.ts mentions “Outdoor Tiling”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "tiling:tile-replacement",
           "name": "Tile Replacement",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/tiling/tile-repair/",
+          "mappingBasis": "Local source data/sub-services/content/tiling.ts: tile-repair includes tile replacement; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "tiling:broken-tile-repair",
           "name": "Broken Tile Repair",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/tiling/tile-repair/",
+          "mappingBasis": "Local source data/sub-services/content/tiling.ts: tile-repair refers to individual damaged tile replacement; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "tiling:cracked-tile-repair",
           "name": "Cracked Tile Repair",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/tiling/tile-repair/",
+          "mappingBasis": "Local source data/sub-services/content/tiling.ts: tile-repair refers to cracked tiles; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "tiling:hollow-tile-repair",
           "name": "Hollow Tile Repair",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/tiling/tile-repair/",
+          "mappingBasis": "Local source data/sub-services/content/tiling.ts: tile-repair refers to hollow tiles; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "tiling:loose-tile-repair",
           "name": "Loose Tile Repair",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/tiling/tile-repair/",
+          "mappingBasis": "Local source data/sub-services/content/tiling.ts: tile-repair refers to loose tiles; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "tiling:tile-regrouting",
           "name": "Tile Regrouting",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/tiling/",
+              "basis": "Local source data/service-content/tiling.ts mentions “Tile Regrouting”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "tiling:epoxy-grouting",
           "name": "Epoxy Grouting",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/blog/regrout-silicone-maintenance/",
+              "basis": "Local source data/blog/content/regrout-silicone-maintenance.ts contains “Grout and silicone”; related topic only, not evidence of a matching service, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "tiling:grout-replacement",
           "name": "Grout Replacement",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/tiling/",
+              "basis": "Local source data/service-content/tiling.ts mentions “regrouting”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "tiling:tile-removal",
           "name": "Tile Removal",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/tiling/tile-hacking/",
+          "mappingBasis": "Local source data/sub-services/content/tiling.ts: tile-hacking addresses floor and wall tile removal; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "tiling:floor-hacking",
           "name": "Floor Hacking",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/tiling/",
+              "basis": "Local source data/service-content/tiling.ts mentions “hacking”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "tiling:tile-levelling",
           "name": "Tile Levelling",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/problems/uneven-tiles/",
+              "basis": "Local source data/problem-content/tiling.ts contains “slug: \"uneven-tiles\"”; related topic only, not evidence of a matching service, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "tiling:floor-screeding",
           "name": "Floor Screeding",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/tiling/",
+              "basis": "Local source data/service-content/tiling.ts mentions “Floor Screeding”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "tiling:tile-skirting",
           "name": "Tile Skirting",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/tiling/",
+              "basis": "Local source data/service-content/tiling.ts mentions “Tile Skirting”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "tiling:porcelain-tile-installation",
@@ -136,25 +214,49 @@
           "id": "tiling:ceramic-tile-installation",
           "name": "Ceramic Tile Installation",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/tiling/",
+              "basis": "Local source data/service-content/tiling.ts mentions “ceramic”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "tiling:homogeneous-tile-installation",
           "name": "Homogeneous Tile Installation",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/tiling/",
+              "basis": "Local source data/service-content/tiling.ts mentions “homogeneous”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "tiling:mosaic-tile-installation",
           "name": "Mosaic Tile Installation",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/tiling/",
+              "basis": "Local source data/service-content/tiling.ts mentions “Mosaic Tile Installation”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "tiling:large-format-tile-installation",
           "name": "Large Format Tile Installation",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/tiling/",
+              "basis": "Local source data/service-content/tiling.ts mentions “large-format”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "tiling:swimming-pool-tiling",
@@ -173,103 +275,173 @@
           "id": "welding-metal-works:gate-fabrication",
           "name": "Gate Fabrication",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/welding-metal-works/main-gate/",
+          "mappingBasis": "Local source data/sub-services/content/welding.ts: main-gate discusses fabrication of mild steel or wrought iron gates; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "welding-metal-works:metal-gate-installation",
           "name": "Metal Gate Installation",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/welding-metal-works/main-gate/",
+          "mappingBasis": "Local source data/sub-services/content/welding.ts: main-gate discusses installation of the fabricated gate; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "welding-metal-works:gate-repair",
           "name": "Gate Repair",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/welding-metal-works/welding-repair/",
+          "mappingBasis": "Local source data/sub-services/content/welding.ts: welding-repair discusses on-site repairs to gate welds and hinges, not every gate fault; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "welding-metal-works:stainless-steel-welding",
           "name": "Stainless Steel Welding",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/welding-metal-works/",
+              "basis": "Local source data/service-content/welding-metal-works.ts mentions “Stainless Steel Welding”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "welding-metal-works:mild-steel-welding",
           "name": "Mild Steel Welding",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/welding-metal-works/",
+              "basis": "Local source data/service-content/welding-metal-works.ts mentions “mild steel welding”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "welding-metal-works:aluminium-fabrication",
           "name": "Aluminium Fabrication",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": true
+          "explicitlyConditional": true,
+          "comparisonPages": [
+            {
+              "path": "/en/blog/metal-grille-gate-buying-guide/",
+              "basis": "Local source data/blog/content/metal-grille-gate-buying-guide.ts contains “aluminium”; related topic only, not evidence of a matching service, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "welding-metal-works:metal-grille-installation",
           "name": "Metal Grille Installation",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/welding-metal-works/",
+              "basis": "Local source data/service-content/welding-metal-works.ts mentions “grill installation”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "welding-metal-works:window-grilles",
           "name": "Window Grilles",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/welding-metal-works/window-grille/",
+          "mappingBasis": "Local source data/sub-services/content/welding.ts: window-grille discusses window grille fabrication; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "welding-metal-works:security-grilles",
           "name": "Security Grilles",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/welding-metal-works/",
+              "basis": "Local source data/service-content/welding-metal-works.ts mentions “security grilles”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "welding-metal-works:staircase-railings",
           "name": "Staircase Railings",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/welding-metal-works/railing-fencing/",
+          "mappingBasis": "Local source data/sub-services/content/welding.ts: railing-fencing discusses staircase railings; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "welding-metal-works:balcony-railings",
           "name": "Balcony Railings",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/welding-metal-works/railing-fencing/",
+          "mappingBasis": "Local source data/sub-services/content/welding.ts: railing-fencing discusses balcony railings; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "welding-metal-works:handrails",
           "name": "Handrails",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/welding-metal-works/",
+              "basis": "Local source data/service-content/welding-metal-works.ts mentions “handrails”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "welding-metal-works:metal-fencing",
           "name": "Metal Fencing",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/welding-metal-works/railing-fencing/",
+          "mappingBasis": "Local source data/sub-services/content/welding.ts: railing-fencing discusses boundary fencing; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "welding-metal-works:awning-structures",
           "name": "Awning Structures",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/welding-metal-works/awning-structure/",
+          "mappingBasis": "Local source data/sub-services/content/welding.ts: awning-structure discusses awning structures; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "welding-metal-works:metal-frames",
           "name": "Metal Frames",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/welding-metal-works/",
+              "basis": "Local source data/service-content/welding-metal-works.ts mentions “metal frames”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "welding-metal-works:custom-metal-fabrication",
           "name": "Custom Metal Fabrication",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/welding-metal-works/",
+              "basis": "Local source data/service-content/welding-metal-works.ts mentions “custom steel fabrication”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "welding-metal-works:metal-door-frames",
           "name": "Metal Door Frames",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/welding-metal-works/",
+              "basis": "Local source data/service-content/welding-metal-works.ts mentions “frames”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "welding-metal-works:fire-door-frame-installation",
@@ -281,19 +453,29 @@
           "id": "welding-metal-works:welding-repairs",
           "name": "Welding Repairs",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/welding-metal-works/welding-repair/",
+          "mappingBasis": "Local source data/sub-services/content/welding.ts: welding-repair discusses on-site welding repairs; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "welding-metal-works:metal-rust-treatment",
           "name": "Metal Rust Treatment",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/welding-metal-works/welding-repair/",
+          "mappingBasis": "Local source data/sub-services/content/welding.ts: welding-repair discusses rust treatment at a repair point, not all rust treatments; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "welding-metal-works:metal-structure-maintenance",
           "name": "Metal Structure Maintenance",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/welding-metal-works/",
+              "basis": "Local source data/service-content/welding-metal-works.ts mentions “repair work”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         }
       ]
     },
@@ -306,61 +488,105 @@
           "id": "electrical:electrical-wiring",
           "name": "Electrical Wiring",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/electrical/",
+              "basis": "Local source data/service-content/electrical.ts mentions “electrical wiring”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "electrical:house-rewiring",
           "name": "House Rewiring",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/electrical/full-house-wiring/",
+          "mappingBasis": "Local source data/sub-services/content/electrical.ts: full-house-wiring is the existing rewiring comparison; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "electrical:partial-rewiring",
           "name": "Partial Rewiring",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/electrical/",
+              "basis": "Local source data/service-content/electrical.ts mentions “Partial Rewiring”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "electrical:electrical-installation",
           "name": "Electrical Installation",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/electrical/",
+              "basis": "Local source data/service-content/electrical.ts mentions “Electrical installation”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "electrical:lighting-installation",
           "name": "Lighting Installation",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/electrical/lighting-point/",
+          "mappingBasis": "Local source data/sub-services/content/electrical.ts: lighting-point covers lighting point installation; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "electrical:led-downlight-installation",
           "name": "LED Downlight Installation",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/electrical/lighting-point/",
+          "mappingBasis": "Local source data/sub-services/content/electrical.ts: lighting-point discusses downlights; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "electrical:ceiling-light-installation",
           "name": "Ceiling Light Installation",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/electrical/lighting-point/",
+          "mappingBasis": "Local source data/sub-services/content/electrical.ts: lighting-point discusses light points in ceilings; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "electrical:pendant-light-installation",
           "name": "Pendant Light Installation",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/electrical/",
+              "basis": "Local source data/service-content/electrical.ts mentions “pendant lights”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "electrical:chandelier-installation",
           "name": "Chandelier Installation",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/electrical/",
+              "basis": "Local source data/service-content/electrical.ts mentions “chandeliers”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "electrical:outdoor-lighting",
           "name": "Outdoor Lighting",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/electrical/",
+              "basis": "Local source data/service-content/electrical.ts mentions “Outdoor Lighting”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "electrical:socket-installation",
@@ -374,61 +600,89 @@
           "id": "electrical:power-point-installation",
           "name": "Power Point Installation",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/electrical/socket-installation/",
+          "mappingBasis": "Local source data/sub-services/content/electrical.ts: socket-installation describes new power sockets; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "electrical:switch-replacement",
           "name": "Switch Replacement",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/electrical/",
+              "basis": "Local source data/service-content/electrical.ts mentions “switches”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "electrical:distribution-board-upgrades",
           "name": "Distribution Board Upgrades",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/electrical/db-box/",
+          "mappingBasis": "Local source data/sub-services/content/electrical.ts: db-box discusses distribution board upgrades; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "electrical:db-box-installation",
           "name": "DB Box Installation",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/electrical/db-box/",
+          "mappingBasis": "Local source data/sub-services/content/electrical.ts: db-box addresses installation of a replacement board; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "electrical:mcb-installation",
           "name": "MCB Installation",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/electrical/db-box/",
+          "mappingBasis": "Local source data/sub-services/content/electrical.ts: db-box discusses MCBs in board upgrades; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "electrical:rccb-and-elcb-protection",
           "name": "RCCB and ELCB Protection",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/electrical/db-box/",
+          "mappingBasis": "Local source data/sub-services/content/electrical.ts: db-box discusses RCD protection in board upgrades; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "electrical:electrical-fault-finding",
           "name": "Electrical Fault Finding",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/electrical/troubleshooting/",
+          "mappingBasis": "Local source data/sub-services/content/electrical.ts: troubleshooting discusses electrical fault finding; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "electrical:power-tripping-problems",
           "name": "Power Tripping Problems",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/electrical/troubleshooting/",
+          "mappingBasis": "Local source data/sub-services/content/electrical.ts: troubleshooting references power tripping; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "electrical:short-circuit-troubleshooting",
           "name": "Short Circuit Troubleshooting",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/electrical/troubleshooting/",
+          "mappingBasis": "Local source data/sub-services/content/electrical.ts: troubleshooting references short circuits; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "electrical:electrical-maintenance",
           "name": "Electrical Maintenance",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/electrical/",
+              "basis": "Local source data/service-content/electrical.ts mentions “walkthrough inspection”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         }
       ]
     },
@@ -441,133 +695,225 @@
           "id": "painting:interior-house-painting",
           "name": "Interior House Painting",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/painting/interior-painting/",
+          "mappingBasis": "Local source data/sub-services/content/painting.ts: interior-painting is a related existing service page; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "painting:exterior-house-painting",
           "name": "Exterior House Painting",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/painting/exterior-painting/",
+          "mappingBasis": "Local source data/sub-services/content/painting.ts: exterior-painting is a related existing service page; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "painting:whole-house-repainting",
           "name": "Whole House Repainting",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/painting/full-house-painting/",
+          "mappingBasis": "Local source data/sub-services/content/painting.ts: full-house-painting discusses whole-house painting; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "painting:condo-painting",
           "name": "Condo Painting",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/painting/full-house-painting/",
+          "mappingBasis": "Local source data/sub-services/content/painting.ts: full-house-painting mentions apartment property type; condo needs further review; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "painting:apartment-painting",
           "name": "Apartment Painting",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/painting/full-house-painting/",
+          "mappingBasis": "Local source data/sub-services/content/painting.ts: full-house-painting mentions apartment property type; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "painting:office-painting",
           "name": "Office Painting",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/painting/",
+              "basis": "Local source data/service-content/painting.ts mentions “Office Painting”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "painting:shop-painting",
           "name": "Shop Painting",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/painting/",
+              "basis": "Local source data/service-content/painting.ts mentions “Shop Painting”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "painting:ceiling-painting",
           "name": "Ceiling Painting",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/painting/interior-painting/",
+          "mappingBasis": "Local source data/sub-services/content/painting.ts: interior-painting describes wall and ceiling painting; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "painting:wall-painting",
           "name": "Wall Painting",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/painting/interior-painting/",
+          "mappingBasis": "Local source data/sub-services/content/painting.ts: interior-painting describes interior wall painting; exterior scope differs; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "painting:feature-wall-painting",
           "name": "Feature Wall Painting",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/painting/",
+              "basis": "Local source data/service-content/painting.ts mentions “Feature Wall Painting”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "painting:fence-painting",
           "name": "Fence Painting",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/painting/",
+              "basis": "Local source data/service-content/painting.ts mentions “metal surfaces”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "painting:gate-painting",
           "name": "Gate Painting",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/painting/",
+              "basis": "Local source data/service-content/painting.ts mentions “Gate and grille repainting”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "painting:roof-painting",
           "name": "Roof Painting",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": true
+          "explicitlyConditional": true,
+          "comparisonPages": [
+            {
+              "path": "/en/services/painting/",
+              "basis": "Local source data/service-content/painting.ts mentions “Roof Painting”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "painting:waterproof-paint",
           "name": "Waterproof Paint",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/painting/",
+              "basis": "Local source data/service-content/painting.ts mentions “waterproof paint”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "painting:anti-mould-paint",
           "name": "Anti-Mould Paint",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/painting/",
+              "basis": "Local source data/service-content/painting.ts mentions “mould-resistant”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "painting:peeling-paint-repair",
           "name": "Peeling Paint Repair",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/painting/",
+              "basis": "Local source data/service-content/painting.ts mentions “peeling”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "painting:cracked-paint-repair",
           "name": "Cracked Paint Repair",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/painting/",
+              "basis": "Local source data/service-content/painting.ts mentions “crack repair”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "painting:wall-preparation",
           "name": "Wall Preparation",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/painting/interior-painting/",
+          "mappingBasis": "Local source data/sub-services/content/painting.ts: interior-painting discusses preparation of interior surfaces; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "painting:putty-work",
           "name": "Putty Work",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/painting/",
+              "basis": "Local source data/service-content/painting.ts mentions “Putty Work”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "painting:surface-sanding",
           "name": "Surface Sanding",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/painting/interior-painting/",
+          "mappingBasis": "Local source data/sub-services/content/painting.ts: interior-painting discusses sanding as preparation; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "painting:primer-application",
           "name": "Primer Application",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/painting/interior-painting/",
+          "mappingBasis": "Local source data/sub-services/content/painting.ts: interior-painting discusses priming surfaces; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "painting:paint-finishing",
           "name": "Paint Finishing",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/painting/",
+              "basis": "Local source data/service-content/painting.ts mentions “finishing”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         }
       ]
     },
@@ -580,37 +926,69 @@
           "id": "ceiling-partition:plaster-ceiling-installation",
           "name": "Plaster Ceiling Installation",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/ceiling-partition/",
+              "basis": "Local source data/service-content/ceiling-partition.ts mentions “plaster and gypsum ceiling installation”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "ceiling-partition:plaster-ceiling-repair",
           "name": "Plaster Ceiling Repair",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/ceiling-partition/ceiling-repair/",
+          "mappingBasis": "Local source data/sub-services/content/ceiling-partition.ts: ceiling-repair discusses plaster ceiling repair; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "ceiling-partition:plaster-ceiling-replacement",
           "name": "Plaster Ceiling Replacement",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/ceiling-partition/",
+              "basis": "Local source data/service-content/ceiling-partition.ts mentions “ceiling repair and replacement”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "ceiling-partition:gypsum-ceiling",
           "name": "Gypsum Ceiling",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/blog/ceiling-partition-material-choice/",
+              "basis": "Local source data/blog/content/ceiling-partition-material-choice.ts contains “gypsum board ceiling”; related topic only, not evidence of a matching service, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "ceiling-partition:false-ceiling",
           "name": "False Ceiling",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/ceiling-partition/",
+              "basis": "Local source data/service-content/ceiling-partition.ts mentions “false ceilings”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "ceiling-partition:suspended-ceiling",
           "name": "Suspended Ceiling",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/ceiling-partition/",
+              "basis": "Local source data/service-content/ceiling-partition.ts mentions “Suspended Ceiling”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "ceiling-partition:l-box-ceiling",
@@ -624,37 +1002,61 @@
           "id": "ceiling-partition:cove-lighting-ceiling",
           "name": "Cove Lighting Ceiling",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/blog/ceiling-partition-material-choice/",
+              "basis": "Local source data/blog/content/ceiling-partition-material-choice.ts contains “cove lighting”; related topic only, not evidence of a matching service, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "ceiling-partition:bulkhead-ceiling",
           "name": "Bulkhead Ceiling",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/ceiling-partition/",
+              "basis": "Local source data/service-content/ceiling-partition.ts mentions “bulkheads”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "ceiling-partition:modern-ceiling-design",
           "name": "Modern Ceiling Design",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/ceiling-partition/",
+              "basis": "Local source data/service-content/ceiling-partition.ts mentions “design of modern ceiling”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "ceiling-partition:ceiling-crack-repair",
           "name": "Ceiling Crack Repair",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/ceiling-partition/ceiling-repair/",
+          "mappingBasis": "Local source data/sub-services/content/ceiling-partition.ts: ceiling-repair references cracked ceilings; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "ceiling-partition:sagging-ceiling-repair",
           "name": "Sagging Ceiling Repair",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/ceiling-partition/ceiling-repair/",
+          "mappingBasis": "Local source data/sub-services/content/ceiling-partition.ts: ceiling-repair references sagging ceilings; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "ceiling-partition:water-damaged-ceiling-repair",
           "name": "Water-Damaged Ceiling Repair",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/ceiling-partition/ceiling-repair/",
+          "mappingBasis": "Local source data/sub-services/content/ceiling-partition.ts: ceiling-repair references water-damaged ceilings; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "ceiling-partition:drywall-partition",
@@ -668,43 +1070,73 @@
           "id": "ceiling-partition:gypsum-partition",
           "name": "Gypsum Partition",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/blog/ceiling-partition-material-choice/",
+              "basis": "Local source data/blog/content/ceiling-partition-material-choice.ts contains “gypsum or drywall partitions”; related topic only, not evidence of a matching service, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "ceiling-partition:glass-partition",
           "name": "Glass Partition",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/blog/ceiling-partition-material-choice/",
+              "basis": "Local source data/blog/content/ceiling-partition-material-choice.ts contains “with glass”; related topic only, not evidence of a matching service, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "ceiling-partition:office-partition",
           "name": "Office Partition",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/ceiling-partition/drywall-partition/",
+          "mappingBasis": "Local source data/sub-services/content/ceiling-partition.ts: drywall-partition addresses partitions; office-specific applicability remains unverified; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "ceiling-partition:room-partition",
           "name": "Room Partition",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/ceiling-partition/drywall-partition/",
+          "mappingBasis": "Local source data/sub-services/content/ceiling-partition.ts: drywall-partition discusses dividing a room; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "ceiling-partition:sound-insulation",
           "name": "Sound Insulation",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": true
+          "explicitlyConditional": true,
+          "existingPage": "/en/services/ceiling-partition/drywall-partition/",
+          "mappingBasis": "Local source data/sub-services/content/ceiling-partition.ts: drywall-partition discusses acoustic insulation as a distinct specification; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "ceiling-partition:ceiling-access-panels",
           "name": "Ceiling Access Panels",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/blog/ceiling-partition-material-choice/",
+              "basis": "Local source data/blog/content/ceiling-partition-material-choice.ts contains “access panel”; related topic only, not evidence of a matching service, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "ceiling-partition:ceiling-renovation",
           "name": "Ceiling Renovation",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/ceiling-partition/",
+              "basis": "Local source data/service-content/ceiling-partition.ts mentions “ceiling repair and replacement”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         }
       ]
     },
@@ -717,55 +1149,109 @@
           "id": "general-renovation:full-house-renovation",
           "name": "Full House Renovation",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/general-renovation/",
+              "basis": "Local source data/service-content/general-renovation.ts mentions “full house renovations”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "general-renovation:partial-house-renovation",
           "name": "Partial House Renovation",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/general-renovation/",
+              "basis": "Local source data/service-content/general-renovation.ts mentions “partial renovations”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "general-renovation:home-improvement",
           "name": "Home Improvement",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/general-renovation/",
+              "basis": "Local source data/service-content/general-renovation.ts mentions “home renovations”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "general-renovation:residential-renovation",
           "name": "Residential Renovation",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/general-renovation/",
+              "basis": "Local source data/service-content/general-renovation.ts mentions “home renovations”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "general-renovation:condo-renovation",
           "name": "Condo Renovation",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/general-renovation/",
+              "basis": "Local source data/service-content/general-renovation.ts mentions “Condo Renovation”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "general-renovation:apartment-renovation",
           "name": "Apartment Renovation",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/general-renovation/",
+              "basis": "Local source data/service-content/general-renovation.ts mentions “Apartment Renovation”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "general-renovation:terrace-house-renovation",
           "name": "Terrace House Renovation",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/general-renovation/",
+              "basis": "Local source data/service-content/general-renovation.ts mentions “Terrace House”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "general-renovation:semi-d-renovation",
           "name": "Semi-D Renovation",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/general-renovation/",
+              "basis": "Local source data/service-content/general-renovation.ts mentions “Semi-D”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "general-renovation:bungalow-renovation",
           "name": "Bungalow Renovation",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/general-renovation/",
+              "basis": "Local source data/service-content/general-renovation.ts mentions “Bungalow”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "general-renovation:kitchen-renovation",
@@ -787,103 +1273,205 @@
           "id": "general-renovation:toilet-renovation",
           "name": "Toilet Renovation",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/general-renovation/",
+              "basis": "Local source data/service-content/general-renovation.ts mentions “bathroom renovation”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "general-renovation:office-renovation",
           "name": "Office Renovation",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/general-renovation/",
+              "basis": "Local source data/service-content/general-renovation.ts mentions “Office Renovation”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "general-renovation:shop-renovation",
           "name": "Shop Renovation",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/general-renovation/",
+              "basis": "Local source data/service-content/general-renovation.ts mentions “Shop Renovation”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "general-renovation:commercial-renovation",
           "name": "Commercial Renovation",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/general-renovation/",
+              "basis": "Local source data/service-content/general-renovation.ts mentions “Commercial renovations”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "general-renovation:wall-hacking",
           "name": "Wall Hacking",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/general-renovation/",
+              "basis": "Local source data/service-content/general-renovation.ts mentions “Wall Hacking”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "general-renovation:wall-removal",
           "name": "Wall Removal",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/general-renovation/",
+              "basis": "Local source data/service-content/general-renovation.ts mentions “Wall Removal”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "general-renovation:floor-hacking",
           "name": "Floor Hacking",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/general-renovation/",
+              "basis": "Local source data/service-content/general-renovation.ts mentions “Floor Hacking”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "general-renovation:brickwork",
           "name": "Brickwork",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/general-renovation/",
+              "basis": "Local source data/service-content/general-renovation.ts mentions “Brickwork”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "general-renovation:masonry-work",
           "name": "Masonry Work",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/general-renovation/",
+              "basis": "Local source data/service-content/general-renovation.ts mentions “Masonry Work”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "general-renovation:plastering",
           "name": "Plastering",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/general-renovation/",
+              "basis": "Local source data/service-content/general-renovation.ts mentions “Plastering Work”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "general-renovation:cement-work",
           "name": "Cement Work",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/general-renovation/",
+              "basis": "Local source data/service-content/general-renovation.ts mentions “cement”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "general-renovation:concrete-repair",
           "name": "Concrete Repair",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/general-renovation/",
+              "basis": "Local source data/service-content/general-renovation.ts mentions “concrete repair”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "general-renovation:wall-repair",
           "name": "Wall Repair",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/general-renovation/",
+              "basis": "Local source data/service-content/general-renovation.ts mentions “Damaged walls repaired”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "general-renovation:crack-repair",
           "name": "Crack Repair",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/general-renovation/",
+              "basis": "Local source data/service-content/general-renovation.ts mentions “crack repair”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "general-renovation:floor-screeding",
           "name": "Floor Screeding",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/general-renovation/",
+              "basis": "Local source data/service-content/general-renovation.ts mentions “screeding”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "general-renovation:skirting-installation",
           "name": "Skirting Installation",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/general-renovation/",
+              "basis": "Local source data/service-content/general-renovation.ts mentions “Skirting Installation”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "general-renovation:renovation-finishing",
           "name": "Renovation Finishing",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/general-renovation/",
+              "basis": "Local source data/service-content/general-renovation.ts mentions “finishing”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "general-renovation:house-extension",
@@ -904,37 +1492,61 @@
           "id": "plumbing:plumbing-installation",
           "name": "Plumbing Installation",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/plumbing/",
+              "basis": "Local source data/service-content/plumbing.ts mentions “new installation”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "plumbing:plumbing-repair",
           "name": "Plumbing Repair",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/plumbing/",
+              "basis": "Local source data/service-content/plumbing.ts mentions “Plumbing repairs”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "plumbing:pipe-replacement",
           "name": "Pipe Replacement",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/plumbing/pipe-leak-repair/",
+          "mappingBasis": "Local source data/sub-services/content/plumbing.ts: pipe-leak-repair mentions replacement of accessible damaged pipe sections only; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "plumbing:water-pipe-leakage",
           "name": "Water Pipe Leakage",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/plumbing/pipe-leak-repair/",
+          "mappingBasis": "Local source data/sub-services/content/plumbing.ts: pipe-leak-repair addresses accessible pipe leaks; concealed leaks require separate comparison; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "plumbing:concealed-pipe-leakage",
           "name": "Concealed Pipe Leakage",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/plumbing/concealed-leak-repair/",
+          "mappingBasis": "Local source data/sub-services/content/plumbing.ts: concealed-leak-repair discusses concealed pipe leaks; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "plumbing:tap-installation",
           "name": "Tap Installation",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/plumbing/",
+              "basis": "Local source data/service-content/plumbing.ts mentions “Taps and mixers installed”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "plumbing:tap-replacement",
@@ -948,49 +1560,89 @@
           "id": "plumbing:sink-installation",
           "name": "Sink Installation",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/plumbing/",
+              "basis": "Local source data/service-content/plumbing.ts mentions “installation of sinks”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "plumbing:kitchen-sink-repair",
           "name": "Kitchen Sink Repair",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/plumbing/",
+              "basis": "Local source data/service-content/plumbing.ts mentions “kitchen”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "plumbing:toilet-installation",
           "name": "Toilet Installation",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/plumbing/",
+              "basis": "Local source data/service-content/plumbing.ts mentions “installation of sinks, toilets”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "plumbing:toilet-replacement",
           "name": "Toilet Replacement",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/plumbing/",
+              "basis": "Local source data/service-content/plumbing.ts contains “Toilets installed or replaced”; related topic only, not evidence of a matching service, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "plumbing:toilet-bowl-repair",
           "name": "Toilet Bowl Repair",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/plumbing/toilet-repair/",
+          "mappingBasis": "Local source data/sub-services/content/plumbing.ts: toilet-repair includes toilet flush and mechanism scope; bowl defects need separate review; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "plumbing:flush-system-repair",
           "name": "Flush System Repair",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/plumbing/toilet-repair/",
+          "mappingBasis": "Local source data/sub-services/content/plumbing.ts: toilet-repair discusses flush and mechanism faults; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "plumbing:shower-installation",
           "name": "Shower Installation",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/plumbing/",
+              "basis": "Local source data/service-content/plumbing.ts mentions “Shower Installation”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "plumbing:shower-repair",
           "name": "Shower Repair",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/plumbing/",
+              "basis": "Local source data/service-content/plumbing.ts mentions “shower”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "plumbing:water-heater-installation",
@@ -1004,37 +1656,69 @@
           "id": "plumbing:drainage-repair",
           "name": "Drainage Repair",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/plumbing/",
+              "basis": "Local source data/service-content/plumbing.ts mentions “Drain Pipe Repair”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "plumbing:blocked-drain-repair",
           "name": "Blocked Drain Repair",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/plumbing/drain-unblock/",
+          "mappingBasis": "Local source data/sub-services/content/plumbing.ts: drain-unblock addresses household blocked drains; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "plumbing:water-pressure-problems",
           "name": "Water Pressure Problems",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/blog/plumbing-water-pressure-diagnosis/",
+              "basis": "Local source data/blog/content/plumbing-water-pressure-diagnosis.ts contains “Low Water Pressure”; related topic only, not evidence of a matching service, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "plumbing:bathroom-plumbing",
           "name": "Bathroom Plumbing",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/plumbing/",
+              "basis": "Local source data/service-content/plumbing.ts mentions “bathroom plumbing”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "plumbing:kitchen-plumbing",
           "name": "Kitchen Plumbing",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/plumbing/",
+              "basis": "Local source data/service-content/plumbing.ts mentions “kitchen plumbing”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "plumbing:commercial-plumbing",
           "name": "Commercial Plumbing",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/plumbing/",
+              "basis": "Local source data/service-content/plumbing.ts contains “Commercial plumbing”; related topic only, not evidence of a matching service, identical intent or approval."
+            }
+          ]
         }
       ]
     },
@@ -1055,7 +1739,13 @@
           "id": "waterproofing:toilet-waterproofing",
           "name": "Toilet Waterproofing",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/waterproofing/",
+              "basis": "Local source data/service-content/waterproofing.ts mentions “Toilet Waterproofing”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "waterproofing:balcony-waterproofing",
@@ -1069,13 +1759,21 @@
           "id": "waterproofing:roof-waterproofing",
           "name": "Roof Waterproofing",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/waterproofing/",
+              "basis": "Local source data/service-content/waterproofing.ts mentions “Roof & wall treatment”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "waterproofing:concrete-roof-waterproofing",
           "name": "Concrete Roof Waterproofing",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/waterproofing/flat-roof-waterproofing/",
+          "mappingBasis": "Local source data/sub-services/content/waterproofing.ts: flat-roof-waterproofing discusses flat concrete roofs; other roof types may differ; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "waterproofing:flat-roof-waterproofing",
@@ -1089,7 +1787,9 @@
           "id": "waterproofing:wall-waterproofing",
           "name": "Wall Waterproofing",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/waterproofing/wall-seepage/",
+          "mappingBasis": "Local source data/sub-services/content/waterproofing.ts: wall-seepage provides a related external wall reference; wall treatment varies by source; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "waterproofing:basement-waterproofing",
@@ -1101,67 +1801,117 @@
           "id": "waterproofing:shower-area-waterproofing",
           "name": "Shower Area Waterproofing",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/waterproofing/bathroom-waterproofing/",
+          "mappingBasis": "Local source data/sub-services/content/waterproofing.ts: bathroom-waterproofing discusses wet-area walls and floors; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "waterproofing:water-leakage-treatment",
           "name": "Water Leakage Treatment",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/waterproofing/",
+              "basis": "Local source data/service-content/waterproofing.ts mentions “leakage treatment”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "waterproofing:ceiling-leakage-solutions",
           "name": "Ceiling Leakage Solutions",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/blog/ceiling-stain-vs-active-leak/",
+              "basis": "Local source data/blog/content/ceiling-stain-vs-active-leak.ts contains “ceiling-stain-vs-active-leak”; related topic only, not evidence of a matching service, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "waterproofing:roof-leakage-repair",
           "name": "Roof Leakage Repair",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/waterproofing/",
+              "basis": "Local source data/service-content/waterproofing.ts mentions “roof leakage repair”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "waterproofing:external-wall-seepage",
           "name": "External Wall Seepage",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/waterproofing/wall-seepage/",
+          "mappingBasis": "Local source data/sub-services/content/waterproofing.ts: wall-seepage discusses external wall seepage; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "waterproofing:waterproof-membrane",
           "name": "Waterproof Membrane",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/waterproofing/",
+              "basis": "Local source data/service-content/waterproofing.ts mentions “Waterproof membrane”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "waterproofing:cementitious-waterproofing",
           "name": "Cementitious Waterproofing",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/waterproofing/bathroom-waterproofing/",
+          "mappingBasis": "Local source data/sub-services/content/waterproofing.ts: bathroom-waterproofing mentions a cementitious membrane in wet areas; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "waterproofing:pu-waterproofing",
           "name": "PU Waterproofing",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/waterproofing/",
+              "basis": "Local source data/service-content/waterproofing.ts mentions “PU Waterproofing”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "waterproofing:torch-on-membrane",
           "name": "Torch-On Membrane",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/waterproofing/",
+              "basis": "Local source data/service-content/waterproofing.ts mentions “Torch-On Bitumen Membrane”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "waterproofing:waterproofing-before-tiling",
           "name": "Waterproofing Before Tiling",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/waterproofing/bathroom-waterproofing/",
+          "mappingBasis": "Local source data/sub-services/content/waterproofing.ts: bathroom-waterproofing discusses waterproofing before relaying tiles; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "waterproofing:waterproofing-inspection",
           "name": "Waterproofing Inspection",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/waterproofing/",
+              "basis": "Local source data/service-content/waterproofing.ts mentions “visual inspection”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "waterproofing:waterproofing-maintenance",
@@ -1204,31 +1954,57 @@
           "id": "flooring:homogeneous-flooring",
           "name": "Homogeneous Flooring",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/tiling/",
+              "basis": "Local source data/service-content/tiling.ts contains “Homogeneous Tile Installation”; related topic only, not evidence of a matching service, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "flooring:ceramic-flooring",
           "name": "Ceramic Flooring",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/flooring/",
+              "basis": "Local source data/service-content/flooring.ts mentions “Ceramic & Porcelain Tiles”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "flooring:porcelain-flooring",
           "name": "Porcelain Flooring",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/flooring/",
+              "basis": "Local source data/service-content/flooring.ts mentions “Ceramic & Porcelain Tiles”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "flooring:floor-tile-replacement",
           "name": "Floor Tile Replacement",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/tiling/tile-repair/",
+              "basis": "Local source data/sub-services/content/tiling.ts contains “Tile Repair & Replacement”; related topic only, not evidence of a matching service, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "flooring:floor-installation",
           "name": "Floor Installation",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/flooring/spc-flooring/",
+          "mappingBasis": "Local source data/sub-services/content/flooring.ts: SPC flooring is one type of floor installation, not all flooring; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "flooring:floor-repair",
@@ -1242,31 +2018,53 @@
           "id": "flooring:floor-levelling",
           "name": "Floor Levelling",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/flooring/floor-hacking/",
+          "mappingBasis": "Local source data/sub-services/content/flooring.ts: floor-hacking discusses levelling separately following inspection; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "flooring:floor-screeding",
           "name": "Floor Screeding",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/flooring/floor-hacking/",
+          "mappingBasis": "Local source data/sub-services/content/flooring.ts: floor-hacking discusses screeding separately following inspection; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "flooring:wooden-flooring",
           "name": "Wooden Flooring",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": true
+          "explicitlyConditional": true,
+          "comparisonPages": [
+            {
+              "path": "/en/services/flooring/",
+              "basis": "Local source data/service-content/flooring.ts mentions “Wooden Flooring”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "flooring:office-flooring",
           "name": "Office Flooring",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/flooring/",
+              "basis": "Local source data/service-content/flooring.ts mentions “Office & Shop”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "flooring:commercial-flooring",
           "name": "Commercial Flooring",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/flooring/",
+              "basis": "Local source data/service-content/flooring.ts mentions “commercial foot traffic”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "flooring:hostel-flooring",
@@ -1278,31 +2076,53 @@
           "id": "flooring:apartment-flooring",
           "name": "Apartment Flooring",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/flooring/",
+              "basis": "Local source data/service-content/flooring.ts mentions “Apartment”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "flooring:condo-flooring",
           "name": "Condo Flooring",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/flooring/",
+              "basis": "Local source data/service-content/flooring.ts mentions “Condominium”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "flooring:floor-skirting",
           "name": "Floor Skirting",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/flooring/spc-flooring/",
+          "mappingBasis": "Local source data/sub-services/content/flooring.ts: spc-flooring mentions skirting associated with SPC installation; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "flooring:flooring-removal",
           "name": "Flooring Removal",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/flooring/floor-hacking/",
+          "mappingBasis": "Local source data/sub-services/content/flooring.ts: floor-hacking discusses removal of existing floor coverings; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "flooring:flooring-maintenance",
           "name": "Flooring Maintenance",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/flooring/",
+              "basis": "Local source data/service-content/flooring.ts mentions “repair”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         }
       ]
     },
@@ -1315,7 +2135,13 @@
           "id": "handyman:door-installation",
           "name": "Door Installation",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/handyman/",
+              "basis": "Local source data/service-content/handyman.ts mentions “Door Installation & Repair”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "handyman:door-repair",
@@ -1329,103 +2155,165 @@
           "id": "handyman:lock-installation",
           "name": "Lock Installation",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/handyman/",
+              "basis": "Local source data/service-content/handyman.ts mentions “Lock Installation”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "handyman:lock-replacement",
           "name": "Lock Replacement",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/handyman/door-repair/",
+          "mappingBasis": "Local source data/sub-services/content/handyman.ts: door-repair discusses lock replacement; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "handyman:curtain-rod-installation",
           "name": "Curtain Rod Installation",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/handyman/mounting-installation/",
+          "mappingBasis": "Local source data/sub-services/content/handyman.ts: mounting-installation refers to curtain tracks as a related mounting task; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "handyman:blind-installation",
           "name": "Blind Installation",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/handyman/",
+              "basis": "Local source data/service-content/handyman.ts mentions “blinds mounted”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "handyman:tv-wall-mounting",
           "name": "TV Wall Mounting",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/handyman/mounting-installation/",
+          "mappingBasis": "Local source data/sub-services/content/handyman.ts: mounting-installation discusses TV mounting; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "handyman:furniture-assembly",
           "name": "Furniture Assembly",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/handyman/hourly-service/",
+          "mappingBasis": "Local source data/sub-services/content/handyman.ts: hourly-service mentions furniture assembly among possible tasks; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "handyman:shelf-installation",
           "name": "Shelf Installation",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/handyman/mounting-installation/",
+          "mappingBasis": "Local source data/sub-services/content/handyman.ts: mounting-installation discusses shelf installation; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "handyman:mirror-mounting",
           "name": "Mirror Mounting",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/handyman/mounting-installation/",
+          "mappingBasis": "Local source data/sub-services/content/handyman.ts: mounting-installation mentions fixing mirrors; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "handyman:wall-drilling",
           "name": "Wall Drilling",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/handyman/mounting-installation/",
+          "mappingBasis": "Local source data/sub-services/content/handyman.ts: mounting-installation discusses drilling for brackets; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "handyman:picture-hanging",
           "name": "Picture Hanging",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/handyman/",
+              "basis": "Local source data/service-content/handyman.ts mentions “picture hanging”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "handyman:household-fixture-installation",
           "name": "Household Fixture Installation",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/handyman/",
+              "basis": "Local source data/service-content/handyman.ts mentions “fittings”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "handyman:minor-wall-repair",
           "name": "Minor Wall Repair",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/handyman/",
+              "basis": "Local source data/service-content/handyman.ts mentions “Minor Wall Repair”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "handyman:minor-plumbing-repairs",
           "name": "Minor Plumbing Repairs",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/handyman/",
+              "basis": "Local source data/service-content/handyman.ts mentions “small plumbing works”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "handyman:minor-electrical-repairs",
           "name": "Minor Electrical Repairs",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "comparisonPages": [
+            {
+              "path": "/en/services/handyman/",
+              "basis": "Local source data/service-content/handyman.ts mentions “appropriately qualified personnel”; broad pillar context only, not proof of capability, identical intent or approval."
+            }
+          ]
         },
         {
           "id": "handyman:general-home-maintenance",
           "name": "General Home Maintenance",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/handyman/hourly-service/",
+          "mappingBasis": "Local source data/sub-services/content/handyman.ts: hourly-service discusses general home maintenance; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "handyman:rental-property-maintenance",
           "name": "Rental Property Maintenance",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/handyman/hourly-service/",
+          "mappingBasis": "Local source data/sub-services/content/handyman.ts: hourly-service refers to rental properties; scope and service availability require verification; comparison only, not verified capability, identical intent or approval."
         },
         {
           "id": "handyman:multiple-small-jobs-in-one-visit",
           "name": "Multiple Small Jobs in One Visit",
           "capabilityStatus": "unverified",
-          "explicitlyConditional": false
+          "explicitlyConditional": false,
+          "existingPage": "/en/services/handyman/hourly-service/",
+          "mappingBasis": "Local source data/sub-services/content/handyman.ts: hourly-service discusses bundling tasks; number of visits is not guaranteed; comparison only, not verified capability, identical intent or approval."
         }
       ]
     }

@@ -42,4 +42,4 @@
 
 ## Limits and handoff
 
-These are 3 of 41 exact shared-route clusters, **not 3 final human decisions** and not a count of validated unique opportunities. A human editor should examine the full pages and localized variants, use real query evidence, verify business capabilities and submit dated decisions with exact current candidate keys. Existing source content can change; re-check it before action. Technical and professional language review, owner approval, 85/100 and all critical checks remain required before any publication.
+These were 3 of 41 exact shared-route clusters at the time of that snapshot (the latest queue may differ), **not 3 final human decisions** and not a count of validated unique opportunities. A human editor should examine the full pages and localized variants, use real query evidence, verify business capabilities and submit dated decisions with exact current candidate keys. Existing source content can change; re-check it before action. Technical and professional language review, owner approval, 85/100 and all critical checks remain required before any publication.
