@@ -20,7 +20,7 @@ export const translation: ServiceTranslation = {
     { title: "上墙与安装", description: "电视、层架、镜子、窗帘与各类壁挂件牢固安装。" },
     { title: "门与门锁", description: "调整卡住的门扇，安装或更换门锁。" },
     { title: "组装与小修", description: "组装家具，修复小面积破损。" },
-    { title: "小工程合并处理", description: "把多项小工作安排在同一次上门完成。" },
+    { title: "小工程合并处理", description: "可以一起讨论多项小工程；上门次数取决于工作范围及现场情况。" },
   ],
   subServicesIntro: "以下是最常被要求的家居维修项目。",
   subServices: [
@@ -33,7 +33,7 @@ export const translation: ServiceTranslation = {
     { name: "小面积墙面修补", description: "补钉孔与小面积破损并整平。" },
     { name: "钻孔与壁挂", description: "各类家居配件的钻孔与固定作业。" },
     { name: "小型水管工程", description: "更换水龙头、洗涤槽下水等小修。" },
-    { name: "小型电气工程", description: "更换开关、插座或简单灯具。" },
+    { name: "小型电气工程", description: "电气工程须先评估，并由具备适当资格的人员处理。" },
     { name: "一般家居维修", description: "家中各类零星维修的清单式处理。" },
     { name: "日常保养", description: "住宅与出租单位的定期保养服务。" },
   ],

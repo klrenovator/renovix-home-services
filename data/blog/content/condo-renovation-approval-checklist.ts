@@ -86,7 +86,7 @@ export const condoRenovationApprovalChecklist: ArticleDefinition = {
         blocks: [
           {
             type: "paragraph",
-            text: "The exact list is set by your building, but across condominiums in KL and Selangor these are the items most commonly requested. Preparing them in advance is what turns a two-week approval into a two-day one.",
+            text: "The requirements depend on your building and the proposed work. Ask management which documents are needed and how long the review may take.",
           },
           {
             type: "list",
@@ -291,7 +291,7 @@ export const condoRenovationApprovalChecklist: ArticleDefinition = {
         blocks: [
           {
             type: "paragraph",
-            text: "Senarai tepatnya ditetapkan oleh bangunan anda, tetapi di kondominium sekitar KL dan Selangor, inilah item yang paling kerap diminta. Menyediakannya lebih awal itulah yang menukar kelulusan dua minggu kepada dua hari.",
+            text: "Keperluan bergantung pada bangunan dan kerja yang dicadangkan. Tanya pihak pengurusan dokumen yang diperlukan dan anggaran tempoh semakan.",
           },
           {
             type: "list",
@@ -496,7 +496,7 @@ export const condoRenovationApprovalChecklist: ArticleDefinition = {
         blocks: [
           {
             type: "paragraph",
-            text: "确切清单由贵大楼决定，但在吉隆坡与雪兰莪的公寓中，以下是最常被要求的项目。提前备齐，正是把两周审批缩短为两天的关键。",
+            text: "所需资料取决于大楼规定和拟进行的工程。请向管理处确认需要哪些文件，以及审核可能需要多久。",
           },
           {
             type: "list",

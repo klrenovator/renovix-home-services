@@ -97,7 +97,7 @@ export const translations: ProblemTranslations = {
       "天花出现明显的弯曲或凹陷。",
       "鼓包或水渍随时间扩大。",
       "下垂区域周边形成裂缝。",
-      "有粉末或碎块掉落，天花摸起来发软。",
+      "天花有粉末或碎块掉落。不要触碰下垂部位，也不要站在其下方。",
     ],
     solutions: [
       { title: "评估范围与原因", description: "检查下垂范围以及上方支撑的状况。" },

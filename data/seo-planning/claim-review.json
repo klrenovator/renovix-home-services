@@ -1,0 +1,314 @@
+{
+  "source": "Local EN/MS/ZH repository excerpts; live rendering, meaning and professional review require independent verification",
+  "claims": [
+    {
+      "id": "waterproofing-permanent-fix",
+      "category": "safety",
+      "sourceFile": "data/service-content/waterproofing.ts",
+      "route": "/en/services/waterproofing/",
+      "excerpt": "A ceiling stain can have several causes. Have the source assessed before choosing a repair; repainting alone does not address an active leak. Depending on the findings, plumbing or waterproofing work may be needed. For strata properties, ask building management about access and the applicable inspection process. Request a quotation for the assessed scope.",
+      "reviewQuestion": "Revised locally to remove or qualify the flagged claim. Owner verification and appropriate technical and professional language review remain pending.",
+      "status": "pending",
+      "language": "en"
+    },
+    {
+      "id": "pu-injection-certain-outcome",
+      "category": "safety",
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "route": "/en/services/waterproofing/pu-injection/",
+      "excerpt": "PU injection may be suitable for a particular leak path, depending on the cause and site conditions. It does not waterproof the whole slab, and no permanent outcome is guaranteed. Have the source assessed and discuss suitable repair and follow-up checks with a qualified professional.",
+      "reviewQuestion": "Revised locally to remove or qualify the flagged claim. Owner verification and appropriate technical and professional language review remain pending.",
+      "status": "pending",
+      "language": "en"
+    },
+    {
+      "id": "handyman-electrical-boundary",
+      "category": "safety",
+      "sourceFile": "data/service-content/handyman.ts",
+      "route": "/en/services/handyman/",
+      "excerpt": "electrical requests, which require assessment and appropriately qualified personnel.",
+      "reviewQuestion": "Revised locally to remove or qualify the flagged claim. Owner verification and appropriate technical and professional language review remain pending.",
+      "status": "pending",
+      "language": "en"
+    },
+    {
+      "id": "handyman-fixed-pricing",
+      "category": "pricing",
+      "sourceFile": "data/service-content/handyman.ts",
+      "route": "/en/services/handyman/",
+      "excerpt": "Pricing depends on the task, site conditions, materials and scope. Share the details and request a written quotation, including any call-out charges, exclusions and terms, before agreeing to work. Electrical work must be handled by appropriately qualified personnel.",
+      "reviewQuestion": "Revised locally to remove or qualify the flagged claim. Owner verification and appropriate technical and professional language review remain pending.",
+      "status": "pending",
+      "language": "en"
+    },
+    {
+      "id": "handyman-single-visit",
+      "category": "capability",
+      "sourceFile": "data/service-content/handyman.ts",
+      "route": "/en/services/handyman/",
+      "excerpt": "general maintenance. The number of visits depends on the scope and site conditions.",
+      "reviewQuestion": "Revised locally to remove or qualify the flagged claim. Owner verification and appropriate technical and professional language review remain pending.",
+      "status": "pending",
+      "language": "en"
+    },
+    {
+      "id": "electrical-regional-coverage",
+      "category": "coverage",
+      "sourceFile": "data/service-content/electrical.ts",
+      "route": "/en/services/electrical/",
+      "excerpt": "Ask us to confirm electrical service availability for your specific location and scope.",
+      "reviewQuestion": "Revised locally to remove or qualify the flagged claim. Owner verification and appropriate technical and professional language review remain pending.",
+      "status": "pending",
+      "language": "en"
+    },
+    {
+      "id": "waterproofing-permanent-fix-ms",
+      "category": "safety",
+      "sourceFile": "data/service-content/translations/ms/waterproofing.ts",
+      "route": "/ms/services/waterproofing/",
+      "excerpt": "Kesan pada siling boleh mempunyai beberapa punca. Dapatkan pemeriksaan punca sebelum memilih pembaikan; mengecat sahaja tidak menyelesaikan kebocoran yang masih aktif. Kerja paip atau kalis air mungkin diperlukan bergantung pada hasil pemeriksaan. Bagi hartanah strata, tanya pengurusan tentang akses dan proses pemeriksaan yang berkenaan. Minta sebut harga berdasarkan skop yang diperiksa.",
+      "reviewQuestion": "Revised locally to remove or qualify the flagged claim. Owner verification and appropriate technical and professional language review remain pending.",
+      "status": "pending",
+      "language": "ms",
+      "relatedClaim": "waterproofing-permanent-fix"
+    },
+    {
+      "id": "waterproofing-permanent-fix-zh",
+      "category": "safety",
+      "sourceFile": "data/service-content/translations/zh/waterproofing.ts",
+      "route": "/zh/services/waterproofing/",
+      "excerpt": "天花水渍可能有多种原因。选择维修方式前，应先检查漏水源头；单纯重新油漆不能解决仍在发生的漏水。根据检查结果，可能需要水管或防水工程。分层地契物业请向管理处确认进入安排及适用的检查程序，并就实际工程范围索取报价。",
+      "reviewQuestion": "Revised locally to remove or qualify the flagged claim. Owner verification and appropriate technical and professional language review remain pending.",
+      "status": "pending",
+      "language": "zh",
+      "relatedClaim": "waterproofing-permanent-fix"
+    },
+    {
+      "id": "pu-injection-certain-outcome-ms",
+      "category": "safety",
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "route": "/ms/services/waterproofing/pu-injection/",
+      "excerpt": "Suntikan PU mungkin sesuai untuk laluan kebocoran tertentu, bergantung pada punca dan keadaan tapak. Ia tidak menjadikan seluruh papak kalis air, dan hasil kekal tidak boleh dijamin. Dapatkan pemeriksaan punca dan bincangkan pembaikan serta pemeriksaan susulan dengan profesional yang sesuai.",
+      "reviewQuestion": "Revised locally to remove or qualify the flagged claim. Owner verification and appropriate technical and professional language review remain pending.",
+      "status": "pending",
+      "language": "ms",
+      "relatedClaim": "pu-injection-certain-outcome"
+    },
+    {
+      "id": "pu-injection-certain-outcome-zh",
+      "category": "safety",
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "route": "/zh/services/waterproofing/pu-injection/",
+      "excerpt": "PU 灌浆可能适合处理特定的漏水路径，具体取决于原因和现场状况。它不能让整块楼板防水，也不能保证永久有效。请先检查漏水源头，并与适当的专业人员讨论维修方案和后续检查。",
+      "reviewQuestion": "Revised locally to remove or qualify the flagged claim. Owner verification and appropriate technical and professional language review remain pending.",
+      "status": "pending",
+      "language": "zh",
+      "relatedClaim": "pu-injection-certain-outcome"
+    },
+    {
+      "id": "handyman-electrical-boundary-ms",
+      "category": "safety",
+      "sourceFile": "data/service-content/translations/ms/handyman.ts",
+      "route": "/ms/services/handyman/",
+      "excerpt": "Permintaan kerja elektrik perlu dinilai dan dikendalikan oleh pihak yang berkelayakan sewajarnya.",
+      "reviewQuestion": "Revised locally to remove or qualify the flagged claim. Owner verification and appropriate technical and professional language review remain pending.",
+      "status": "pending",
+      "language": "ms",
+      "relatedClaim": "handyman-electrical-boundary"
+    },
+    {
+      "id": "handyman-electrical-boundary-zh",
+      "category": "safety",
+      "sourceFile": "data/service-content/translations/zh/handyman.ts",
+      "route": "/zh/services/handyman/",
+      "excerpt": "电气工程须先评估，并由具备适当资格的人员处理。",
+      "reviewQuestion": "Revised locally to remove or qualify the flagged claim. Owner verification and appropriate technical and professional language review remain pending.",
+      "status": "pending",
+      "language": "zh",
+      "relatedClaim": "handyman-electrical-boundary"
+    },
+    {
+      "id": "handyman-fixed-pricing-ms",
+      "category": "pricing",
+      "sourceFile": "data/service-content/translations/ms/handyman.ts",
+      "route": "/ms/services/handyman/",
+      "excerpt": "Minta sebut harga bertulis berdasarkan skop, keadaan tapak dan bahan yang diperlukan",
+      "reviewQuestion": "Revised locally to remove or qualify the flagged claim. Owner verification and appropriate technical and professional language review remain pending.",
+      "status": "pending",
+      "language": "ms",
+      "relatedClaim": "handyman-fixed-pricing"
+    },
+    {
+      "id": "handyman-single-visit-ms",
+      "category": "capability",
+      "sourceFile": "data/service-content/translations/ms/handyman.ts",
+      "route": "/ms/services/handyman/",
+      "excerpt": "Beberapa kerja kecil boleh dibincangkan bersama; bilangan lawatan bergantung pada skop dan keadaan tapak.",
+      "reviewQuestion": "Revised locally to remove or qualify the flagged claim. Owner verification and appropriate technical and professional language review remain pending.",
+      "status": "pending",
+      "language": "ms",
+      "relatedClaim": "handyman-single-visit"
+    },
+    {
+      "id": "handyman-single-visit-zh",
+      "category": "capability",
+      "sourceFile": "data/service-content/translations/zh/handyman.ts",
+      "route": "/zh/services/handyman/",
+      "excerpt": "可以一起讨论多项小工程；上门次数取决于工作范围及现场情况。",
+      "reviewQuestion": "Revised locally to remove or qualify the flagged claim. Owner verification and appropriate technical and professional language review remain pending.",
+      "status": "pending",
+      "language": "zh",
+      "relatedClaim": "handyman-single-visit"
+    },
+    {
+      "id": "electrical-regional-coverage-ms",
+      "category": "coverage",
+      "sourceFile": "data/service-content/translations/ms/electrical.ts",
+      "route": "/ms/services/electrical/",
+      "excerpt": "Sila sahkan ketersediaan kerja elektrik untuk lokasi dan skop anda",
+      "reviewQuestion": "Revised locally to remove or qualify the flagged claim. Owner verification and appropriate technical and professional language review remain pending.",
+      "status": "pending",
+      "language": "ms",
+      "relatedClaim": "electrical-regional-coverage"
+    },
+    {
+      "id": "electrical-regional-coverage-zh",
+      "category": "coverage",
+      "sourceFile": "data/service-content/translations/zh/electrical.ts",
+      "route": "/zh/services/electrical/",
+      "excerpt": "请先确认您所在地点及所需电气工程的服务安排",
+      "reviewQuestion": "Revised locally to remove or qualify the flagged claim. Owner verification and appropriate technical and professional language review remain pending.",
+      "status": "pending",
+      "language": "zh",
+      "relatedClaim": "electrical-regional-coverage"
+    },
+    {
+      "id": "condo-approval-duration",
+      "category": "accuracy",
+      "sourceFile": "data/blog/content/condo-renovation-approval-checklist.ts",
+      "route": "/en/blog/condo-renovation-approval-checklist/",
+      "excerpt": "The requirements depend on your building and the proposed work. Ask management which documents are needed and how long the review may take.",
+      "reviewQuestion": "Revised locally to address the flagged wording; qualified technical and professional language review remains pending. Confirm the full context before deployment.",
+      "status": "pending",
+      "language": "en"
+    },
+    {
+      "id": "condo-approval-duration-ms",
+      "category": "accuracy",
+      "sourceFile": "data/blog/content/condo-renovation-approval-checklist.ts",
+      "route": "/ms/blog/condo-renovation-approval-checklist/",
+      "excerpt": "Keperluan bergantung pada bangunan dan kerja yang dicadangkan. Tanya pihak pengurusan dokumen yang diperlukan dan anggaran tempoh semakan.",
+      "reviewQuestion": "Revised locally to address the flagged wording; qualified technical and professional language review remains pending. Confirm the full context before deployment.",
+      "status": "pending",
+      "language": "ms",
+      "relatedClaim": "condo-approval-duration"
+    },
+    {
+      "id": "condo-approval-duration-zh",
+      "category": "accuracy",
+      "sourceFile": "data/blog/content/condo-renovation-approval-checklist.ts",
+      "route": "/zh/blog/condo-renovation-approval-checklist/",
+      "excerpt": "所需资料取决于大楼规定和拟进行的工程。请向管理处确认需要哪些文件，以及审核可能需要多久。",
+      "reviewQuestion": "Revised locally to address the flagged wording; qualified technical and professional language review remains pending. Confirm the full context before deployment.",
+      "status": "pending",
+      "language": "zh",
+      "relatedClaim": "condo-approval-duration"
+    },
+    {
+      "id": "power-tripping-waiting-safety",
+      "category": "safety",
+      "sourceFile": "data/problem-content/electrical.ts",
+      "route": "/en/problems/power-tripping/",
+      "excerpt": "Avoid using the affected circuit and do not repeatedly reset the breaker. Do not touch hot, damaged or wet equipment. Contact a registered electrical contractor for assessment; if there is immediate danger, move away and contact emergency services.",
+      "reviewQuestion": "Revised locally to address the flagged wording; qualified technical and professional language review remains pending. Confirm the full context before deployment.",
+      "status": "pending",
+      "language": "en"
+    },
+    {
+      "id": "power-tripping-waiting-safety-ms",
+      "category": "safety",
+      "sourceFile": "data/problem-content/translations/ms/electrical.ts",
+      "route": "/ms/problems/power-tripping/",
+      "excerpt": "Elakkan menggunakan litar yang terlibat dan jangan set semula breaker berulang kali. Jangan sentuh peralatan yang panas, rosak atau basah. Hubungi kontraktor elektrik berdaftar untuk pemeriksaan; jika ada bahaya segera, jauhi kawasan itu dan hubungi perkhidmatan kecemasan.",
+      "reviewQuestion": "Revised locally to address the flagged wording; qualified technical and professional language review remains pending. Confirm the full context before deployment.",
+      "status": "pending",
+      "language": "ms",
+      "relatedClaim": "power-tripping-waiting-safety"
+    },
+    {
+      "id": "power-tripping-waiting-safety-zh",
+      "category": "safety",
+      "sourceFile": "data/problem-content/translations/zh/electrical.ts",
+      "route": "/zh/problems/power-tripping/",
+      "excerpt": "不要使用受影响的回路，也不要反复复位断路器。不要触碰发烫、损坏或潮湿的设备。联系注册电气承包商检查；如有即时危险，请远离现场并联系紧急服务。",
+      "reviewQuestion": "Revised locally to address the flagged wording; qualified technical and professional language review remains pending. Confirm the full context before deployment.",
+      "status": "pending",
+      "language": "zh",
+      "relatedClaim": "power-tripping-waiting-safety"
+    },
+    {
+      "id": "ceiling-leak-minutes",
+      "category": "accuracy",
+      "sourceFile": "data/blog/content/ceiling-stain-vs-active-leak.ts",
+      "route": "/en/blog/ceiling-stain-vs-active-leak/",
+      "excerpt": "Ask management to help arrange access for an appropriate professional to inspect the area above. Finding the source may require further investigation.",
+      "reviewQuestion": "Revised locally to address the flagged wording; qualified technical and professional language review remains pending. Confirm the full context before deployment.",
+      "status": "pending",
+      "language": "en"
+    },
+    {
+      "id": "ceiling-leak-minutes-ms",
+      "category": "accuracy",
+      "sourceFile": "data/blog/content/ceiling-stain-vs-active-leak.ts",
+      "route": "/ms/blog/ceiling-stain-vs-active-leak/",
+      "excerpt": "Minta pihak pengurusan membantu mengatur akses untuk pemeriksaan kawasan di atas oleh profesional yang sesuai. Mencari punca mungkin memerlukan siasatan lanjut.",
+      "reviewQuestion": "Revised locally to address the flagged wording; qualified technical and professional language review remains pending. Confirm the full context before deployment.",
+      "status": "pending",
+      "language": "ms",
+      "relatedClaim": "ceiling-leak-minutes"
+    },
+    {
+      "id": "ceiling-leak-minutes-zh",
+      "category": "accuracy",
+      "sourceFile": "data/blog/content/ceiling-stain-vs-active-leak.ts",
+      "route": "/zh/blog/ceiling-stain-vs-active-leak/",
+      "excerpt": "请管理处协助安排适当的专业人员进入上方区域检查。查找漏水源头可能需要进一步调查。",
+      "reviewQuestion": "Revised locally to address the flagged wording; qualified technical and professional language review remains pending. Confirm the full context before deployment.",
+      "status": "pending",
+      "language": "zh",
+      "relatedClaim": "ceiling-leak-minutes"
+    },
+    {
+      "id": "sagging-ceiling-touch",
+      "category": "safety",
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "route": "/en/problems/sagging-ceiling/",
+      "excerpt": "Powder or pieces of plaster falling from the ceiling. Do not touch or stand beneath a sagging area.",
+      "reviewQuestion": "Revised locally to address the flagged wording; qualified technical and professional language review remains pending. Confirm the full context before deployment.",
+      "status": "pending",
+      "language": "en"
+    },
+    {
+      "id": "sagging-ceiling-touch-ms",
+      "category": "safety",
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "route": "/ms/problems/sagging-ceiling/",
+      "excerpt": "Serbuk atau serpihan plaster gugur dari siling. Jangan sentuh atau berdiri di bawah kawasan yang melendut.",
+      "reviewQuestion": "Revised locally to address the flagged wording; qualified technical and professional language review remains pending. Confirm the full context before deployment.",
+      "status": "pending",
+      "language": "ms",
+      "relatedClaim": "sagging-ceiling-touch"
+    },
+    {
+      "id": "sagging-ceiling-touch-zh",
+      "category": "safety",
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "route": "/zh/problems/sagging-ceiling/",
+      "excerpt": "天花有粉末或碎块掉落。不要触碰下垂部位，也不要站在其下方。",
+      "reviewQuestion": "Revised locally to address the flagged wording; qualified technical and professional language review remains pending. Confirm the full context before deployment.",
+      "status": "pending",
+      "language": "zh",
+      "relatedClaim": "sagging-ceiling-touch"
+    }
+  ]
+}

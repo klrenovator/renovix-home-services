@@ -97,15 +97,15 @@ export const translation: ServiceTranslation = {
     { title: "Keselamatan didahulukan", description: "Perlindungan yang sesuai dicadangkan untuk litar berisiko tinggi." },
     { title: "Nasihat jujur", description: "Jika pembaikan kecil sudah memadai, kami tidak cadangkan kerja besar." },
     { title: "Penyelarasan renovasi", description: "Titik lampu dan soket disiapkan sebelum siling dan cat ditutup." },
-    { title: "Liputan KL & Selangor", description: "Kami berkhidmat di seluruh Kuala Lumpur, Selangor dan Lembah Klang." },
+    { title: "Liputan KL & Selangor", description: "Sila sahkan ketersediaan perkhidmatan untuk lokasi anda." },
   ],
   areasNote:
-    "Kerja elektrik tersedia di seluruh Kuala Lumpur, Selangor dan Lembah Klang untuk rumah landed, kondominium dan premis kecil.",
+    "Sila sahkan ketersediaan kerja elektrik untuk lokasi dan skop anda untuk rumah landed, kondominium dan premis kecil.",
   faqs: [
     { question: "Bila sesebuah rumah perlu didawai semula?", answer: "Apabila pendawaian sudah sangat lama dan penebat mula rapuh, apabila breaker kerap trip tanpa punca yang jelas, atau apabila rumah masih menggunakan sistem lama yang tidak mampu menampung beban peralatan hari ini. Pemeriksaan akan menunjukkan sama ada pendawaian semula penuh atau separa sudah memadai." },
     { question: "Bagaimana saya tahu DB box perlu dinaik taraf?", answer: "Tanda biasa termasuk litar yang terlalu sedikit, tiada perlindungan kebocoran arus (RCCB/ELCB), breaker yang panas atau kerap trip, dan label litar yang sudah tidak tepat lagi selepas beberapa kali renovasi." },
     { question: "Boleh tambah titik kuasa pada bilik sedia ada?", answer: "Boleh. Titik kuasa tambahan boleh disambungkan daripada litar berdekatan jika bebannya masih sesuai, atau daripada litar baharu jika perlu. Kami akan cadangkan pilihan yang paling kemas untuk bilik anda." },
-    { question: "Apa patut saya buat jika breaker kerap trip?", answer: "Cabut peralatan pada litar berkenaan satu per satu untuk melihat sama ada trip berhenti. Jika trip berterusan walaupun tiada peralatan disambungkan, jangan reset berulang kali — hubungi kami untuk ujian litar." },
+    { question: "Apa patut saya buat jika breaker kerap trip?", answer: "Elakkan menggunakan litar yang terlibat dan jangan set semula breaker berulang kali. Jangan sentuh peralatan yang panas, rosak atau basah. Hubungi kontraktor elektrik berdaftar untuk pemeriksaan; jika ada bahaya segera, jauhi kawasan itu dan hubungi perkhidmatan kecemasan." },
     { question: "Adakah water heater dan aircond perlu pendawaian khas?", answer: "Ya. Kedua-duanya menarik beban tinggi dan sepatutnya mempunyai litar sendiri dengan kabel bersaiz betul, isolator dan perlindungan yang sesuai." },
     { question: "Pendawaian tersembunyi atau pendawaian permukaan lebih baik?", answer: "Pendawaian tersembunyi lebih kemas dan sesuai semasa renovasi kerana dinding memang akan dihack. Pendawaian permukaan menggunakan trunking lebih cepat, lebih murah dan lebih mudah diselenggara untuk kerja tambahan." },
   ],

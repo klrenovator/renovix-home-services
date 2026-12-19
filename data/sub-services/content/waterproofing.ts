@@ -185,7 +185,7 @@ export const waterproofingSubServices: SubServiceDefinition[] = [
         { title: "Observe", description: "The area is checked after the resin has cured to confirm the leak has stopped." },
       ],
       faqs: [
-        { question: "Is PU injection a permanent fix?", answer: "It is a durable repair for the crack it seals, and it stops water passing that path. What it does not do is waterproof the whole slab. If the surface above has a failed membrane, water will eventually find another crack, and a surface waterproofing system is the better answer." },
+        { question: "Is PU injection a permanent fix?", answer: "PU injection may be suitable for a particular leak path, depending on the cause and site conditions. It does not waterproof the whole slab, and no permanent outcome is guaranteed. Have the source assessed and discuss suitable repair and follow-up checks with a qualified professional." },
         { question: "Do you need to hack my floor to do it?", answer: "No, and that is the main reason people choose it. Injection is done from the leaking side, usually the ceiling below, so the finished floor above stays intact. That matters most when the leak is under a tiled bathroom floor." },
         { question: "How is this different from applying waterproofing on top?", answer: "Injection seals one specific crack from within; a membrane protects a whole surface from above. Injection suits a defined, active leak. If the slab has widespread failure or the area is due for retiling anyway, a full membrane system is more appropriate." },
         { question: "Will the stain on my ceiling disappear after injection?", answer: "No. Injection stops the water; it does not remove the mark it left. Once the area has dried out fully, the ceiling can be sealed with a stain-blocking primer and repainted, which is quoted separately as painting work." },
@@ -230,7 +230,7 @@ export const waterproofingSubServices: SubServiceDefinition[] = [
         { title: "Perhati", description: "Kawasan diperiksa selepas resin mengeras untuk mengesahkan kebocoran berhenti." },
       ],
       faqs: [
-        { question: "Adakah suntikan PU pembaikan kekal?", answer: "Ia pembaikan tahan lama untuk retak yang ditutupnya, dan ia menghentikan air melalui laluan itu. Apa yang ia tidak lakukan ialah menjadikan seluruh papak kalis air. Jika permukaan di atas mempunyai membran gagal, air akhirnya akan mencari retak lain, dan sistem kalis air permukaan ialah jawapan lebih baik." },
+        { question: "Adakah suntikan PU pembaikan kekal?", answer: "Suntikan PU mungkin sesuai untuk laluan kebocoran tertentu, bergantung pada punca dan keadaan tapak. Ia tidak menjadikan seluruh papak kalis air, dan hasil kekal tidak boleh dijamin. Dapatkan pemeriksaan punca dan bincangkan pembaikan serta pemeriksaan susulan dengan profesional yang sesuai." },
         { question: "Perlukah anda memecah lantai saya untuk melakukannya?", answer: "Tidak, dan itulah sebab utama orang memilihnya. Suntikan dibuat dari sisi bocor, biasanya siling di bawah, jadi lantai siap di atas kekal utuh. Itu paling penting apabila kebocoran berada di bawah lantai bilik air berjubin." },
         { question: "Apa bezanya dengan menyapu kalis air di atas?", answer: "Suntikan menutup satu retak khusus dari dalam; membran melindungi seluruh permukaan dari atas. Suntikan sesuai untuk kebocoran aktif yang jelas. Jika papak mengalami kegagalan meluas atau kawasan itu memang akan dijubin semula, sistem membran penuh lebih sesuai." },
         { question: "Adakah kesan pada siling saya akan hilang selepas suntikan?", answer: "Tidak. Suntikan menghentikan air; ia tidak menghilangkan kesan yang ditinggalkan. Setelah kawasan kering sepenuhnya, siling boleh disapu primer penghalang kesan dan dicat semula, yang disebut harga berasingan sebagai kerja mengecat." },
@@ -275,7 +275,7 @@ export const waterproofingSubServices: SubServiceDefinition[] = [
         { title: "观察", description: "树脂固化后复查该区域，确认渗漏已止。" },
       ],
       faqs: [
-        { question: "PU 灌浆是永久性的吗？", answer: "对它封堵的那条裂缝而言，是耐久的修复，能截断那条渗水路径。它做不到的是让整块楼板防水。如果上方表面的防水层已经失效，水最终会找到另一条裂缝，那时表面防水系统才是更好的答案。" },
+        { question: "PU 灌浆是永久性的吗？", answer: "PU 灌浆可能适合处理特定的漏水路径，具体取决于原因和现场状况。它不能让整块楼板防水，也不能保证永久有效。请先检查漏水源头，并与适当的专业人员讨论维修方案和后续检查。" },
         { question: "要打掉我的地板才能做吗？", answer: "不用，这也是大家选它的主因。灌浆是从渗漏那一侧施作，通常是下方天花，所以上方已完成的地面保持完整。当渗漏位于贴砖浴室地板下方时，这一点尤其重要。" },
         { question: "这和在上面做防水有什么不同？", answer: "灌浆是从内部封堵某一条特定裂缝；防水膜是从上方保护整个面。灌浆适合明确、正在渗漏的点。若楼板已普遍劣化，或该区域本来就要重新贴砖，整体防水系统更合适。" },
         { question: "灌浆后天花上的水渍会不见吗？", answer: "不会。灌浆止住的是水，不会消除它留下的痕迹。等该区域彻底干透后，天花可以先上封渍底漆再重新油漆，这部分会另行以油漆工程报价。" },

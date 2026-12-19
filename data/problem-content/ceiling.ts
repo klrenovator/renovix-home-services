@@ -184,7 +184,7 @@ export const ceilingProblems: ProblemDetail[] = [
       "A visible bow, dip or sag in the ceiling.",
       "A bulge or stain that grows over time.",
       "A crack forming around the edge of the sagging area.",
-      "Powder or chunks of plaster falling, or the ceiling feeling spongy.",
+      "Powder or pieces of plaster falling from the ceiling. Do not touch or stand beneath a sagging area.",
     ],
     solutions: [
       {

@@ -8,7 +8,7 @@ export const handyman: ServiceDetail = {
     "Reliable handyman services in Kuala Lumpur & Selangor — door and lock repairs, TV wall mounting, furniture assembly, shelf installation, drilling and small home fixes. Free quote.",
   h1: "Handyman Services in Kuala Lumpur & Selangor",
   intro: [
-    "Every home has a list of small jobs that never seem to get done — a door that sticks, a curtain rod that needs hanging, furniture that arrived in boxes, a shelf that needs to go up. Each one is too small for a contractor and too awkward to leave. Renovix provides handyman services across Kuala Lumpur, Selangor and the Klang Valley for exactly these jobs: practical home repairs, mounting, assembly and general maintenance, done cleanly in a single visit.",
+    "Every home has a list of small jobs that never seem to get done — a door that sticks, a curtain rod that needs hanging, furniture that arrived in boxes, a shelf that needs to go up. Each one is too small for a contractor and too awkward to leave. Renovix provides handyman services across Kuala Lumpur, Selangor and the Klang Valley for exactly these jobs: practical home repairs, mounting, assembly and general maintenance. The number of visits depends on the scope and site conditions.",
     "Our handyman service covers doors and locks, curtain rods, TV wall mounting, furniture assembly, shelves, drilling and mounting, minor wall repairs and a range of small plumbing and electrical jobs. You can book a single task or bundle several small jobs into one visit. Where a job turns out to need a specialist trade — [plumbing](/services/plumbing), [electrical](/services/electrical) or [painting](/services/painting) — we can connect it to the right service rather than leaving you to find someone else.",
   ],
   overviewTitle: "Everyday Home Repairs, Mounting & Maintenance",
@@ -16,7 +16,7 @@ export const handyman: ServiceDetail = {
     "A good handyman visit is one where the job is done properly the first time — the right fixings, the right tools and a clean finish.",
   overviewParagraphs: [
     "We handle the everyday jobs that keep a home working: doors adjusted and repaired, locks replaced, curtain rods and blinds mounted, TVs fixed securely to walls, furniture assembled from flat-pack, and shelves installed on the right wall with the right fixings. Drilling and mounting work is done with care for the wall type — concrete, brick or plasterboard — using appropriate anchors so things stay up.",
-    "We also take on minor wall repairs, small plumbing works such as tap washers and minor leaks, and small electrical jobs such as replacing switches and socket covers. For larger or more complex work, we will tell you honestly and point you to the dedicated service that fits, keeping the whole thing simple.",
+    "We also take on minor wall repairs, small plumbing works such as tap washers and minor leaks, and electrical requests, which require assessment and appropriately qualified personnel. For larger or more complex work, we will tell you honestly and point you to the dedicated service that fits, keeping the whole thing simple.",
   ],
   highlights: [
     {
@@ -37,7 +37,7 @@ export const handyman: ServiceDetail = {
     {
       title: "Bundled small jobs",
       description:
-        "Several small tasks handled in a single visit, saving you time and call-out hassle.",
+        "Several small tasks can be discussed together; the number of visits depends on the scope.",
     },
   ],
   subServicesIntro:
@@ -232,7 +232,7 @@ export const handyman: ServiceDetail = {
   faqs: [
     {
       question: "How much does handyman service cost in Malaysia?",
-      answer: "Common handyman jobs — a lock change, a TV mount, wardrobe assembly, regrouting — have fixed prices agreed before the visit, because the work is standard enough to price sight unseen. Open-ended or awkward tasks go hourly (typically RM60–RM100 in the Klang Valley, up to RM200 where the job is fiddly), with a one-hour minimum. That minimum is exactly why bundling pays: several small jobs in one visit beats arranging several call-outs. And if a task turns out to need a licensed trade — wiring, plumbing, proper paint systems — it routes to the right team instead of being patched by the wrong one.",
+      answer: "Pricing depends on the task, site conditions, materials and scope. Share the details and request a written quotation, including any call-out charges, exclusions and terms, before agreeing to work. Electrical work must be handled by appropriately qualified personnel.",
     },
 
     {

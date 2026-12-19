@@ -1,0 +1,246 @@
+{
+  "date": "2026-12-09",
+  "note": "Local wording revisions; no claim of professional approval or deployment.",
+  "revisions": [
+    {
+      "id": "condo-approval-duration",
+      "sourceFile": "data/blog/content/condo-renovation-approval-checklist.ts",
+      "previousExcerpt": "Preparing them in advance is what turns a two-week approval into a two-day one.",
+      "previousText": "The exact list is set by your building, but across condominiums in KL and Selangor these are the items most commonly requested. Preparing them in advance is what turns a two-week approval into a two-day one.",
+      "revisedText": "The requirements depend on your building and the proposed work. Ask management which documents are needed and how long the review may take."
+    },
+    {
+      "id": "condo-approval-duration-ms",
+      "sourceFile": "data/blog/content/condo-renovation-approval-checklist.ts",
+      "previousExcerpt": "menukar kelulusan dua minggu kepada dua hari.",
+      "previousText": "Senarai tepatnya ditetapkan oleh bangunan anda, tetapi di kondominium sekitar KL dan Selangor, inilah item yang paling kerap diminta. Menyediakannya lebih awal itulah yang menukar kelulusan dua minggu kepada dua hari.",
+      "revisedText": "Keperluan bergantung pada bangunan dan kerja yang dicadangkan. Tanya pihak pengurusan dokumen yang diperlukan dan anggaran tempoh semakan."
+    },
+    {
+      "id": "condo-approval-duration-zh",
+      "sourceFile": "data/blog/content/condo-renovation-approval-checklist.ts",
+      "previousExcerpt": "把两周审批缩短为两天的关键。",
+      "previousText": "确切清单由贵大楼决定，但在吉隆坡与雪兰莪的公寓中，以下是最常被要求的项目。提前备齐，正是把两周审批缩短为两天的关键。",
+      "revisedText": "所需资料取决于大楼规定和拟进行的工程。请向管理处确认需要哪些文件，以及审核可能需要多久。"
+    },
+    {
+      "id": "power-tripping-waiting-safety",
+      "sourceFile": "data/problem-content/electrical.ts",
+      "previousExcerpt": "Turn off and unplug the appliances on the affected circuit",
+      "previousText": "Turn off and unplug the appliances on the affected circuit and avoid using it until it is checked. Do not force the breaker on repeatedly.",
+      "revisedText": "Avoid using the affected circuit and do not repeatedly reset the breaker. Do not touch hot, damaged or wet equipment. Contact a registered electrical contractor for assessment; if there is immediate danger, move away and contact emergency services."
+    },
+    {
+      "id": "power-tripping-waiting-safety-ms",
+      "sourceFile": "data/problem-content/translations/ms/electrical.ts",
+      "previousExcerpt": "Cabut peralatan pada litar berkenaan",
+      "previousText": "Cabut peralatan pada litar berkenaan, jangan reset berulang kali, dan elakkan menggunakan soket yang panas atau berbau hangus.",
+      "revisedText": "Elakkan menggunakan litar yang terlibat dan jangan set semula breaker berulang kali. Jangan sentuh peralatan yang panas, rosak atau basah. Hubungi kontraktor elektrik berdaftar untuk pemeriksaan; jika ada bahaya segera, jauhi kawasan itu dan hubungi perkhidmatan kecemasan."
+    },
+    {
+      "id": "power-tripping-waiting-safety-zh",
+      "sourceFile": "data/problem-content/translations/zh/electrical.ts",
+      "previousExcerpt": "拔掉该回路上的电器",
+      "previousText": "拔掉该回路上的电器、不要反复复位，也不要使用发烫或有焦味的插座。",
+      "revisedText": "不要使用受影响的回路，也不要反复复位断路器。不要触碰发烫、损坏或潮湿的设备。联系注册电气承包商检查；如有即时危险，请远离现场并联系紧急服务。"
+    },
+    {
+      "id": "ceiling-leak-minutes",
+      "sourceFile": "data/blog/content/ceiling-stain-vs-active-leak.ts",
+      "previousExcerpt": "most leaks are found in minutes once someone can look.",
+      "previousText": "Ask politely for access to inspect the floor above — most leaks are found in minutes once someone can look.",
+      "revisedText": "Ask management to help arrange access for an appropriate professional to inspect the area above. Finding the source may require further investigation."
+    },
+    {
+      "id": "ceiling-leak-minutes-ms",
+      "sourceFile": "data/blog/content/ceiling-stain-vs-active-leak.ts",
+      "previousExcerpt": "kebanyakan kebocoran ditemui dalam beberapa minit",
+      "previousText": "Minta akses dengan sopan untuk memeriksa lantai di atas — kebanyakan kebocoran ditemui dalam beberapa minit sebaik sahaja seseorang dapat melihatnya.",
+      "revisedText": "Minta pihak pengurusan membantu mengatur akses untuk pemeriksaan kawasan di atas oleh profesional yang sesuai. Mencari punca mungkin memerlukan siasatan lanjut."
+    },
+    {
+      "id": "ceiling-leak-minutes-zh",
+      "sourceFile": "data/blog/content/ceiling-stain-vs-active-leak.ts",
+      "previousExcerpt": "多数漏水在有人能上去看的那一刻就几分钟内找到了。",
+      "previousText": "礼貌地请求进入楼上单位查看 —— 多数漏水在有人能上去看的那一刻就几分钟内找到了。",
+      "revisedText": "请管理处协助安排适当的专业人员进入上方区域检查。查找漏水源头可能需要进一步调查。"
+    },
+    {
+      "id": "sagging-ceiling-touch",
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "previousExcerpt": "the ceiling feeling spongy",
+      "previousText": "Powder or chunks of plaster falling, or the ceiling feeling spongy.",
+      "revisedText": "Powder or pieces of plaster falling from the ceiling. Do not touch or stand beneath a sagging area."
+    },
+    {
+      "id": "sagging-ceiling-touch-ms",
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "previousExcerpt": "siling terasa lembut",
+      "previousText": "Serbuk atau serpihan plaster gugur, atau siling terasa lembut.",
+      "revisedText": "Serbuk atau serpihan plaster gugur dari siling. Jangan sentuh atau berdiri di bawah kawasan yang melendut."
+    },
+    {
+      "id": "sagging-ceiling-touch-zh",
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "previousExcerpt": "天花摸起来发软",
+      "previousText": "有粉末或碎块掉落，天花摸起来发软。",
+      "revisedText": "天花有粉末或碎块掉落。不要触碰下垂部位，也不要站在其下方。"
+    },
+    {
+      "id": "waterproofing-permanent-fix",
+      "sourceFile": "data/service-content/waterproofing.ts",
+      "previousExcerpt": "For permanent fix, upstairs bathroom needs re-waterproofing.",
+      "previousText": "Yes, but repair must be at source upstairs, not just painting your ceiling. For active leaks, PU injection at RM350–RM900 can seal ceiling cracks temporarily. For permanent fix, upstairs bathroom needs re-waterproofing. We diagnose water path, advise on strata Form 28 process for inter-floor leaks and quote the full sequence.",
+      "revisedText": "A ceiling stain can have several causes. Have the source assessed before choosing a repair; repainting alone does not address an active leak. Depending on the findings, plumbing or waterproofing work may be needed. For strata properties, ask building management about access and the applicable inspection process. Request a quotation for the assessed scope."
+    },
+    {
+      "id": "waterproofing-permanent-fix-ms",
+      "sourceFile": "data/service-content/translations/ms/waterproofing.ts",
+      "previousExcerpt": "Untuk penyelesaian kekal, bilik air di atas perlu dikalis air semula.",
+      "previousText": "Boleh, tetapi pembaikan mesti dibuat di punca iaitu di tingkat atas, bukan sekadar mengecat siling anda. Untuk kebocoran aktif, suntikan PU pada RM350–RM900 boleh menutup retak siling buat sementara. Untuk penyelesaian kekal, bilik air di atas perlu dikalis air semula. Kami mengesan laluan air, menerangkan proses Borang 28 strata untuk kebocoran antara tingkat dan menyebut harga keseluruhan urutan kerja.",
+      "revisedText": "Kesan pada siling boleh mempunyai beberapa punca. Dapatkan pemeriksaan punca sebelum memilih pembaikan; mengecat sahaja tidak menyelesaikan kebocoran yang masih aktif. Kerja paip atau kalis air mungkin diperlukan bergantung pada hasil pemeriksaan. Bagi hartanah strata, tanya pengurusan tentang akses dan proses pemeriksaan yang berkenaan. Minta sebut harga berdasarkan skop yang diperiksa."
+    },
+    {
+      "id": "waterproofing-permanent-fix-zh",
+      "sourceFile": "data/service-content/translations/zh/waterproofing.ts",
+      "previousExcerpt": "要彻底解决，楼上浴室需要重做防水。",
+      "previousText": "可以，但必须从楼上源头处理，而不是只把您的天花重新油漆。对活跃渗漏，RM350–RM900 的 PU 灌浆可暂时封堵天花裂缝。要彻底解决，楼上浴室需要重做防水。我们会诊断水路、说明楼层间漏水的分层地契第 28 表格流程，并报出完整工序。",
+      "revisedText": "天花水渍可能有多种原因。选择维修方式前，应先检查漏水源头；单纯重新油漆不能解决仍在发生的漏水。根据检查结果，可能需要水管或防水工程。分层地契物业请向管理处确认进入安排及适用的检查程序，并就实际工程范围索取报价。"
+    },
+    {
+      "id": "pu-injection-certain-outcome",
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousExcerpt": "and it stops water passing that path.",
+      "previousText": "It is a durable repair for the crack it seals, and it stops water passing that path. What it does not do is waterproof the whole slab. If the surface above has a failed membrane, water will eventually find another crack, and a surface waterproofing system is the better answer.",
+      "revisedText": "PU injection may be suitable for a particular leak path, depending on the cause and site conditions. It does not waterproof the whole slab, and no permanent outcome is guaranteed. Have the source assessed and discuss suitable repair and follow-up checks with a qualified professional."
+    },
+    {
+      "id": "pu-injection-certain-outcome-ms",
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousExcerpt": "dan ia menghentikan air melalui laluan itu.",
+      "previousText": "Ia pembaikan tahan lama untuk retak yang ditutupnya, dan ia menghentikan air melalui laluan itu. Apa yang ia tidak lakukan ialah menjadikan seluruh papak kalis air. Jika permukaan di atas mempunyai membran gagal, air akhirnya akan mencari retak lain, dan sistem kalis air permukaan ialah jawapan lebih baik.",
+      "revisedText": "Suntikan PU mungkin sesuai untuk laluan kebocoran tertentu, bergantung pada punca dan keadaan tapak. Ia tidak menjadikan seluruh papak kalis air, dan hasil kekal tidak boleh dijamin. Dapatkan pemeriksaan punca dan bincangkan pembaikan serta pemeriksaan susulan dengan profesional yang sesuai."
+    },
+    {
+      "id": "pu-injection-certain-outcome-zh",
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousExcerpt": "能截断那条渗水路径。",
+      "previousText": "对它封堵的那条裂缝而言，是耐久的修复，能截断那条渗水路径。它做不到的是让整块楼板防水。如果上方表面的防水层已经失效，水最终会找到另一条裂缝，那时表面防水系统才是更好的答案。",
+      "revisedText": "PU 灌浆可能适合处理特定的漏水路径，具体取决于原因和现场状况。它不能让整块楼板防水，也不能保证永久有效。请先检查漏水源头，并与适当的专业人员讨论维修方案和后续检查。"
+    },
+    {
+      "id": "handyman-electrical-boundary",
+      "sourceFile": "data/service-content/handyman.ts",
+      "previousExcerpt": "small electrical jobs such as replacing switches and socket covers.",
+      "previousText": "small electrical jobs such as replacing switches and socket covers.",
+      "revisedText": "electrical requests, which require assessment and appropriately qualified personnel."
+    },
+    {
+      "id": "handyman-electrical-boundary-ms",
+      "sourceFile": "data/service-content/translations/ms/handyman.ts",
+      "previousExcerpt": "Menukar suis, soket atau lekapan lampu yang mudah.",
+      "previousText": "Menukar suis, soket atau lekapan lampu yang mudah.",
+      "revisedText": "Permintaan kerja elektrik perlu dinilai dan dikendalikan oleh pihak yang berkelayakan sewajarnya."
+    },
+    {
+      "id": "handyman-electrical-boundary-zh",
+      "sourceFile": "data/service-content/translations/zh/handyman.ts",
+      "previousExcerpt": "更换开关、插座或简单灯具。",
+      "previousText": "更换开关、插座或简单灯具。",
+      "revisedText": "电气工程须先评估，并由具备适当资格的人员处理。"
+    },
+    {
+      "id": "handyman-fixed-pricing",
+      "sourceFile": "data/service-content/handyman.ts",
+      "previousExcerpt": "have fixed prices agreed before the visit",
+      "previousText": "Common handyman jobs — a lock change, a TV mount, wardrobe assembly, regrouting — have fixed prices agreed before the visit, because the work is standard enough to price sight unseen. Open-ended or awkward tasks go hourly (typically RM60–RM100 in the Klang Valley, up to RM200 where the job is fiddly), with a one-hour minimum. That minimum is exactly why bundling pays: several small jobs in one visit beats arranging several call-outs. And if a task turns out to need a licensed trade — wiring, plumbing, proper paint systems — it routes to the right team instead of being patched by the wrong one.",
+      "revisedText": "Pricing depends on the task, site conditions, materials and scope. Share the details and request a written quotation, including any call-out charges, exclusions and terms, before agreeing to work. Electrical work must be handled by appropriately qualified personnel."
+    },
+    {
+      "id": "handyman-fixed-pricing-ms",
+      "sourceFile": "data/service-content/translations/ms/handyman.ts",
+      "previousExcerpt": "Sebut harga tetap daripada gambar di WhatsApp untuk kebanyakan kerja",
+      "previousText": "Sebut harga tetap daripada gambar di WhatsApp untuk kebanyakan kerja",
+      "revisedText": "Minta sebut harga bertulis berdasarkan skop, keadaan tapak dan bahan yang diperlukan"
+    },
+    {
+      "id": "handyman-single-visit",
+      "sourceFile": "data/service-content/handyman.ts",
+      "previousExcerpt": "general maintenance, done cleanly in a single visit.",
+      "previousText": "general maintenance, done cleanly in a single visit.",
+      "revisedText": "general maintenance. The number of visits depends on the scope and site conditions."
+    },
+    {
+      "id": "handyman-single-visit-ms",
+      "sourceFile": "data/service-content/translations/ms/handyman.ts",
+      "previousExcerpt": "Beberapa kerja kecil diselesaikan dalam satu lawatan yang sama.",
+      "previousText": "Beberapa kerja kecil diselesaikan dalam satu lawatan yang sama.",
+      "revisedText": "Beberapa kerja kecil boleh dibincangkan bersama; bilangan lawatan bergantung pada skop dan keadaan tapak."
+    },
+    {
+      "id": "handyman-single-visit-zh",
+      "sourceFile": "data/service-content/translations/zh/handyman.ts",
+      "previousExcerpt": "把多项小工作安排在同一次上门完成。",
+      "previousText": "把多项小工作安排在同一次上门完成。",
+      "revisedText": "可以一起讨论多项小工程；上门次数取决于工作范围及现场情况。"
+    },
+    {
+      "id": "electrical-regional-coverage",
+      "sourceFile": "data/service-content/electrical.ts",
+      "previousExcerpt": "Electrical services available across Kuala Lumpur, Selangor and the Klang Valley.",
+      "previousText": "Electrical services available across Kuala Lumpur, Selangor and the Klang Valley.",
+      "revisedText": "Ask us to confirm electrical service availability for your specific location and scope."
+    },
+    {
+      "id": "electrical-regional-coverage-ms",
+      "sourceFile": "data/service-content/translations/ms/electrical.ts",
+      "previousExcerpt": "Kerja elektrik tersedia di seluruh Kuala Lumpur, Selangor dan Lembah Klang",
+      "previousText": "Kerja elektrik tersedia di seluruh Kuala Lumpur, Selangor dan Lembah Klang",
+      "revisedText": "Sila sahkan ketersediaan kerja elektrik untuk lokasi dan skop anda"
+    },
+    {
+      "id": "electrical-regional-coverage-zh",
+      "sourceFile": "data/service-content/translations/zh/electrical.ts",
+      "previousExcerpt": "电气工程服务覆盖吉隆坡、雪兰莪与巴生谷",
+      "previousText": "电气工程服务覆盖吉隆坡、雪兰莪与巴生谷",
+      "revisedText": "请先确认您所在地点及所需电气工程的服务安排"
+    }
+  ],
+  "relatedRevisions": [
+    {
+      "sourceFile": "data/service-content/electrical.ts",
+      "previousText": "Electrical installation, repair and inspection services are available across Kuala Lumpur, Selangor and the wider Klang Valley.",
+      "revisedText": "Please confirm availability for your location and the specific electrical work needed."
+    },
+    {
+      "sourceFile": "data/service-content/translations/ms/electrical.ts",
+      "previousText": "Kami berkhidmat di seluruh Kuala Lumpur, Selangor dan Lembah Klang.",
+      "revisedText": "Sila sahkan ketersediaan perkhidmatan untuk lokasi anda."
+    },
+    {
+      "sourceFile": "data/service-content/translations/zh/electrical.ts",
+      "previousText": "服务范围涵盖吉隆坡、雪兰莪与巴生谷。",
+      "revisedText": "请确认您所在地点是否可安排服务。"
+    },
+    {
+      "sourceFile": "data/service-content/handyman.ts",
+      "previousText": "Several small tasks handled in a single visit, saving you time and call-out hassle.",
+      "revisedText": "Several small tasks can be discussed together; the number of visits depends on the scope."
+    },
+    {
+      "sourceFile": "data/service-content/electrical.ts",
+      "previousText": "Avoid repeatedly resetting a breaker that keeps tripping — it is protecting a circuit with a problem. Turn off the affected appliances and have the circuit checked to identify the cause.",
+      "revisedText": "Avoid using the affected circuit and do not repeatedly reset the breaker. Do not touch hot, damaged or wet equipment. Contact a registered electrical contractor for assessment; if there is immediate danger, move away and contact emergency services."
+    },
+    {
+      "sourceFile": "data/service-content/translations/ms/electrical.ts",
+      "previousText": "Cabut peralatan pada litar berkenaan satu per satu untuk melihat sama ada trip berhenti. Jika trip berterusan walaupun tiada peralatan disambungkan, jangan reset berulang kali — hubungi kami untuk ujian litar.",
+      "revisedText": "Elakkan menggunakan litar yang terlibat dan jangan set semula breaker berulang kali. Jangan sentuh peralatan yang panas, rosak atau basah. Hubungi kontraktor elektrik berdaftar untuk pemeriksaan; jika ada bahaya segera, jauhi kawasan itu dan hubungi perkhidmatan kecemasan."
+    },
+    {
+      "sourceFile": "data/service-content/translations/zh/electrical.ts",
+      "previousText": "先逐一拔掉该回路上的电器，看看跳闸是否停止。如果不接任何电器仍然跳闸，请不要反复复位，联系我们做回路测试。",
+      "revisedText": "不要使用受影响的回路，也不要反复复位断路器。不要触碰发烫、损坏或潮湿的设备。联系注册电气承包商检查；如有即时危险，请远离现场并联系紧急服务。"
+    }
+  ]
+}

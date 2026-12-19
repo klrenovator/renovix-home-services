@@ -77,3 +77,19 @@ See `BASELINE_AUDIT.md` for evidence and immediate next actions. Update the chan
 - 2026-12-09: Added 12 unverified residential and commercial property research topics, local existing-route references, validation and a separate dashboard count. See `PROPERTY_TOPICS.md`. No pages published or deployed.
 - 2026-12-09: Added offline shared-route overlap triage across planning datasets and optional human decision records, with no automatic duplicate or publication decisions. See `OVERLAP_REVIEW.md`.
 - 2026-12-09: Updated vulnerable transitive semver versions using npm audit fix without force; local audit, lint, type-check, build and selected tests passed. No deployment. See `DEPENDENCY_SECURITY.md`.
+- Added offline candidate-path collision checks and explicit new/existing route reconciliation for approved or published planning records. Local build and tests passed; no publishing integration or deployment. See `PLANNING_WORKFLOW.md`.
+- Added an unpublished English occupied-office maintenance draft and preliminary overlap note; business, search intent, technical and professional language review remain pending. No public route or deployment.
+- Added a six-item English source claim-review queue covering safety, pricing, coverage and service capability, with exact-excerpt checks; no existing public content changed. See `CLAIM_REVIEW.md`.
+- Extended the claim-review queue to 17 EN/MS/ZH source excerpts, linked by local sitemap group for manual investigation; automated checks do not establish translation equivalence. No public content or deployment changes.
+- Inventoried homepage testimonial source entries and documented the outstanding Google-attribution/provenance conflict. User instructed that the block remain as-is; no public content changed. See `TESTIMONIAL_REVIEW.md`.
+- Added an initially empty, offline search-research evidence register with source, period, market and metric checks, plus a separate dashboard count. No demand figures, automatic approval or publication; see `RESEARCH_EVIDENCE.md`.
+- Added four official-source technical-context observations for manual review, explicitly not search-demand evidence; see `OFFICIAL_SOURCE_NOTES.md`. No public content changed.
+- Added four additional technical-context sources about electrical faults, moisture, unsafe buildings and work at height; US sources are labelled as non-Malaysian guidance. No public content changed.
+- Compared three existing page groups with official-source context and recorded proposed editorial-review briefs plus six pending localized claim checks. No public content changed.
+- Extended existing-page briefs to inter-floor leakage, sagging ceilings, balcony work and office partitions; added six pending localized leak-timing and ceiling-safety checks. No public content changed.
+
+- Revised 12 localized excerpts addressing approval timing, electrical waiting advice, leak investigation timing and sagging-ceiling safety. Original and revised text preserved in claim revision history; professional safety and language review remains pending. No deployment.
+
+- Revised the remaining 17 queued localized claim excerpts and selected adjacent coverage/safety wording; prior copy retained in claim revision history. All 29 queue entries still require owner, technical and language review. No deployment; homepage testimonials untouched.
+
+- Added offline connected-route review batching for all candidate datasets, an escaped HTML report and a 10,000-record synthetic scale test. This does not create, approve or publish pages. See `WORK_BATCHES.md`.

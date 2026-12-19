@@ -143,7 +143,7 @@ export const electricalProblems: ProblemDetail[] = [
       {
         question: "What should I do while I wait for an electrician?",
         answer:
-          "Turn off and unplug the appliances on the affected circuit and avoid using it until it is checked. Do not force the breaker on repeatedly.",
+          "Avoid using the affected circuit and do not repeatedly reset the breaker. Do not touch hot, damaged or wet equipment. Contact a registered electrical contractor for assessment; if there is immediate danger, move away and contact emergency services.",
       },
       {
         question: "Why do trips happen more in the evening?",

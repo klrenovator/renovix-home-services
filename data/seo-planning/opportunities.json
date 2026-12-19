@@ -489,5 +489,29 @@
       }
     },
     "notes": "Draft without prices; verify overlap, scope, pricing sources and professional localizations before publishing."
+  },
+  {
+    "id": "occupied-office-maintenance-planning",
+    "category": "property-maintenance",
+    "title": "Planning maintenance in an occupied office",
+    "searchIntent": "informational",
+    "source": "Property research topic office-maintenance and existing local handyman guide; demand not researched",
+    "existingTarget": "/en/services/handyman/",
+    "distinctValue": null,
+    "intentEvidence": null,
+    "status": "draft",
+    "indexingStatus": "unknown",
+    "research": {
+      "searchVolume": null,
+      "keywordDifficulty": null,
+      "competition": null
+    },
+    "locales": {
+      "en": {
+        "contentRef": "data/seo-planning/drafts/occupied-office-maintenance-planning.en.md",
+        "reviewed": false
+      }
+    },
+    "notes": "Compare with existing handyman and minor-home-repairs pages and rental checklist; office-specific coordination may add value but no distinct intent, business capability or legal and technical claims verified."
   }
 ]

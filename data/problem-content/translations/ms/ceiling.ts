@@ -100,7 +100,7 @@ export const translations: ProblemTranslations = {
       "Lentur atau lekukan yang jelas kelihatan pada siling.",
       "Bonjolan atau tompok air yang semakin membesar.",
       "Retak yang terbentuk di sekeliling kawasan melendut.",
-      "Serbuk atau serpihan plaster gugur, atau siling terasa lembut.",
+      "Serbuk atau serpihan plaster gugur dari siling. Jangan sentuh atau berdiri di bawah kawasan yang melendut.",
     ],
     solutions: [
       { title: "Nilai tahap dan punca", description: "Kami memeriksa keluasan lendutan dan keadaan sokongan di atas." },

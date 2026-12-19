@@ -319,11 +319,11 @@ export const electrical: ServiceDetail = {
     {
       title: "KL & Selangor coverage",
       description:
-        "Electrical services available across Kuala Lumpur, Selangor and the Klang Valley.",
+        "Ask us to confirm electrical service availability for your specific location and scope.",
     },
   ],
   areasNote:
-    "Electrical installation, repair and inspection services are available across Kuala Lumpur, Selangor and the wider Klang Valley.",
+    "Please confirm availability for your location and the specific electrical work needed.",
   faqs: [
     {
       question: "How much does electrical wiring cost in Malaysia?",
@@ -348,7 +348,7 @@ export const electrical: ServiceDetail = {
     {
       question: "What should I do when a breaker keeps tripping?",
       answer:
-        "Avoid repeatedly resetting a breaker that keeps tripping — it is protecting a circuit with a problem. Turn off the affected appliances and have the circuit checked to identify the cause.",
+        "Avoid using the affected circuit and do not repeatedly reset the breaker. Do not touch hot, damaged or wet equipment. Contact a registered electrical contractor for assessment; if there is immediate danger, move away and contact emergency services.",
     },
     {
       question: "Does my water heater or aircond need special wiring?",
