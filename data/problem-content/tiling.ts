@@ -402,13 +402,13 @@ export const tilingProblems: ProblemDetail[] = [
     name: "Hollow Tile Problems",
     title: "Renovix Home Services | Hollow Tile Problems in KL & Selangor",
     metaDescription:
-      "Hollow or drumming tiles in Kuala Lumpur & Selangor — what they mean, common causes, warning signs, solutions and when to call a tiling professional. Fix hollow tiles before they crack.",
+      "Hollow-sounding tiles in Kuala Lumpur & Selangor: understand possible causes, warning signs and why assessment matters before choosing a repair.",
     h1: "Hollow Tile Problems",
     subtitle:
-      "A hollow tile is a sign that the bond beneath has failed. Renovix detects and fixes hollow tiles before they lift, crack or let water through.",
+      "A hollow sound alone does not confirm a failed bond. Assess any movement, cracking, lifting or moisture before deciding whether work is needed.",
     whatItMeans: [
-      "A hollow tile — often called a drummy tile — is one where the adhesive has not fully bonded to the base, leaving a void between the tile and the screed. You usually do not see it: the tile looks normal from the top, but when you tap it, it gives a hollow, drum-like sound instead of the solid, dull tone of a well-bonded tile.",
-      "Hollow tiles are the early warning stage of a loose or lifting tile. The tile still appears fine, but over time the void lets the tile flex, crack and eventually break or shift. In wet areas, the gap beneath a hollow tile also becomes a channel where moisture travels, which can lead to seepage and damage to the floor below. Catching hollow tiles early is the cheapest way to avoid a larger repair.",
+      "A tile may sound hollow or drum-like when tapped, but sound alone cannot identify its cause or confirm bond quality. Tile construction, substrate and installation can affect the sound; an assessment may be needed.",
+      "A change in sound is not proof that a tile will lift or crack. Loose, raised or cracked tiles can create sharp edges or a trip hazard; keep clear and arrange assessment. In wet areas, report moisture or seepage so the complete assembly can be investigated rather than assuming the sound identifies the source.",
     ],
     commonCauses: [
       "Adhesive applied with insufficient coverage, leaving un-bonded areas under the tile.",
@@ -428,22 +428,22 @@ export const tilingProblems: ProblemDetail[] = [
       {
         title: "Survey the full area",
         description:
-          "We tap the surface to map every hollow tile so repairs can be planned as a group rather than tile by tile.",
+          "An inspection can consider sound alongside movement, cracks, moisture and other visible conditions. Sound alone does not establish the underlying cause.",
       },
       {
-        title: "Lift and re-bed hollow tiles",
+        title: "Consider repair after assessment",
         description:
-          "Hollow tiles are lifted, the old adhesive cleaned off, and the base re-prepared with fresh adhesive so the tile bonds firmly.",
+          "Removal and re-bedding may be options where assessment supports them. Discuss the affected area, substrate preparation and any associated risks before work begins.",
       },
       {
         title: "Replace tiles that are cracked or compromised",
         description:
-          "Where a hollow tile has already cracked or is too damaged to re-bed, we replace it with a matching tile.",
+          "If replacement is appropriate, confirm the availability and appearance of replacement tiles; an exact match may not be possible.",
       },
       {
         title: "Coordinate with waterproofing for moisture",
         description:
-          "Where hollowness is caused by moisture, we help trace the source so the fix addresses the reason rather than just the symptom.",
+          "If moisture or seepage is present, arrange investigation of the source and discuss whether specialist work is needed before reinstating finishes.",
       },
     ],
     whenToCall: [
@@ -453,30 +453,30 @@ export const tilingProblems: ProblemDetail[] = [
       "You notice dampness or seepage near hollow tiles.",
     ],
     relatedServiceNote:
-      "Hollow tile repair is a tiling task. Where moisture is involved, we coordinate with our waterproofing team to fix the source.",
+      "Describe the damage and any moisture when requesting an assessment. Confirm the scope and specialist availability before agreeing to work.",
     processTitle: "How We Fix Hollow Tiles",
     processIntro:
-      "Fixing hollow tiles comes down to rebonding the tile to a sound base. This is how we work through it.",
+      "The appropriate response depends on the assessment. Discuss the findings and proposed scope before any tiles are removed.",
     processSteps: [
       {
-        title: "Map the hollow area",
+        title: "Assess the affected area",
         description:
-          "We tap the surface to identify the extent of the hollowness and any tiles that are already compromised.",
+          "Inspect visible damage, movement and moisture; sound differences may be noted but do not establish bonding condition.",
       },
       {
-        title: "Lift the affected tiles",
+        title: "Agree whether removal is needed",
         description:
-          "Hollow tiles are carefully lifted, with minimal damage to the surrounding tiles and base.",
+          "If removal is proposed, discuss the affected area, the risk to adjacent finishes and whether replacement tiles are available.",
       },
       {
         title: "Re-prepare the bed",
         description:
-          "Old adhesive is cleaned off and the base levelled so the tile can bond across its full surface.",
+          "If tiles are removed, assess and prepare the exposed substrate for the selected installation system.",
       },
       {
         title: "Reset and grout",
         description:
-          "Tiles are reset flush with fresh adhesive and the joints are regrouted to seal the surface.",
+          "If reinstatement is agreed, discuss suitable materials, joints and finish. Grout alone is not a waterproofing system.",
       },
     ],
     propertyTypesIntro:
@@ -485,27 +485,27 @@ export const tilingProblems: ProblemDetail[] = [
       {
         question: "How do I check for hollow tiles at home?",
         answer:
-          "Lightly tap the tile with a hard object such as the handle of a screwdriver. A solid, dull sound means the tile is bonded; a hollow, drumming sound indicates a gap beneath it.",
+          "A difference in sound alone cannot establish whether a tile is bonded. Note any visible movement, cracks, raised edges or moisture and arrange an assessment; avoid walking on loose or sharp tiles.",
       },
       {
         question: "Do all hollow tiles need to be replaced?",
         answer:
-          "Not necessarily. Many hollow tiles can be lifted and re-bedded. We only replace a tile if it is cracked or too damaged to re-set.",
+          "Not necessarily. Sound alone does not determine whether monitoring, repair or replacement is suitable; the decision depends on inspection, safety and the condition of the installation.",
       },
       {
         question: "Is a hollow tile dangerous?",
         answer:
-          "Not an immediate safety issue, but a hollow tile is weak and can crack under load, and it can let moisture through in wet areas. It is best addressed early.",
+          "Sound alone does not establish the risk. Loose, raised or broken tiles can cause injury or trips; keep clear and arrange assessment, especially where moisture or changes are visible.",
       },
       {
         question: "Can hollow tiles be fixed by injecting adhesive underneath?",
         answer:
-          "Injecting adhesive is often not reliable for established hollow tiles. Lifting and re-bedding gives a much stronger, longer-lasting bond.",
+          "Repair methods depend on the tile, substrate and cause. Ask a qualified tiling professional to assess the area and explain the options and limitations before agreeing to work.",
       },
       {
         question: "If a whole floor sound hollow, what should I do?",
         answer:
-          "That points to a bedding or adhesion failure across the floor rather than a single tile. We recommend a professional assessment before deciding on repairs.",
+          "A wide area of different-sounding tiles does not by itself identify a failure. Seek an assessment of the floor, visible damage and any moisture before deciding on repair or replacement.",
       },
     ],
     relatedProblems: [

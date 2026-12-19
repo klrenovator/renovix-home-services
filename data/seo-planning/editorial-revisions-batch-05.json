@@ -1,0 +1,44 @@
+{
+  "status": "pending owner, qualified technical and professional language review",
+  "revisions": [
+    {
+      "sourceFile": "data/service-content/general-renovation.ts",
+      "previousText": "Clear scope and realistic timelines before work begins — no surprises mid-project.",
+      "revisedText": "Agree a written scope and discuss how unforeseen conditions, timing and changes will be handled."
+    },
+    {
+      "sourceFile": "data/service-content/general-renovation.ts",
+      "previousText": "The per-sqft bands above are a budgeting tool, not a quotation — your scope picks the band, not your floor area alone. Three things move a number the most: layout changes, because hacking and new partitions add structural work; wet areas, where plumbing, waterproofing and tiling trades stack on top of each other; and built-in joinery, which prices by the foot run rather than by appearance. The discipline that keeps a renovation predictable is agreed before day one — a defined scope, a phase order, and a clear written line between what is and is not included.",
+      "revisedText": "Floor area alone cannot determine a renovation price. Scope, existing conditions, materials, access and the trades involved all matter. Layout changes may require assessment and approvals; not every partition is structural. Ask for a written breakdown of inclusions, exclusions and how unforeseen work will be approved."
+    },
+    {
+      "sourceFile": "data/service-content/general-renovation.ts",
+      "previousText": "Not all walls. Some walls are load-bearing and should only be altered after proper assessment. We can advise on the checks required before any wall removal is planned.",
+      "revisedText": "Do not assume a wall can be removed. Have the proposed change assessed by an appropriately qualified professional and obtain any applicable management and authority approvals before work begins."
+    },
+    {
+      "sourceFile": "data/service-content/translations/ms/general-renovation.ts",
+      "previousText": "Tidak. Dinding struktur dan dinding ricih tidak boleh dibuang. Kami memeriksa jenis dinding dahulu dan cadangkan alternatif jika dinding yang anda mahu buka itu adalah struktur.",
+      "revisedText": "Jangan anggap sesuatu dinding boleh dibuang. Dapatkan penilaian profesional yang berkelayakan sewajarnya dan semua kelulusan pengurusan serta pihak berkuasa yang berkenaan sebelum kerja bermula."
+    },
+    {
+      "sourceFile": "data/service-content/translations/zh/general-renovation.ts",
+      "previousText": "不行。结构墙与剪力墙不能拆除。我们会先确认墙体性质，若您想打开的正好是结构墙，我们会提出替代方案。",
+      "revisedText": "不要假定墙体可以拆除。开工前应由具备适当资格的专业人士评估拟议改动，并取得适用的管理层及主管机关批准。"
+    }
+  ],
+  "additions": [
+    {
+      "sourceFile": "data/service-content/general-renovation.ts",
+      "insertedText": "{\n      question: \"How can I compare renovation quotations?\",\n      answer: \"Compare the rooms and tasks included, material specifications, protection and disposal, access restrictions and handover. Ask how concealed conditions and changes will be documented, priced and approved before extra work starts. A lower total may exclude items included elsewhere; request clarification in writing.\",\n    },"
+    },
+    {
+      "sourceFile": "data/service-content/translations/ms/general-renovation.ts",
+      "insertedText": "{ question: \"Bagaimana saya membandingkan sebut harga renovasi?\", answer: \"Bandingkan ruang dan tugas yang termasuk, spesifikasi bahan, perlindungan dan pembuangan sisa, sekatan akses serta serahan. Tanya bagaimana keadaan tersembunyi dan perubahan akan didokumenkan, diberi harga dan diluluskan sebelum kerja tambahan bermula. Jumlah yang lebih rendah mungkin tidak merangkumi perkara yang termasuk dalam sebut harga lain; minta penjelasan bertulis.\" },"
+    },
+    {
+      "sourceFile": "data/service-content/translations/zh/general-renovation.ts",
+      "insertedText": "{ question: \"如何比较装修报价？\", answer: \"比较所包含的房间和工作、材料规格、保护及废料清运、出入限制和移交安排。询问隐蔽状况与变更如何记录、计价，以及额外工作开始前如何获得批准。较低总价可能不包含其他报价中的项目；请要求书面澄清。\" },"
+    }
+  ]
+}

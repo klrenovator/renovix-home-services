@@ -1,0 +1,99 @@
+{
+  "status": "pending technical, business and professional language review",
+  "revisions": [
+    {
+      "sourceFile": "data/sub-services/content/tiling.ts",
+      "previousText": "Porcelain is denser and less absorbent than ceramic, which makes it hard-wearing but also less forgiving: it needs a properly prepared bed and full adhesive coverage, or it sounds hollow within a year.",
+      "revisedText": "Porcelain generally absorbs less water than non-porcelain ceramic, but suitability depends on the specific product and intended use. Check the manufacturer’s specifications, substrate and installation system; tile alone is not a waterproofing system."
+    },
+    {
+      "sourceFile": "data/sub-services/content/tiling.ts",
+      "previousText": "Porselin lebih padat dan kurang menyerap berbanding seramik, menjadikannya tahan lasak tetapi kurang bertolak ansur: ia perlukan alas disediakan dengan betul dan liputan pelekat penuh, atau ia berbunyi kosong dalam setahun.",
+      "revisedText": "Porselin umumnya menyerap kurang air berbanding seramik bukan porselin, tetapi kesesuaian bergantung pada produk dan penggunaannya. Semak spesifikasi pengilang, substrat dan sistem pemasangan; jubin sahaja bukan sistem kalis air."
+    },
+    {
+      "sourceFile": "data/sub-services/content/tiling.ts",
+      "previousText": "瓷质砖比陶质砖更致密、吸水率更低，因此耐用，但也更不容错：它需要处理妥当的基层与满浆铺贴，否则一年内就会敲出空鼓声。",
+      "revisedText": "瓷质砖的吸水率一般低于非瓷质陶砖，但是否适用仍取决于具体产品和用途。请核对厂家规格、基层和铺贴系统；瓷砖本身并非防水系统。"
+    },
+    {
+      "sourceFile": "data/sub-services/content/tiling.ts",
+      "previousText": "A hollow sound means there is a void under the tile with no adhesive. That tile has nothing supporting it, so a dropped pan or a heavy point load cracks it, and the edges eventually lift. It is the single clearest sign that adhesive coverage was skimped on.",
+      "revisedText": "A hollow sound can have several causes and does not by itself prove poor adhesion or predict failure. If tiles are loose, cracked or changing, arrange an assessment of the floor and underlying conditions before choosing a repair."
+    },
+    {
+      "sourceFile": "data/sub-services/content/tiling.ts",
+      "previousText": "Bunyi kosong bermakna ada rongga di bawah jubin tanpa pelekat. Jubin itu tiada sokongan, jadi periuk terjatuh atau beban titik berat akan meretakkannya, dan tepinya akhirnya terangkat. Ia tanda paling jelas liputan pelekat dijimatkan.",
+      "revisedText": "Bunyi kosong boleh mempunyai beberapa punca dan dengan sendirinya tidak membuktikan lekatan lemah atau meramalkan kerosakan. Jika jubin longgar, retak atau berubah, dapatkan penilaian lantai dan keadaan di bawahnya sebelum memilih pembaikan."
+    },
+    {
+      "sourceFile": "data/sub-services/content/tiling.ts",
+      "previousText": "空鼓声代表砖底下有一块没有粘结剂的空腔。那块砖底下没有支撑，掉个锅子或压到重物就会裂，边角最终会翘起。这是粘结剂用量被省掉最明显的迹象。",
+      "revisedText": "空鼓声可能有多种原因，单凭声音不能证明粘结不良或预测瓷砖何时损坏。如果瓷砖松动、开裂或出现变化，应先评估地面及底层状况，再决定如何修复。"
+    },
+    {
+      "sourceFile": "data/sub-services/content/tiling.ts",
+      "previousText": "We tap through the finished floor to confirm there are no hollow spots.",
+      "revisedText": "Discuss the agreed inspection and handover checks; sound alone does not confirm the condition beneath a tile."
+    },
+    {
+      "sourceFile": "data/sub-services/content/tiling.ts",
+      "previousText": "Kami mengetuk seluruh lantai siap untuk mengesahkan tiada bahagian kosong.",
+      "revisedText": "Bincangkan pemeriksaan dan semakan serahan yang dipersetujui; bunyi sahaja tidak mengesahkan keadaan di bawah jubin."
+    },
+    {
+      "sourceFile": "data/sub-services/content/tiling.ts",
+      "previousText": "对完工地面逐块敲检，确认没有空鼓。",
+      "revisedText": "商定检查及移交时的核查内容；单凭声音不能确认砖底状况。"
+    },
+    {
+      "sourceFile": "data/sub-services/content/tiling.ts",
+      "previousText": "Sometimes, if the existing tiles are firmly bonded, the floor level can rise, and doors still clear. It saves hacking cost. But if any existing tile is hollow or loose, tiling over it just carries the fault upward, and we would recommend hacking off instead.",
+      "revisedText": "Sometimes, but the existing surface, levels, doors and compatibility of the proposed installation system need assessment first. Loose or damaged tiles and underlying defects need investigation; the appropriate preparation or removal depends on the findings."
+    },
+    {
+      "sourceFile": "data/sub-services/content/tiling.ts",
+      "previousText": "Kadangkala, jika jubin sedia ada terikat kukuh, aras lantai boleh naik, dan pintu masih boleh dibuka. Ia menjimatkan kos memecah. Tetapi jika ada jubin sedia ada yang kosong atau longgar, memasang di atasnya hanya membawa kecacatan itu ke atas, dan kami akan sarankan memecah sebaliknya.",
+      "revisedText": "Kadangkala boleh, tetapi permukaan sedia ada, aras, pintu dan keserasian sistem pemasangan perlu dinilai dahulu. Jubin longgar atau rosak dan kecacatan di bawahnya perlu disiasat; penyediaan atau pembuangan bergantung pada hasil penilaian."
+    },
+    {
+      "sourceFile": "data/sub-services/content/tiling.ts",
+      "previousText": "有时可以，前提是旧砖粘结牢固、地面标高允许抬高，而且门扇仍开得过去，这样能省下敲除费用。但只要有旧砖空鼓或松动，铺在上面只是把毛病带到新面层，那种情况我们会建议敲除重铺。",
+      "revisedText": "有时可以，但需先评估现有表面、地面标高、门扇以及拟用铺贴系统的兼容性。松动或破损的砖及底层缺陷需要调查；如何处理基层或拆除旧砖应视评估结果而定。"
+    },
+    {
+      "sourceFile": "data/sub-services/content/tiling.ts",
+      "previousText": "Ceramic is the common, cost-effective choice; porcelain is denser and better for heavy use or moisture.",
+      "revisedText": "Compare the specific products’ stated suitability for the surface, traffic and expected wet conditions; neither label alone guarantees performance."
+    },
+    {
+      "sourceFile": "data/sub-services/content/tiling.ts",
+      "previousText": "Adhesive is combed and back-buttered where needed so there are no voids.",
+      "revisedText": "Select and apply adhesive appropriate to the tile, substrate and exposure, following the relevant product and installation guidance."
+    },
+    {
+      "sourceFile": "data/sub-services/content/tiling.ts",
+      "previousText": "Pelekat disikat dan disapu belakang jika perlu supaya tiada rongga.",
+      "revisedText": "Pilih dan gunakan pelekat yang sesuai dengan jubin, substrat dan pendedahan, mengikut panduan produk dan pemasangan yang berkaitan."
+    },
+    {
+      "sourceFile": "data/sub-services/content/tiling.ts",
+      "previousText": "粘结剂梳理成条，必要时背面也刮浆，确保没有空腔。",
+      "revisedText": "根据瓷砖、基层及使用环境选择和使用粘结剂，并遵循相关产品和铺贴指南。"
+    }
+  ],
+  "additions": [
+    {
+      "sourceFile": "data/sub-services/content/tiling.ts",
+      "insertedText": "{ question: \"How should I choose between ceramic and porcelain?\", answer: \"Check the specific product’s suitability for the intended floor or wall, traffic and wet conditions, including its surface characteristics. Discuss substrate preparation and installation requirements with the installer. In wet areas, tiles and grout do not replace a suitable waterproofing and drainage system.\" },"
+    },
+    {
+      "sourceFile": "data/sub-services/content/tiling.ts",
+      "insertedText": "{ question: \"Bagaimana memilih antara jubin seramik dan porselin?\", answer: \"Semak kesesuaian produk untuk lantai atau dinding, trafik dan keadaan basah, termasuk ciri permukaannya. Bincangkan penyediaan substrat dan keperluan pemasangan dengan pemasang. Di kawasan basah, jubin dan grout tidak menggantikan sistem kalis air dan saliran yang sesuai.\" },"
+    },
+    {
+      "sourceFile": "data/sub-services/content/tiling.ts",
+      "insertedText": "{ question: \"如何选择陶质砖或瓷质砖？\", answer: \"请核对具体产品是否适用于拟铺设的地面或墙面、使用流量及潮湿状况，包括其表面特性。与铺贴人员讨论基层处理和施工要求。湿区的瓷砖与填缝不能替代合适的防水和排水系统。\" },"
+    }
+  ]
+}

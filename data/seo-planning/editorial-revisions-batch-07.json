@@ -1,0 +1,170 @@
+{
+  "status": "pending qualified technical, owner and professional language review",
+  "revisions": [
+    {
+      "sourceFile": "data/problem-content/tiling.ts",
+      "previousText": "A hollow tile is a sign that the bond beneath has failed. Renovix detects and fixes hollow tiles before they lift, crack or let water through.",
+      "revisedText": "A hollow sound alone does not confirm a failed bond. Assess any movement, cracking, lifting or moisture before deciding whether work is needed."
+    },
+    {
+      "sourceFile": "data/problem-content/tiling.ts",
+      "previousText": "A hollow tile — often called a drummy tile — is one where the adhesive has not fully bonded to the base, leaving a void between the tile and the screed. You usually do not see it: the tile looks normal from the top, but when you tap it, it gives a hollow, drum-like sound instead of the solid, dull tone of a well-bonded tile.",
+      "revisedText": "A tile may sound hollow or drum-like when tapped, but sound alone cannot identify its cause or confirm bond quality. Tile construction, substrate and installation can affect the sound; an assessment may be needed."
+    },
+    {
+      "sourceFile": "data/problem-content/tiling.ts",
+      "previousText": "Hollow tiles are the early warning stage of a loose or lifting tile. The tile still appears fine, but over time the void lets the tile flex, crack and eventually break or shift. In wet areas, the gap beneath a hollow tile also becomes a channel where moisture travels, which can lead to seepage and damage to the floor below. Catching hollow tiles early is the cheapest way to avoid a larger repair.",
+      "revisedText": "A change in sound is not proof that a tile will lift or crack. Loose, raised or cracked tiles can create sharp edges or a trip hazard; keep clear and arrange assessment. In wet areas, report moisture or seepage so the complete assembly can be investigated rather than assuming the sound identifies the source."
+    },
+    {
+      "sourceFile": "data/problem-content/tiling.ts",
+      "previousText": "Lightly tap the tile with a hard object such as the handle of a screwdriver. A solid, dull sound means the tile is bonded; a hollow, drumming sound indicates a gap beneath it.",
+      "revisedText": "A difference in sound alone cannot establish whether a tile is bonded. Note any visible movement, cracks, raised edges or moisture and arrange an assessment; avoid walking on loose or sharp tiles."
+    },
+    {
+      "sourceFile": "data/problem-content/tiling.ts",
+      "previousText": "Not an immediate safety issue, but a hollow tile is weak and can crack under load, and it can let moisture through in wet areas. It is best addressed early.",
+      "revisedText": "Sound alone does not establish the risk. Loose, raised or broken tiles can cause injury or trips; keep clear and arrange assessment, especially where moisture or changes are visible."
+    },
+    {
+      "sourceFile": "data/problem-content/tiling.ts",
+      "previousText": "That points to a bedding or adhesion failure across the floor rather than a single tile. We recommend a professional assessment before deciding on repairs.",
+      "revisedText": "A wide area of different-sounding tiles does not by itself identify a failure. Seek an assessment of the floor, visible damage and any moisture before deciding on repair or replacement."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/tiling.ts",
+      "previousText": "Jubin berongga bermakna ikatan di bawahnya sudah gagal. Renovix mengesan dan membaikinya sebelum ia terangkat, retak atau membenarkan air masuk.",
+      "revisedText": "Bunyi kosong sahaja tidak mengesahkan lekatan telah gagal. Nilai pergerakan, keretakan, bahagian terangkat atau kelembapan sebelum menentukan kerja yang diperlukan."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/tiling.ts",
+      "previousText": "Jubin berongga ialah jubin yang pelekatnya tidak melekat penuh pada lapisan bawah, meninggalkan ruang kosong antara jubin dan screed. Dari atas ia kelihatan normal, tetapi apabila diketuk, bunyinya kosong seperti gendang berbanding bunyi padat jubin yang melekat sempurna.",
+      "revisedText": "Jubin boleh berbunyi kosong apabila diketuk, tetapi bunyi sahaja tidak mengenal pasti puncanya atau mengesahkan mutu lekatan. Jenis jubin, substrat dan pemasangan boleh mempengaruhi bunyi; penilaian mungkin diperlukan."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/tiling.ts",
+      "previousText": "Jubin berongga tidak selalunya perlu diganti serta-merta, tetapi ia lebih mudah retak, terangkat dan membenarkan air bergerak di bawah permukaan. Di kawasan basah, rongga itu menjadi laluan air yang tersembunyi.",
+      "revisedText": "Perubahan bunyi tidak membuktikan jubin akan terangkat atau retak. Jubin yang longgar, terangkat atau pecah boleh menyebabkan tersandung atau kecederaan; jauhi kawasan itu dan dapatkan penilaian. Laporkan kelembapan atau resapan supaya keseluruhan sistem dapat disiasat."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/tiling.ts",
+      "previousText": "Ketuk permukaan jubin dengan buku jari atau syiling dan dengar perbezaannya. Bunyi padat bermakna lekatan baik; bunyi kosong bermakna terdapat ruang di bawahnya.",
+      "revisedText": "Perbezaan bunyi sahaja tidak mengesahkan sama ada jubin melekat. Perhatikan pergerakan, retak, tepi terangkat atau kelembapan dan dapatkan penilaian; elakkan berjalan di atas jubin yang longgar atau tajam."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/tiling.ts",
+      "previousText": "Ia bukan bahaya serta-merta, tetapi jubin berongga lebih mudah pecah secara tiba-tiba dan meninggalkan tepi tajam.",
+      "revisedText": "Bunyi sahaja tidak menentukan risiko. Jubin yang longgar, terangkat atau pecah boleh menyebabkan kecederaan atau tersandung; jauhi kawasan itu dan dapatkan penilaian, terutama jika terdapat kelembapan atau perubahan."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/tiling.ts",
+      "previousText": "Itu menunjukkan masalah pemasangan atau screed yang meluas. Dalam kes begini, menjubin semula kawasan tersebut biasanya lebih menjimatkan berbanding pembaikan berulang.",
+      "revisedText": "Bunyi berbeza di kawasan luas tidak dengan sendirinya menunjukkan kerosakan. Dapatkan penilaian lantai, kerosakan yang kelihatan dan kelembapan sebelum memilih pembaikan atau penggantian."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/tiling.ts",
+      "previousText": "空鼓代表砖底的粘结已经失效。Renovix 会在瓷砖翘起、开裂或渗水之前找出并处理。",
+      "revisedText": "单凭空响不能确认砖底粘结失效。应评估是否有松动、开裂、翘起或潮湿，再决定是否需要维修。"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/tiling.ts",
+      "previousText": "空鼓瓷砖是指粘结剂没有与基面完全结合，砖与找平层之间留有空隙。从表面看不出来，但敲击时会发出像鼓一样的空响，而不是结实的闷声。",
+      "revisedText": "瓷砖敲击时可能发出空响，但单凭声音无法确定原因或粘结状况。瓷砖构造、基层和铺贴方式都可能影响声音；必要时应安排评估。"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/tiling.ts",
+      "previousText": "空鼓不一定要立刻更换，但它更容易开裂、翘起，也让水能在砖下流动。在潮湿区域，这个空隙就是一条隐藏的水路。",
+      "revisedText": "声音变化不代表瓷砖一定会翘起或开裂。松动、翘起或破损的砖可能造成绊倒或割伤；请避开并安排评估。湿区若有潮湿或渗水，应报告并调查整个构造，不要只凭声音判断水源。"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/tiling.ts",
+      "previousText": "用指节或硬币敲击砖面，比较声音差别。闷实代表粘结良好，空响代表底下有空隙。",
+      "revisedText": "单凭声音差异无法确认瓷砖是否粘牢。留意可见的松动、裂缝、翘边或潮湿并安排评估；避免踩踏松动或边缘锋利的瓷砖。"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/tiling.ts",
+      "previousText": "不算立即危险，但它更容易突然破裂，留下锐利的碎边。",
+      "revisedText": "单凭声音无法确定风险。松动、翘起或破损的瓷砖可能导致受伤或绊倒；请避开并安排评估，尤其是出现潮湿或变化时。"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/tiling.ts",
+      "previousText": "这代表铺贴或找平层存在大范围问题。这种情况下重铺通常比反复修补更划算。",
+      "revisedText": "大范围声音不同本身并不能证明发生故障。决定修补或重铺前，应先评估地面、可见损坏及潮湿情况。"
+    },
+    {
+      "sourceFile": "data/sub-services/content/tiling.ts",
+      "previousText": "Usually because there was a void under them. With no adhesive supporting the tile, a point load cracks it. Occasionally it is movement in the substrate or a missing expansion joint. We tap the surrounding tiles because if the voids are widespread, patching a few is only a short reprieve.",
+      "revisedText": "Cracks can have different causes, including impact, movement or installation conditions. Inspect the tile and surrounding area before choosing a repair; sound alone cannot establish the cause."
+    },
+    {
+      "sourceFile": "data/sub-services/content/tiling.ts",
+      "previousText": "Biasanya kerana ada rongga di bawahnya. Tanpa pelekat menyokong jubin, beban titik meretakkannya. Kadangkala ia pergerakan dalam substrat atau sambungan pengembangan yang tiada. Kami mengetuk jubin sekeliling kerana jika rongga meluas, menampal beberapa hanyalah penangguhan singkat.",
+      "revisedText": "Retak boleh mempunyai pelbagai punca, termasuk hentakan, pergerakan atau keadaan pemasangan. Periksa jubin dan kawasan sekeliling sebelum memilih pembaikan; bunyi sahaja tidak menentukan puncanya."
+    },
+    {
+      "sourceFile": "data/sub-services/content/tiling.ts",
+      "previousText": "多半是因为它们底下有空腔。没有粘结剂支撑，受到点状荷载就会裂。偶尔也可能是基层位移或缺少伸缩缝。我们会敲检周边砖，因为如果空鼓范围很广，补几块只是短暂缓解。",
+      "revisedText": "开裂可能有多种原因，包括撞击、位移或铺贴状况。选择修复方式前应检查瓷砖及周围区域；单凭声音无法确定原因。"
+    },
+    {
+      "sourceFile": "data/sub-services/content/tiling.ts",
+      "previousText": "If the failures are isolated and the rest sounds solid, repair is much cheaper and makes sense. If tapping reveals hollow tiles across the area, you would be repairing repeatedly, and hacking off and retiling gives a better outcome for the money.",
+      "revisedText": "The choice depends on the extent of damage, underlying conditions, matching tiles and the costs of each option. Request an assessment and a written scope for repair or replacement; tapping alone cannot establish the condition beneath every tile."
+    },
+    {
+      "sourceFile": "data/sub-services/content/tiling.ts",
+      "previousText": "Jika kegagalan terpencil dan selebihnya berbunyi kukuh, pembaikan jauh lebih murah dan masuk akal. Jika ketukan mendedahkan jubin kosong merentasi kawasan, anda akan membaiki berulang kali, dan memecah serta menjubin semula memberi hasil lebih baik untuk wang itu.",
+      "revisedText": "Pilihan bergantung pada keluasan kerosakan, keadaan di bawah jubin, padanan jubin dan kos setiap pilihan. Minta penilaian serta skop bertulis untuk pembaikan atau penggantian; ketukan sahaja tidak mengesahkan keadaan di bawah setiap jubin."
+    },
+    {
+      "sourceFile": "data/sub-services/content/tiling.ts",
+      "previousText": "如果只是零星失效、其余敲起来都实，修补便宜得多，也合理。若敲检发现整片都空鼓，您只会不停地修；敲除重铺才是这笔钱更好的去处。",
+      "revisedText": "选择取决于损坏范围、底层状况、配砖情况及各方案费用。请先评估并索取修补或更换的书面范围；单凭敲击不能确认每块砖的底层状况。"
+    },
+    {
+      "sourceFile": "data/problem-content/tiling.ts",
+      "previousText": "Hollow or drumming tiles in Kuala Lumpur & Selangor — what they mean, common causes, warning signs, solutions and when to call a tiling professional. Fix hollow tiles before they crack.",
+      "revisedText": "Hollow-sounding tiles in Kuala Lumpur & Selangor: understand possible causes, warning signs and why assessment matters before choosing a repair."
+    },
+    {
+      "sourceFile": "data/problem-content/tiling.ts",
+      "previousText": "Fixing hollow tiles comes down to rebonding the tile to a sound base. This is how we work through it.",
+      "revisedText": "The appropriate response depends on the assessment. Discuss the findings and proposed scope before any tiles are removed."
+    },
+    {
+      "sourceFile": "data/problem-content/tiling.ts",
+      "previousText": "We tap the surface to map every hollow tile so repairs can be planned as a group rather than tile by tile.",
+      "revisedText": "An inspection can consider sound alongside movement, cracks, moisture and other visible conditions. Sound alone does not establish the underlying cause."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/tiling.ts",
+      "previousText": "Jubin berongga dikesan dan dibaiki di Kuala Lumpur & Selangor sebelum ia terangkat, retak atau membenarkan air masuk. Punca, tanda dan penyelesaian.",
+      "revisedText": "Jubin berbunyi kosong di Kuala Lumpur & Selangor: kemungkinan punca, tanda amaran dan kepentingan penilaian sebelum memilih pembaikan."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/tiling.ts",
+      "previousText": "Memetakan kawasan berongga dahulu mengelakkan kerja diulang beberapa kali.",
+      "revisedText": "Tindakan yang sesuai bergantung pada penilaian. Bincangkan penemuan dan skop yang dicadangkan sebelum sebarang jubin diangkat."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/tiling.ts",
+      "previousText": "Kami mengetuk seluruh lantai untuk memetakan sejauh mana kawasan berongga sebelum mencadangkan skop kerja.",
+      "revisedText": "Pemeriksaan boleh menilai bunyi bersama pergerakan, retak, kelembapan dan keadaan yang kelihatan. Bunyi sahaja tidak menentukan punca."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/tiling.ts",
+      "previousText": "在吉隆坡与雪兰莪检测并处理空鼓瓷砖，避免翘起、开裂与渗水。了解成因、警示迹象与解决方式。",
+      "revisedText": "了解吉隆坡与雪兰莪瓷砖空响的可能原因、警示迹象，以及选择维修方式前进行评估的重要性。"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/tiling.ts",
+      "previousText": "先把空鼓范围摸清楚，才不会反复施工。",
+      "revisedText": "处理方式应视评估结果而定。拆除瓷砖前，请先讨论检查结果及拟议工作范围。"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/tiling.ts",
+      "previousText": "敲击整片区域，先把空鼓范围标注出来，再确定施工范围。",
+      "revisedText": "检查时可结合声音、松动、裂缝、潮湿及其他可见状况；单凭声音不能确定根本原因。"
+    }
+  ]
+}

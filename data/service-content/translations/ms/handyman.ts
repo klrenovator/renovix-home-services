@@ -8,7 +8,7 @@ export const translation: ServiceTranslation = {
   h1: "Servis Handyman & Pembaikan Rumah di Kuala Lumpur & Selangor",
   intro: [
     "Kebanyakan rumah mempunyai senarai kerja kecil yang tertangguh: pintu yang tersangkut, kunci yang keras, TV yang belum dilekapkan, rak yang belum dipasang dan beberapa lubang di dinding yang perlu ditampal.",
-    "Renovix mengendalikan kerja-kerja kecil ini dalam satu lawatan untuk rumah, kondominium dan pejabat kecil di Kuala Lumpur, Selangor dan Lembah Klang. Jika sesuatu kerja itu ternyata lebih besar daripada kerja handyman, kami akan berterus terang dan cadangkan skop yang betul seperti [kerja elektrik](/services/electrical) atau [kerja paip](/services/plumbing).",
+    "Senaraikan kerja yang diperlukan dan sahkan ketersediaan untuk lokasi anda. Bilangan lawatan bergantung pada skop, akses dan bahan. Kerja [elektrik](/services/electrical) memerlukan pihak yang berkelayakan sewajarnya; keperluan [paip](/services/plumbing) pula bergantung pada tugas dan keadaan tapak.",
   ],
   overviewTitle: "Kerja Pembaikan & Pemasangan Kecil di Rumah",
   overviewIntro:
@@ -79,11 +79,13 @@ export const translation: ServiceTranslation = {
     "Servis handyman tersedia di seluruh Kuala Lumpur, Selangor dan Lembah Klang untuk rumah, unit sewa dan pejabat kecil.",
   faqs: [
     { question: "Kerja apa yang termasuk dalam servis handyman?", answer: "Kerja pemasangan dan pembaikan kecil seperti melekap TV, memasang rak dan langsir, memasang perabot, melaraskan pintu, menukar kunci, menampal dinding serta pembaikan paip dan elektrik yang mudah." },
-    { question: "Boleh saya tempah beberapa kerja kecil dalam satu lawatan?", answer: "Boleh, dan itu memang cara paling praktikal. Hantar senarai kerja anda supaya kami boleh anggarkan masa yang diperlukan dan menyiapkan sebanyak mungkin dalam satu lawatan." },
+    { question: "Boleh saya tempah beberapa kerja kecil dalam satu lawatan?", answer: "Hantar senarai kerja untuk perbincangan. Sama ada kerja boleh digabungkan bergantung pada skop, alat ganti, akses dan keperluan pakar; sahkan bilangan lawatan dan sebut harga sebelum kerja bermula." },
     { question: "Boleh lekap TV pada dinding papan gypsum?", answer: "Boleh, tetapi ia bergantung pada kedudukan rangka di sebalik papan dan berat TV. Kami akan periksa dinding dahulu dan gunakan penambat yang sesuai, atau cadangkan lokasi lain jika dinding itu tidak selamat." },
     { question: "Perlukah saya sediakan bahan dan kelengkapan?", answer: "Untuk barang khusus seperti kunci, rak atau bracket TV pilihan anda, lebih baik anda sediakan. Untuk kelengkapan asas dan bahan tampalan, kami boleh bawa sendiri." },
-    { question: "Adakah kerja elektrik dan paip kecil termasuk?", answer: "Ya, untuk kerja mudah seperti menukar suis, soket, lekapan lampu atau pili. Untuk kerja yang lebih besar, kami akan uruskan sebagai kerja elektrik atau kerja paip yang sewajarnya." },
+    { question: "Adakah kerja elektrik dan paip kecil termasuk?", answer: "Terangkan kerja yang diperlukan untuk mengesahkan skop dan ketersediaan. Kerja elektrik, termasuk perubahan suis atau lekapan, memerlukan pihak yang berkelayakan sewajarnya. Keperluan kerja paip bergantung pada tugas dan keadaan tapak." },
     { question: "Boleh pasang perabot dari mana-mana jenama?", answer: "Boleh, selagi arahan dan komponen lengkap. Beritahu kami bilangan dan jenis perabot supaya kami boleh anggarkan masa dengan tepat." },
+    { question: "Apa perlu disediakan untuk penyelenggaraan rumah sewa?", answer: "Terangkan masalah yang dilaporkan dan persetujui akses bersama penghuni serta pihak yang bertanggungjawab. Semak syarat sewaan dan peraturan bangunan, dan kongsi gambar hanya dengan kebenaran yang sesuai. Minta skop dan sebut harga bertulis sebelum kerja bermula." },
+    { question: "Bagaimana merancang penyelenggaraan di pejabat yang sedang digunakan?", answer: "Bincangkan akses, kawasan kerja, keperluan pengurusan dan masa dengan pihak yang bertanggungjawab. Pastikan laluan keluar tidak terhalang dan jangan ubah sistem keselamatan kebakaran sebagai pembaikan tidak formal. Bahaya segera memerlukan bantuan kecemasan yang sesuai, bukan sebut harga biasa." },
   ],
 
   materialsIntro:

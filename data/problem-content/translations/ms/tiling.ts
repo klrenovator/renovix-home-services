@@ -197,13 +197,13 @@ export const translations: ProblemTranslations = {
     name: "Masalah Jubin Berongga",
     title: "Renovix Home Services | Masalah Jubin Berongga di KL & Selangor",
     metaDescription:
-      "Jubin berongga dikesan dan dibaiki di Kuala Lumpur & Selangor sebelum ia terangkat, retak atau membenarkan air masuk. Punca, tanda dan penyelesaian.",
+      "Jubin berbunyi kosong di Kuala Lumpur & Selangor: kemungkinan punca, tanda amaran dan kepentingan penilaian sebelum memilih pembaikan.",
     h1: "Masalah Jubin Berongga",
     subtitle:
-      "Jubin berongga bermakna ikatan di bawahnya sudah gagal. Renovix mengesan dan membaikinya sebelum ia terangkat, retak atau membenarkan air masuk.",
+      "Bunyi kosong sahaja tidak mengesahkan lekatan telah gagal. Nilai pergerakan, keretakan, bahagian terangkat atau kelembapan sebelum menentukan kerja yang diperlukan.",
     whatItMeans: [
-      "Jubin berongga ialah jubin yang pelekatnya tidak melekat penuh pada lapisan bawah, meninggalkan ruang kosong antara jubin dan screed. Dari atas ia kelihatan normal, tetapi apabila diketuk, bunyinya kosong seperti gendang berbanding bunyi padat jubin yang melekat sempurna.",
-      "Jubin berongga tidak selalunya perlu diganti serta-merta, tetapi ia lebih mudah retak, terangkat dan membenarkan air bergerak di bawah permukaan. Di kawasan basah, rongga itu menjadi laluan air yang tersembunyi.",
+      "Jubin boleh berbunyi kosong apabila diketuk, tetapi bunyi sahaja tidak mengenal pasti puncanya atau mengesahkan mutu lekatan. Jenis jubin, substrat dan pemasangan boleh mempengaruhi bunyi; penilaian mungkin diperlukan.",
+      "Perubahan bunyi tidak membuktikan jubin akan terangkat atau retak. Jubin yang longgar, terangkat atau pecah boleh menyebabkan tersandung atau kecederaan; jauhi kawasan itu dan dapatkan penilaian. Laporkan kelembapan atau resapan supaya keseluruhan sistem dapat disiasat.",
     ],
     commonCauses: [
       "Pelekat yang tidak menutup seluruh belakang jubin semasa pemasangan.",
@@ -220,10 +220,10 @@ export const translations: ProblemTranslations = {
       "Grout retak atau tertanggal di sekeliling jubin yang kelihatan normal.",
     ],
     solutions: [
-      { title: "Tinjauan keseluruhan kawasan", description: "Kami mengetuk seluruh lantai untuk memetakan sejauh mana kawasan berongga sebelum mencadangkan skop kerja." },
-      { title: "Angkat dan lekat semula jubin berongga", description: "Jubin diangkat, lapisan disediakan semula dan jubin dipasang dengan liputan pelekat penuh." },
-      { title: "Ganti jubin yang retak atau rosak", description: "Jubin yang pecah semasa diangkat digantikan dengan padanan terdekat." },
-      { title: "Selaras dengan kerja kalis air", description: "Jika kelembapan menjadi punca, kerja kalis air diselaraskan sebelum jubin dipasang semula." },
+      { title: "Tinjauan keseluruhan kawasan", description: "Pemeriksaan boleh menilai bunyi bersama pergerakan, retak, kelembapan dan keadaan yang kelihatan. Bunyi sahaja tidak menentukan punca." },
+      { title: "Pertimbangkan pembaikan selepas penilaian", description: "Pembuangan dan pemasangan semula mungkin menjadi pilihan jika penilaian menyokongnya. Bincangkan kawasan terlibat, penyediaan substrat dan risikonya sebelum kerja bermula." },
+      { title: "Ganti jubin yang retak atau rosak", description: "Jika penggantian sesuai, sahkan ketersediaan dan rupa jubin ganti; padanan tepat mungkin tidak tersedia." },
+      { title: "Selaras dengan kerja kalis air", description: "Jika terdapat kelembapan atau resapan, dapatkan siasatan punca dan bincangkan keperluan kerja pakar sebelum kemasan dipasang semula." },
     ],
     whenToCall: [
       "Bunyi kosong kedengaran di kawasan yang luas.",
@@ -232,21 +232,21 @@ export const translations: ProblemTranslations = {
       "Anda melihat kelembapan atau resapan berhampiran jubin berongga.",
     ],
     relatedServiceNote:
-      "Pasukan jubin kami mengendalikan kerja ini, dengan sokongan kerja kalis air apabila rongga itu berkaitan dengan kelembapan.",
+      "Terangkan kerosakan dan sebarang kelembapan apabila meminta penilaian. Sahkan skop dan ketersediaan pakar sebelum bersetuju dengan kerja.",
     processTitle: "Cara Kami Membaiki Jubin Berongga",
-    processIntro: "Memetakan kawasan berongga dahulu mengelakkan kerja diulang beberapa kali.",
+    processIntro: "Tindakan yang sesuai bergantung pada penilaian. Bincangkan penemuan dan skop yang dicadangkan sebelum sebarang jubin diangkat.",
     processSteps: [
-      { title: "Petakan kawasan berongga", description: "Setiap jubin diketuk dan kawasan berongga ditanda." },
-      { title: "Angkat jubin terjejas", description: "Jubin diangkat dengan berhati-hati supaya boleh digunakan semula jika elok." },
-      { title: "Sediakan semula lapisan", description: "Pelekat lama dibersihkan dan permukaan diratakan." },
-      { title: "Pasang semula dan grout", description: "Jubin dipasang dengan liputan penuh, kemudian di-grout dan dibersihkan." },
+      { title: "Nilai kawasan terjejas", description: "Periksa kerosakan, pergerakan dan kelembapan yang kelihatan; perbezaan bunyi boleh dicatat tetapi tidak mengesahkan keadaan lekatan." },
+      { title: "Persetujui sama ada perlu ditanggalkan", description: "Jika pembuangan dicadangkan, bincangkan kawasan terlibat, risiko kepada kemasan bersebelahan dan ketersediaan jubin ganti." },
+      { title: "Sediakan semula lapisan", description: "Jika jubin ditanggalkan, nilai dan sediakan substrat yang terdedah untuk sistem pemasangan yang dipilih." },
+      { title: "Pasang semula dan grout", description: "Jika pemasangan semula dipersetujui, bincangkan bahan, sambungan dan kemasan yang sesuai. Grout sahaja bukan sistem kalis air." },
     ],
     faqs: [
-      { question: "Bagaimana saya boleh menyemak jubin berongga sendiri?", answer: "Ketuk permukaan jubin dengan buku jari atau syiling dan dengar perbezaannya. Bunyi padat bermakna lekatan baik; bunyi kosong bermakna terdapat ruang di bawahnya." },
-      { question: "Adakah semua jubin berongga perlu diganti?", answer: "Tidak. Jubin berongga yang masih rata, tidak retak dan berada di kawasan kering boleh dipantau. Yang berada di kawasan basah atau sudah bergerak patut dibaiki." },
-      { question: "Adakah jubin berongga berbahaya?", answer: "Ia bukan bahaya serta-merta, tetapi jubin berongga lebih mudah pecah secara tiba-tiba dan meninggalkan tepi tajam." },
-      { question: "Boleh rongga diisi dengan menyuntik pelekat?", answer: "Kaedah suntikan wujud, tetapi hasilnya tidak konsisten kerana sukar memastikan pelekat mengisi seluruh rongga. Mengangkat dan melekat semula lebih boleh diharap." },
-      { question: "Jika keseluruhan lantai berbunyi kosong, apa patut saya buat?", answer: "Itu menunjukkan masalah pemasangan atau screed yang meluas. Dalam kes begini, menjubin semula kawasan tersebut biasanya lebih menjimatkan berbanding pembaikan berulang." },
+      { question: "Bagaimana saya boleh menyemak jubin berongga sendiri?", answer: "Perbezaan bunyi sahaja tidak mengesahkan sama ada jubin melekat. Perhatikan pergerakan, retak, tepi terangkat atau kelembapan dan dapatkan penilaian; elakkan berjalan di atas jubin yang longgar atau tajam." },
+      { question: "Adakah semua jubin berongga perlu diganti?", answer: "Tidak semestinya. Bunyi sahaja tidak menentukan sama ada pemantauan, pembaikan atau penggantian sesuai; keputusan bergantung pada pemeriksaan, keselamatan dan keadaan pemasangan." },
+      { question: "Adakah jubin berongga berbahaya?", answer: "Bunyi sahaja tidak menentukan risiko. Jubin yang longgar, terangkat atau pecah boleh menyebabkan kecederaan atau tersandung; jauhi kawasan itu dan dapatkan penilaian, terutama jika terdapat kelembapan atau perubahan." },
+      { question: "Boleh rongga diisi dengan menyuntik pelekat?", answer: "Kaedah pembaikan bergantung pada jubin, substrat dan punca. Minta profesional jubin yang berkelayakan menilai kawasan serta menerangkan pilihan dan batasannya sebelum bersetuju dengan kerja." },
+      { question: "Jika keseluruhan lantai berbunyi kosong, apa patut saya buat?", answer: "Bunyi berbeza di kawasan luas tidak dengan sendirinya menunjukkan kerosakan. Dapatkan penilaian lantai, kerosakan yang kelihatan dan kelembapan sebelum memilih pembaikan atau penggantian." },
     ],
   },
   "uneven-tiles": {

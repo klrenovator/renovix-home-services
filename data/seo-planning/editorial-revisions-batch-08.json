@@ -1,0 +1,200 @@
+{
+  "status": "pending qualified technical, owner and professional language review",
+  "revisions": [
+    {
+      "sourceFile": "data/problem-content/tiling.ts",
+      "previousText": "Lift and re-bed hollow tiles",
+      "revisedText": "Consider repair after assessment"
+    },
+    {
+      "sourceFile": "data/problem-content/tiling.ts",
+      "previousText": "Hollow tiles are lifted, the old adhesive cleaned off, and the base re-prepared with fresh adhesive so the tile bonds firmly.",
+      "revisedText": "Removal and re-bedding may be options where assessment supports them. Discuss the affected area, substrate preparation and any associated risks before work begins."
+    },
+    {
+      "sourceFile": "data/problem-content/tiling.ts",
+      "previousText": "Where a hollow tile has already cracked or is too damaged to re-bed, we replace it with a matching tile.",
+      "revisedText": "If replacement is appropriate, confirm the availability and appearance of replacement tiles; an exact match may not be possible."
+    },
+    {
+      "sourceFile": "data/problem-content/tiling.ts",
+      "previousText": "Where hollowness is caused by moisture, we help trace the source so the fix addresses the reason rather than just the symptom.",
+      "revisedText": "If moisture or seepage is present, arrange investigation of the source and discuss whether specialist work is needed before reinstating finishes."
+    },
+    {
+      "sourceFile": "data/problem-content/tiling.ts",
+      "previousText": "Hollow tile repair is a tiling task. Where moisture is involved, we coordinate with our waterproofing team to fix the source.",
+      "revisedText": "Describe the damage and any moisture when requesting an assessment. Confirm the scope and specialist availability before agreeing to work."
+    },
+    {
+      "sourceFile": "data/problem-content/tiling.ts",
+      "previousText": "Map the hollow area",
+      "revisedText": "Assess the affected area"
+    },
+    {
+      "sourceFile": "data/problem-content/tiling.ts",
+      "previousText": "We tap the surface to identify the extent of the hollowness and any tiles that are already compromised.",
+      "revisedText": "Inspect visible damage, movement and moisture; sound differences may be noted but do not establish bonding condition."
+    },
+    {
+      "sourceFile": "data/problem-content/tiling.ts",
+      "previousText": "Lift the affected tiles",
+      "revisedText": "Agree whether removal is needed"
+    },
+    {
+      "sourceFile": "data/problem-content/tiling.ts",
+      "previousText": "Hollow tiles are carefully lifted, with minimal damage to the surrounding tiles and base.",
+      "revisedText": "If removal is proposed, discuss the affected area, the risk to adjacent finishes and whether replacement tiles are available."
+    },
+    {
+      "sourceFile": "data/problem-content/tiling.ts",
+      "previousText": "Old adhesive is cleaned off and the base levelled so the tile can bond across its full surface.",
+      "revisedText": "If tiles are removed, assess and prepare the exposed substrate for the selected installation system."
+    },
+    {
+      "sourceFile": "data/problem-content/tiling.ts",
+      "previousText": "Tiles are reset flush with fresh adhesive and the joints are regrouted to seal the surface.",
+      "revisedText": "If reinstatement is agreed, discuss suitable materials, joints and finish. Grout alone is not a waterproofing system."
+    },
+    {
+      "sourceFile": "data/problem-content/tiling.ts",
+      "previousText": "Not necessarily. Many hollow tiles can be lifted and re-bedded. We only replace a tile if it is cracked or too damaged to re-set.",
+      "revisedText": "Not necessarily. Sound alone does not determine whether monitoring, repair or replacement is suitable; the decision depends on inspection, safety and the condition of the installation."
+    },
+    {
+      "sourceFile": "data/problem-content/tiling.ts",
+      "previousText": "Injecting adhesive is often not reliable for established hollow tiles. Lifting and re-bedding gives a much stronger, longer-lasting bond.",
+      "revisedText": "Repair methods depend on the tile, substrate and cause. Ask a qualified tiling professional to assess the area and explain the options and limitations before agreeing to work."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/tiling.ts",
+      "previousText": "Angkat dan lekat semula jubin berongga",
+      "revisedText": "Pertimbangkan pembaikan selepas penilaian"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/tiling.ts",
+      "previousText": "Jubin diangkat, lapisan disediakan semula dan jubin dipasang dengan liputan pelekat penuh.",
+      "revisedText": "Pembuangan dan pemasangan semula mungkin menjadi pilihan jika penilaian menyokongnya. Bincangkan kawasan terlibat, penyediaan substrat dan risikonya sebelum kerja bermula."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/tiling.ts",
+      "previousText": "Jubin yang pecah semasa diangkat digantikan dengan padanan terdekat.",
+      "revisedText": "Jika penggantian sesuai, sahkan ketersediaan dan rupa jubin ganti; padanan tepat mungkin tidak tersedia."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/tiling.ts",
+      "previousText": "Jika kelembapan menjadi punca, kerja kalis air diselaraskan sebelum jubin dipasang semula.",
+      "revisedText": "Jika terdapat kelembapan atau resapan, dapatkan siasatan punca dan bincangkan keperluan kerja pakar sebelum kemasan dipasang semula."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/tiling.ts",
+      "previousText": "Pasukan jubin kami mengendalikan kerja ini, dengan sokongan kerja kalis air apabila rongga itu berkaitan dengan kelembapan.",
+      "revisedText": "Terangkan kerosakan dan sebarang kelembapan apabila meminta penilaian. Sahkan skop dan ketersediaan pakar sebelum bersetuju dengan kerja."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/tiling.ts",
+      "previousText": "Petakan kawasan berongga",
+      "revisedText": "Nilai kawasan terjejas"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/tiling.ts",
+      "previousText": "Setiap jubin diketuk dan kawasan berongga ditanda.",
+      "revisedText": "Periksa kerosakan, pergerakan dan kelembapan yang kelihatan; perbezaan bunyi boleh dicatat tetapi tidak mengesahkan keadaan lekatan."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/tiling.ts",
+      "previousText": "Angkat jubin terjejas",
+      "revisedText": "Persetujui sama ada perlu ditanggalkan"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/tiling.ts",
+      "previousText": "Jubin diangkat dengan berhati-hati supaya boleh digunakan semula jika elok.",
+      "revisedText": "Jika pembuangan dicadangkan, bincangkan kawasan terlibat, risiko kepada kemasan bersebelahan dan ketersediaan jubin ganti."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/tiling.ts",
+      "previousText": "Pelekat lama dibersihkan dan permukaan diratakan.",
+      "revisedText": "Jika jubin ditanggalkan, nilai dan sediakan substrat yang terdedah untuk sistem pemasangan yang dipilih."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/tiling.ts",
+      "previousText": "Jubin dipasang dengan liputan penuh, kemudian di-grout dan dibersihkan.",
+      "revisedText": "Jika pemasangan semula dipersetujui, bincangkan bahan, sambungan dan kemasan yang sesuai. Grout sahaja bukan sistem kalis air."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/tiling.ts",
+      "previousText": "Tidak. Jubin berongga yang masih rata, tidak retak dan berada di kawasan kering boleh dipantau. Yang berada di kawasan basah atau sudah bergerak patut dibaiki.",
+      "revisedText": "Tidak semestinya. Bunyi sahaja tidak menentukan sama ada pemantauan, pembaikan atau penggantian sesuai; keputusan bergantung pada pemeriksaan, keselamatan dan keadaan pemasangan."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/tiling.ts",
+      "previousText": "Kaedah suntikan wujud, tetapi hasilnya tidak konsisten kerana sukar memastikan pelekat mengisi seluruh rongga. Mengangkat dan melekat semula lebih boleh diharap.",
+      "revisedText": "Kaedah pembaikan bergantung pada jubin, substrat dan punca. Minta profesional jubin yang berkelayakan menilai kawasan serta menerangkan pilihan dan batasannya sebelum bersetuju dengan kerja."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/tiling.ts",
+      "previousText": "取下重铺空鼓瓷砖",
+      "revisedText": "评估后考虑修复"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/tiling.ts",
+      "previousText": "取下瓷砖、重新处理基面，以满铺粘结剂重新贴回。",
+      "revisedText": "如评估认为合适，可考虑拆除并重新铺贴。开工前请讨论涉及范围、基层处理及相关风险。"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/tiling.ts",
+      "previousText": "拆除过程中破裂的瓷砖，以最接近的款式替换。",
+      "revisedText": "如适合更换，请确认替换砖的供应情况和外观；不一定能找到完全一致的款式。"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/tiling.ts",
+      "previousText": "若成因与潮气有关，先完成防水再铺回瓷砖。",
+      "revisedText": "如有潮湿或渗水，应安排调查来源，并在恢复饰面前讨论是否需要专业工程。"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/tiling.ts",
+      "previousText": "由瓷砖团队处理；若空鼓与潮气相关，会由防水工程一并跟进。",
+      "revisedText": "请求评估时请说明损坏和潮湿情况。确认工作范围及专业人员能否安排后再决定是否施工。"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/tiling.ts",
+      "previousText": "标出空鼓范围",
+      "revisedText": "评估受影响区域"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/tiling.ts",
+      "previousText": "逐片敲击，把空鼓区域标记出来。",
+      "revisedText": "检查可见损坏、松动及潮湿；声音差异可作记录，但不能确认粘结状况。"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/tiling.ts",
+      "previousText": "取下受影响瓷砖",
+      "revisedText": "商定是否需要拆除"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/tiling.ts",
+      "previousText": "小心取下，状况良好的瓷砖可以再利用。",
+      "revisedText": "如建议拆除，请讨论涉及范围、相邻饰面的损坏风险及替换砖供应情况。"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/tiling.ts",
+      "previousText": "清除旧粘结剂并整平表面。",
+      "revisedText": "如需拆砖，应评估并处理露出的基层，使其适合所选铺贴系统。"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/tiling.ts",
+      "previousText": "以满铺粘结剂铺回，再填缝清洁。",
+      "revisedText": "如同意恢复铺贴，请讨论合适的材料、接缝及饰面。填缝剂本身不是防水系统。"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/tiling.ts",
+      "previousText": "不必。位于干燥区域、平整且未开裂的空鼓瓷砖可以先观察；潮湿区域或已经移动的则应处理。",
+      "revisedText": "不一定。单凭声音不能确定应观察、修补还是更换；决定取决于检查、安全情况和铺贴状况。"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/tiling.ts",
+      "previousText": "有这种做法，但效果不稳定，很难确保胶液填满整个空隙。取下重贴更可靠。",
+      "revisedText": "维修方法取决于瓷砖、基层及原因。请有适当资质的瓷砖专业人员评估区域并说明各选项及限制，再决定是否施工。"
+    }
+  ]
+}
