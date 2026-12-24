@@ -1,0 +1,383 @@
+{
+  "status": "pending technical, business and professional language review",
+  "revisions": [
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "A water stain is a moisture mark that should be traced, not just painted over. Renovix finds the cause and restores a clean surface.",
+      "revisedText": "A stain may have several causes and can need investigation before refinishing. Keep clear of sagging ceilings and water near electrical equipment; seek professional help, or contact emergency services if there is immediate danger."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "Tompok air ialah kesan kelembapan yang patut dijejaki, bukan sekadar ditutup dengan cat. Renovix mencari puncanya dan memulihkan permukaan.",
+      "revisedText": "Tompok boleh mempunyai beberapa punca dan mungkin perlu disiasat sebelum kerja kemasan. Jauhi siling melendut dan air berhampiran peralatan elektrik; dapatkan bantuan profesional, atau hubungi perkhidmatan kecemasan jika ada bahaya segera."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "水渍是应该追查的潮气痕迹，而不是随手盖漆就好。Renovix 会找出原因，恢复干净的表面。",
+      "revisedText": "污渍可能有多种原因，翻新前可能需要调查。请远离下垂的天花板及电气设备附近的水，并寻求专业帮助；如有即时危险，请联系紧急服务。"
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "A water stain is a discolouration left on a wall or ceiling by moisture. It usually appears as a yellow-brown, ring-shaped or spreading mark, but can also be a darker damp patch. The stain is a remnant of water that has soaked into the surface, staining it as it dries. A water stain can be old and inactive, or active — still growing because there is a live leak feeding it.",
+      "revisedText": "Discolouration on a wall or ceiling may be associated with present or past moisture, but appearance alone cannot establish its source or whether moisture is ongoing."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "Tompok air ialah kesan berwarna kuning kecoklatan atau gelap pada dinding atau siling yang menunjukkan air pernah, atau masih, meresap ke kawasan itu.",
+      "revisedText": "Perubahan warna pada dinding atau siling mungkin berkaitan kelembapan dahulu atau sekarang, tetapi rupa sahaja tidak menentukan sumber atau sama ada kelembapan masih berlaku."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "水渍是墙面或天花上黄褐色或深色的痕迹，说明这里曾经、或仍在渗水。",
+      "revisedText": "墙面或天花板变色可能与过去或现在的潮湿有关，但单凭外观无法确定来源或是否仍有潮湿。"
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "Water stains are a common sign of a leak, seepage or condensation problem. Painting over a stain without finding the cause is not a lasting fix, because the moisture will continue to feed it and, in time, the stain will bleed through or the paint will bubble. Because water can come from a roof, a pipe, a wall or a fixture, a stain is most reliably solved by tracing the source and treating the surface correctly.",
+      "revisedText": "Possible moisture sources include roof or plumbing leaks, rain entry and condensation. Paint may conceal a symptom without resolving its cause. Safe access, further investigation and specialist input may be needed before choosing a repair."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "Tompok yang masih aktif akan menembusi cat baharu, jadi langkah pertama ialah menentukan sama ada sumber air sudah berhenti atau belum.",
+      "revisedText": "Kemungkinan sumber termasuk kebocoran bumbung atau paip, air hujan dan pemeluwapan. Cat mungkin menyembunyikan tanda tanpa menangani puncanya. Akses selamat, siasatan lanjut dan pandangan pakar mungkin diperlukan sebelum memilih pembaikan."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "仍在活动的水渍会透过新漆再现，所以第一步是判断水源是否已经停止。",
+      "revisedText": "可能的水分来源包括屋顶或水管漏水、雨水渗入及冷凝。油漆可能遮住迹象却未处理原因。选择维修方式前可能需要安全进入、进一步调查及专业意见。"
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "We determine whether the stain is active or old and what kind of moisture created it.",
+      "revisedText": "Assess visible symptoms and possible sources within safe, permitted access; further investigation may be needed."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "Kami membezakan kesan air aktif dan tompok lama.",
+      "revisedText": "Nilai tanda dan kemungkinan punca dalam kawasan yang selamat dan dibenarkan; siasatan lanjut mungkin diperlukan."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "区分仍在活动的渗水与陈旧痕迹。",
+      "revisedText": "在安全且获许可的范围内评估迹象及可能来源；可能需要进一步调查。"
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "We trace the leak or seepage causing the stain and coordinate the repair before treating the surface.",
+      "revisedText": "Discuss the findings, safe access, required permissions, specialist involvement and proposed scope before work is agreed."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "Punca air dihentikan sebelum kemasan dibuat.",
+      "revisedText": "Bincangkan dapatan, akses selamat, kebenaran, pakar yang diperlukan dan skop sebelum kerja dipersetujui."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "先止水再做饰面。",
+      "revisedText": "商定施工前，请讨论检查结果、安全作业条件、许可、所需专业人员及拟议范围。"
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "The stain is treated or sealed with a stain blocker so it cannot bleed through the new paint.",
+      "revisedText": "A stain-blocking product may be appropriate in some conditions; discuss substrate preparation, product requirements and limitations after assessment."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "Primer penghalang tompok disapu supaya ia tidak menembusi.",
+      "revisedText": "Primer penghalang tompok mungkin sesuai dalam sesetengah keadaan; bincangkan penyediaan permukaan, syarat produk dan batasannya selepas penilaian."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "使用封渍底漆，防止渗色透出。",
+      "revisedText": "封渍底漆可能适用于某些情况；评估后请讨论基面处理、产品要求及限制。"
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "The surface is repainted and matched so the stain is no longer visible.",
+      "revisedText": "Discuss drying, colour matching, finish limitations and whether repainting is included in the written quotation."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "Kawasan dicat sehingga sekata dengan permukaan sedia ada.",
+      "revisedText": "Bincangkan pengeringan, padanan warna, batasan kemasan dan sama ada cat semula termasuk dalam sebut harga bertulis."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "补漆到与周围一致。",
+      "revisedText": "请讨论干燥、颜色匹配、饰面限制及重新粉刷是否包含在书面报价内。"
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "Water stain treatment is handled by our waterproofing team with painting to complete the surface repair. Where a leak is the cause, we coordinate with plumbing.",
+      "revisedText": "Stains may require roofing, plumbing, waterproofing, ventilation or other specialist assessment. Confirm responsibilities, permissions and any separate trades or costs in writing."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "Kerja ini dikendalikan oleh pasukan kalis air dan cat kami mengikut punca kebocoran.",
+      "revisedText": "Tompok mungkin memerlukan penilaian bumbung, paip, kalis air, pengudaraan atau pakar lain. Sahkan tanggungjawab, kebenaran, kerja berasingan dan kos secara bertulis."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "视源头由防水团队与油漆团队共同处理。",
+      "revisedText": "污渍可能需要屋顶、水管、防水、通风或其他专业评估。请以书面确认责任、许可、其他工种及费用。"
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "Treating a water stain correctly means stopping the source before sealing it. Here is the process.",
+      "revisedText": "The approach depends on the cause, access and condition of the surface. Confirm the proposed scope, limitations and follow-up before work begins."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "Tompok hanya berhenti selepas sumber airnya berhenti.",
+      "revisedText": "Pendekatan bergantung pada punca, akses dan keadaan permukaan. Sahkan skop, batasan dan susulan sebelum kerja bermula."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "只有水源停止，水渍才会真正停止。",
+      "revisedText": "处理方法取决于原因、作业条件和表面状况。施工前请确认拟议范围、限制及后续安排。"
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "We look at the stain and check whether it is active, old or from a specific moisture source.",
+      "revisedText": "Inspect visible, safely accessible areas and discuss possible sources; concealed conditions may require further investigation."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "Kami menyemak sama ada tompok masih aktif.",
+      "revisedText": "Periksa kawasan yang kelihatan dengan akses selamat dan dibenarkan; keadaan tersembunyi mungkin memerlukan siasatan lanjut."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "判断水渍是否仍在活动。",
+      "revisedText": "检查安全且获许可进入的可见区域；隐蔽情况可能需要进一步调查。"
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "We locate the leak or seepage and coordinate the repair so the water stops.",
+      "revisedText": "Discuss the findings and whether roofing, plumbing or other specialist work is needed."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "Kebocoran atau resapan dibaiki.",
+      "revisedText": "Bincangkan dapatan dan sama ada kerja bumbung, paip atau pakar lain diperlukan."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "修复渗漏或渗水通道。",
+      "revisedText": "讨论检查结果及是否需要屋顶、水管或其他专业工作。"
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "The stain is treated or sealed so it will not bleed through the new finish.",
+      "revisedText": "If a treatment is suitable, confirm its scope, product requirements and limitations in writing."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "Kawasan dibersihkan dan di-primer.",
+      "revisedText": "Jika rawatan sesuai, sahkan skop, keperluan produk dan batasannya secara bertulis."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "清洁后涂上封渍底漆。",
+      "revisedText": "如处理方式合适，请以书面确认范围、产品要求及限制。"
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "The area is repainted and blended to restore a clean, even look.",
+      "revisedText": "Discuss drying, follow-up, colour matching and whether repainting is included in the quotation."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "Kemasan akhir disapu sehingga warna sekata.",
+      "revisedText": "Bincangkan pengeringan, susulan, padanan warna dan sama ada kerja cat termasuk dalam sebut harga."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "上面漆直到色泽一致。",
+      "revisedText": "请讨论干燥、后续观察、颜色匹配及油漆是否包含在报价中。"
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "Water stains affect every property type, most often on ceilings below a wet area and on walls prone to seepage.",
+      "revisedText": "Stains can affect different property types. Shared areas or external access may require permission and coordination."
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "Painting directly over a water stain rarely works — it will bleed back through or the paint will bubble. A stain blocker and stopping the moisture source give a lasting result.",
+      "revisedText": "Paint can conceal symptoms without addressing moisture. Discuss the source, drying conditions and product requirements before restoration; no lasting result is guaranteed."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "Hanya jika sumber air sudah berhenti dan primer khas digunakan. Jika tidak, tompok akan muncul semula.",
+      "revisedText": "Cat boleh menyembunyikan tanda tanpa menangani kelembapan. Bincangkan punca, keadaan pengeringan dan syarat produk sebelum pemulihan; tiada hasil berkekalan dijamin."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "只有在水源已经停止、并使用封渍底漆的前提下可以，否则它会再次浮现。",
+      "revisedText": "油漆可能遮住迹象却未处理潮湿。修复前请讨论原因、干燥条件及产品要求；不能保证持久效果。"
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "That means the moisture feeding it is still present. The leak or seepage needs to be found and stopped before the stain is treated.",
+      "revisedText": "A returning mark may have several causes, including moisture or surface conditions. Ask a suitable professional to assess it before selecting treatment."
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "Some stains are old and inactive, but many are the sign of a slow, ongoing leak. We check whether the moisture is still coming through before deciding on the fix.",
+      "revisedText": "No. A mark may be associated with past or current moisture, condensation or another condition. Its appearance alone does not establish an active leak."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "Selalunya ya, tetapi kondensasi berat juga boleh meninggalkan kesan pada permukaan tertentu.",
+      "revisedText": "Tidak semestinya. Tanda mungkin berkaitan kelembapan dahulu atau sekarang, pemeluwapan atau keadaan lain; rupa sahaja tidak mengesahkan kebocoran aktif."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "多数是，但严重结露也会在某些表面留下痕迹。",
+      "revisedText": "不一定。痕迹可能与过去或现在的潮湿、冷凝或其他情况有关；单凭外观无法确认仍在漏水。"
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "An active stain tends to grow, darken or spread after rain or after the room above is used. It may also feel slightly damp or have a musty smell.",
+      "revisedText": "Changes in size or colour are useful to report but do not confirm a current leak or its source. Do not touch wet electrical equipment; seek professional assessment."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "Jika ia membesar, menjadi lebih gelap selepas hujan, atau terasa lembap, ia masih aktif.",
+      "revisedText": "Perubahan saiz atau warna boleh dilaporkan tetapi tidak mengesahkan kebocoran atau sumbernya. Jangan sentuh peralatan elektrik yang basah; dapatkan penilaian profesional."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "如果它扩大、雨后变深，或摸起来潮湿，就说明还在渗。",
+      "revisedText": "大小或颜色变化值得报告，但不能确定是否仍在漏水或其来源。不要触碰潮湿的电气设备；请寻求专业评估。"
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "After the cause is fixed. The right order is to stop the water source, then treat and repaint the stain, so it does not simply recur.",
+      "revisedText": "Assess the source and surface before choosing repair and refinishing. Waterproofing may not be appropriate for every cause; discuss drying and follow-up with a qualified professional."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "Jika plaster sudah reput atau lembut, ia perlu dibuang dan diganti sebelum dicat.",
+      "revisedText": "Plaster yang lembut atau rosak perlu dinilai sebelum kerja ditetapkan. Jika siling melendut, jauhi kawasan itu dan dapatkan bantuan profesional; jangan mengusiknya."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "若批荡已经酥软剥落，需要铲除更换后再上漆。",
+      "revisedText": "应先评估松软或损坏的批荡，再确定施工范围。如天花板下垂，请远离并寻求专业帮助，不要触碰。"
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "Identify the type of stain",
+      "revisedText": "Assess possible moisture sources"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "Kenal pasti jenis tompok",
+      "revisedText": "Nilai kemungkinan sumber kelembapan"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "判断水渍类型",
+      "revisedText": "评估可能的水分来源"
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "Find and stop the source",
+      "revisedText": "Discuss the findings"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "Kesan dan hentikan sumber",
+      "revisedText": "Bincangkan dapatan"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "找出并止住源头",
+      "revisedText": "讨论检查结果"
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "Treat and seal the stain",
+      "revisedText": "Consider treatment options"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "Rawat dan tutup tompok",
+      "revisedText": "Pertimbangkan pilihan rawatan"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "处理并封闭水渍",
+      "revisedText": "考虑处理方案"
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "section": "water-stains",
+      "previousText": "How We Treat Water Stains",
+      "revisedText": "How Water Stains Can Be Assessed"
+    }
+  ]
+}
