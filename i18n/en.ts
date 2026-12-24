@@ -954,15 +954,15 @@ export const en: Dictionary = {
    * tables. `{name}` is the localized service/sub-service name.
    */
   photoQuote: {
-    eyebrow: "Fast Photo Quote",
-    title: "Have photos of the issue?",
-    body: "Send them to us directly on WhatsApp and we will assess the {name} work from the pictures before a quotation is prepared.",
-    cta: "Send photos on WhatsApp",
-    hint: "A wide shot, a close-up and your location are usually enough for us to assess the work.",
+    eyebrow: "Request a Quote",
+    title: "Tell us about the work",
+    body: "Describe the {name} work on WhatsApp. If safe and permitted, photos can help explain it; an inspection may still be needed.",
+    cta: "Contact us on WhatsApp",
+    hint: "Do not approach hazards for a photo. If there is immediate danger, move away and contact emergency services.",
     prefillService:
-      "Hello Renovix Home Services, I have photos of the {name} work. I would like a quote.",
+      "Hello Renovix Home Services, I would like a quote for {name}.",
     prefillSubService:
-      "Hello Renovix Home Services, I have photos of the {name} ({service}) work. I would like a quote.",
+      "Hello Renovix Home Services, I would like a quote for {name} ({service}).",
   },
   blogIndex: {
     metaTitle: "Renovix Home Services | Home Renovation Guides for KL & Selangor",

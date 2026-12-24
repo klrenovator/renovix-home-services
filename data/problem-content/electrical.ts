@@ -167,10 +167,10 @@ export const electricalProblems: ProblemDetail[] = [
       "A faulty power socket that is dead, loose, warm or sparking in Kuala Lumpur & Selangor? Learn the causes, warning signs, the safe response and when to call an electrician.",
     h1: "Faulty Socket",
     subtitle:
-      "A dead, loose or warm socket is a wiring problem, not a plug problem. Renovix repairs or replaces sockets safely and tests the circuit.",
+      "A dead, loose, hot or sparking socket can have several causes. Avoid the affected point and arrange assessment by a registered electrical contractor.",
     whatItMeans: [
       "A faulty socket is a power point that has stopped working, is loose, feels warm, or sparks when a plug is inserted. Because the socket is the point where your home meets your appliances, a fault here is both inconvenient and a potential safety hazard. A socket can fail for a number of reasons that are not always visible from the front plate.",
-      "A socket that has stopped working is often the result of a loose connection behind the wall, a broken terminal, a faulty switch, or a trip on the circuit. A warm or sparking socket is more serious and points to a loose connection or a failing contact that is generating heat. Any of these should be checked before they damage the appliance or cause a fire.",
+      "A socket that stops working or sparks can have several causes. Do not touch or use a hot, damaged or wet point. Arrange assessment by a registered electrical contractor; if there is immediate danger, move away and contact emergency services.",
     ],
     commonCauses: [
       "A loose wire behind the socket terminal.",
@@ -182,9 +182,9 @@ export const electricalProblems: ProblemDetail[] = [
     ],
     warningSigns: [
       "The socket does not work even though the circuit is on.",
-      "The socket feels warm or hot to the touch after use.",
-      "A spark or crackle when a plug is inserted.",
-      "The plug fits loosely or falls out of the socket.",
+      "The socket shows signs of overheating; do not touch it to check.",
+      "A spark or crackle has occurred at the socket; do not insert a plug to check.",
+      "A plug has fitted loosely or fallen out; do not insert it again to check.",
     ],
     solutions: [
       {
@@ -195,7 +195,7 @@ export const electricalProblems: ProblemDetail[] = [
       {
         title: "Replace the socket",
         description:
-          "A failed socket is removed and replaced with a new, correctly rated outlet, tidily fitted and tested.",
+          "If replacement is appropriate, request the proposed outlet, scope and cost in writing before agreeing to work.",
       },
       {
         title: "Repair a loose connection",
@@ -215,7 +215,7 @@ export const electricalProblems: ProblemDetail[] = [
       "Several sockets on one circuit have stopped working.",
     ],
     relatedServiceNote:
-      "Faulty sockets are an electrical repair. We test the circuit and replace the outlet safely, following Malaysian electrical standards.",
+      "A registered electrical contractor can assess the affected point and advise whether repair or replacement is appropriate. Confirm the proposed scope and charges in writing.",
     processTitle: "How We Repair a Faulty Socket",
     processIntro:
       "Replacing a socket is more than swapping the front plate. This is the safe process we follow.",
@@ -233,12 +233,12 @@ export const electricalProblems: ProblemDetail[] = [
       {
         title: "Replace the socket",
         description:
-          "A correctly rated socket is fitted, the connections tightened, and the point secured to the wall.",
+          "If replacement is recommended and agreed, the contractor can explain the proposed outlet and work.",
       },
       {
         title: "Test and re-energise",
         description:
-          "The circuit is re-energised and the socket tested before handover so you can use it with confidence.",
+          "The contractor should explain any testing, whether restoration is appropriate, and outstanding concerns before handover.",
       },
     ],
     propertyTypesIntro:
@@ -252,12 +252,12 @@ export const electricalProblems: ProblemDetail[] = [
       {
         question: "Why does my socket spark when I plug something in?",
         answer:
-          "A small spark can be normal on some switched sockets, but a noticeable spark or crackle usually means a loose or worn contact. It should be checked to avoid it worsening.",
+          "Sparking or crackling can have several causes. Do not use the affected point or touch damaged, hot or wet equipment. Contact a registered electrical contractor; if there is immediate danger, move away and contact emergency services.",
       },
       {
         question: "Is a warm socket dangerous?",
         answer:
-          "Yes. A socket that feels warm after use indicates a poor connection that is generating heat. This can lead to damage or fire, so it should be checked promptly.",
+          "Overheating can present a fire risk and has several possible causes. Do not touch or use the affected point; contact a registered electrical contractor promptly. For immediate danger, move away and contact emergency services.",
       },
       {
         question: "How many sockets should be on one circuit?",
@@ -286,10 +286,10 @@ export const electricalProblems: ProblemDetail[] = [
       "A light switch that is broken, flickers, sparks or feels warm in Kuala Lumpur & Selangor? Learn the causes, warning signs, safe response and when to call an electrician.",
     h1: "Faulty Switch",
     subtitle:
-      "A switch that sparks, flickers or feels warm is a wiring problem, not a worn-out part. Renovix replaces it safely and tests it.",
+      "A sparking, flickering or hot switch can have several causes. Avoid using it and arrange assessment by a registered electrical contractor.",
     whatItMeans: [
-      "A faulty switch is a wall switch that has stopped working, flickers when used, feels warm, or spark when it is operated. Switches are simple devices, which is why a fault is often easy to notice — but the cause is usually behind the switch rather than the switch itself. A loose terminal, a worn contact or a damaged cable can all make a switch behave erratically.",
-      "A switch that no longer controls its light is an inconvenience, but a switch that is warm, sparks or smells is a sign of a loose connection creating resistance and heat. This should be addressed quickly, as heat build-up at a switch can damage the wiring and, in some cases, the wall and framing around it.",
+      "A switch may stop working, spark, overheat or be associated with flickering. The symptom alone does not identify whether the switch, fitting, wiring or another cause is involved. Avoid the affected point and arrange an electrical assessment.",
+      "Heat, sparks or a burning smell can signal danger but do not establish the cause. Do not touch or use the affected point; contact a registered electrical contractor. If there is immediate danger, move away and contact emergency services.",
     ],
     commonCauses: [
       "A loose terminal or wire behind the switch.",
@@ -301,8 +301,8 @@ export const electricalProblems: ProblemDetail[] = [
     ],
     warningSigns: [
       "The switch no longer turns the light on or off.",
-      "The switch flicks the light or runs it dimmer than it should.",
-      "The switch feels warm or hot when used.",
+      "The light flickers or dims when the switch is used; do not operate it to test.",
+      "The switch shows signs of overheating; do not touch it to check.",
       "A spark or crackle is heard when the switch is operated.",
     ],
     solutions: [
@@ -314,7 +314,7 @@ export const electricalProblems: ProblemDetail[] = [
       {
         title: "Replace the switch",
         description:
-          "A failed switch is replaced with a correctly rated unit, fitted tidily and tested.",
+          "If replacement is appropriate, request the proposed switch, scope and cost in writing before agreeing to work.",
       },
       {
         title: "Repair the wiring",
@@ -334,7 +334,7 @@ export const electricalProblems: ProblemDetail[] = [
       "The switch is loose or the faceplate is coming away from the wall.",
     ],
     relatedServiceNote:
-      "Faulty switches are an electrical repair. We replace the switch and test the circuit safely following Malaysian electrical standards.",
+      "A registered electrical contractor can assess the affected point and advise whether repair or replacement is appropriate. Confirm the proposed scope and charges in writing.",
     processTitle: "How We Replace a Faulty Switch",
     processIntro:
       "A switch replacement is quick but depends on a safe connection. This is the process.",
@@ -352,7 +352,7 @@ export const electricalProblems: ProblemDetail[] = [
       {
         title: "Replace and secure",
         description:
-          "The correct switch is fitted, terminals tightened, and the faceplate secured.",
+          "If replacement is recommended and agreed, the contractor can explain the proposed switch and work.",
       },
       {
         title: "Test the switching",
@@ -366,7 +366,7 @@ export const electricalProblems: ProblemDetail[] = [
       {
         question: "Why does my switch feel hot?",
         answer:
-          "A warm switch usually means a loose connection is creating resistance and heat. This should be checked, as continued heat can damage the wiring.",
+          "Overheating may have several causes and can be dangerous. Do not touch or use the affected point; contact a registered electrical contractor. If there is immediate danger, move away and contact emergency services.",
       },
       {
         question: "Can a faulty switch be repaired rather than replaced?",
@@ -376,7 +376,7 @@ export const electricalProblems: ProblemDetail[] = [
       {
         question: "Why does a switch flicker the light?",
         answer:
-          "Flickering from a switch indicates a poor contact or a loose connection. It can also be a sign of a much larger circuit problem that needs testing.",
+          "Flickering associated with a switch can have several causes. Avoid using the affected point and arrange an assessment by a registered electrical contractor.",
       },
       {
         question: "Are two-way switches more likely to go wrong?",
@@ -386,7 +386,7 @@ export const electricalProblems: ProblemDetail[] = [
       {
         question: "Is it OK to ignore a loose switch plate?",
         answer:
-          "A loose plate can let the switch move and loosen the terminals behind it. It is worth securing the switch before it leads to a wiring issue.",
+          "Do not touch or attempt to secure a loose plate. Avoid using the affected point and ask a registered electrical contractor to assess it.",
       },
     ],
     relatedProblems: [
@@ -405,9 +405,9 @@ export const electricalProblems: ProblemDetail[] = [
       "Flickering, dimming or pulsing lights in Kuala Lumpur & Selangor? Learn the common causes, warning signs, solutions and when to call an electrician for safe diagnosis.",
     h1: "Flickering Lights",
     subtitle:
-      "Flickering lights are often a wiring issue, not a bulb problem. Renovix traces the cause and fixes it at the circuit.",
+      "Flickering can come from a bulb, fitting, circuit, supply or other cause. A registered electrical contractor can assess the problem.",
     whatItMeans: [
-      "Flickering lights are lights that dim, pulse, or go on and off intermittently. They are easy to dismiss as a loose bulb, but persistent flickering usually points to a wiring or connection issue somewhere in the circuit. Flickering can affect one light or a whole group, and the pattern matters — a light that flickers in one room is different from lights that flicker when an appliance is switched on.",
+      "Flickering lights may dim, pulse or switch on and off intermittently. A bulb, fitting, circuit, supply or another condition may be involved; the pattern is useful to report but does not identify the cause.",
       "Common causes include a loose connection at the switch or light fitting, a poor connection in a joint, a circuit that is overloaded, or appliances that draw large surges when they start. For older homes, flickering can also be a sign of old, worn wiring or a failing breaker. Because the underlying cause can be electrical, it is worth having it checked rather than assuming the fitting is faulty.",
     ],
     commonCauses: [
@@ -428,7 +428,7 @@ export const electricalProblems: ProblemDetail[] = [
       {
         title: "Identify whether it is one light or many",
         description:
-          "We test whether the flicker is confined to one fitting or affects a whole circuit, which points to the likely source.",
+          "Report the observed pattern without approaching or operating affected equipment. The pattern alone does not establish the cause.",
       },
       {
         title: "Check the fitting and switch",
@@ -447,16 +447,16 @@ export const electricalProblems: ProblemDetail[] = [
       },
     ],
     whenToCall: [
-      "A light flickers constantly and a new bulb does not fix it.",
+      "A light flickers repeatedly or its behaviour changes.",
       "Lights across the house dim when an appliance runs.",
       "Flickering is accompanied by heat, sparking or a burning smell.",
-      "The flicker is coming from the distribution board rather than the fitting.",
+      "There are signs of sparking, heat or a burning smell near electrical equipment; keep away and seek urgent help.",
     ],
     relatedServiceNote:
-      "Flickering lights are diagnosed electrically. We trace the connection issue and, where old wiring is the cause, coordinate with rewiring.",
+      "A registered electrical contractor can assess flickering before a repair or rewiring scope is agreed. Ask for the findings, any recommended work and charges in writing.",
     processTitle: "How We Trace Flickering Lights",
     processIntro:
-      "Flickering is a symptom, and the fix is to find the connection or load causing it. This is how we work.",
+      "Flickering is a symptom, not a diagnosis. An assessment can establish what further investigation or work is appropriate.",
     processSteps: [
       {
         title: "Test the light and circuit",
@@ -476,26 +476,26 @@ export const electricalProblems: ProblemDetail[] = [
       {
         title: "Verify the fix",
         description:
-          "The lights are tested again to confirm the flicker is gone and the supply is steady.",
+          "The contractor should explain the findings, any checks completed and any remaining concerns.",
       },
     ],
     propertyTypesIntro:
-      "Flickering lights affect every property type, and are especially common in older homes and times of high appliance use.",
+      "Flickering can affect different property types; the cause and any work needed require assessment.",
     faqs: [
       {
         question: "Is flickering lights dangerous?",
         answer:
-          "Occasional flicker can be harmless, but persistent flickering can indicate a loose connection or overloaded circuit that should be checked to avoid it worsening.",
+          "Flickering alone does not establish the risk or cause. Arrange an assessment; if there is heat, sparking or a burning smell, avoid the area. For immediate danger, move away and contact emergency services.",
       },
       {
         question: "Why do my lights flicker when the aircond turns on?",
         answer:
-          "The aircond draws a large surge of current when it starts. If the circuit or supply is struggling, the lights dim briefly. If it is frequent, the circuit may need attention.",
+          "A change when an appliance starts can be useful to report, but it does not establish the cause. Arrange an assessment by a registered electrical contractor.",
       },
       {
         question: "Could flickering just be a faulty bulb?",
         answer:
-          "Sometimes. We would always swap the bulb first. If the flicker continues, it is worth checking the fitting, switch and wiring.",
+          "A bulb is one possible cause, but the symptom alone does not identify it. If equipment is damaged, hot or wet, do not touch it; arrange assessment by a registered electrical contractor.",
       },
       {
         question: "Can an LED light flicker for a different reason?",
@@ -505,7 +505,7 @@ export const electricalProblems: ProblemDetail[] = [
       {
         question: "When should I take flickering seriously?",
         answer:
-          "If a single light flickers from a loose bulb, it is usually minor. If lights dim across rooms, or flickering is accompanied by heat or a smell, it is time to call an electrician.",
+          "The cause and risk cannot be confirmed from flickering alone. Contact a registered electrical contractor; keep clear of heat, sparks or a burning smell, and contact emergency services if there is immediate danger.",
       },
     ],
     relatedProblems: [

@@ -965,15 +965,15 @@ export const ms: Dictionary = {
    * disetempatkan.
    */
   photoQuote: {
-    eyebrow: "Sebut Harga dengan Gambar",
-    title: "Ada gambar masalahnya?",
-    body: "Hantar gambar terus kepada kami di WhatsApp, dan kami akan menilai {name} daripada gambar tersebut sebelum sebut harga disediakan.",
-    cta: "Hantar gambar di WhatsApp",
-    hint: "Gambar keseluruhan kawasan, satu gambar jarak dekat dan lokasi anda biasanya sudah cukup untuk kami menilai kerja itu.",
+    eyebrow: "Minta Sebut Harga",
+    title: "Terangkan kerja yang diperlukan",
+    body: "Terangkan kerja {name} melalui WhatsApp. Jika selamat dan dibenarkan, gambar boleh membantu; pemeriksaan mungkin masih diperlukan.",
+    cta: "Hubungi kami di WhatsApp",
+    hint: "Jangan dekati bahaya untuk mengambil gambar. Jika ada bahaya segera, jauhi kawasan itu dan hubungi perkhidmatan kecemasan.",
     prefillService:
-      "Helo Renovix Home Services, saya ada gambar untuk {name}. Saya ingin sebut harga.",
+      "Helo Renovix Home Services, saya ingin sebut harga untuk {name}.",
     prefillSubService:
-      "Helo Renovix Home Services, saya ada gambar untuk {name} ({service}). Saya ingin sebut harga.",
+      "Helo Renovix Home Services, saya ingin sebut harga untuk {name} ({service}).",
   },
   blogIndex: {
     metaTitle: "Renovix Home Services | Panduan Renovasi Rumah di KL & Selangor",

@@ -1,0 +1,110 @@
+{
+  "status": "pending safety, business, privacy and professional language review",
+  "revisions": [
+    {
+      "sourceFile": "i18n/en.ts",
+      "previousText": "Fast Photo Quote",
+      "revisedText": "Request a Quote"
+    },
+    {
+      "sourceFile": "i18n/en.ts",
+      "previousText": "Have photos of the issue?",
+      "revisedText": "Tell us about the work"
+    },
+    {
+      "sourceFile": "i18n/en.ts",
+      "previousText": "Send them to us directly on WhatsApp and we will assess the {name} work from the pictures before a quotation is prepared.",
+      "revisedText": "Describe the {name} work on WhatsApp. If safe and permitted, photos can help explain it; an inspection may still be needed."
+    },
+    {
+      "sourceFile": "i18n/en.ts",
+      "previousText": "Send photos on WhatsApp",
+      "revisedText": "Contact us on WhatsApp"
+    },
+    {
+      "sourceFile": "i18n/en.ts",
+      "previousText": "A wide shot, a close-up and your location are usually enough for us to assess the work.",
+      "revisedText": "Do not approach hazards for a photo. If there is immediate danger, move away and contact emergency services."
+    },
+    {
+      "sourceFile": "i18n/en.ts",
+      "previousText": "Hello Renovix Home Services, I have photos of the {name} work. I would like a quote.",
+      "revisedText": "Hello Renovix Home Services, I would like a quote for {name}."
+    },
+    {
+      "sourceFile": "i18n/en.ts",
+      "previousText": "Hello Renovix Home Services, I have photos of the {name} ({service}) work. I would like a quote.",
+      "revisedText": "Hello Renovix Home Services, I would like a quote for {name} ({service})."
+    },
+    {
+      "sourceFile": "i18n/ms.ts",
+      "previousText": "Sebut Harga dengan Gambar",
+      "revisedText": "Minta Sebut Harga"
+    },
+    {
+      "sourceFile": "i18n/ms.ts",
+      "previousText": "Ada gambar masalahnya?",
+      "revisedText": "Terangkan kerja yang diperlukan"
+    },
+    {
+      "sourceFile": "i18n/ms.ts",
+      "previousText": "Hantar gambar terus kepada kami di WhatsApp, dan kami akan menilai {name} daripada gambar tersebut sebelum sebut harga disediakan.",
+      "revisedText": "Terangkan kerja {name} melalui WhatsApp. Jika selamat dan dibenarkan, gambar boleh membantu; pemeriksaan mungkin masih diperlukan."
+    },
+    {
+      "sourceFile": "i18n/ms.ts",
+      "previousText": "Hantar gambar di WhatsApp",
+      "revisedText": "Hubungi kami di WhatsApp"
+    },
+    {
+      "sourceFile": "i18n/ms.ts",
+      "previousText": "Gambar keseluruhan kawasan, satu gambar jarak dekat dan lokasi anda biasanya sudah cukup untuk kami menilai kerja itu.",
+      "revisedText": "Jangan dekati bahaya untuk mengambil gambar. Jika ada bahaya segera, jauhi kawasan itu dan hubungi perkhidmatan kecemasan."
+    },
+    {
+      "sourceFile": "i18n/ms.ts",
+      "previousText": "Helo Renovix Home Services, saya ada gambar untuk {name}. Saya ingin sebut harga.",
+      "revisedText": "Helo Renovix Home Services, saya ingin sebut harga untuk {name}."
+    },
+    {
+      "sourceFile": "i18n/ms.ts",
+      "previousText": "Helo Renovix Home Services, saya ada gambar untuk {name} ({service}). Saya ingin sebut harga.",
+      "revisedText": "Helo Renovix Home Services, saya ingin sebut harga untuk {name} ({service})."
+    },
+    {
+      "sourceFile": "i18n/zh.ts",
+      "previousText": "照片快速报价",
+      "revisedText": "索取报价"
+    },
+    {
+      "sourceFile": "i18n/zh.ts",
+      "previousText": "手上有现场照片吗？",
+      "revisedText": "请说明所需工作"
+    },
+    {
+      "sourceFile": "i18n/zh.ts",
+      "previousText": "直接把照片发到我们的 WhatsApp，我们就能先根据照片评估，再准备{name}的报价。",
+      "revisedText": "请通过 WhatsApp 说明{name}的工作内容。如安全且已获许可，照片有助于说明情况；仍可能需要现场检查。"
+    },
+    {
+      "sourceFile": "i18n/zh.ts",
+      "previousText": "在 WhatsApp 发送照片",
+      "revisedText": "通过 WhatsApp 联系我们"
+    },
+    {
+      "sourceFile": "i18n/zh.ts",
+      "previousText": "通常只要一张全景照片、一张特写照片，再加上您的位置，就足够我们评估工程。",
+      "revisedText": "不要为拍照接近危险区域。如有即时危险，请远离现场并联系紧急服务。"
+    },
+    {
+      "sourceFile": "i18n/zh.ts",
+      "previousText": "您好，Renovix Home Services，我有{name}的照片，想索取报价。",
+      "revisedText": "您好，Renovix Home Services，我想索取{name}的报价。"
+    },
+    {
+      "sourceFile": "i18n/zh.ts",
+      "previousText": "您好，Renovix Home Services，我有{name}（{service}）的照片，想索取报价。",
+      "revisedText": "您好，Renovix Home Services，我想索取{name}（{service}）的报价。"
+    }
+  ]
+}

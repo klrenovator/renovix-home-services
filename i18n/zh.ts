@@ -896,13 +896,13 @@ export const zh: Dictionary = {
    * `{name}` 为已本地化的服务或子服务名称。
    */
   photoQuote: {
-    eyebrow: "照片快速报价",
-    title: "手上有现场照片吗？",
-    body: "直接把照片发到我们的 WhatsApp，我们就能先根据照片评估，再准备{name}的报价。",
-    cta: "在 WhatsApp 发送照片",
-    hint: "通常只要一张全景照片、一张特写照片，再加上您的位置，就足够我们评估工程。",
-    prefillService: "您好，Renovix Home Services，我有{name}的照片，想索取报价。",
-    prefillSubService: "您好，Renovix Home Services，我有{name}（{service}）的照片，想索取报价。",
+    eyebrow: "索取报价",
+    title: "请说明所需工作",
+    body: "请通过 WhatsApp 说明{name}的工作内容。如安全且已获许可，照片有助于说明情况；仍可能需要现场检查。",
+    cta: "通过 WhatsApp 联系我们",
+    hint: "不要为拍照接近危险区域。如有即时危险，请远离现场并联系紧急服务。",
+    prefillService: "您好，Renovix Home Services，我想索取{name}的报价。",
+    prefillSubService: "您好，Renovix Home Services，我想索取{name}（{service}）的报价。",
   },
   blogIndex: {
     metaTitle: "Renovix Home Services | 吉隆坡与雪兰莪住宅装修指南",

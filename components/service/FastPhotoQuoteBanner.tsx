@@ -10,8 +10,8 @@ import { buildWhatsAppHref } from "@/lib/whatsapp";
  * Sits directly under the pricing table of every service pillar page and under
  * the price block of every sub-service page — the moment a customer has read
  * the price list and is deciding whether to ask. The banner invites them to
- * send photographs of the actual site on WhatsApp, because photographs let the
- * team confirm the scope before a quotation is prepared.
+ * describe the work on WhatsApp. Photos are optional where safe and permitted;
+ * a site inspection may still be needed before a quotation is prepared.
  *
  * Design rules this component keeps:
  *
@@ -27,7 +27,7 @@ import { buildWhatsAppHref } from "@/lib/whatsapp";
  *   `/zh/` page never sends an English sentence. Labels are never slugs and
  *   never free text.
  * - **Honest copy.** Photographs are described as what they are — a way to
- *   assess the work — with no promised response time, no "instant" delivery
+ *   help describe the work — with no promised response time, no "instant" delivery
  *   claim and no invented scarcity.
  * - **Accessible.** A real link with a visible localized label, a visible focus
  *   ring through the shared `.btn` classes (44 px minimum target), and

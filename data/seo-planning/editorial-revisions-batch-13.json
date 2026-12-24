@@ -1,0 +1,255 @@
+{
+  "status": "pending qualified electrical, owner and professional language review",
+  "revisions": [
+    {
+      "sourceFile": "data/problem-content/electrical.ts",
+      "previousText": "A dead, loose or warm socket is a wiring problem, not a plug problem. Renovix repairs or replaces sockets safely and tests the circuit.",
+      "revisedText": "A dead, loose, hot or sparking socket can have several causes. Avoid the affected point and arrange assessment by a registered electrical contractor."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/electrical.ts",
+      "previousText": "Soket yang mati, longgar atau panas ialah masalah pendawaian, bukan masalah plug. Renovix membaiki atau menggantikannya dengan selamat dan menguji litarnya.",
+      "revisedText": "Soket yang tidak berfungsi, longgar, panas atau berpercikan boleh mempunyai beberapa punca. Elakkan titik terjejas dan dapatkan penilaian kontraktor elektrik berdaftar."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/electrical.ts",
+      "previousText": "没电、松动或发烫的插座，是布线问题而不是插头问题。Renovix 会安全维修或更换，并测试整条回路。",
+      "revisedText": "没电、松动、发烫或打火的插座可能有多种原因。避免使用受影响的点位，并请注册电气承包商评估。"
+    },
+    {
+      "sourceFile": "data/problem-content/electrical.ts",
+      "previousText": "A switch that sparks, flickers or feels warm is a wiring problem, not a worn-out part. Renovix replaces it safely and tests it.",
+      "revisedText": "A sparking, flickering or hot switch can have several causes. Avoid using it and arrange assessment by a registered electrical contractor."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/electrical.ts",
+      "previousText": "Suis yang berpercikan, membuatkan lampu berkelip atau terasa panas ialah masalah pendawaian. Renovix menggantikannya dengan selamat dan mengujinya.",
+      "revisedText": "Suis yang berpercikan, menyebabkan kelipan atau panas boleh mempunyai beberapa punca. Elakkan penggunaannya dan dapatkan penilaian kontraktor elektrik berdaftar."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/electrical.ts",
+      "previousText": "会打火、让灯闪烁或摸起来发烫的开关，是布线问题。Renovix 会安全更换并完成测试。",
+      "revisedText": "打火、造成灯光闪烁或发烫的开关可能有多种原因。避免使用，并请注册电气承包商评估。"
+    },
+    {
+      "sourceFile": "data/problem-content/electrical.ts",
+      "previousText": "Flickering lights are often a wiring issue, not a bulb problem. Renovix traces the cause and fixes it at the circuit.",
+      "revisedText": "Flickering can come from a bulb, fitting, circuit, supply or other cause. A registered electrical contractor can assess the problem."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/electrical.ts",
+      "previousText": "Lampu berkelip selalunya masalah pendawaian, bukan masalah mentol. Renovix menjejak puncanya dan membaikinya pada litar.",
+      "revisedText": "Kelipan boleh berpunca daripada mentol, lekapan, litar, bekalan atau sebab lain. Kontraktor elektrik berdaftar boleh menilai masalah itu."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/electrical.ts",
+      "previousText": "灯光闪烁往往是布线问题，而不是灯泡问题。Renovix 会追查原因，并从回路上解决。",
+      "revisedText": "灯光闪烁可能与灯泡、灯具、回路、供电或其他原因有关。可请注册电气承包商评估。"
+    },
+    {
+      "sourceFile": "data/problem-content/electrical.ts",
+      "previousText": "A small spark can be normal on some switched sockets, but a noticeable spark or crackle usually means a loose or worn contact. It should be checked to avoid it worsening.",
+      "revisedText": "Sparking or crackling can have several causes. Do not use the affected point or touch damaged, hot or wet equipment. Contact a registered electrical contractor; if there is immediate danger, move away and contact emergency services."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/electrical.ts",
+      "previousText": "Percikan kecil sesekali boleh berlaku, tetapi percikan berulang menunjukkan sesentuh yang haus atau sambungan longgar dan patut diperiksa.",
+      "revisedText": "Percikan atau bunyi berdetik boleh mempunyai beberapa punca. Jangan gunakan titik terjejas atau sentuh peralatan rosak, panas atau basah. Hubungi kontraktor elektrik berdaftar; jika ada bahaya segera, jauhi kawasan itu dan hubungi perkhidmatan kecemasan."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/electrical.ts",
+      "previousText": "偶尔的小火花可能正常，但反复打火代表接触片磨损或接线松动，应该检查。",
+      "revisedText": "打火或噼啪声可能有多种原因。不要使用受影响点位，也不要触碰损坏、发烫或潮湿的设备。请联系注册电气承包商；如有即时危险，请远离现场并联系紧急服务。"
+    },
+    {
+      "sourceFile": "data/problem-content/electrical.ts",
+      "previousText": "Yes. A socket that feels warm after use indicates a poor connection that is generating heat. This can lead to damage or fire, so it should be checked promptly.",
+      "revisedText": "Overheating can present a fire risk and has several possible causes. Do not touch or use the affected point; contact a registered electrical contractor promptly. For immediate danger, move away and contact emergency services."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/electrical.ts",
+      "previousText": "Ya. Haba menunjukkan rintangan pada sambungan atau beban berlebihan. Berhenti menggunakan soket itu dan hubungi kami.",
+      "revisedText": "Kepanasan melampau boleh menyebabkan risiko kebakaran dan mempunyai beberapa punca. Jangan sentuh atau gunakan titik terjejas; segera hubungi kontraktor elektrik berdaftar. Jika ada bahaya segera, jauhi kawasan itu dan hubungi perkhidmatan kecemasan."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/electrical.ts",
+      "previousText": "危险。发热代表接点电阻过大或负载过重，请停止使用并联系我们。",
+      "revisedText": "过热可能带来火灾风险，且可能有多种原因。不要触碰或使用受影响点位；请及时联系注册电气承包商。如有即时危险，请远离现场并联系紧急服务。"
+    },
+    {
+      "sourceFile": "data/problem-content/electrical.ts",
+      "previousText": "The socket feels warm or hot to the touch after use.",
+      "revisedText": "The socket shows signs of overheating; do not touch it to check."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/electrical.ts",
+      "previousText": "Soket terasa suam atau panas selepas digunakan.",
+      "revisedText": "Soket menunjukkan tanda kepanasan melampau; jangan sentuh untuk memeriksanya."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/electrical.ts",
+      "previousText": "使用后插座摸起来温热或发烫。",
+      "revisedText": "插座出现过热迹象；不要通过触摸来检查。"
+    },
+    {
+      "sourceFile": "data/problem-content/electrical.ts",
+      "previousText": "The switch feels warm or hot when used.",
+      "revisedText": "The switch shows signs of overheating; do not touch it to check."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/electrical.ts",
+      "previousText": "Suis terasa panas semasa digunakan.",
+      "revisedText": "Suis menunjukkan tanda kepanasan melampau; jangan sentuh untuk memeriksanya."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/electrical.ts",
+      "previousText": "使用时开关摸起来发烫。",
+      "revisedText": "开关出现过热迹象；不要通过触摸来检查。"
+    },
+    {
+      "sourceFile": "data/problem-content/electrical.ts",
+      "previousText": "Sometimes. We would always swap the bulb first. If the flicker continues, it is worth checking the fitting, switch and wiring.",
+      "revisedText": "A bulb is one possible cause, but the symptom alone does not identify it. If equipment is damaged, hot or wet, do not touch it; arrange assessment by a registered electrical contractor."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/electrical.ts",
+      "previousText": "Boleh jadi. Tukar mentol dahulu — jika kelipan berterusan, masalahnya berada pada lekapan, suis atau litar.",
+      "revisedText": "Mentol ialah satu kemungkinan, tetapi gejala sahaja tidak menentukan punca. Jika peralatan rosak, panas atau basah, jangan sentuh; dapatkan penilaian kontraktor elektrik berdaftar."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/electrical.ts",
+      "previousText": "有可能。先换灯泡试试；若仍然闪烁，问题就在灯具、开关或回路。",
+      "revisedText": "灯泡是可能原因之一，但单凭现象无法确定原因。如设备损坏、发烫或潮湿，不要触碰；请注册电气承包商评估。"
+    },
+    {
+      "sourceFile": "data/problem-content/electrical.ts",
+      "previousText": "Occasional flicker can be harmless, but persistent flickering can indicate a loose connection or overloaded circuit that should be checked to avoid it worsening.",
+      "revisedText": "Flickering alone does not establish the risk or cause. Arrange an assessment; if there is heat, sparking or a burning smell, avoid the area. For immediate danger, move away and contact emergency services."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/electrical.ts",
+      "previousText": "Kelipan sekali-sekala biasanya tidak, tetapi kelipan berterusan menunjukkan sambungan longgar yang boleh menjana haba dan patut diperiksa.",
+      "revisedText": "Kelipan sahaja tidak menentukan risiko atau punca. Dapatkan penilaian; jika ada kepanasan, percikan atau bau hangus, jauhi kawasan itu. Jika ada bahaya segera, hubungi perkhidmatan kecemasan."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/electrical.ts",
+      "previousText": "偶尔闪一下通常无碍，但持续闪烁代表接触不良，可能发热，应该检查。",
+      "revisedText": "单凭闪烁无法确定风险或原因，请安排评估。如伴有过热、火花或焦味，应避开该区域；如有即时危险，请联系紧急服务。"
+    },
+    {
+      "sourceFile": "data/problem-content/electrical.ts",
+      "previousText": "If a single light flickers from a loose bulb, it is usually minor. If lights dim across rooms, or flickering is accompanied by heat or a smell, it is time to call an electrician.",
+      "revisedText": "The cause and risk cannot be confirmed from flickering alone. Contact a registered electrical contractor; keep clear of heat, sparks or a burning smell, and contact emergency services if there is immediate danger."
+    },
+    {
+      "sourceFile": "data/problem-content/electrical.ts",
+      "previousText": "The aircond draws a large surge of current when it starts. If the circuit or supply is struggling, the lights dim briefly. If it is frequent, the circuit may need attention.",
+      "revisedText": "A change when an appliance starts can be useful to report, but it does not establish the cause. Arrange an assessment by a registered electrical contractor."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/electrical.ts",
+      "previousText": "Peralatan besar menarik arus tinggi semasa mula berjalan. Jika kelipan itu ketara, ia menunjukkan litar itu terlalu dibebani atau sambungan sudah lemah.",
+      "revisedText": "Perubahan apabila peralatan bermula boleh dilaporkan, tetapi tidak menentukan punca. Dapatkan penilaian kontraktor elektrik berdaftar."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/electrical.ts",
+      "previousText": "大型电器启动瞬间电流很大。若变暗很明显，代表该回路负载偏重或接点已经劣化。",
+      "revisedText": "电器启动时的变化可以记录，但不能据此确定原因。请注册电气承包商评估。"
+    },
+    {
+      "sourceFile": "data/problem-content/electrical.ts",
+      "previousText": "Flickering lights are lights that dim, pulse, or go on and off intermittently. They are easy to dismiss as a loose bulb, but persistent flickering usually points to a wiring or connection issue somewhere in the circuit. Flickering can affect one light or a whole group, and the pattern matters — a light that flickers in one room is different from lights that flicker when an appliance is switched on.",
+      "revisedText": "Flickering lights may dim, pulse or switch on and off intermittently. A bulb, fitting, circuit, supply or another condition may be involved; the pattern is useful to report but does not identify the cause."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/electrical.ts",
+      "previousText": "Lampu berkelip ialah lampu yang malap, berdenyut atau hidup-mati secara berselang. Ia mudah dianggap sebagai mentol longgar, tetapi kelipan yang berterusan biasanya menunjukkan masalah sambungan atau pendawaian pada litar tersebut.",
+      "revisedText": "Lampu berkelip boleh menjadi malap, berdenyut atau hidup-mati secara berselang. Mentol, lekapan, litar, bekalan atau keadaan lain mungkin terlibat; coraknya boleh dilaporkan tetapi tidak menentukan punca."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/electrical.ts",
+      "previousText": "灯光闪烁是指灯具变暗、脉动或间歇性亮灭。很多人以为只是灯泡没拧紧，但持续闪烁通常代表回路中某处接触不良。",
+      "revisedText": "灯光闪烁可能表现为变暗、脉动或间歇性亮灭。原因可能涉及灯泡、灯具、回路、供电或其他情况；变化规律可供报告，但不能确定原因。"
+    },
+    {
+      "sourceFile": "data/problem-content/electrical.ts",
+      "previousText": "A light flickers constantly and a new bulb does not fix it.",
+      "revisedText": "A light flickers repeatedly or its behaviour changes."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/electrical.ts",
+      "previousText": "Lampu terus berkelip walaupun mentol sudah ditukar.",
+      "revisedText": "Lampu berkelip berulang kali atau kelakuannya berubah."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/electrical.ts",
+      "previousText": "换了灯泡仍然持续闪烁。",
+      "revisedText": "灯光反复闪烁或情况发生变化。"
+    },
+    {
+      "sourceFile": "data/problem-content/electrical.ts",
+      "previousText": "A warm switch usually means a loose connection is creating resistance and heat. This should be checked, as continued heat can damage the wiring.",
+      "revisedText": "Overheating may have several causes and can be dangerous. Do not touch or use the affected point; contact a registered electrical contractor. If there is immediate danger, move away and contact emergency services."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/electrical.ts",
+      "previousText": "Haba biasanya menunjukkan sambungan longgar atau suis yang kadarnya terlalu rendah untuk beban. Ia patut diperiksa dengan segera.",
+      "revisedText": "Kepanasan melampau boleh mempunyai beberapa punca dan berbahaya. Jangan sentuh atau gunakan titik terjejas; hubungi kontraktor elektrik berdaftar. Jika ada bahaya segera, jauhi kawasan itu dan hubungi perkhidmatan kecemasan."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/electrical.ts",
+      "previousText": "通常是接点松动，或开关额定值不足以承担该负载，应尽快检查。",
+      "revisedText": "过热可能有多种原因，也可能有危险。不要触碰或使用受影响点位；请联系注册电气承包商。如有即时危险，请远离现场并联系紧急服务。"
+    },
+    {
+      "sourceFile": "data/problem-content/electrical.ts",
+      "previousText": "Flickering from a switch indicates a poor contact or a loose connection. It can also be a sign of a much larger circuit problem that needs testing.",
+      "revisedText": "Flickering associated with a switch can have several causes. Avoid using the affected point and arrange an assessment by a registered electrical contractor."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/electrical.ts",
+      "previousText": "Sesentuh yang haus di dalam suis menyebabkan sambungan terputus-putus, dan lampu berkelip mengikutnya.",
+      "revisedText": "Kelipan yang berkaitan dengan suis boleh mempunyai beberapa punca. Elakkan penggunaan titik terjejas dan dapatkan penilaian kontraktor elektrik berdaftar."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/electrical.ts",
+      "previousText": "开关内部接点磨损会造成通断不稳定，灯光就跟着闪。",
+      "revisedText": "与开关有关的闪烁可能有多种原因。避免使用受影响点位，并请注册电气承包商评估。"
+    },
+    {
+      "sourceFile": "data/problem-content/electrical.ts",
+      "previousText": "A loose plate can let the switch move and loosen the terminals behind it. It is worth securing the switch before it leads to a wiring issue.",
+      "revisedText": "Do not touch or attempt to secure a loose plate. Avoid using the affected point and ask a registered electrical contractor to assess it."
+    },
+    {
+      "sourceFile": "data/problem-content/electrical.ts",
+      "previousText": "A socket that has stopped working is often the result of a loose connection behind the wall, a broken terminal, a faulty switch, or a trip on the circuit. A warm or sparking socket is more serious and points to a loose connection or a failing contact that is generating heat. Any of these should be checked before they damage the appliance or cause a fire.",
+      "revisedText": "A socket that stops working or sparks can have several causes. Do not touch or use a hot, damaged or wet point. Arrange assessment by a registered electrical contractor; if there is immediate danger, move away and contact emergency services."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/electrical.ts",
+      "previousText": "Kebanyakan punca berada di belakang plate soket dan tidak kelihatan dari luar — sambungan longgar, terminal yang haus atau kabel yang rosak.",
+      "revisedText": "Punca mungkin melibatkan soket, peralatan atau litar dan tidak dapat dipastikan daripada rupa sahaja. Jangan sentuh peralatan panas, rosak atau basah; dapatkan penilaian kontraktor elektrik berdaftar."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/electrical.ts",
+      "previousText": "多数原因藏在面板后面，从外观看不出来——松脱的接线、磨损的接点，或受损的电缆。",
+      "revisedText": "原因可能涉及插座、电器或回路，单凭外观无法确定。不要触碰发烫、损坏或潮湿的设备；请注册电气承包商评估。"
+    },
+    {
+      "sourceFile": "data/problem-content/electrical.ts",
+      "previousText": "A faulty switch is a wall switch that has stopped working, flickers when used, feels warm, or spark when it is operated. Switches are simple devices, which is why a fault is often easy to notice — but the cause is usually behind the switch rather than the switch itself. A loose terminal, a worn contact or a damaged cable can all make a switch behave erratically.",
+      "revisedText": "A switch may stop working, spark, overheat or be associated with flickering. The symptom alone does not identify whether the switch, fitting, wiring or another cause is involved. Avoid the affected point and arrange an electrical assessment."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/electrical.ts",
+      "previousText": "Suis rosak ialah suis dinding yang tidak lagi berfungsi, menyebabkan lampu berkelip, terasa panas atau mengeluarkan percikan apabila digunakan. Suis ialah alat yang ringkas, jadi kerosakannya mudah disedari — tetapi puncanya biasanya di belakang suis, bukan pada suis itu sendiri.",
+      "revisedText": "Suis mungkin tidak berfungsi, berpercikan, terlalu panas atau berkaitan dengan kelipan. Gejala sahaja tidak menentukan sama ada suis, lekapan, pendawaian atau punca lain terlibat. Elakkan titik terjejas dan dapatkan penilaian elektrik."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/electrical.ts",
+      "previousText": "开关故障是指墙面开关失灵、按下时灯闪烁、摸起来发烫，或操作时打火。开关结构简单，出问题很容易察觉，但原因通常在开关背后而不是开关本身。",
+      "revisedText": "开关可能失灵、打火、过热或与灯光闪烁有关。单凭现象无法确定原因是开关、灯具、布线还是其他情况。避免使用受影响点位并安排电气评估。"
+    }
+  ]
+}
