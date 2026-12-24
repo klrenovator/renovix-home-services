@@ -1,0 +1,395 @@
+{
+  "status": "pending mould, medical safety, business and professional language review",
+  "revisions": [
+    {
+      "sourceFile": "data/problem-content/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "Mould on walls is a damp problem, not a paint problem. Renovix treats the mould and addresses the moisture that feeds it.",
+      "revisedText": "Suspected mould may indicate a moisture problem. Avoid disturbing affected material and seek an assessment before deciding on cleaning or repairs."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "Kulat pada dinding ialah masalah kelembapan, bukan masalah cat. Renovix merawat kulat dan menangani kelembapan yang menghidupkannya.",
+      "revisedText": "Kulat yang disyaki mungkin menunjukkan masalah kelembapan. Elakkan mengusik bahan terjejas dan dapatkan penilaian sebelum memilih pembersihan atau pembaikan."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "墙面发霉是受潮问题，不是油漆问题。Renovix 会处理霉菌，也会处理养出霉菌的潮气。",
+      "revisedText": "疑似霉斑可能表示存在潮湿问题。不要扰动受影响材料，应先评估再决定清理或维修。"
+    },
+    {
+      "sourceFile": "data/problem-content/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "Mould on a wall is dark, fuzzy growth that appears where there is persistent moisture and poor ventilation. It often shows as black, green or white patches on a wall, ceiling or corner, and is frequently accompanied by a musty smell. Mould thrives in the warm, humid climate of Kuala Lumpur, especially in bathrooms, kitchens, and rooms with poor airflow or recurring condensation.",
+      "revisedText": "Suspected mould can appear as patches or be accompanied by a musty smell, but colour or appearance alone cannot identify the material or moisture source. Condensation, leaks and other conditions may need investigation."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "Kulat pada dinding ialah pertumbuhan gelap dan berbulu yang muncul di tempat yang sentiasa lembap dan kurang pengudaraan. Ia biasanya kelihatan sebagai tompok hitam, hijau atau putih, selalunya disertai bau hapak.",
+      "revisedText": "Kulat yang disyaki boleh kelihatan sebagai tompok atau disertai bau hapak, tetapi warna atau rupa sahaja tidak mengenal pasti bahan atau sumber kelembapan. Pemeluwapan, kebocoran dan keadaan lain mungkin perlu disiasat."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "墙面霉斑是在长期潮湿、通风不良的位置生长的深色绒状霉菌，常见黑色、绿色或白色斑块，并伴随霉味。",
+      "revisedText": "疑似霉斑可能表现为斑块或伴有霉味，但单凭颜色或外观无法确定材料或水分来源。可能需要调查冷凝、漏水和其他情况。"
+    },
+    {
+      "sourceFile": "data/problem-content/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "Mould is more than a cosmetic issue. It is a sign that there is moisture in the wall or on the surface that is not drying out, whether from condensation, a leak, rising damp or a lack of waterproofing. Treating the mould with a cleaner alone will not stop it returning, because the moisture that feeds it remains. A lasting fix addresses the source of the damp and uses the right anti-mould paint or treatment.",
+      "revisedText": "Moisture and mould concerns should be assessed, not simply covered with paint. The appropriate response depends on the conditions and extent; a coating alone does not address the moisture source and no permanent result can be guaranteed."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "Iklim panas dan lembap di Lembah Klang menjadikan kulat masalah biasa, terutamanya di bilik air, dapur dan bilik yang kurang aliran udara.",
+      "revisedText": "Masalah kelembapan dan kulat perlu dinilai, bukan sekadar ditutup dengan cat. Tindakan sesuai bergantung pada keadaan dan keluasan; salutan sahaja tidak menangani sumber kelembapan dan tiada hasil kekal dijamin."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "巴生谷高温高湿，浴室、厨房与空气不流通的房间特别容易发霉。",
+      "revisedText": "潮湿和霉菌问题应先评估，而不是直接用油漆覆盖。合适的处理取决于情况和范围；单靠涂层无法处理水分来源，也不能保证永久效果。"
+    },
+    {
+      "sourceFile": "data/problem-content/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "Aircond or drying clothes creating moisture that cannot escape.",
+      "revisedText": "Indoor moisture sources and ventilation conditions that can contribute to condensation."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "Menyidai pakaian di dalam rumah atau penghawa dingin yang menambah kelembapan.",
+      "revisedText": "Sumber kelembapan dalaman dan keadaan pengudaraan yang boleh menyumbang kepada pemeluwapan."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "室内晾衣或冷气造成的额外湿气。",
+      "revisedText": "可能促成冷凝的室内水汽来源和通风条件。"
+    },
+    {
+      "sourceFile": "data/problem-content/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "We investigate whether the mould is from condensation, a leak or rising damp, so the fix targets the cause.",
+      "revisedText": "Assess visible symptoms and possible moisture sources within safe, permitted access; further investigation may be needed."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "Kami menyemak sama ada ia berpunca daripada kebocoran, kondensasi atau pengudaraan.",
+      "revisedText": "Nilai tanda dan kemungkinan sumber kelembapan dalam kawasan yang selamat dan dibenarkan; siasatan lanjut mungkin diperlukan."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "判断是渗漏、结露还是通风不足所致。",
+      "revisedText": "在安全且获许可的范围内评估迹象及可能水分来源；可能需要进一步调查。"
+    },
+    {
+      "sourceFile": "data/problem-content/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "The mould is treated and cleaned, and any affected paint or plaster is prepared before repainting.",
+      "revisedText": "Discuss the extent, affected materials, exposure concerns and whether a qualified mould remediation specialist is needed before work is agreed."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "Kulat dibersihkan dan permukaan dirawat sebelum sebarang cat disapu.",
+      "revisedText": "Bincangkan keluasan, bahan terjejas, kebimbangan pendedahan dan sama ada pakar pemulihan kulat yang sesuai diperlukan sebelum kerja dipersetujui."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "先清除霉菌并做表面处理，再考虑上漆。",
+      "revisedText": "商定施工前，请讨论范围、受影响材料、暴露风险及是否需要合适的霉菌治理专业人员。"
+    },
+    {
+      "sourceFile": "data/problem-content/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "We repaint treated areas with a moisture-resistant and anti-mould coating suited to humid interiors.",
+      "revisedText": "A coating is not a substitute for addressing moisture or appropriate remediation. Discuss suitability, limitations and product instructions after assessment."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "Primer dan cat anti-kulat digunakan untuk melambatkan pertumbuhan semula.",
+      "revisedText": "Salutan bukan pengganti usaha menangani kelembapan atau pemulihan yang sesuai. Bincangkan kesesuaian, batasan dan arahan produk selepas penilaian."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "配合防霉底漆与面漆，延缓再次生长。",
+      "revisedText": "涂层不能替代水分问题处理或适当治理。评估后请讨论适用性、限制及产品说明。"
+    },
+    {
+      "sourceFile": "data/problem-content/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "Where a leak or rising damp is the cause, we coordinate with waterproofing and plumbing to stop it.",
+      "revisedText": "Depending on the findings, plumbing, ventilation, waterproofing or other specialist work may be needed. Confirm responsibilities and costs in writing."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "Kebocoran atau kalis air yang gagal dibaiki supaya masalah tidak berulang.",
+      "revisedText": "Bergantung pada dapatan, kerja paip, pengudaraan, kalis air atau pakar lain mungkin diperlukan. Sahkan tanggungjawab dan kos secara bertulis."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "修好渗漏或失效的防水，避免反复发霉。",
+      "revisedText": "根据检查结果，可能需要水管、通风、防水或其他专业工作。请以书面确认责任和费用。"
+    },
+    {
+      "sourceFile": "data/problem-content/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "Mould treatment is handled by our painting team, working with waterproofing where a damp source is the cause.",
+      "revisedText": "Assess the moisture and affected materials before choosing work. Confirm specialist involvement, access permissions, scope and separate costs in writing."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "Kerja ini dikendalikan oleh pasukan cat kami bersama kerja kalis air apabila kelembapan datang daripada kebocoran.",
+      "revisedText": "Nilai kelembapan dan bahan terjejas sebelum memilih kerja. Sahkan penglibatan pakar, kebenaran akses, skop dan kos berasingan secara bertulis."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "由油漆团队处理；若潮气来自渗漏，会配合防水工程。",
+      "revisedText": "选择施工前应评估潮湿情况和受影响材料。请以书面确认专业人员、出入许可、范围及额外费用。"
+    },
+    {
+      "sourceFile": "data/problem-content/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "Treating mould means removing it and stopping the moisture that feeds it. Here is the approach.",
+      "revisedText": "The approach depends on the extent, affected materials and moisture source. Discuss exposure precautions, scope, limitations and follow-up with a suitable professional."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "Tanpa menyelesaikan kelembapan, kulat akan kembali walaupun selepas dicat semula.",
+      "revisedText": "Pendekatan bergantung pada keluasan, bahan terjejas dan sumber kelembapan. Bincangkan langkah mengurangkan pendedahan, skop, batasan dan susulan dengan profesional yang sesuai."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "不解决潮气，重新上漆之后霉菌一样会回来。",
+      "revisedText": "处理方法取决于范围、受影响材料及水分来源。请与合适的专业人员讨论减少暴露的措施、范围、限制和后续安排。"
+    },
+    {
+      "sourceFile": "data/problem-content/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "We look at the room, the ventilation and any signs of a leak to find why the wall is staying damp.",
+      "revisedText": "Assess visible conditions and possible moisture sources with safe, permitted access; concealed conditions may require further investigation."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "Kami memeriksa kebocoran, pengudaraan dan corak kondensasi.",
+      "revisedText": "Nilai keadaan yang kelihatan dan kemungkinan sumber kelembapan dengan akses selamat dan dibenarkan; keadaan tersembunyi mungkin memerlukan siasatan lanjut."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "检查渗漏、通风与结露情况。",
+      "revisedText": "在安全且获许可进入的条件下评估可见情况及可能的水分来源；隐蔽情况可能需要进一步调查。"
+    },
+    {
+      "sourceFile": "data/problem-content/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "The mould is treated and the affected surface cleaned and prepared.",
+      "revisedText": "Discuss whether specialist assessment or remediation is appropriate and how exposure will be controlled."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "Permukaan dibersihkan dan dirawat sehingga bersih.",
+      "revisedText": "Bincangkan sama ada penilaian atau pemulihan pakar sesuai dan bagaimana pendedahan akan dikawal."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "清洁并处理表面，直到彻底干净。",
+      "revisedText": "请讨论是否适合由专业人员评估或治理，以及如何控制暴露。"
+    },
+    {
+      "sourceFile": "data/problem-content/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "Any damaged plaster is repaired and the surface primed to accept the new finish.",
+      "revisedText": "Discuss the affected materials, repair options, drying and whether surface restoration is included in the written scope."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "Plaster yang rosak dibaiki dan primer sesuai disapu.",
+      "revisedText": "Bincangkan bahan terjejas, pilihan pembaikan, pengeringan dan sama ada pemulihan permukaan termasuk dalam skop bertulis."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "修补受损批荡，涂上合适底漆。",
+      "revisedText": "请讨论受影响材料、维修方案、干燥及表面修复是否包含在书面范围内。"
+    },
+    {
+      "sourceFile": "data/problem-content/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "A moisture-resistant, anti-mould coating is applied so the surface resists future growth.",
+      "revisedText": "If a coating is suitable after assessment and remediation, confirm product instructions and limitations; it does not guarantee against recurrence."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "Lapisan akhir menggunakan cat yang direka untuk kawasan lembap.",
+      "revisedText": "Jika salutan sesuai selepas penilaian dan pemulihan, sahkan arahan serta batasan produk; ia tidak menjamin masalah tidak berulang."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "面漆采用适合潮湿环境的产品。",
+      "revisedText": "如评估和治理后适合使用涂层，请确认产品说明及限制；不能保证不再发生。"
+    },
+    {
+      "sourceFile": "data/problem-content/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "Mould is most common in bathrooms, kitchens and rooms with poor airflow across every property type.",
+      "revisedText": "Suspected mould can affect different property types. Shared walls and access to other areas may require permission and coordination."
+    },
+    {
+      "sourceFile": "data/problem-content/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "A cleaner can remove the visible mould, but it will often return if the moisture is still there. Addressing the damp source and using an anti-mould finish gives a lasting result.",
+      "revisedText": "Bleach or a coating alone does not resolve the underlying moisture issue and no permanent result is guaranteed. Avoid disturbing affected materials; discuss appropriate assessment and remediation with a suitable professional."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "Peluntur menghilangkan warna kulat di permukaan, tetapi tidak menyelesaikan kelembapan yang menghidupkannya. Kulat akan kembali jika punca tidak dirawat.",
+      "revisedText": "Peluntur atau salutan sahaja tidak menangani masalah kelembapan dan tiada hasil kekal dijamin. Elakkan mengusik bahan terjejas; bincangkan penilaian dan pemulihan dengan profesional yang sesuai."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "漂白水只去掉表面颜色，无法解决潮气。源头不处理，霉菌会再长。",
+      "revisedText": "单靠漂白剂或涂层无法处理潜在潮湿问题，也不能保证永久效果。不要扰动受影响材料；请与合适的专业人员讨论评估和治理。"
+    },
+    {
+      "sourceFile": "data/problem-content/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "A specific corner is often where condensation, a leak or poor airflow is concentrated. We look at the position to find the moisture source.",
+      "revisedText": "A corner may be affected for several reasons, including condensation or a leak. Position alone does not establish the source; further assessment may be needed."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "Sudut selalunya lebih sejuk dan kurang aliran udara, jadi kondensasi berkumpul di situ terlebih dahulu.",
+      "revisedText": "Sudut mungkin terjejas atas beberapa sebab, termasuk pemeluwapan atau kebocoran. Lokasi sahaja tidak menentukan punca; penilaian lanjut mungkin diperlukan."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "墙角温度较低、空气不流通，结露最先在那里出现。",
+      "revisedText": "墙角受影响可能有多种原因，包括冷凝或漏水。单凭位置无法确定来源；可能需要进一步评估。"
+    },
+    {
+      "sourceFile": "data/problem-content/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "Mould can cause or worsen allergies and respiratory irritation, especially for sensitive people. It is worth dealing with promptly and at the source.",
+      "revisedText": "Mould exposure can cause or worsen allergic and respiratory symptoms, particularly in sensitive people. For health concerns, speak to a healthcare professional; seek emergency care for severe symptoms."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "Kulat boleh menjejaskan penghidap alahan dan masalah pernafasan. Kawasan yang luas patut dirawat dan puncanya diselesaikan.",
+      "revisedText": "Pendedahan kepada kulat boleh menyebabkan atau memburukkan gejala alahan dan pernafasan, terutama bagi individu sensitif. Jika bimbang tentang kesihatan, hubungi profesional kesihatan; dapatkan rawatan kecemasan jika gejala teruk."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "对过敏与呼吸道敏感的人影响较明显，大面积霉菌应及早处理。",
+      "revisedText": "霉菌暴露可能引起或加重过敏和呼吸道症状，敏感人群尤其如此。如有健康顾虑，请咨询医疗专业人员；症状严重时请寻求紧急医疗救助。"
+    },
+    {
+      "sourceFile": "data/problem-content/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "No. Painting over mould hides it but the moisture remains and the growth will continue beneath and reappear. The mould and its cause need to be treated first.",
+      "revisedText": "Paint can conceal the problem without addressing affected materials or moisture. Seek appropriate assessment and remediation before considering a finish."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "Tidak. Mengecat di atas kulat hanya menyembunyikannya buat sementara; ia akan muncul semula melalui lapisan cat baharu.",
+      "revisedText": "Cat boleh menyembunyikan masalah tanpa menangani bahan terjejas atau kelembapan. Dapatkan penilaian dan pemulihan yang sesuai sebelum memilih kemasan."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "不行。盖过去只是暂时看不见，霉菌很快会透过新漆再次浮现。",
+      "revisedText": "油漆可能遮住问题，却未处理受影响材料或潮湿。考虑饰面前应寻求适当评估及治理。"
+    },
+    {
+      "sourceFile": "data/problem-content/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "Anti-mould paint helps resist growth, but it is not a substitute for fixing the moisture. Combined with good ventilation and treating the damp source, it is far more effective.",
+      "revisedText": "No coating guarantees that mould will not return. Discuss product suitability and limitations after moisture assessment and appropriate remediation."
+    },
+    {
+      "sourceFile": "data/problem-content/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "Use anti-mould paint",
+      "revisedText": "Consider suitable finishes"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "Gunakan cat anti-kulat",
+      "revisedText": "Pertimbangkan kemasan yang sesuai"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "使用防霉涂料",
+      "revisedText": "考虑合适的饰面"
+    },
+    {
+      "sourceFile": "data/problem-content/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "Repaint with anti-mould paint",
+      "revisedText": "Consider a suitable finish"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "Cat dengan cat anti-kulat",
+      "revisedText": "Pertimbangkan kemasan yang sesuai"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "使用防霉漆",
+      "revisedText": "考虑合适的饰面"
+    },
+    {
+      "sourceFile": "data/problem-content/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "How We Treat Mouldy Walls",
+      "revisedText": "How Suspected Mould Can Be Assessed"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "Dinding berkulat dirawat di Kuala Lumpur & Selangor dengan menangani punca kelembapan dan menggunakan cat anti-kulat. Punca, tanda dan penyelesaian.",
+      "revisedText": "Dinding disyaki berkulat di Kuala Lumpur & Selangor? Ketahui tanda kelembapan, penilaian dan perkara yang perlu dibincangkan sebelum rawatan."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/painting.ts",
+      "section": "mouldy-walls",
+      "previousText": "在吉隆坡与雪兰莪处理发霉墙面：找出潮湿源头、做防霉处理并使用防霉漆。了解成因与解决方式。",
+      "revisedText": "吉隆坡与雪兰莪疑似墙面发霉？了解潮湿迹象、评估及处理前需要讨论的事项。"
+    }
+  ]
+}
