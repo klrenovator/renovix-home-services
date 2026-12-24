@@ -83,10 +83,10 @@ export const translations: ProblemTranslations = {
       "Soket mati, longgar atau panas dibaiki dan diganti dengan selamat di Kuala Lumpur & Selangor, termasuk ujian litar. Punca, tanda dan penyelesaian.",
     h1: "Soket Rosak",
     subtitle:
-      "Soket yang mati, longgar atau panas ialah masalah pendawaian, bukan masalah plug. Renovix membaiki atau menggantikannya dengan selamat dan menguji litarnya.",
+      "Soket yang tidak berfungsi, longgar, panas atau berpercikan boleh mempunyai beberapa punca. Elakkan titik terjejas dan dapatkan penilaian kontraktor elektrik berdaftar.",
     whatItMeans: [
       "Soket rosak ialah titik kuasa yang tidak lagi berfungsi, longgar, terasa panas, atau mengeluarkan percikan apabila plug dimasukkan. Kerana soket ialah tempat peralatan bertemu dengan pendawaian rumah, kerosakan di situ bukan sekadar menyusahkan tetapi juga berisiko.",
-      "Kebanyakan punca berada di belakang plate soket dan tidak kelihatan dari luar — sambungan longgar, terminal yang haus atau kabel yang rosak.",
+      "Punca mungkin melibatkan soket, peralatan atau litar dan tidak dapat dipastikan daripada rupa sahaja. Jangan sentuh peralatan panas, rosak atau basah; dapatkan penilaian kontraktor elektrik berdaftar.",
     ],
     commonCauses: [
       "Wayar longgar pada terminal di belakang soket.",
@@ -98,7 +98,7 @@ export const translations: ProblemTranslations = {
     ],
     warningSigns: [
       "Soket tidak berfungsi walaupun litar dihidupkan.",
-      "Soket terasa suam atau panas selepas digunakan.",
+      "Soket menunjukkan tanda kepanasan melampau; jangan sentuh untuk memeriksanya.",
       "Percikan atau bunyi berdetik apabila plug dimasukkan.",
       "Plug longgar atau mudah tertanggal daripada soket.",
     ],
@@ -126,8 +126,8 @@ export const translations: ProblemTranslations = {
     ],
     faqs: [
       { question: "Boleh soket rosak dibaiki atau perlu diganti?", answer: "Jika masalahnya hanya sambungan longgar, ia boleh dibaiki. Jika badan soket sudah hangus, haus atau retak, penggantian lebih selamat." },
-      { question: "Kenapa soket saya berpercikan apabila plug dimasukkan?", answer: "Percikan kecil sesekali boleh berlaku, tetapi percikan berulang menunjukkan sesentuh yang haus atau sambungan longgar dan patut diperiksa." },
-      { question: "Adakah soket yang panas berbahaya?", answer: "Ya. Haba menunjukkan rintangan pada sambungan atau beban berlebihan. Berhenti menggunakan soket itu dan hubungi kami." },
+      { question: "Kenapa soket saya berpercikan apabila plug dimasukkan?", answer: "Percikan atau bunyi berdetik boleh mempunyai beberapa punca. Jangan gunakan titik terjejas atau sentuh peralatan rosak, panas atau basah. Hubungi kontraktor elektrik berdaftar; jika ada bahaya segera, jauhi kawasan itu dan hubungi perkhidmatan kecemasan." },
+      { question: "Adakah soket yang panas berbahaya?", answer: "Kepanasan melampau boleh menyebabkan risiko kebakaran dan mempunyai beberapa punca. Jangan sentuh atau gunakan titik terjejas; segera hubungi kontraktor elektrik berdaftar. Jika ada bahaya segera, jauhi kawasan itu dan hubungi perkhidmatan kecemasan." },
       { question: "Berapa banyak soket sesuai untuk satu litar?", answer: "Ia bergantung pada kadar litar dan jenis peralatan yang disambung. Kami mengira beban sebenar sebelum mencadangkan soket tambahan." },
     ],
   },
@@ -139,9 +139,9 @@ export const translations: ProblemTranslations = {
       "Suis yang berpercikan, panas atau tidak berfungsi diganti dengan selamat di Kuala Lumpur & Selangor. Ketahui punca, tanda amaran dan penyelesaian.",
     h1: "Suis Rosak",
     subtitle:
-      "Suis yang berpercikan, membuatkan lampu berkelip atau terasa panas ialah masalah pendawaian. Renovix menggantikannya dengan selamat dan mengujinya.",
+      "Suis yang berpercikan, menyebabkan kelipan atau panas boleh mempunyai beberapa punca. Elakkan penggunaannya dan dapatkan penilaian kontraktor elektrik berdaftar.",
     whatItMeans: [
-      "Suis rosak ialah suis dinding yang tidak lagi berfungsi, menyebabkan lampu berkelip, terasa panas atau mengeluarkan percikan apabila digunakan. Suis ialah alat yang ringkas, jadi kerosakannya mudah disedari — tetapi puncanya biasanya di belakang suis, bukan pada suis itu sendiri.",
+      "Suis mungkin tidak berfungsi, berpercikan, terlalu panas atau berkaitan dengan kelipan. Gejala sahaja tidak menentukan sama ada suis, lekapan, pendawaian atau punca lain terlibat. Elakkan titik terjejas dan dapatkan penilaian elektrik.",
       "Terminal longgar, sesentuh yang haus atau kabel yang rosak boleh menjadikan suis bertindak tidak menentu.",
     ],
     commonCauses: [
@@ -155,7 +155,7 @@ export const translations: ProblemTranslations = {
     warningSigns: [
       "Suis tidak lagi menghidupkan atau memadamkan lampu.",
       "Lampu berkelip atau malap apabila suis digunakan.",
-      "Suis terasa panas semasa digunakan.",
+      "Suis menunjukkan tanda kepanasan melampau; jangan sentuh untuk memeriksanya.",
       "Bunyi percikan kedengaran apabila suis ditekan.",
     ],
     solutions: [
@@ -181,9 +181,9 @@ export const translations: ProblemTranslations = {
       { title: "Uji fungsi", description: "Semua kedudukan suis diuji sebelum kerja diserahkan." },
     ],
     faqs: [
-      { question: "Kenapa suis saya terasa panas?", answer: "Haba biasanya menunjukkan sambungan longgar atau suis yang kadarnya terlalu rendah untuk beban. Ia patut diperiksa dengan segera." },
+      { question: "Kenapa suis saya terasa panas?", answer: "Kepanasan melampau boleh mempunyai beberapa punca dan berbahaya. Jangan sentuh atau gunakan titik terjejas; hubungi kontraktor elektrik berdaftar. Jika ada bahaya segera, jauhi kawasan itu dan hubungi perkhidmatan kecemasan." },
       { question: "Boleh suis rosak dibaiki dan bukan diganti?", answer: "Jika hanya terminal longgar, ia boleh dikemaskan. Jika mekanisme dalaman sudah haus, penggantian lebih boleh diharap." },
-      { question: "Kenapa suis menyebabkan lampu berkelip?", answer: "Sesentuh yang haus di dalam suis menyebabkan sambungan terputus-putus, dan lampu berkelip mengikutnya." },
+      { question: "Kenapa suis menyebabkan lampu berkelip?", answer: "Kelipan yang berkaitan dengan suis boleh mempunyai beberapa punca. Elakkan penggunaan titik terjejas dan dapatkan penilaian kontraktor elektrik berdaftar." },
       { question: "Adakah suis dua hala lebih mudah rosak?", answer: "Tidak semestinya, tetapi litarnya lebih rumit, jadi kesilapan pendawaian lebih mudah berlaku semasa pemasangan." },
     ],
   },
@@ -195,9 +195,9 @@ export const translations: ProblemTranslations = {
       "Lampu berkelip dijejak sehingga ke punca litar di Kuala Lumpur & Selangor. Ketahui punca biasa, tanda amaran dan bila perlu memanggil juruelektrik.",
     h1: "Lampu Berkelip",
     subtitle:
-      "Lampu berkelip selalunya masalah pendawaian, bukan masalah mentol. Renovix menjejak puncanya dan membaikinya pada litar.",
+      "Kelipan boleh berpunca daripada mentol, lekapan, litar, bekalan atau sebab lain. Kontraktor elektrik berdaftar boleh menilai masalah itu.",
     whatItMeans: [
-      "Lampu berkelip ialah lampu yang malap, berdenyut atau hidup-mati secara berselang. Ia mudah dianggap sebagai mentol longgar, tetapi kelipan yang berterusan biasanya menunjukkan masalah sambungan atau pendawaian pada litar tersebut.",
+      "Lampu berkelip boleh menjadi malap, berdenyut atau hidup-mati secara berselang. Mentol, lekapan, litar, bekalan atau keadaan lain mungkin terlibat; coraknya boleh dilaporkan tetapi tidak menentukan punca.",
       "Corak kelipan memberi petunjuk: satu lampu yang berkelip berbeza daripada beberapa lampu yang malap serentak apabila penghawa dingin atau pemanas air dihidupkan.",
     ],
     commonCauses: [
@@ -221,7 +221,7 @@ export const translations: ProblemTranslations = {
       { title: "Tangani beban litar", description: "Jika voltan turun kerana beban, kami cadangkan pengagihan semula atau litar tambahan." },
     ],
     whenToCall: [
-      "Lampu terus berkelip walaupun mentol sudah ditukar.",
+      "Lampu berkelip berulang kali atau kelakuannya berubah.",
       "Lampu di seluruh rumah malap apabila peralatan besar berjalan.",
       "Kelipan disertai haba, percikan atau bau hangus.",
       "Kelipan kelihatan berpunca daripada papan agihan.",
@@ -237,9 +237,9 @@ export const translations: ProblemTranslations = {
       { title: "Sahkan pembaikan", description: "Litar diperhatikan di bawah beban untuk memastikan kelipan berhenti." },
     ],
     faqs: [
-      { question: "Adakah lampu berkelip berbahaya?", answer: "Kelipan sekali-sekala biasanya tidak, tetapi kelipan berterusan menunjukkan sambungan longgar yang boleh menjana haba dan patut diperiksa." },
-      { question: "Kenapa lampu malap apabila penghawa dingin dihidupkan?", answer: "Peralatan besar menarik arus tinggi semasa mula berjalan. Jika kelipan itu ketara, ia menunjukkan litar itu terlalu dibebani atau sambungan sudah lemah." },
-      { question: "Mungkinkah ia hanya mentol rosak?", answer: "Boleh jadi. Tukar mentol dahulu — jika kelipan berterusan, masalahnya berada pada lekapan, suis atau litar." },
+      { question: "Adakah lampu berkelip berbahaya?", answer: "Kelipan sahaja tidak menentukan risiko atau punca. Dapatkan penilaian; jika ada kepanasan, percikan atau bau hangus, jauhi kawasan itu. Jika ada bahaya segera, hubungi perkhidmatan kecemasan." },
+      { question: "Kenapa lampu malap apabila penghawa dingin dihidupkan?", answer: "Perubahan apabila peralatan bermula boleh dilaporkan, tetapi tidak menentukan punca. Dapatkan penilaian kontraktor elektrik berdaftar." },
+      { question: "Mungkinkah ia hanya mentol rosak?", answer: "Mentol ialah satu kemungkinan, tetapi gejala sahaja tidak menentukan punca. Jika peralatan rosak, panas atau basah, jangan sentuh; dapatkan penilaian kontraktor elektrik berdaftar." },
       { question: "Kenapa lampu LED berkelip secara berbeza?", answer: "LED sensitif kepada dimmer yang tidak serasi dan turun naik voltan kecil, jadi ia kadangkala berkelip walaupun litar itu elok." },
     ],
   },
