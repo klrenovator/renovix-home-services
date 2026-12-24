@@ -1,0 +1,401 @@
+{
+  "status": "pending technical, business and professional language review",
+  "revisions": [
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "A damp wall is a persistent moisture problem. Renovix finds the reason it stays wet and treats the wall so it dries out for good.",
+      "revisedText": "A damp wall can have several causes. Assess the possible moisture source before choosing a treatment; no method guarantees a permanently dry wall."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "Dinding lembap ialah masalah kelembapan yang berterusan. Renovix mencari sebab ia kekal basah dan merawatnya supaya benar-benar kering.",
+      "revisedText": "Dinding lembap boleh mempunyai beberapa punca. Nilai kemungkinan sumber kelembapan sebelum memilih rawatan; tiada kaedah menjamin dinding kering secara kekal."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "墙体潮湿是持续性的水汽问题。Renovix 会找出它为什么一直干不了，并彻底处理。",
+      "revisedText": "墙体潮湿可能有多种原因。选择处理方式前应评估可能的水分来源；任何方法都不能保证墙体永久干燥。"
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "A damp wall is a wall that retains moisture — it feels cool or damp to the touch, shows a dark or discoloured patch, or develops mould and peeling paint. Damp can come from condensation, from water moving through the wall, or from rising damp at the base. It is a chronic condition, meaning it does not simply dry out, and it often gets worse over time as the moisture encourages mould and damages the plaster.",
+      "revisedText": "Dark patches, mould or peeling paint may be associated with moisture. Possible causes include condensation, rain entry, plumbing leaks or ground moisture; appearance or location alone does not establish the source."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "Dinding lembap ialah dinding yang kekal basah atau sejuk kerana kelembapan yang berterusan, sama ada daripada kondensasi, resapan atau kebocoran.",
+      "revisedText": "Tompok gelap, kulat atau cat mengelupas mungkin berkaitan dengan kelembapan. Kemungkinan punca termasuk pemeluwapan, air hujan, kebocoran paip atau kelembapan tanah; rupa atau lokasi sahaja tidak menentukan sumber."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "墙体潮湿是指墙面因持续水汽而保持湿冷，来源可能是结露、渗水或渗漏。",
+      "revisedText": "深色斑块、霉斑或漆面脱落可能与潮湿有关。可能原因包括冷凝、雨水渗入、水管漏水或地面潮气；单凭外观或位置无法确定来源。"
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "Damp walls are common in Malaysian homes, particularly in bathrooms, kitchens and lower floors, and in homes with poor ventilation. The moisture can be from a leak, from rain soaking through an external wall, from condensation in a humid room, or from ground moisture rising. Treating damp requires identifying the type and source, improving the wall's protection, and only then repairing and repainting the surface.",
+      "revisedText": "A professional can investigate accessible areas and advise if further assessment or another specialist is needed. Coatings and paint can conceal symptoms without resolving the source, and are not suitable for every condition."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "Mengenal pasti jenis kelembapan adalah penting kerana rawatan untuk kondensasi berbeza sepenuhnya daripada rawatan untuk resapan atau kebocoran.",
+      "revisedText": "Profesional boleh menilai kawasan yang boleh diakses dan menasihatkan jika siasatan lanjut atau pakar lain diperlukan. Salutan dan cat boleh menyembunyikan tanda tanpa menangani punca dan tidak sesuai untuk setiap keadaan."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "分辨潮湿类型很关键——处理结露的方法，与处理渗水或漏水完全不同。",
+      "revisedText": "专业人员可检查可进入的区域，并建议是否需要进一步调查或其他专家。涂层和油漆可能遮住迹象而未处理来源，并非适合所有情况。"
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "A wall that feels damp, cool or dark to the touch.",
+      "revisedText": "A dark or discoloured patch on a wall; do not touch wet or damaged electrical equipment."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "Dinding terasa lembap, sejuk atau kelihatan lebih gelap.",
+      "revisedText": "Tompok gelap atau berubah warna pada dinding; jangan sentuh peralatan elektrik yang basah atau rosak."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "墙面摸起来潮冷，颜色偏深。",
+      "revisedText": "墙面出现深色或变色斑块；不要触碰潮湿或损坏的电气设备。"
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "We determine whether the damp is from condensation, penetrating water or rising damp, as each needs a different treatment.",
+      "revisedText": "Assess visible symptoms and possible sources within safe, permitted access; concealed conditions may need further investigation."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "Kami membezakan kondensasi, resapan dan kebocoran.",
+      "revisedText": "Nilai tanda dan kemungkinan punca dalam kawasan yang selamat dan dibenarkan; keadaan tersembunyi mungkin memerlukan siasatan lanjut."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "区分结露、渗水与渗漏。",
+      "revisedText": "在安全且获许可的范围内评估迹象和可能来源；隐蔽情况可能需要进一步调查。"
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "We address the leak, ventilation, drainage or damp course issue causing the problem.",
+      "revisedText": "Discuss the findings and whether plumbing, ventilation, drainage or other specialist work is needed."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "Punca dibaiki atau pengudaraan diperbaiki.",
+      "revisedText": "Bincangkan dapatan dan sama ada kerja paip, pengudaraan, saliran atau pakar lain diperlukan."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "修复源头或改善通风。",
+      "revisedText": "讨论检查结果及是否需要水管、通风、排水或其他专业工作。"
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "We apply the appropriate treatment or waterproofing to keep the wall dry.",
+      "revisedText": "The suitable treatment depends on the findings and conditions. Discuss the proposed system and its limitations; waterproofing is not a universal remedy."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "Dinding dirawat dan dikalis air mengikut jenis masalah.",
+      "revisedText": "Rawatan sesuai bergantung pada dapatan dan keadaan tapak. Bincangkan sistem dan batasannya; kalis air bukan penyelesaian sejagat."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "按问题类型对墙体做相应处理。",
+      "revisedText": "合适的处理取决于检查结果和现场条件。请讨论拟议系统及其限制；防水并非通用解决方案。"
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "The damaged plaster is repaired and the wall repainted with a moisture-resistant finish.",
+      "revisedText": "Discuss drying conditions, suitable finishes and whether plastering and painting are included in the written quotation."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "Plaster dibaiki dan dicat selepas dinding kering.",
+      "revisedText": "Bincangkan keadaan pengeringan, kemasan yang sesuai serta sama ada kerja plaster dan cat termasuk dalam sebut harga bertulis."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "墙体干透后再修面上漆。",
+      "revisedText": "请讨论干燥条件、合适的饰面及批荡和油漆是否包含在书面报价内。"
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "Damp wall treatment is a waterproofing job, coordinated with painting to complete the surface repair.",
+      "revisedText": "Dampness may require waterproofing, plumbing, ventilation or other specialist assessment. Confirm responsibilities, permissions and any separate trades or costs in writing."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "Kerja ini dikendalikan oleh pasukan kalis air kami, dengan kerja cat sebagai kemasan akhir.",
+      "revisedText": "Kelembapan mungkin memerlukan penilaian kalis air, paip, pengudaraan atau pakar lain. Sahkan tanggungjawab, kebenaran, kerja berasingan dan kos secara bertulis."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "由防水团队负责，最后由油漆团队完成饰面。",
+      "revisedText": "潮湿可能需要防水、水管、通风或其他专业评估。请以书面确认责任、许可、其他工种及费用。"
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "How We Treat Damp Walls",
+      "revisedText": "How Damp Walls Can Be Assessed"
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "Treating a damp wall means stopping the moisture, not just drying it. Here is the process.",
+      "revisedText": "The approach depends on the moisture source, access and condition of the wall. Confirm the proposed scope, limitations and follow-up before work begins."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "Rawatan yang betul bermula dengan mengenal pasti jenis kelembapan.",
+      "revisedText": "Pendekatan bergantung pada sumber kelembapan, akses dan keadaan dinding. Sahkan skop, batasan dan susulan sebelum kerja bermula."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "对症处理，先从判断潮湿类型开始。",
+      "revisedText": "处理方法取决于水分来源、作业条件和墙体状况。施工前请确认拟议范围、限制及后续安排。"
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "We inspect the wall and identify whether the moisture is condensation, penetration or rising damp.",
+      "revisedText": "Inspect visible, safely accessible areas and discuss possible sources; further investigation may be necessary."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "Kami memeriksa corak, lokasi dan kemungkinan punca.",
+      "revisedText": "Periksa kawasan yang kelihatan dengan akses selamat dan dibenarkan; siasatan lanjut mungkin diperlukan."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "检查分布、位置与可能的原因。",
+      "revisedText": "检查安全且获许可进入的可见区域；可能需要进一步调查。"
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "We fix the leak, improve ventilation or correct the drainage issue feeding the wall.",
+      "revisedText": "Discuss findings, necessary specialists, permissions and the proposed repair scope before agreeing to work."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "Kebocoran, saliran atau pengudaraan diselesaikan.",
+      "revisedText": "Bincangkan dapatan, pakar dan kebenaran yang diperlukan serta skop pembaikan sebelum kerja dipersetujui."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "处理渗漏、排水或通风问题。",
+      "revisedText": "商定施工前，请讨论检查结果、所需专业人员、许可及拟议维修范围。"
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "We apply the right treatment to make the wall resist moisture.",
+      "revisedText": "If a treatment is suitable, confirm its scope, product requirements and limitations in writing."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "Dinding dirawat dengan sistem yang sesuai.",
+      "revisedText": "Jika rawatan sesuai, sahkan skop, keperluan produk dan batasannya secara bertulis."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "按合适的系统对墙体施工。",
+      "revisedText": "如处理方式合适，请以书面确认范围、产品要求及限制。"
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "The surface is repaired and repainted with a finish that resists damp.",
+      "revisedText": "Discuss drying, follow-up and any surface repair or painting as separate or included work in the quotation."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "Kemasan dipulihkan selepas dinding kering.",
+      "revisedText": "Bincangkan pengeringan, susulan dan sama ada kerja kemasan atau cat termasuk dalam sebut harga."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "墙体干燥后恢复饰面。",
+      "revisedText": "请讨论干燥、后续观察及表面修复或油漆是否包含在报价中。"
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "Damp walls are common in older homes, and in bathrooms and lower floors where moisture is concentrated.",
+      "revisedText": "Dampness can affect different property types. Shared walls and external access may require permission and coordination."
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "Not always. A leak is a direct source of water, while damp can also come from condensation, rain soaking through the wall or rising ground moisture. We identify which type it is.",
+      "revisedText": "Not necessarily. Dampness can be associated with a leak, condensation or other sources. Symptoms alone cannot confirm the cause; further assessment may be needed."
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "Improve ventilation, reduce humidity with an extractor or dehumidifier, and use a moisture-resistant finish. Treating the wall alone is not enough if the room stays humid.",
+      "revisedText": "Ventilation and humidity management may help where condensation is confirmed, but dampness has other possible causes. Ask a qualified professional to assess the source and suitable options."
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "Rising damp is ground moisture moving up through a wall, often where there is no damp course. It usually appears near the base of a wall and needs a specific treatment.",
+      "revisedText": "Rising damp describes ground moisture moving upward through a wall. A patch near the base does not establish this diagnosis; have other possible sources investigated before selecting a treatment."
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "Yes, if the moisture source is found and stopped and the wall is correctly treated. The key is addressing the cause rather than just the symptoms.",
+      "revisedText": "No permanent result can be guaranteed. Investigate the source and discuss suitable treatment, limitations and follow-up with a qualified professional."
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "Water behind the paint lifts the film and causes bubbling and peeling. The underlying damp needs to be stopped before repainting will last.",
+      "revisedText": "Peeling paint may have several causes, including moisture or surface preparation. Assess the condition and discuss drying and product requirements before repainting."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "Kondensasi biasanya muncul pada permukaan sejuk dan bertambah pada waktu tertentu, manakala resapan menjadi lebih teruk selepas hujan.",
+      "revisedText": "Perubahan mengikut cuaca atau masa boleh dilaporkan, tetapi tidak menentukan punca dengan sendirinya. Dapatkan penilaian kemungkinan pemeluwapan, kebocoran dan sumber lain."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "结露多出现在较冷的表面并随时段变化；渗水则在雨后明显加重。",
+      "revisedText": "随天气或时间的变化值得记录，但单凭这些现象无法确定原因。请评估冷凝、漏水及其他可能来源。"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "Cat boleh membantu selepas puncanya dirawat, tetapi ia bukan penyelesaian jika air masih masuk.",
+      "revisedText": "Cat boleh menyembunyikan tanda tanpa menangani sumber kelembapan. Bincangkan punca, keadaan permukaan dan keperluan produk sebelum mengecat."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "在源头处理之后有帮助，但水还在进来的话，涂料解决不了问题。",
+      "revisedText": "涂料可能遮住迹象却未处理水分来源。上漆前请讨论原因、表面状况及产品要求。"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "Untuk masalah kondensasi, ia banyak membantu. Untuk resapan atau kebocoran, ia tidak mencukupi.",
+      "revisedText": "Pengudaraan boleh membantu jika pemeluwapan disahkan, tetapi kelembapan mungkin mempunyai punca lain. Dapatkan penilaian sebelum memilih rawatan."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "对结露有明显帮助；对渗水或漏水则不够。",
+      "revisedText": "如确认是冷凝，通风可能有帮助，但潮湿也可能有其他原因。选择处理方式前应先评估。"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "Ia bergantung pada ketebalan dinding dan tahap kelembapan; kami akan menasihatkan sebelum kerja kemasan.",
+      "revisedText": "Tempoh bergantung pada punca, bahan, keadaan tapak dan pengudaraan. Bincangkan pemeriksaan kelembapan dan syarat produk sebelum kemasan; tiada tempoh sejagat."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "取决于墙体厚度与受潮程度，我们会在收面前给出建议。",
+      "revisedText": "所需时间取决于原因、材料、现场条件和通风。做饰面前请讨论湿度检查及产品要求；没有统一时限。"
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "Treat and waterproof the wall",
+      "revisedText": "Consider treatment options"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "Rawat dan kalis air dinding",
+      "revisedText": "Pertimbangkan pilihan rawatan"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "处理并做防水",
+      "revisedText": "考虑处理方案"
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "Treat and waterproof",
+      "revisedText": "Consider treatment options"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "Rawat dan kalis air",
+      "revisedText": "Pertimbangkan pilihan rawatan"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "处理与防水",
+      "revisedText": "考虑处理方案"
+    },
+    {
+      "sourceFile": "data/problem-content/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "Repair and repaint",
+      "revisedText": "Discuss surface restoration"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "Baiki dan cat semula",
+      "revisedText": "Bincangkan pemulihan permukaan"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/waterproofing.ts",
+      "section": "damp-walls",
+      "previousText": "修补并重新上漆",
+      "revisedText": "讨论表面修复"
+    }
+  ]
+}

@@ -251,10 +251,10 @@ export const translations: ProblemTranslations = {
       "Dinding lembap dirawat di Kuala Lumpur & Selangor dengan mengenal pasti jenis kelembapan dan puncanya. Punca, tanda dan penyelesaian.",
     h1: "Dinding Lembap",
     subtitle:
-      "Dinding lembap ialah masalah kelembapan yang berterusan. Renovix mencari sebab ia kekal basah dan merawatnya supaya benar-benar kering.",
+      "Dinding lembap boleh mempunyai beberapa punca. Nilai kemungkinan sumber kelembapan sebelum memilih rawatan; tiada kaedah menjamin dinding kering secara kekal.",
     whatItMeans: [
-      "Dinding lembap ialah dinding yang kekal basah atau sejuk kerana kelembapan yang berterusan, sama ada daripada kondensasi, resapan atau kebocoran.",
-      "Mengenal pasti jenis kelembapan adalah penting kerana rawatan untuk kondensasi berbeza sepenuhnya daripada rawatan untuk resapan atau kebocoran.",
+      "Tompok gelap, kulat atau cat mengelupas mungkin berkaitan dengan kelembapan. Kemungkinan punca termasuk pemeluwapan, air hujan, kebocoran paip atau kelembapan tanah; rupa atau lokasi sahaja tidak menentukan sumber.",
+      "Profesional boleh menilai kawasan yang boleh diakses dan menasihatkan jika siasatan lanjut atau pakar lain diperlukan. Salutan dan cat boleh menyembunyikan tanda tanpa menangani punca dan tidak sesuai untuk setiap keadaan.",
     ],
     commonCauses: [
       "Kondensasi akibat kelembapan tinggi dan pengudaraan lemah.",
@@ -265,16 +265,16 @@ export const translations: ProblemTranslations = {
       "Dinding yang tidak pernah dikedap atau dikalis air dengan betul.",
     ],
     warningSigns: [
-      "Dinding terasa lembap, sejuk atau kelihatan lebih gelap.",
+      "Tompok gelap atau berubah warna pada dinding; jangan sentuh peralatan elektrik yang basah atau rosak.",
       "Kulat atau bau hapak pada permukaan dinding.",
       "Cat mengelupas atau bernoda pada tompok yang sama.",
       "Kelembapan berhampiran tapak dinding atau kawasan basah.",
     ],
     solutions: [
-      { title: "Kenal pasti jenis kelembapan", description: "Kami membezakan kondensasi, resapan dan kebocoran." },
-      { title: "Hentikan sumber kelembapan", description: "Punca dibaiki atau pengudaraan diperbaiki." },
-      { title: "Rawat dan kalis air dinding", description: "Dinding dirawat dan dikalis air mengikut jenis masalah." },
-      { title: "Baiki dan cat semula", description: "Plaster dibaiki dan dicat selepas dinding kering." },
+      { title: "Kenal pasti jenis kelembapan", description: "Nilai tanda dan kemungkinan punca dalam kawasan yang selamat dan dibenarkan; keadaan tersembunyi mungkin memerlukan siasatan lanjut." },
+      { title: "Hentikan sumber kelembapan", description: "Bincangkan dapatan dan sama ada kerja paip, pengudaraan, saliran atau pakar lain diperlukan." },
+      { title: "Pertimbangkan pilihan rawatan", description: "Rawatan sesuai bergantung pada dapatan dan keadaan tapak. Bincangkan sistem dan batasannya; kalis air bukan penyelesaian sejagat." },
+      { title: "Bincangkan pemulihan permukaan", description: "Bincangkan keadaan pengeringan, kemasan yang sesuai serta sama ada kerja plaster dan cat termasuk dalam sebut harga bertulis." },
     ],
     whenToCall: [
       "Dinding kekal lembap walaupun cuaca kering.",
@@ -283,20 +283,21 @@ export const translations: ProblemTranslations = {
       "Anda tidak pasti sama ada ia kondensasi atau kebocoran.",
     ],
     relatedServiceNote:
-      "Kerja ini dikendalikan oleh pasukan kalis air kami, dengan kerja cat sebagai kemasan akhir.",
+      "Kelembapan mungkin memerlukan penilaian kalis air, paip, pengudaraan atau pakar lain. Sahkan tanggungjawab, kebenaran, kerja berasingan dan kos secara bertulis.",
     processTitle: "Cara Kami Merawat Dinding Lembap",
-    processIntro: "Rawatan yang betul bermula dengan mengenal pasti jenis kelembapan.",
+    processIntro: "Pendekatan bergantung pada sumber kelembapan, akses dan keadaan dinding. Sahkan skop, batasan dan susulan sebelum kerja bermula.",
     processSteps: [
-      { title: "Nilai kelembapan", description: "Kami memeriksa corak, lokasi dan kemungkinan punca." },
-      { title: "Baiki punca", description: "Kebocoran, saliran atau pengudaraan diselesaikan." },
-      { title: "Rawat dan kalis air", description: "Dinding dirawat dengan sistem yang sesuai." },
-      { title: "Baiki dan cat semula", description: "Kemasan dipulihkan selepas dinding kering." },
+      { title: "Nilai kelembapan", description: "Periksa kawasan yang kelihatan dengan akses selamat dan dibenarkan; siasatan lanjut mungkin diperlukan." },
+      { title: "Baiki punca", description: "Bincangkan dapatan, pakar dan kebenaran yang diperlukan serta skop pembaikan sebelum kerja dipersetujui." },
+      { title: "Pertimbangkan pilihan rawatan", description: "Jika rawatan sesuai, sahkan skop, keperluan produk dan batasannya secara bertulis." },
+      { title: "Bincangkan pemulihan permukaan", description: "Bincangkan pengeringan, susulan dan sama ada kerja kemasan atau cat termasuk dalam sebut harga." },
     ],
     faqs: [
-      { question: "Bagaimana membezakan kondensasi dan resapan?", answer: "Kondensasi biasanya muncul pada permukaan sejuk dan bertambah pada waktu tertentu, manakala resapan menjadi lebih teruk selepas hujan." },
-      { question: "Bolehkah cat khas menyelesaikan dinding lembap?", answer: "Cat boleh membantu selepas puncanya dirawat, tetapi ia bukan penyelesaian jika air masih masuk." },
-      { question: "Adakah pengudaraan yang lebih baik memadai?", answer: "Untuk masalah kondensasi, ia banyak membantu. Untuk resapan atau kebocoran, ia tidak mencukupi." },
-      { question: "Berapa lama dinding mengambil masa untuk kering?", answer: "Ia bergantung pada ketebalan dinding dan tahap kelembapan; kami akan menasihatkan sebelum kerja kemasan." },
+      { question: "Bagaimana membezakan kondensasi dan resapan?", answer: "Perubahan mengikut cuaca atau masa boleh dilaporkan, tetapi tidak menentukan punca dengan sendirinya. Dapatkan penilaian kemungkinan pemeluwapan, kebocoran dan sumber lain." },
+      { question: "Bolehkah cat khas menyelesaikan dinding lembap?", answer: "Cat boleh menyembunyikan tanda tanpa menangani sumber kelembapan. Bincangkan punca, keadaan permukaan dan keperluan produk sebelum mengecat." },
+      { question: "Adakah pengudaraan yang lebih baik memadai?", answer: "Pengudaraan boleh membantu jika pemeluwapan disahkan, tetapi kelembapan mungkin mempunyai punca lain. Dapatkan penilaian sebelum memilih rawatan." },
+      { question: "Berapa lama dinding mengambil masa untuk kering?", answer: "Tempoh bergantung pada punca, bahan, keadaan tapak dan pengudaraan. Bincangkan pemeriksaan kelembapan dan syarat produk sebelum kemasan; tiada tempoh sejagat." },
+      { question: "Bolehkah dinding lembap dibaiki secara kekal?", answer: "Tiada hasil kekal yang boleh dijamin. Siasat punca dan bincangkan rawatan yang sesuai, batasan dan susulan dengan profesional berkelayakan." },
     ],
   },
   "water-stains": {

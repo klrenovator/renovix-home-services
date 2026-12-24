@@ -1,0 +1,5 @@
+# Editorial review — damp-wall problem guide
+
+This batch updates 66 selected EN/MS/ZH excerpts on the existing damp-wall problem guide and adds a Malay and Chinese FAQ about the limits of permanent outcomes. It replaces selected permanent-result promises and deterministic diagnoses with investigation, conditional treatment, safe permitted access, potentially separate trades, written scope and follow-up. Earlier and revised excerpts are recorded in `data/seo-planning/editorial-revisions-batch-16.json`. Routes and the homepage review block remain unchanged.
+
+This is limited editorial work, not a building inspection or professional sign-off. It does not verify any specific Renovix service, qualifications, access entitlement, cost or outcome. Other unreviewed claims remain on this and related guides, including water stains and mould. Qualified moisture/building specialists, the owner and professional EN/MS/ZH translators should review the material before publication. Tests check selected copy, not safety, technical accuracy or translation quality. Check live pages and caches following any approved deployment.
