@@ -405,10 +405,10 @@ export const waterproofingProblems: ProblemDetail[] = [
       "Wall seepage in KL & Selangor — water soaking through walls, damp patches and mould. Learn the causes, warning signs and wall waterproofing solutions.",
     h1: "Wall Seepage",
     subtitle:
-      "Water migrating through a wall is what causes damp and mould. Renovix finds the side the water is coming from and seals it properly.",
+      "Damp patches can have several causes. Assess the possible moisture source and access before choosing a repair; no treatment guarantees a permanently dry wall.",
     whatItMeans: [
-      "Wall seepage is water soaking through a wall from one side to the other, causing a damp patch, bubbling paint, or mould on the interior surface. It can come through an external wall from rain, from a neighbouring property, from a crack in the masonry, or from moisture travelling horizontally through the structure. In a terrace house, a shared wall can transmit water from a leaking bathroom or a damp room on the other side.",
-      "Wall seepage is often mistaken for a paint problem, but the underlying issue is water movement through the wall. Painting over a damp wall simply hides it and the problem recurs. The right fix finds where the water is entering and applies a barrier — whether a waterproofing membrane, a sealant, an injection or a repair to the source — so the wall stays dry.",
+      "A damp patch, bubbling paint or mould may be associated with water entering a wall, plumbing leaks, condensation or other causes. Visible symptoms and their location alone do not identify the source.",
+      "A coating or fresh paint may conceal symptoms without addressing the moisture source. Depending on the findings, further investigation or specialist input may be needed before treatment and surface restoration are specified.",
     ],
     commonCauses: [
       "Rain driving against an external wall and soaking through the masonry.",
@@ -426,86 +426,86 @@ export const waterproofingProblems: ProblemDetail[] = [
     ],
     solutions: [
       {
-        title: "Identify which side the water is coming from",
+        title: "Assess possible moisture sources",
         description:
-          "We assess the wall and its surroundings to determine whether the seepage is from outside, a leak or rising damp.",
+          "Assess visible symptoms and possible sources within safe, permitted access; further investigation may be needed.",
       },
       {
         title: "Repair the source",
         description:
-          "We fix the crack, leak or drainage issue that is feeding the wall.",
+          "Discuss findings, access, necessary specialists and the proposed repair scope before work is agreed.",
       },
       {
-        title: "Apply a waterproofing barrier",
+        title: "Consider a suitable treatment",
         description:
-          "A membrane, sealant or injection is applied to the wall to block the water path.",
+          "A membrane, sealant or other treatment is not suitable for every cause. Specify a system only after assessment and confirm its limitations.",
       },
       {
         title: "Repair and repaint the interior",
         description:
-          "Once the wall is dry, the interior surface is repaired and repainted so it is clean.",
+          "Discuss drying conditions, suitable finishes and whether plastering and painting are included in the written quotation.",
       },
     ],
     whenToCall: [
       "A damp patch or stain on a wall keeps returning.",
       "A shared wall is showing moisture or mould.",
-      "The wall is wet after rain or from a neighbouring source.",
-      "You want the wall sealed before painting or renovating.",
+      "The wall appears wet after rain or near a shared boundary; observations alone do not confirm the source.",
+      "You are planning painting or renovation and want the moisture assessed first.",
     ],
     relatedServiceNote:
-      "Wall seepage is a waterproofing issue. We coordinate with painting to repair the interior and with renovation where the source is a structural concern.",
-    processTitle: "How We Stop Wall Seepage",
+      "Dampness may require waterproofing, plumbing, ventilation or other specialist assessment. Confirm responsibilities, permissions and any separate trades or costs in writing.",
+    processTitle: "How Wall Dampness Can Be Assessed",
     processIntro:
-      "Stopping wall seepage means blocking the path the water takes. Here is the approach.",
+      "The approach depends on the moisture source, access and condition of the wall. Confirm the proposed scope and limitations before work begins.",
     processSteps: [
       {
         title: "Assess the wall",
         description:
-          "We check the wall, the source of the water and any cracks or drainage issues.",
+          "Inspect accessible visible areas and discuss possible sources; concealed conditions may require further investigation.",
       },
       {
         title: "Repair the source",
         description:
-          "We address the crack, leak or drainage problem feeding the wall.",
+          "Discuss the findings and whether a plumber, drainage contractor or other professional is needed.",
       },
       {
-        title: "Seal or waterproof",
+        title: "Consider treatment options",
         description:
-          "We apply a waterproofing barrier to stop the water from reaching the interior.",
+          "If a waterproofing system is suitable, confirm its scope, product requirements and limitations in writing.",
       },
       {
-        title: "Repair and repaint",
+        title: "Discuss surface restoration",
         description:
-          "The interior wall is repaired and repainted once the seepage is stopped.",
+          "Discuss drying, follow-up and any interior repair or painting as separate or included work in the quotation.",
       },
     ],
     propertyTypesIntro:
-      "Wall seepage is most common in terrace houses with shared walls and in homes where external walls face heavy rain.",
+      "Wall dampness can affect different property types; shared walls or external access may require permission and coordination.",
     faqs: [
       {
         question: "Why does my wall feel damp even when there is no leak?",
         answer:
-          "This is often seepage from outside — rain soaking through the wall, or moisture coming from a neighbouring area or from the ground. We identify which side the water is on.",
+          "Moisture can come from rain entry, plumbing, condensation, ground moisture or other sources, including concealed leaks. A qualified professional can assess the possible causes.",
       },
       {
         question: "Can I paint over a damp wall?",
         answer:
-          "No. Painting over a damp wall hides it briefly, but the moisture keeps coming through and the paint will bubble or peel. The seepage needs to be stopped first.",
+          "Painting can conceal symptoms without addressing moisture. Assess the source and discuss drying conditions and the finish manufacturer’s requirements before restoration.",
       },
       {
         question: "Why does a shared wall get wet?",
         answer:
-          "A shared wall can transmit moisture from the other side, whether from a leak, a damp room or poor drainage. We assess both sides where possible.",
+          "Moisture may come from several sources, including an adjacent area. Arrange safe access and obtain relevant owner or management permission before any inspection or work.",
       },
       {
         question: "What is the best way to stop wall seepage?",
         answer:
-          "The best approach is to find and repair the source, then apply a waterproofing barrier. The right barrier depends on whether the water comes from outside, a leak or rising damp.",
+          "There is no universal treatment. Investigate the likely source and discuss suitable options, access, limitations, follow-up and costs with a qualified professional.",
       },
       {
         question: "Is wall seepage a structural problem?",
         answer:
-          "Seepage itself is usually a moisture issue, but if it has been present for a long time it can lead to structural damage. It is worth addressing early.",
+          "Moisture does not by itself establish structural damage. If there are concerning cracks, movement or deterioration, seek assessment from an appropriately qualified structural professional and obtain required approvals.",
       },
     ],
     relatedProblems: [
