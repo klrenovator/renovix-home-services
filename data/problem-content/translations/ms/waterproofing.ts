@@ -195,10 +195,10 @@ export const translations: ProblemTranslations = {
       "Resapan air pada dinding dirawat di Kuala Lumpur & Selangor dengan mengenal pasti arah masuk air. Punca, tanda dan penyelesaian.",
     h1: "Resapan Air Dinding",
     subtitle:
-      "Air yang meresap melalui dinding adalah punca kelembapan dan kulat. Renovix mengenal pasti dari mana air datang dan mengedapnya dengan betul.",
+      "Tompok lembap boleh mempunyai beberapa punca. Nilai kemungkinan sumber kelembapan dan akses sebelum memilih pembaikan; tiada rawatan menjamin dinding kering secara kekal.",
     whatItMeans: [
-      "Resapan air dinding bermaksud air bergerak melalui struktur dinding dan muncul di permukaan dalaman sebagai kawasan lembap.",
-      "Ia berbeza daripada kondensasi. Resapan datang dari luar atau dari kawasan basah di sebelah, dan biasanya menjadi lebih teruk selepas hujan.",
+      "Tompok lembap, cat menggelembung atau kulat mungkin berkaitan air masuk ke dinding, kebocoran paip, pemeluwapan atau punca lain. Tanda yang kelihatan sahaja tidak menentukan punca.",
+      "Salutan atau cat baharu boleh menyembunyikan tanda tanpa menangani sumber kelembapan. Penemuan mungkin memerlukan siasatan lanjut atau pandangan pakar sebelum rawatan dan pemulihan permukaan ditetapkan.",
     ],
     commonCauses: [
       "Hujan yang menampar dinding luar dan meresap melalui kerja bata.",
@@ -215,10 +215,10 @@ export const translations: ProblemTranslations = {
       "Kelembapan muncul berhampiran dinding luar atau dinding kongsi.",
     ],
     solutions: [
-      { title: "Kenal pasti arah masuk air", description: "Kami menentukan sama ada air datang dari luar, bawah atau sebelah." },
-      { title: "Baiki punca", description: "Retak, sambungan atau kebocoran diselesaikan dahulu." },
-      { title: "Sapu penghalang kalis air", description: "Rawatan kalis air disapu pada sisi yang betul." },
-      { title: "Baiki dan cat semula", description: "Plaster dalaman dibaiki dan dicat selepas dinding kering." },
+      { title: "Nilai kemungkinan sumber kelembapan", description: "Nilai tanda dan kemungkinan punca dalam kawasan yang selamat dan dibenarkan; siasatan lanjut mungkin diperlukan." },
+      { title: "Baiki punca", description: "Bincangkan dapatan, akses, pakar yang diperlukan dan skop pembaikan sebelum kerja dipersetujui." },
+      { title: "Pertimbangkan rawatan yang sesuai", description: "Membran, bahan kedap atau rawatan lain tidak sesuai untuk semua punca. Tentukan sistem selepas penilaian dan sahkan batasannya." },
+      { title: "Bincangkan pemulihan permukaan", description: "Bincangkan keadaan pengeringan, kemasan yang sesuai serta sama ada kerja plaster dan cat termasuk dalam sebut harga bertulis." },
     ],
     whenToCall: [
       "Dinding dalaman kekal lembap selepas hujan.",
@@ -227,20 +227,20 @@ export const translations: ProblemTranslations = {
       "Anda tidak pasti dari mana air itu datang.",
     ],
     relatedServiceNote:
-      "Kerja ini dikendalikan oleh pasukan kalis air kami, dengan kerja cat selepas dinding kering.",
+      "Kelembapan mungkin memerlukan penilaian kalis air, paip, pengudaraan atau pakar lain. Sahkan tanggungjawab, kebenaran, kerja berasingan dan kos secara bertulis.",
     processTitle: "Cara Kami Merawat Resapan Air Dinding",
-    processIntro: "Merawat sisi yang salah tidak akan menghentikan air.",
+    processIntro: "Pendekatan bergantung pada sumber kelembapan, akses dan keadaan dinding. Sahkan skop dan batasannya sebelum kerja bermula.",
     processSteps: [
-      { title: "Nilai dinding", description: "Kami memeriksa kedua-dua sisi dinding dan corak kelembapan." },
-      { title: "Baiki punca", description: "Retak dan sambungan yang gagal dibaiki." },
-      { title: "Kedap atau kalis air", description: "Rawatan disapu pada sisi yang menerima air." },
-      { title: "Baiki dan cat semula", description: "Plaster dibaiki dan kawasan dicat semula." },
+      { title: "Nilai dinding", description: "Periksa kawasan yang kelihatan dengan akses selamat dan dibenarkan; keadaan tersembunyi mungkin memerlukan siasatan lanjut." },
+      { title: "Baiki punca", description: "Bincangkan dapatan dan sama ada tukang paip, kontraktor saliran atau profesional lain diperlukan." },
+      { title: "Pertimbangkan pilihan rawatan", description: "Jika sistem kalis air sesuai, sahkan skop, keperluan produk dan batasannya secara bertulis." },
+      { title: "Bincangkan pemulihan permukaan", description: "Bincangkan pengeringan, susulan dan sama ada pembaikan dalaman atau cat termasuk dalam sebut harga." },
     ],
     faqs: [
-      { question: "Bolehkah dinding dikalis air dari dalam?", answer: "Kadangkala boleh, tetapi merawat sisi luar biasanya lebih berkesan kerana ia menghentikan air sebelum ia masuk." },
-      { question: "Kenapa cat mengelupas berulang di tempat sama?", answer: "Kerana kelembapan masih bergerak melalui dinding. Cat baharu tidak akan bertahan selagi puncanya kekal." },
-      { question: "Adakah resapan sama dengan kelembapan naik?", answer: "Tidak. Kelembapan naik bermula dari tapak dinding, manakala resapan boleh berlaku di mana-mana bahagian dinding." },
-      { question: "Berapa lama dinding perlu kering?", answer: "Ia bergantung pada tahap kelembapan. Mengecat terlalu awal akan menyebabkan masalah berulang." },
+      { question: "Bolehkah dinding dikalis air dari dalam?", answer: "Rawatan dalaman atau luaran bergantung pada punca, keadaan dinding dan akses. Salutan boleh menyembunyikan tanda tanpa menangani sumber; dapatkan penilaian sebelum memilih sistem." },
+      { question: "Kenapa cat mengelupas berulang di tempat sama?", answer: "Cat mengelupas boleh mempunyai beberapa punca termasuk kelembapan atau keadaan permukaan. Dapatkan penilaian sebelum memilih kerja pemulihan." },
+      { question: "Adakah resapan sama dengan kelembapan naik?", answer: "Kelembapan naik dan resapan ialah kemungkinan yang berbeza, tetapi lokasi tompok sahaja tidak mengesahkan puncanya. Dapatkan penilaian yang sesuai." },
+      { question: "Berapa lama dinding perlu kering?", answer: "Tempoh bergantung pada punca, bahan, keadaan tapak dan pengudaraan. Bincangkan pemeriksaan kelembapan dan syarat produk sebelum mengecat; tiada tempoh sejagat." },
     ],
   },
   "damp-walls": {
