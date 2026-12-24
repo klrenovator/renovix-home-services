@@ -293,7 +293,7 @@ export const translations: ProblemTranslations = {
       { title: "Uji semula dan pulihkan", description: "Litar diuji semula sebelum bekalan dihidupkan." },
     ],
     faqs: [
-      { question: "Apa patut saya buat jika saya mengesyaki litar pintas?", answer: "Biarkan breaker dalam keadaan mati, cabut peralatan pada litar itu, jangan reset berulang kali, dan hubungi juruelektrik." },
+      { question: "Apa patut saya buat jika saya mengesyaki litar pintas?", answer: "Elakkan litar terjejas dan jangan reset breaker berulang kali. Jangan sentuh peralatan panas, rosak atau basah. Hubungi kontraktor elektrik berdaftar untuk penilaian; jika ada bahaya segera, jauhi kawasan itu dan hubungi perkhidmatan kecemasan." },
       { question: "Apa beza litar pintas dan beban berlebihan?", answer: "Beban berlebihan bermakna terlalu banyak peralatan pada satu litar. Litar pintas ialah kerosakan sebenar pada pendawaian atau peralatan, dan biasanya menyebabkan trip serta-merta." },
       { question: "Boleh litar pintas menyebabkan kebakaran?", answer: "Boleh, jika perlindungan litar tidak berfungsi dengan betul. Itulah sebabnya breaker dan perlindungan kebocoran arus penting." },
       { question: "Kenapa peralatan baharu menyebabkan litar pintas?", answer: "Peralatan baharu boleh mempunyai kerosakan kilang, atau menarik beban yang lebih tinggi daripada kemampuan litar sedia ada." },

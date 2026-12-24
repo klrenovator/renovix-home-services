@@ -54,11 +54,11 @@ export const oldHouseWiringWarningSigns: ArticleDefinition = {
       "Repeated tripping, warm switch plates, browning sockets and an old DB board are not quirks of an older house. Here is how to read them and what to do in what order.",
     question: "How do I know if my house wiring needs to be replaced?",
     answer:
-      "Wiring rarely fails all at once — it warns you first. Repeated tripping on the same circuit, sockets or switch plates that feel warm, scorch marks or browning around a point, a burning smell, lights that dim when an appliance starts, and a fuse-type or heavily modified distribution board are all signs that the installation should be inspected by a competent electrician. Some of these are fixable at one point; others mean the circuit or the installation is past its useful life. A burning smell or visible scorching is not something to monitor — switch the affected circuit off and get it checked.",
+      "Electrical faults can arise with or without obvious warning. Repeated tripping on the same circuit, sockets or switch plates that feel warm, scorch marks or browning around a point, a burning smell, lights that dim when an appliance starts, and a fuse-type or heavily modified distribution board are all signs that the installation should be inspected by a competent electrician. Some of these are fixable at one point; others mean the circuit or the installation is past its useful life. A burning smell or visible scorching warrants prompt attention: avoid the affected area, do not touch damaged equipment and contact a registered electrical contractor. For immediate danger, move away and contact emergency services.",
     keyPoints: [
       "Repeated tripping is the system doing its job. Do not keep resetting it without finding out why.",
-      "Warmth, browning or scorch marks at a socket or switch indicate a loose or overloaded connection.",
-      "A burning smell, sparking or a socket too hot to touch is a safety-critical fault — isolate that circuit and call an electrician.",
+      "Warmth, browning or scorch marks at a socket or switch may have several causes and require assessment; do not touch damaged or hot equipment.",
+      "A burning smell, sparking or overheating requires prompt attention. Avoid the affected area and contact a registered electrical contractor; for immediate danger, move away and contact emergency services.",
       "Two-pin unearthed points, cloth-covered or brittle cable and a fuse-type board all belong to an older generation of installation.",
       "Adding more extension cords to solve too few sockets moves the load, it does not reduce it.",
     ],
@@ -73,7 +73,7 @@ export const oldHouseWiringWarningSigns: ArticleDefinition = {
               [
                 "The same circuit trips repeatedly",
                 "An overloaded circuit, a faulty appliance, or moisture and insulation breakdown in the wiring",
-                "Unplug appliances on that circuit one at a time to isolate; if it still trips, have the circuit tested",
+                "Avoid the affected circuit; do not repeatedly reset the breaker. Arrange assessment by a registered electrical contractor.",
               ],
               [
                 "A socket or switch plate feels warm",
@@ -83,7 +83,7 @@ export const oldHouseWiringWarningSigns: ArticleDefinition = {
               [
                 "Browning, scorch marks or a burning smell",
                 "Heat damage at a connection — arcing",
-                "Switch off that circuit at the board and call an electrician before using it again",
+                "Avoid the affected area, do not touch damaged equipment, and contact a registered electrical contractor; for immediate danger, move away and contact emergency services",
               ],
               [
                 "Lights dim when the kettle or air-conditioner starts",
@@ -93,7 +93,7 @@ export const oldHouseWiringWarningSigns: ArticleDefinition = {
               [
                 "Sockets spark when a plug is pushed in",
                 "Worn contacts inside the socket",
-                "Replace the accessory and check the termination behind it",
+                "Avoid using the point and arrange inspection and any replacement by appropriately qualified personnel",
               ],
               [
                 "Two-pin sockets with no earth",
@@ -162,14 +162,14 @@ export const oldHouseWiringWarningSigns: ArticleDefinition = {
                   "Which circuit, how often, and what was running at the time. A pattern — trips only when the kettle and the air-conditioner run together, or only after heavy rain — narrows the cause quickly.",
               },
               {
-                title: "Isolate by elimination",
+                title: "Avoid the affected circuit",
                 description:
-                  "Unplug everything on that circuit, reset, and reintroduce appliances one by one. A single faulty appliance is a very common answer and costs nothing to rule out.",
+                  "Do not attempt to diagnose the fault or repeatedly reset the breaker. Do not touch hot, damaged or wet equipment. Contact a registered electrical contractor; if there is immediate danger, move away and contact emergency services.",
               },
               {
                 title: "Get the circuit tested",
                 description:
-                  "Where the fault is in the installation rather than an appliance, testing identifies which circuit and roughly where, so the repair is targeted instead of speculative.",
+                  "A qualified professional can assess the installation and appliances as appropriate; an intermittent issue may need further investigation. Confirm the scope and quote before any repair.",
               },
               {
                 title: "Repair, upgrade or rewire",
@@ -242,11 +242,11 @@ export const oldHouseWiringWarningSigns: ArticleDefinition = {
       "Kerap trip, penutup suis terasa panas, soket bertukar perang dan papan DB lama bukan perkara biasa bagi rumah lama. Inilah cara membacanya dan apa yang perlu dibuat mengikut urutan.",
     question: "Bagaimana saya tahu pendawaian rumah saya perlu diganti?",
     answer:
-      "Pendawaian jarang gagal serentak — ia memberi amaran dahulu. Kerap trip pada litar yang sama, soket atau penutup suis yang terasa panas, kesan hangus atau perang di sekeliling titik, bau terbakar, lampu malap apabila peralatan dihidupkan, serta papan agihan jenis fius atau yang banyak diubah suai — semuanya tanda pemasangan itu patut diperiksa oleh juruelektrik yang kompeten. Sesetengahnya boleh dibaiki pada satu titik; yang lain bermakna litar atau pemasangan itu sudah tamat jangka hayat. Bau terbakar atau kesan hangus bukan perkara untuk dipantau — matikan litar berkenaan dan minta ia diperiksa.",
+      "Kerosakan elektrik boleh berlaku dengan atau tanpa tanda amaran yang jelas. Kerap trip pada litar yang sama, soket atau penutup suis yang terasa panas, kesan hangus atau perang di sekeliling titik, bau terbakar, lampu malap apabila peralatan dihidupkan, serta papan agihan jenis fius atau yang banyak diubah suai — semuanya tanda pemasangan itu patut diperiksa oleh juruelektrik yang kompeten. Sesetengahnya boleh dibaiki pada satu titik; yang lain bermakna litar atau pemasangan itu sudah tamat jangka hayat. Bau terbakar atau kesan hangus memerlukan perhatian segera: jauhi kawasan terjejas, jangan sentuh peralatan rosak dan hubungi kontraktor elektrik berdaftar. Jika ada bahaya segera, jauhi kawasan itu dan hubungi perkhidmatan kecemasan.",
     keyPoints: [
       "Kerap trip bermakna sistem sedang melakukan tugasnya. Jangan asyik reset tanpa mengetahui puncanya.",
-      "Kepanasan, warna perang atau kesan hangus pada soket atau suis menunjukkan sambungan longgar atau terlebih beban.",
-      "Bau terbakar, percikan api atau soket terlalu panas untuk disentuh ialah kerosakan kritikal keselamatan — asingkan litar itu dan hubungi juruelektrik.",
+      "Kepanasan, warna perang atau kesan hangus pada soket atau suis boleh mempunyai beberapa punca dan memerlukan penilaian; jangan sentuh peralatan panas atau rosak.",
+      "Bau terbakar, percikan api atau kepanasan melampau memerlukan perhatian segera. Jauhi kawasan terjejas dan hubungi kontraktor elektrik berdaftar; jika ada bahaya segera, jauhi kawasan itu dan hubungi perkhidmatan kecemasan.",
       "Soket dua pin tanpa pembumian, kabel berbalut kain atau rapuh dan papan jenis fius semuanya milik generasi pemasangan lama.",
       "Menambah kabel sambungan untuk mengatasi soket yang tidak cukup hanya memindahkan beban, bukan mengurangkannya.",
     ],
@@ -261,7 +261,7 @@ export const oldHouseWiringWarningSigns: ArticleDefinition = {
               [
                 "Litar yang sama kerap trip",
                 "Litar terlebih beban, peralatan rosak, atau kelembapan dan kerosakan penebat pada pendawaian",
-                "Cabut peralatan pada litar itu satu demi satu untuk mengasingkan; jika masih trip, minta litar diuji",
+                "Elakkan litar terjejas; jangan reset breaker berulang kali. Dapatkan penilaian kontraktor elektrik berdaftar.",
               ],
               [
                 "Soket atau penutup suis terasa panas",
@@ -271,7 +271,7 @@ export const oldHouseWiringWarningSigns: ArticleDefinition = {
               [
                 "Warna perang, kesan hangus atau bau terbakar",
                 "Kerosakan haba pada sambungan — arka elektrik",
-                "Matikan litar itu di papan dan hubungi juruelektrik sebelum menggunakannya semula",
+                "Jauhi kawasan terjejas, jangan sentuh peralatan rosak, dan hubungi kontraktor elektrik berdaftar; jika ada bahaya segera, jauhi kawasan itu dan hubungi perkhidmatan kecemasan",
               ],
               [
                 "Lampu malap apabila cerek atau penghawa dingin dihidupkan",
@@ -281,7 +281,7 @@ export const oldHouseWiringWarningSigns: ArticleDefinition = {
               [
                 "Soket berpercikan bila palam dimasukkan",
                 "Sesentuh dalam soket sudah haus",
-                "Ganti aksesori itu dan periksa sambungan di belakangnya",
+                "Elakkan penggunaan titik itu dan aturkan pemeriksaan serta sebarang penggantian oleh pihak yang berkelayakan sewajarnya",
               ],
               [
                 "Soket dua pin tanpa pembumian",
@@ -350,14 +350,14 @@ export const oldHouseWiringWarningSigns: ArticleDefinition = {
                   "Litar yang mana, berapa kerap, dan apa yang sedang digunakan ketika itu. Corak — trip hanya apabila cerek dan penghawa dingin digunakan serentak, atau hanya selepas hujan lebat — mempercepatkan pengecaman punca.",
               },
               {
-                title: "Asingkan secara penghapusan",
+                title: "Elakkan litar terjejas",
                 description:
-                  "Cabut semua peralatan pada litar itu, reset, dan pasangkan semula satu demi satu. Satu peralatan rosak ialah jawapan yang sangat biasa dan tidak memerlukan kos untuk disingkirkan.",
+                  "Jangan cuba mendiagnosis kerosakan atau reset breaker berulang kali. Jangan sentuh peralatan panas, rosak atau basah. Hubungi kontraktor elektrik berdaftar; jika ada bahaya segera, jauhi kawasan itu dan hubungi perkhidmatan kecemasan.",
               },
               {
                 title: "Uji litar berkenaan",
                 description:
-                  "Jika kerosakan pada pemasangan dan bukan peralatan, ujian mengenal pasti litar mana dan lebih kurang di mana, supaya pembaikan disasarkan dan bukan spekulatif.",
+                  "Profesional yang berkelayakan boleh menilai pemasangan dan peralatan mengikut keperluan; masalah berselang mungkin memerlukan siasatan lanjut. Sahkan skop dan sebut harga sebelum pembaikan.",
               },
               {
                 title: "Baiki, naik taraf atau dawai semula",
@@ -430,11 +430,11 @@ export const oldHouseWiringWarningSigns: ArticleDefinition = {
       "反复跳闸、开关面板发热、插座变褐与老旧配电箱，并不是老屋的「正常现象」。以下说明如何解读，以及按什么顺序处理。",
     question: "怎么知道我家电线需要更换？",
     answer:
-      "电线很少会毫无预警地整体失效 —— 它会先发出信号。同一回路反复跳闸、插座或开关面板发热、插座周围出现焦痕或变褐、闻到焦味、启动电器时灯光变暗，以及仍是保险丝式或被大量加装改动过的配电箱，都是应请有资格的电工检查的迹象。其中有些只需处理单个点位；有些则代表该回路或整套电气装置已到使用年限。闻到焦味或看到焦痕不属于「继续观察」的情况 —— 请关闭该回路电源并安排检查。",
+      "电气故障可能有明显警示，也可能没有。同一回路反复跳闸、插座或开关面板发热、插座周围出现焦痕或变褐、闻到焦味、启动电器时灯光变暗，以及仍是保险丝式或被大量加装改动过的配电箱，都是应请有资格的电工检查的迹象。其中有些只需处理单个点位；有些则代表该回路或整套电气装置已到使用年限。闻到焦味或看到焦痕应及时处理：避开受影响区域，不要触碰损坏设备，并联系注册电气承包商。如有即时危险，请远离现场并联系紧急服务。",
     keyPoints: [
       "反复跳闸代表保护装置正在起作用。不要在不查明原因的情况下一再复位。",
-      "插座或开关处发热、变褐或有焦痕，代表接点松动或过载。",
-      "焦味、打火花或插座烫手属于安全关键故障 —— 请切断该回路并联系电工。",
+      "插座或开关处发热、变褐或有焦痕可能有多种原因，需要评估；不要触碰发烫或损坏的设备。",
+      "焦味、打火花或过热需要及时处理。避开受影响区域并联系注册电气承包商；如有即时危险，请远离现场并联系紧急服务。",
       "无接地的两脚插座、布包或已脆化的电缆，以及保险丝式配电箱，都属于更早一代的电气装置。",
       "用更多延长线来解决插座不足，只是转移负载，并没有减少负载。",
     ],
@@ -449,7 +449,7 @@ export const oldHouseWiringWarningSigns: ArticleDefinition = {
               [
                 "同一回路反复跳闸",
                 "回路过载、某件电器故障，或线路受潮与绝缘劣化",
-                "逐一拔掉该回路上的电器以缩小范围；若仍跳闸，请安排回路检测",
+                "避免使用受影响回路，不要反复复位断路器；请注册电气承包商评估。",
               ],
               [
                 "插座或开关面板发热",
@@ -459,14 +459,14 @@ export const oldHouseWiringWarningSigns: ArticleDefinition = {
               [
                 "变褐、焦痕或焦味",
                 "接点因电弧造成的热损伤",
-                "在配电箱切断该回路，并在再次使用前联系电工",
+                "避开受影响区域，不要触碰损坏设备，并联系注册电气承包商；如有即时危险，请远离现场并联系紧急服务",
               ],
               [
                 "开水壶或冷气启动时灯光变暗",
                 "回路截面不足或共用回路造成压降",
                 "请评估该回路及其负载",
               ],
-              ["插入插头时打火花", "插座内部触片磨损", "更换该配件并检查其背后接线"],
+              ["插入插头时打火花", "插座内部触片磨损", "停止使用该点位，并安排具备适当资格的人员检查及处理"],
               [
                 "无接地的两脚插座",
                 "较早一代的电气装置",
@@ -534,14 +534,14 @@ export const oldHouseWiringWarningSigns: ArticleDefinition = {
                   "哪个回路、多久一次、当时在使用什么。规律 —— 例如只在开水壶与冷气同时使用时跳闸，或只在大雨后跳闸 —— 能很快缩小原因范围。",
               },
               {
-                title: "用排除法定位",
+                title: "避免使用受影响回路",
                 description:
-                  "拔掉该回路上所有电器，复位后再逐一接回。某一件电器故障是非常常见的答案，而且排除它不需要任何费用。",
+                  "不要自行诊断故障或反复复位断路器。不要触碰发烫、损坏或潮湿的设备。联系注册电气承包商；如有即时危险，请远离现场并联系紧急服务。",
               },
               {
                 title: "对回路做检测",
                 description:
-                  "若故障在线路本身而非电器，检测能确定是哪个回路、大致位置在哪，让维修有的放矢而不是靠猜。",
+                  "具备适当资格的专业人员可按需要评估线路和电器；间歇性问题可能需要进一步调查。维修前请确认范围及报价。",
               },
               {
                 title: "维修、升级或重新布线",

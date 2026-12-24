@@ -68,7 +68,7 @@ export const msPricingTranslations: Record<string, PricingTranslation> = {
   },
   "waterproofing-balcony": {
     subService: "Kalis Air Balkoni & Halaman",
-    scope: "Kalis air untuk balkoni atau yard berjubin, termasuk pecah jubin, membran dan pasang semula jubin atau screed.",
+    scope: "Anggaran kalis air balkoni atau halaman; sahkan pembuangan jubin, penyediaan, kalis air dan pemasangan semula dalam sebut harga bertulis.",
     duration: "3–6 hari",
     factors: ["Saiz balkoni (30–60 kaki persegi)", "Pendedahan kepada cuaca", "Keadaan saliran", "Kemasan jubin"],
   },
@@ -164,7 +164,7 @@ export const msPricingTranslations: Record<string, PricingTranslation> = {
   },
   "electrical-troubleshoot": {
     subService: "Diagnosis Elektrik & Pembaikan Trip Kuasa",
-    scope: "Diagnosis dan pembaikan masalah trip kuasa, litar pintas, soket atau suis rosak.",
+    scope: "Anggaran penilaian kerosakan elektrik; sahkan ujian, sebarang pembaikan, alat ganti dan caj dalam sebut harga bertulis.",
     duration: "1–3 jam",
     factors: ["Kerumitan kerosakan", "Akses", "Alat ganti yang diperlukan"],
   },

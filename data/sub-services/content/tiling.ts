@@ -303,7 +303,7 @@ export const tilingSubServices: SubServiceDefinition[] = [
     en: {
       name: "Bathroom Wall & Floor Tiling",
       h1: "Bathroom Wall & Floor Tiling in Kuala Lumpur & Selangor",
-      metaDescription: "Full bathroom wall and floor tiling in Kuala Lumpur & Selangor including falls to the floor trap and silicone at movement joints. Bathroom tiling from RM16 per sqft, labour only.",
+      metaDescription: "Bathroom wall and floor tiling in Kuala Lumpur and Selangor. Discuss the site, drainage, waterproofing and quotation scope before work.",
       title: "Renovix Home Services | Bathroom Wall & Floor Tiling",
       lead: "Bathroom tiling is the one room where the tiling and the waterproofing have to be considered together — the tiles are a wearing surface, not the waterproof layer, and the falls decide whether the floor ever dries.",
       suitableFor: [
@@ -350,7 +350,7 @@ export const tilingSubServices: SubServiceDefinition[] = [
     ms: {
       name: "Penjubinan Dinding & Lantai Bilik Air",
       h1: "Penjubinan Dinding & Lantai Bilik Air di Kuala Lumpur & Selangor",
-      metaDescription: "Penjubinan penuh dinding dan lantai bilik air di Kuala Lumpur & Selangor termasuk kecerunan ke perangkap lantai dan silikon pada sambungan. Dari RM16 sekaki persegi.",
+      metaDescription: "Penjubinan dinding dan lantai bilik air di Kuala Lumpur dan Selangor. Bincangkan tapak, saliran, kalis air dan skop sebut harga sebelum kerja.",
       title: "Renovix Home Services | Penjubinan Bilik Air di KL & Selangor",
       lead: "Penjubinan bilik air ialah satu-satunya bilik di mana penjubinan dan kalis air mesti difikirkan bersama — jubin ialah permukaan haus, bukan lapisan kalis air, dan kecerunan menentukan sama ada lantai pernah kering.",
       suitableFor: [
@@ -397,7 +397,7 @@ export const tilingSubServices: SubServiceDefinition[] = [
     zh: {
       name: "浴室墙地砖铺贴",
       h1: "吉隆坡与雪兰莪浴室墙地砖铺贴",
-      metaDescription: "吉隆坡与雪兰莪的浴室整体墙地砖铺贴，含向地漏找坡与变形缝打胶。浴室贴砖每平方尺从 RM16 起（工资）。",
+      metaDescription: "吉隆坡与雪兰莪浴室墙地砖铺贴；施工前请讨论现场、排水、防水和报价范围。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪浴室贴砖",
       lead: "浴室是唯一一个必须把贴砖与防水放在一起考虑的空间——瓷砖是耐磨面层，不是防水层；而排水坡度决定了地面究竟干不干得了。",
       suitableFor: [

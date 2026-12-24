@@ -68,7 +68,7 @@ export const zhPricingTranslations: Record<string, PricingTranslation> = {
   },
   "waterproofing-balcony": {
     subService: "阳台与庭院防水",
-    scope: "已铺砖阳台或后院防水，包含敲砖、防水层及重铺瓷砖或找平层。",
+    scope: "阳台或庭院防水参考价格；请在书面报价中确认拆砖、基层处理、防水及恢复饰面的范围。",
     duration: "3–6 天",
     factors: ["阳台面积（30–60 平方英尺）", "日晒雨淋程度", "排水状况", "瓷砖饰面"],
   },
@@ -164,7 +164,7 @@ export const zhPricingTranslations: Record<string, PricingTranslation> = {
   },
   "electrical-troubleshoot": {
     subService: "电力故障排查与跳闸维修",
-    scope: "跳电、短路、插座或开关故障的诊断与维修。",
+    scope: "电气故障评估参考价格；请在书面报价中确认测试、任何维修、配件及费用。",
     duration: "1–3 小时",
     factors: ["故障复杂程度", "出入通道", "所需配件"],
   },

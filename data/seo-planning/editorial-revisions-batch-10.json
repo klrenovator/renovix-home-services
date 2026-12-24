@@ -1,0 +1,384 @@
+{
+  "status": "pending owner, qualified waterproofing, safety and professional language review",
+  "revisions": [
+    {
+      "sourceFile": "data/sub-services/content/tiling.ts",
+      "previousText": "Full bathroom wall and floor tiling in Kuala Lumpur & Selangor including falls to the floor trap and silicone at movement joints. Bathroom tiling from RM16 per sqft, labour only.",
+      "revisedText": "Bathroom wall and floor tiling in Kuala Lumpur and Selangor. Discuss the site, drainage, waterproofing and quotation scope before work."
+    },
+    {
+      "sourceFile": "data/sub-services/content/tiling.ts",
+      "previousText": "Penjubinan penuh dinding dan lantai bilik air di Kuala Lumpur & Selangor termasuk kecerunan ke perangkap lantai dan silikon pada sambungan. Dari RM16 sekaki persegi.",
+      "revisedText": "Penjubinan dinding dan lantai bilik air di Kuala Lumpur dan Selangor. Bincangkan tapak, saliran, kalis air dan skop sebut harga sebelum kerja."
+    },
+    {
+      "sourceFile": "data/sub-services/content/tiling.ts",
+      "previousText": "吉隆坡与雪兰莪的浴室整体墙地砖铺贴，含向地漏找坡与变形缝打胶。浴室贴砖每平方尺从 RM16 起（工资）。",
+      "revisedText": "吉隆坡与雪兰莪浴室墙地砖铺贴；施工前请讨论现场、排水、防水和报价范围。"
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "Waterproofing for balconies, terraces and open decks in Kuala Lumpur & Selangor, including falls, coving and door thresholds. Balcony waterproofing from RM12 per sqft.",
+      "revisedText": "Balcony and terrace waterproofing in Kuala Lumpur and Selangor. Discuss the leak assessment, drainage and written scope before work."
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "Kalis air untuk balkoni, teres dan dek terbuka di Kuala Lumpur & Selangor, termasuk kecerunan, coving dan ambang pintu. Kalis air balkoni dari RM12 sekaki persegi.",
+      "revisedText": "Kalis air balkoni dan teres di Kuala Lumpur dan Selangor. Bincangkan penilaian kebocoran, saliran dan skop bertulis sebelum kerja."
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "为吉隆坡与雪兰莪的阳台、露台与开放平台施作防水，含排水坡度、阴角与门槛节点处理。阳台防水每平方尺从 RM12 起。",
+      "revisedText": "吉隆坡与雪兰莪的阳台及露台防水；施工前请讨论渗漏评估、排水和书面工作范围。"
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "External wall seepage and damp treatment in Kuala Lumpur & Selangor — crack treatment plus a weather-resistant coating to stop driven rain. Wall seepage treatment from RM10 per sqft.",
+      "revisedText": "Wall dampness and seepage assessment in Kuala Lumpur and Selangor. Discuss the possible source, safe access and proposed treatment."
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "Rawatan rembesan dan lembap dinding luar di Kuala Lumpur & Selangor — rawatan retak dan salutan tahan cuaca. Rawatan rembesan dinding dari RM10 sekaki persegi.",
+      "revisedText": "Penilaian lembap dan rembesan dinding di Kuala Lumpur dan Selangor. Bincangkan kemungkinan punca, akses selamat dan rawatan yang dicadangkan."
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "吉隆坡与雪兰莪的外墙渗水与受潮处理——裂缝修补加耐候防水涂层，阻挡斜风雨。墙体渗水处理每平方尺从 RM10 起。",
+      "revisedText": "吉隆坡与雪兰莪墙体受潮及渗水评估；请讨论可能的来源、安全作业条件及拟议处理方式。"
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "Balconies leak at their junctions far more often than in the middle: the door threshold, the wall upstand and the drain outlet are where water finds a way through, so that is where the work concentrates.",
+      "revisedText": "Balcony leaks can have several sources. Assess the drainage, surface, door threshold, wall junctions and outlet before selecting a repair; the visible stain does not establish the entry point."
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "Balkoni bocor pada simpangnya jauh lebih kerap berbanding di tengah: ambang pintu, upstand dinding dan saluran keluar ialah tempat air menemui jalan, jadi di situlah kerja tertumpu.",
+      "revisedText": "Kebocoran balkoni boleh mempunyai beberapa punca. Nilai saliran, permukaan, ambang pintu, sambungan dinding dan saluran keluar sebelum memilih pembaikan; kesan yang kelihatan tidak menentukan titik kemasukan."
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "阳台渗漏发生在节点的机率，远高于中间大面：门槛、墙面返边与地漏出口才是水找到出路的地方，所以工序也集中在那里。",
+      "revisedText": "阳台渗漏可能有多个来源。选择修复方式前，应评估排水、表面、门槛、墙体交接及地漏；可见水渍不能确定进水点。"
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "Priced per square foot, so size is the primary factor.",
+      "revisedText": "Area is one factor; confirm how the work is measured, the minimum charge and the scope in the written quotation."
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "Disebut harga sekaki persegi, jadi saiz faktor utama.",
+      "revisedText": "Luas ialah salah satu faktor; sahkan cara pengukuran, caj minimum dan skop dalam sebut harga bertulis."
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "按平方尺计价，面积是首要因素。",
+      "revisedText": "面积只是其中一个因素；请在书面报价中确认计量方式、最低收费及工作范围。"
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "Because the threshold is the lowest defence. The membrane has to turn up at the door and be dressed properly, and if it was simply stopped short at the frame, wind-driven rain will track under it. It is the most common detail we find done poorly.",
+      "revisedText": "Water near a door may enter through the threshold, adjacent wall, drainage or another route. Arrange an assessment before deciding on the repair, and check building management requirements where relevant."
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "Kerana ambang ialah pertahanan paling rendah. Membran mesti naik pada pintu dan dipasang dengan betul, dan jika ia sekadar dihentikan pada bingkai, hujan ditiup angin akan menyusup di bawahnya. Ia perincian paling biasa yang kami dapati dibuat kurang baik.",
+      "revisedText": "Air berhampiran pintu mungkin masuk melalui ambang, dinding bersebelahan, saliran atau laluan lain. Dapatkan penilaian sebelum memilih pembaikan dan semak keperluan pengurusan bangunan jika berkaitan."
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "因为门槛是最低的一道防线。防水层必须在门口翻上去并妥善收头；如果它只是在门框边草草收尾，被风吹的雨水就会从下面钻进来。这是我们最常看到做得不到位的细部。",
+      "revisedText": "门口附近的水可能来自门槛、相邻墙体、排水处或其他路径。决定修复方式前请安排评估；如适用，也要查阅大楼管理要求。"
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "There are surface coatings that can be applied over tiles, and they can help in the short term, but they sit above the grout and rely on it. If the leak is beneath the tile bed, the durable answer is to hack off, waterproof the slab and retile.",
+      "revisedText": "Some products are designed for application over existing tiles, but suitability depends on the actual leak path, substrate and product instructions. An assessment should determine whether removal or another approach is needed; no method guarantees a permanent result."
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "Ada salutan permukaan yang boleh disapu atas jubin, dan ia boleh membantu dalam jangka pendek, tetapi ia duduk di atas grout dan bergantung padanya. Jika kebocoran di bawah lapisan jubin, jawapan tahan lama ialah memecah, mengkalis air papak dan menjubin semula.",
+      "revisedText": "Sesetengah produk direka untuk jubin sedia ada, tetapi kesesuaian bergantung pada laluan kebocoran, substrat dan arahan produk. Penilaian perlu menentukan sama ada pembuangan atau kaedah lain diperlukan; tiada kaedah menjamin hasil kekal."
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "有可以涂在瓷砖表面的涂层，短期内确实有帮助，但它压在填缝上、也依赖填缝。如果渗漏发生在砖底粘结层以下，耐久的做法还是敲除、对楼板做防水、再重新贴砖。",
+      "revisedText": "有些产品适用于现有瓷砖表面，但是否合适取决于实际渗水路径、基层及产品说明。应先评估是否需要拆除或采用其他方法；任何方法都不能保证永久有效。"
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "Damp on an internal wall is usually water arriving from outside, not condensation. The repair belongs on the external face, and painting the inside before that is done simply hides it for a few months.",
+      "revisedText": "Damp on an internal wall can have several causes, including rain entry, plumbing leaks and condensation. Have the source assessed before selecting treatment; repainting alone does not establish that moisture has been resolved."
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "Lembap pada dinding dalaman biasanya air yang tiba dari luar, bukan pemeluwapan. Pembaikan itu milik muka luar, dan mengecat bahagian dalam sebelum itu dibuat hanya menyembunyikannya beberapa bulan.",
+      "revisedText": "Kelembapan dinding dalaman boleh berpunca daripada hujan, kebocoran paip, pemeluwapan atau sebab lain. Dapatkan penilaian punca sebelum memilih rawatan; mengecat semula sahaja tidak membuktikan kelembapan telah selesai."
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "室内墙面受潮，通常是从外面进来的水，而不是冷凝。真正该处理的是外墙面；在那之前先粉刷里面，只是把问题遮住几个月。",
+      "revisedText": "室内墙面受潮可能由雨水渗入、水管漏水、冷凝或其他原因造成。选择处理方式前应评估来源；单靠重新粉刷不能证明潮湿问题已解决。"
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "Identifying the entry point on the external face",
+      "revisedText": "Assessment of visible damp and possible sources, subject to access"
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "Mengenal pasti titik masuk pada muka luar",
+      "revisedText": "Penilaian kelembapan yang kelihatan dan kemungkinan punca, tertakluk pada akses"
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "在外墙面找出入水点",
+      "revisedText": "在可安全进入的条件下评估可见潮湿及可能来源"
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "Observation after rain to confirm the seepage has stopped",
+      "revisedText": "Discuss any follow-up inspection and its limits in the quotation"
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "Pemerhatian selepas hujan untuk mengesahkan rembesan berhenti",
+      "revisedText": "Bincangkan pemeriksaan susulan dan batasannya dalam sebut harga"
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "雨后回访观察，确认渗水已止",
+      "revisedText": "在报价中讨论后续检查及其限制"
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "We work out where water is actually getting in, which is often above the damp patch inside.",
+      "revisedText": "Assess the visible symptoms and possible sources; further investigation may be necessary before a cause can be identified."
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "Kami menentukan di mana air sebenarnya masuk, yang selalunya di atas tompok lembap di dalam.",
+      "revisedText": "Nilai tanda yang kelihatan dan kemungkinan punca; siasatan lanjut mungkin diperlukan sebelum punca dikenal pasti."
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "我们判断水实际是从哪里进来的，那位置往往在室内潮湿痕迹的上方。",
+      "revisedText": "评估可见迹象及可能来源；确定原因前可能需要进一步调查。"
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "We check after the next heavy rain to confirm the wall stays dry inside.",
+      "revisedText": "Discuss any follow-up observation and conditions with the contractor; one inspection or rainfall cannot guarantee future performance."
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "Kami memeriksa selepas hujan lebat berikutnya untuk mengesahkan dinding kekal kering di dalam.",
+      "revisedText": "Bincangkan pemerhatian susulan dan syaratnya dengan kontraktor; satu pemeriksaan atau hujan tidak menjamin prestasi masa depan."
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "下一场大雨后复查，确认室内墙面保持干燥。",
+      "revisedText": "与承包商讨论后续观察及条件；一次检查或降雨不能保证未来表现。"
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "Timing is the clearest indicator. Seepage worsens after heavy rain and dries out in a run of dry days. A pipe leak is steady regardless of weather and often grows. If the patch never dries, we would investigate for a pipe before treating the external wall.",
+      "revisedText": "Changes after rain or during dry weather are useful observations, but they do not identify the source on their own. Ask a qualified professional to investigate possible rain entry, plumbing leaks, condensation and other relevant causes."
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "Masa ialah petunjuk paling jelas. Rembesan bertambah teruk selepas hujan lebat dan kering dalam beberapa hari kering. Kebocoran paip berterusan tanpa mengira cuaca dan selalunya membesar. Jika tompok itu tidak pernah kering, kami akan menyiasat paip sebelum merawat dinding luar.",
+      "revisedText": "Perubahan selepas hujan atau ketika cuaca kering boleh diperhatikan, tetapi tidak menentukan punca dengan sendirinya. Minta profesional yang berkelayakan menyiasat kemungkinan air hujan, kebocoran paip, pemeluwapan dan punca lain yang berkaitan."
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "时间点最能说明问题。渗水在大雨后加重，连续几个晴天就会变干。水管漏水则不管天气都持续，而且往往越来越大。若那块潮痕从来不干，我们会先排查管路，再谈外墙处理。",
+      "revisedText": "雨后或干燥天气中的变化值得记录，但单凭时间不能确定来源。请合适的专业人员调查雨水渗入、管道漏水、冷凝及其他相关原因。"
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "Because water is already in the wall by that point. An internal sealer traps moisture inside the plaster, and it typically pushes the problem sideways or blows the paint off a few months later. Stopping water at the external face is the repair that lasts.",
+      "revisedText": "An internal coating may conceal symptoms without addressing the moisture source. Assess the cause, substrate and suitable treatment first; external coating is not appropriate for every source of damp."
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "Kerana air sudah berada dalam dinding pada tahap itu. Pengedap dalaman memerangkap lembapan dalam plaster, dan ia biasanya menolak masalah ke tepi atau melepuhkan cat beberapa bulan kemudian. Menghentikan air pada muka luar ialah pembaikan yang bertahan.",
+      "revisedText": "Salutan dalaman mungkin menyembunyikan tanda tanpa menangani punca kelembapan. Nilai punca, substrat dan rawatan yang sesuai dahulu; salutan luar tidak sesuai untuk semua punca lembap."
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "因为到那个时候水已经在墙体里了。室内封闭剂把湿气锁在批荡层内，通常只是把问题挤向旁边，或几个月后又把漆顶掉。在外墙面把水挡住，才是撑得久的修法。",
+      "revisedText": "室内涂层可能遮住迹象，却未处理潮湿来源。应先评估原因、基层和合适的处理方式；外墙涂层并不适用于所有受潮原因。"
+    },
+    {
+      "sourceFile": "data/pricing/pricing.ts",
+      "previousText": "Waterproofing for tiled balcony or yard, including tile hack, membrane and re-tile or screed.",
+      "revisedText": "Indicative balcony or yard waterproofing; confirm tile removal, preparation, waterproofing and reinstatement in the written quotation."
+    },
+    {
+      "sourceFile": "data/pricing/pricing.ts",
+      "previousText": "[\"Tile hack\", \"Waterproofing\", \"Screed\", \"Re-tile or protective coating\"]",
+      "revisedText": "[\"Assessment and preparation as specified\", \"Waterproofing system as quoted\", \"Tile removal, screed and reinstatement if specified\"]"
+    },
+    {
+      "sourceFile": "data/pricing/translations/ms.ts",
+      "previousText": "Kalis air untuk balkoni atau yard berjubin, termasuk pecah jubin, membran dan pasang semula jubin atau screed.",
+      "revisedText": "Anggaran kalis air balkoni atau halaman; sahkan pembuangan jubin, penyediaan, kalis air dan pemasangan semula dalam sebut harga bertulis."
+    },
+    {
+      "sourceFile": "data/pricing/translations/zh.ts",
+      "previousText": "已铺砖阳台或后院防水，包含敲砖、防水层及重铺瓷砖或找平层。",
+      "revisedText": "阳台或庭院防水参考价格；请在书面报价中确认拆砖、基层处理、防水及恢复饰面的范围。"
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "Tiling over the membrane, quoted as tiling work",
+      "revisedText": "Tiling or reinstatement if not specified in the written quotation"
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "Penjubinan atas membran, disebut harga sebagai kerja jubin",
+      "revisedText": "Penjubinan atau pemasangan semula jika tidak dinyatakan dalam sebut harga bertulis"
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "防水层上方的贴砖，以贴砖工程报价",
+      "revisedText": "书面报价未注明的铺砖或饰面恢复工程"
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "Not usually. Damp that is worst at skirting level and fades upward is more likely to be rising damp from the ground, and an external coating higher up will not touch it. That needs a different approach, and we will say so rather than sell you a coating that cannot help.",
+      "revisedText": "Damp near the bottom of a wall can have several causes. Have the location and possible moisture sources assessed before choosing a treatment; an external coating is not a universal solution."
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "Biasanya tidak. Lembap yang paling teruk di aras skirting dan pudar ke atas lebih mungkin lembap naik dari tanah, dan salutan luar di bahagian atas tidak menyentuhnya. Itu perlukan pendekatan berbeza, dan kami akan mengatakannya dan bukan menjual salutan yang tidak dapat membantu.",
+      "revisedText": "Kelembapan berhampiran bahagian bawah dinding boleh mempunyai beberapa punca. Dapatkan penilaian lokasi dan kemungkinan sumber kelembapan sebelum memilih rawatan; salutan luar bukan penyelesaian sejagat."
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "通常不适用。若潮湿在踢脚线高度最严重、往上逐渐变淡，比较可能是来自地面的上升潮气，处理上方外墙的涂层碰不到它。那需要另一种做法，我们会照实说，而不是卖您一个帮不上忙的涂层。",
+      "revisedText": "墙脚潮湿可能有多种原因。选择处理方式前应评估位置和可能的潮湿来源；外墙涂层并非通用解决方案。"
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "Find the entry point",
+      "revisedText": "Assess possible sources"
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "Cari titik masuk",
+      "revisedText": "Nilai kemungkinan punca"
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "找出入水点",
+      "revisedText": "评估可能来源"
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "Raking out and treating cracks",
+      "revisedText": "Crack assessment and treatment if specified in the agreed scope"
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "Applying a weather-resistant waterproof coating to the external face",
+      "revisedText": "External coating if suitable after assessment and specified in the quotation"
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "Mengorek dan merawat retak",
+      "revisedText": "Penilaian dan rawatan retak jika dinyatakan dalam skop yang dipersetujui"
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "Menyapu salutan kalis air tahan cuaca pada muka luar",
+      "revisedText": "Salutan luar jika sesuai selepas penilaian dan dinyatakan dalam sebut harga"
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "开槽并处理裂缝",
+      "revisedText": "按商定范围评估及处理裂缝"
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "在外墙面施作耐候防水涂层",
+      "revisedText": "评估后如合适且报价注明，可进行外墙涂层施工"
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "Loose material is removed and cracks raked out.",
+      "revisedText": "Where treatment is agreed, prepare the surface using the method suited to the findings and selected system."
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "Cracks are filled and reinforced before coating.",
+      "revisedText": "Discuss the cause, type of crack and whether specialist assessment is needed before specifying treatment."
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "A weather-resistant waterproof coating is applied to the external face.",
+      "revisedText": "Only specify a coating where appropriate for the assessed cause, substrate and exposure."
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "Bahan longgar ditanggalkan dan retak dikorek.",
+      "revisedText": "Jika rawatan dipersetujui, sediakan permukaan mengikut penemuan dan sistem yang dipilih."
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "Retak ditampal dan dikukuhkan sebelum disalut.",
+      "revisedText": "Bincangkan punca, jenis retak dan sama ada penilaian pakar diperlukan sebelum menetapkan rawatan."
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "Salutan kalis air tahan cuaca disapu pada muka luar.",
+      "revisedText": "Tentukan salutan hanya jika sesuai dengan punca, substrat dan pendedahan yang dinilai."
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "清除松脱物，并把裂缝开槽。",
+      "revisedText": "若已商定处理，应根据检查结果和所选系统准备表面。"
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "在涂布前先填补并加强裂缝。",
+      "revisedText": "确定处理方式前，请讨论裂缝原因、类型及是否需要专业评估。"
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "在外墙面施作耐候防水涂层。",
+      "revisedText": "仅在评估后的原因、基层和环境适合时，才选用涂层。"
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "Ground floor is straightforward; upper floors need access equipment and take longer.",
+      "revisedText": "Access and work at height need site-specific planning and appropriate safety measures; confirm access requirements in the quotation."
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "Aras bawah mudah; tingkat atas perlukan peralatan akses dan lebih lama.",
+      "revisedText": "Akses dan kerja di tempat tinggi memerlukan perancangan mengikut tapak serta langkah keselamatan yang sesuai; sahkan keperluan akses dalam sebut harga."
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "previousText": "地面层直接施作；楼上需要登高设备，工时更长。",
+      "revisedText": "出入和高处作业须按现场情况规划并采取适当安全措施；请在报价中确认出入要求。"
+    }
+  ],
+  "additions": [
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "insertedText": "{ question: \"What should I prepare before a balcony leak assessment?\", answer: \"Record where and when damp appears and arrange safe access with affected occupants. For a strata property, notify management and check its current requirements before testing or altering shared areas. Keep clear of unstable finishes and seek appropriate emergency help if there is immediate danger.\" },"
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "insertedText": "{ question: \"Apa perlu disediakan sebelum penilaian kebocoran balkoni?\", answer: \"Catat tempat dan masa kelembapan muncul serta aturkan akses selamat bersama penghuni terlibat. Bagi hartanah strata, maklumkan pengurusan dan semak keperluan semasa sebelum ujian atau perubahan kawasan bersama. Jauhi kemasan yang tidak stabil dan dapatkan bantuan kecemasan sesuai jika ada bahaya segera.\" },"
+    },
+    {
+      "sourceFile": "data/sub-services/content/waterproofing.ts",
+      "insertedText": "{ question: \"阳台渗漏评估前应准备什么？\", answer: \"记录潮湿出现的位置和时间，并与受影响住户安排安全出入。分层物业在测试或改动共有区域前，应通知管理层并确认现行要求。避开不稳定饰面；如有即时危险，应寻求适当的紧急援助。\" },"
+    }
+  ]
+}
