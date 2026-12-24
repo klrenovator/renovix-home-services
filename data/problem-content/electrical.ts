@@ -183,8 +183,8 @@ export const electricalProblems: ProblemDetail[] = [
     warningSigns: [
       "The socket does not work even though the circuit is on.",
       "The socket shows signs of overheating; do not touch it to check.",
-      "A spark or crackle when a plug is inserted.",
-      "The plug fits loosely or falls out of the socket.",
+      "A spark or crackle has occurred at the socket; do not insert a plug to check.",
+      "A plug has fitted loosely or fallen out; do not insert it again to check.",
     ],
     solutions: [
       {
@@ -195,7 +195,7 @@ export const electricalProblems: ProblemDetail[] = [
       {
         title: "Replace the socket",
         description:
-          "A failed socket is removed and replaced with a new, correctly rated outlet, tidily fitted and tested.",
+          "If replacement is appropriate, request the proposed outlet, scope and cost in writing before agreeing to work.",
       },
       {
         title: "Repair a loose connection",
@@ -215,7 +215,7 @@ export const electricalProblems: ProblemDetail[] = [
       "Several sockets on one circuit have stopped working.",
     ],
     relatedServiceNote:
-      "Faulty sockets are an electrical repair. We test the circuit and replace the outlet safely, following Malaysian electrical standards.",
+      "A registered electrical contractor can assess the affected point and advise whether repair or replacement is appropriate. Confirm the proposed scope and charges in writing.",
     processTitle: "How We Repair a Faulty Socket",
     processIntro:
       "Replacing a socket is more than swapping the front plate. This is the safe process we follow.",
@@ -233,12 +233,12 @@ export const electricalProblems: ProblemDetail[] = [
       {
         title: "Replace the socket",
         description:
-          "A correctly rated socket is fitted, the connections tightened, and the point secured to the wall.",
+          "If replacement is recommended and agreed, the contractor can explain the proposed outlet and work.",
       },
       {
         title: "Test and re-energise",
         description:
-          "The circuit is re-energised and the socket tested before handover so you can use it with confidence.",
+          "The contractor should explain any testing, whether restoration is appropriate, and outstanding concerns before handover.",
       },
     ],
     propertyTypesIntro:
@@ -289,7 +289,7 @@ export const electricalProblems: ProblemDetail[] = [
       "A sparking, flickering or hot switch can have several causes. Avoid using it and arrange assessment by a registered electrical contractor.",
     whatItMeans: [
       "A switch may stop working, spark, overheat or be associated with flickering. The symptom alone does not identify whether the switch, fitting, wiring or another cause is involved. Avoid the affected point and arrange an electrical assessment.",
-      "A switch that no longer controls its light is an inconvenience, but a switch that is warm, sparks or smells is a sign of a loose connection creating resistance and heat. This should be addressed quickly, as heat build-up at a switch can damage the wiring and, in some cases, the wall and framing around it.",
+      "Heat, sparks or a burning smell can signal danger but do not establish the cause. Do not touch or use the affected point; contact a registered electrical contractor. If there is immediate danger, move away and contact emergency services.",
     ],
     commonCauses: [
       "A loose terminal or wire behind the switch.",
@@ -301,7 +301,7 @@ export const electricalProblems: ProblemDetail[] = [
     ],
     warningSigns: [
       "The switch no longer turns the light on or off.",
-      "The switch flicks the light or runs it dimmer than it should.",
+      "The light flickers or dims when the switch is used; do not operate it to test.",
       "The switch shows signs of overheating; do not touch it to check.",
       "A spark or crackle is heard when the switch is operated.",
     ],
@@ -314,7 +314,7 @@ export const electricalProblems: ProblemDetail[] = [
       {
         title: "Replace the switch",
         description:
-          "A failed switch is replaced with a correctly rated unit, fitted tidily and tested.",
+          "If replacement is appropriate, request the proposed switch, scope and cost in writing before agreeing to work.",
       },
       {
         title: "Repair the wiring",
@@ -334,7 +334,7 @@ export const electricalProblems: ProblemDetail[] = [
       "The switch is loose or the faceplate is coming away from the wall.",
     ],
     relatedServiceNote:
-      "Faulty switches are an electrical repair. We replace the switch and test the circuit safely following Malaysian electrical standards.",
+      "A registered electrical contractor can assess the affected point and advise whether repair or replacement is appropriate. Confirm the proposed scope and charges in writing.",
     processTitle: "How We Replace a Faulty Switch",
     processIntro:
       "A switch replacement is quick but depends on a safe connection. This is the process.",
@@ -352,7 +352,7 @@ export const electricalProblems: ProblemDetail[] = [
       {
         title: "Replace and secure",
         description:
-          "The correct switch is fitted, terminals tightened, and the faceplate secured.",
+          "If replacement is recommended and agreed, the contractor can explain the proposed switch and work.",
       },
       {
         title: "Test the switching",
@@ -428,7 +428,7 @@ export const electricalProblems: ProblemDetail[] = [
       {
         title: "Identify whether it is one light or many",
         description:
-          "We test whether the flicker is confined to one fitting or affects a whole circuit, which points to the likely source.",
+          "Report the observed pattern without approaching or operating affected equipment. The pattern alone does not establish the cause.",
       },
       {
         title: "Check the fitting and switch",
@@ -450,13 +450,13 @@ export const electricalProblems: ProblemDetail[] = [
       "A light flickers repeatedly or its behaviour changes.",
       "Lights across the house dim when an appliance runs.",
       "Flickering is accompanied by heat, sparking or a burning smell.",
-      "The flicker is coming from the distribution board rather than the fitting.",
+      "There are signs of sparking, heat or a burning smell near electrical equipment; keep away and seek urgent help.",
     ],
     relatedServiceNote:
-      "Flickering lights are diagnosed electrically. We trace the connection issue and, where old wiring is the cause, coordinate with rewiring.",
+      "A registered electrical contractor can assess flickering before a repair or rewiring scope is agreed. Ask for the findings, any recommended work and charges in writing.",
     processTitle: "How We Trace Flickering Lights",
     processIntro:
-      "Flickering is a symptom, and the fix is to find the connection or load causing it. This is how we work.",
+      "Flickering is a symptom, not a diagnosis. An assessment can establish what further investigation or work is appropriate.",
     processSteps: [
       {
         title: "Test the light and circuit",
@@ -476,11 +476,11 @@ export const electricalProblems: ProblemDetail[] = [
       {
         title: "Verify the fix",
         description:
-          "The lights are tested again to confirm the flicker is gone and the supply is steady.",
+          "The contractor should explain the findings, any checks completed and any remaining concerns.",
       },
     ],
     propertyTypesIntro:
-      "Flickering lights affect every property type, and are especially common in older homes and times of high appliance use.",
+      "Flickering can affect different property types; the cause and any work needed require assessment.",
     faqs: [
       {
         question: "Is flickering lights dangerous?",

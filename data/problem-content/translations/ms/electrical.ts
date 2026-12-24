@@ -99,12 +99,12 @@ export const translations: ProblemTranslations = {
     warningSigns: [
       "Soket tidak berfungsi walaupun litar dihidupkan.",
       "Soket menunjukkan tanda kepanasan melampau; jangan sentuh untuk memeriksanya.",
-      "Percikan atau bunyi berdetik apabila plug dimasukkan.",
-      "Plug longgar atau mudah tertanggal daripada soket.",
+      "Percikan atau bunyi berdetik pernah berlaku pada soket; jangan masukkan plug untuk memeriksa.",
+      "Plug pernah longgar atau tertanggal daripada soket; jangan masukkannya semula untuk memeriksa.",
     ],
     solutions: [
       { title: "Diagnosis soket dan litar", description: "Kami menguji sama ada masalah pada soket itu sendiri atau pada litar yang membekalkannya." },
-      { title: "Ganti soket", description: "Soket yang haus atau rosak diganti dengan unit baharu yang sesuai." },
+      { title: "Ganti soket", description: "Jika penggantian sesuai, minta butiran soket, skop dan kos secara bertulis sebelum bersetuju dengan kerja." },
       { title: "Baiki sambungan longgar", description: "Terminal dikemaskan semula dan kabel diperiksa untuk tanda haba berlebihan." },
       { title: "Semak beban litar", description: "Jika soket kerap terlebih beban, kami cadangkan litar tambahan." },
     ],
@@ -115,14 +115,14 @@ export const translations: ProblemTranslations = {
       "Beberapa soket pada litar yang sama tidak berfungsi.",
     ],
     relatedServiceNote:
-      "Pembaikan soket dikendalikan oleh pasukan elektrik kami bersama ujian litar untuk mengesahkan tiada masalah lain.",
+      "Kontraktor elektrik berdaftar boleh menilai titik terjejas dan menasihatkan sama ada pembaikan atau penggantian sesuai. Sahkan skop dan caj yang dicadangkan secara bertulis.",
     processTitle: "Cara Kami Membaiki Soket Rosak",
     processIntro: "Soket diasingkan dan diuji dahulu sebelum sebarang penggantian dibuat.",
     processSteps: [
       { title: "Asingkan dan uji", description: "Bekalan dimatikan dan titik itu diuji untuk mengesahkan keadaannya." },
       { title: "Periksa pendawaian", description: "Terminal dan kabel di belakang soket diperiksa untuk kerosakan haba." },
-      { title: "Ganti soket", description: "Soket baharu dipasang dengan sambungan yang kemas dan kukuh." },
-      { title: "Uji dan hidupkan semula", description: "Titik diuji semula sebelum bekalan dipulihkan." },
+      { title: "Ganti soket", description: "Jika penggantian disyorkan dan dipersetujui, kontraktor boleh menerangkan soket dan kerja yang dicadangkan." },
+      { title: "Uji dan hidupkan semula", description: "Kontraktor patut menerangkan ujian, sama ada bekalan sesuai dipulihkan, dan kebimbangan yang masih ada sebelum penyerahan." },
     ],
     faqs: [
       { question: "Boleh soket rosak dibaiki atau perlu diganti?", answer: "Jika masalahnya hanya sambungan longgar, ia boleh dibaiki. Jika badan soket sudah hangus, haus atau retak, penggantian lebih selamat." },
@@ -154,13 +154,13 @@ export const translations: ProblemTranslations = {
     ],
     warningSigns: [
       "Suis tidak lagi menghidupkan atau memadamkan lampu.",
-      "Lampu berkelip atau malap apabila suis digunakan.",
+      "Lampu berkelip atau malap apabila suis digunakan; jangan kendalikannya untuk menguji.",
       "Suis menunjukkan tanda kepanasan melampau; jangan sentuh untuk memeriksanya.",
       "Bunyi percikan kedengaran apabila suis ditekan.",
     ],
     solutions: [
       { title: "Diagnosis suis dan litar", description: "Kami mengesahkan sama ada masalah pada suis, pendawaian atau lekapan lampu." },
-      { title: "Ganti suis", description: "Suis baharu dengan kadar yang betul dipasang dan dikemaskan." },
+      { title: "Ganti suis", description: "Jika penggantian sesuai, minta butiran suis, skop dan kos secara bertulis sebelum bersetuju dengan kerja." },
       { title: "Baiki pendawaian", description: "Terminal longgar dikemaskan dan kabel yang rosak diganti." },
       { title: "Semak susun atur suis", description: "Litar dua hala disemak dan didawai semula jika perlu." },
     ],
@@ -171,13 +171,13 @@ export const translations: ProblemTranslations = {
       "Suis longgar atau plate tertanggal dari dinding.",
     ],
     relatedServiceNote:
-      "Penggantian suis dikendalikan oleh pasukan elektrik kami, termasuk pemeriksaan lekapan lampu yang berkaitan.",
+      "Kontraktor elektrik berdaftar boleh menilai titik terjejas dan menasihatkan sama ada pembaikan atau penggantian sesuai. Sahkan skop dan caj yang dicadangkan secara bertulis.",
     processTitle: "Cara Kami Menggantikan Suis Rosak",
     processIntro: "Kerja bermula dengan mematikan litar dan mengesahkan keadaan pendawaian.",
     processSteps: [
       { title: "Asingkan litar", description: "Bekalan dimatikan di papan agihan sebelum suis dibuka." },
       { title: "Uji dan periksa", description: "Terminal dan kabel diperiksa untuk kerosakan haba atau sambungan longgar." },
-      { title: "Ganti dan kemaskan", description: "Suis baharu dipasang, dikemaskan dan plate dipasang rata." },
+      { title: "Ganti dan kemaskan", description: "Jika penggantian disyorkan dan dipersetujui, kontraktor boleh menerangkan suis dan kerja yang dicadangkan." },
       { title: "Uji fungsi", description: "Semua kedudukan suis diuji sebelum kerja diserahkan." },
     ],
     faqs: [
@@ -215,7 +215,7 @@ export const translations: ProblemTranslations = {
       "Kelipan disertai haba, percikan atau bau hangus.",
     ],
     solutions: [
-      { title: "Tentukan skop masalah", description: "Kami menyemak sama ada satu lampu sahaja atau beberapa lampu pada litar yang sama terjejas." },
+      { title: "Tentukan skop masalah", description: "Laporkan corak yang diperhatikan tanpa mendekati atau mengendalikan peralatan terjejas. Corak sahaja tidak menentukan punca." },
       { title: "Periksa lekapan dan suis", description: "Pemegang lampu, suis dan sambungan berkaitan diperiksa." },
       { title: "Kemaskan dan baiki sambungan", description: "Sambungan longgar dikemaskan dan kabel yang lemah diganti." },
       { title: "Tangani beban litar", description: "Jika voltan turun kerana beban, kami cadangkan pengagihan semula atau litar tambahan." },
@@ -224,17 +224,17 @@ export const translations: ProblemTranslations = {
       "Lampu berkelip berulang kali atau kelakuannya berubah.",
       "Lampu di seluruh rumah malap apabila peralatan besar berjalan.",
       "Kelipan disertai haba, percikan atau bau hangus.",
-      "Kelipan kelihatan berpunca daripada papan agihan.",
+      "Ada tanda percikan, kepanasan atau bau hangus berhampiran peralatan elektrik; jauhi kawasan itu dan dapatkan bantuan segera.",
     ],
     relatedServiceNote:
-      "Kerja ini dikendalikan oleh pasukan elektrik kami, termasuk pemeriksaan papan agihan apabila beberapa litar terjejas.",
+      "Kontraktor elektrik berdaftar boleh menilai kelipan sebelum skop pembaikan atau pendawaian semula dipersetujui. Minta dapatan, cadangan dan caj secara bertulis.",
     processTitle: "Cara Kami Menjejak Lampu Berkelip",
-    processIntro: "Kelipan ialah gejala, jadi kami menjejaknya dari lekapan sehingga ke papan agihan.",
+    processIntro: "Kelipan ialah gejala, bukan diagnosis. Penilaian membantu menentukan pemeriksaan lanjut atau kerja yang sesuai.",
     processSteps: [
       { title: "Uji lampu dan litar", description: "Kami mengesahkan sama ada masalah pada lekapan atau litar." },
       { title: "Periksa sambungan", description: "Suis, pemegang lampu dan kotak sambungan diperiksa." },
       { title: "Baiki punca", description: "Sambungan dibaiki atau komponen yang rosak diganti." },
-      { title: "Sahkan pembaikan", description: "Litar diperhatikan di bawah beban untuk memastikan kelipan berhenti." },
+      { title: "Sahkan pembaikan", description: "Kontraktor patut menerangkan dapatan, pemeriksaan yang dibuat dan kebimbangan yang masih ada." },
     ],
     faqs: [
       { question: "Adakah lampu berkelip berbahaya?", answer: "Kelipan sahaja tidak menentukan risiko atau punca. Dapatkan penilaian; jika ada kepanasan, percikan atau bau hangus, jauhi kawasan itu. Jika ada bahaya segera, hubungi perkhidmatan kecemasan." },

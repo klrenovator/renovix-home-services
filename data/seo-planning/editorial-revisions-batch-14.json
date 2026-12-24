@@ -1,0 +1,245 @@
+{
+  "status": "pending electrical safety, business and professional language review",
+  "revisions": [
+    {
+      "sourceFile": "data/problem-content/electrical.ts",
+      "previousText": "A switch that no longer controls its light is an inconvenience, but a switch that is warm, sparks or smells is a sign of a loose connection creating resistance and heat. This should be addressed quickly, as heat build-up at a switch can damage the wiring and, in some cases, the wall and framing around it.",
+      "revisedText": "Heat, sparks or a burning smell can signal danger but do not establish the cause. Do not touch or use the affected point; contact a registered electrical contractor. If there is immediate danger, move away and contact emergency services."
+    },
+    {
+      "sourceFile": "data/problem-content/electrical.ts",
+      "previousText": "The flicker is coming from the distribution board rather than the fitting.",
+      "revisedText": "There are signs of sparking, heat or a burning smell near electrical equipment; keep away and seek urgent help."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/electrical.ts",
+      "previousText": "Kelipan kelihatan berpunca daripada papan agihan.",
+      "revisedText": "Ada tanda percikan, kepanasan atau bau hangus berhampiran peralatan elektrik; jauhi kawasan itu dan dapatkan bantuan segera."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/electrical.ts",
+      "previousText": "闪烁似乎来自配电箱。",
+      "revisedText": "电气设备附近出现火花、过热或焦味；请远离并紧急求助。"
+    },
+    {
+      "sourceFile": "data/problem-content/electrical.ts",
+      "previousText": "Flickering is a symptom, and the fix is to find the connection or load causing it. This is how we work.",
+      "revisedText": "Flickering is a symptom, not a diagnosis. An assessment can establish what further investigation or work is appropriate."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/electrical.ts",
+      "previousText": "Kelipan ialah gejala, jadi kami menjejaknya dari lekapan sehingga ke papan agihan.",
+      "revisedText": "Kelipan ialah gejala, bukan diagnosis. Penilaian membantu menentukan pemeriksaan lanjut atau kerja yang sesuai."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/electrical.ts",
+      "previousText": "闪烁只是症状，我们会从灯具一路追到配电箱。",
+      "revisedText": "闪烁是症状，并非诊断。评估可帮助确定是否需要进一步检查或施工。"
+    },
+    {
+      "sourceFile": "data/problem-content/electrical.ts",
+      "previousText": "Flickering lights are diagnosed electrically. We trace the connection issue and, where old wiring is the cause, coordinate with rewiring.",
+      "revisedText": "A registered electrical contractor can assess flickering before a repair or rewiring scope is agreed. Ask for the findings, any recommended work and charges in writing."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/electrical.ts",
+      "previousText": "Kerja ini dikendalikan oleh pasukan elektrik kami, termasuk pemeriksaan papan agihan apabila beberapa litar terjejas.",
+      "revisedText": "Kontraktor elektrik berdaftar boleh menilai kelipan sebelum skop pembaikan atau pendawaian semula dipersetujui. Minta dapatan, cadangan dan caj secara bertulis."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/electrical.ts",
+      "previousText": "由电气团队处理；多条回路受影响时也会检查配电箱。",
+      "revisedText": "注册电气承包商可先评估闪烁，再商定维修或重新布线范围。请索取书面检查结果、建议与费用。"
+    },
+    {
+      "sourceFile": "data/problem-content/electrical.ts",
+      "previousText": "Faulty sockets are an electrical repair. We test the circuit and replace the outlet safely, following Malaysian electrical standards.",
+      "revisedText": "A registered electrical contractor can assess the affected point and advise whether repair or replacement is appropriate. Confirm the proposed scope and charges in writing."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/electrical.ts",
+      "previousText": "Pembaikan soket dikendalikan oleh pasukan elektrik kami bersama ujian litar untuk mengesahkan tiada masalah lain.",
+      "revisedText": "Kontraktor elektrik berdaftar boleh menilai titik terjejas dan menasihatkan sama ada pembaikan atau penggantian sesuai. Sahkan skop dan caj yang dicadangkan secara bertulis."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/electrical.ts",
+      "previousText": "由电气团队处理，并会同时测试回路，确认没有其他隐患。",
+      "revisedText": "注册电气承包商可评估受影响点位，建议维修或更换是否合适。请以书面确认建议范围与费用。"
+    },
+    {
+      "sourceFile": "data/problem-content/electrical.ts",
+      "previousText": "Faulty switches are an electrical repair. We replace the switch and test the circuit safely following Malaysian electrical standards.",
+      "revisedText": "A registered electrical contractor can assess the affected point and advise whether repair or replacement is appropriate. Confirm the proposed scope and charges in writing."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/electrical.ts",
+      "previousText": "Penggantian suis dikendalikan oleh pasukan elektrik kami, termasuk pemeriksaan lekapan lampu yang berkaitan.",
+      "revisedText": "Kontraktor elektrik berdaftar boleh menilai titik terjejas dan menasihatkan sama ada pembaikan atau penggantian sesuai. Sahkan skop dan caj yang dicadangkan secara bertulis."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/electrical.ts",
+      "previousText": "由电气团队负责，并会一并检查相关灯具。",
+      "revisedText": "注册电气承包商可评估受影响点位，建议维修或更换是否合适。请以书面确认建议范围与费用。"
+    },
+    {
+      "sourceFile": "data/problem-content/electrical.ts",
+      "previousText": "A correctly rated socket is fitted, the connections tightened, and the point secured to the wall.",
+      "revisedText": "If replacement is recommended and agreed, the contractor can explain the proposed outlet and work."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/electrical.ts",
+      "previousText": "Soket baharu dipasang dengan sambungan yang kemas dan kukuh.",
+      "revisedText": "Jika penggantian disyorkan dan dipersetujui, kontraktor boleh menerangkan soket dan kerja yang dicadangkan."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/electrical.ts",
+      "previousText": "安装新插座，接线整齐牢固。",
+      "revisedText": "如建议并同意更换，承包商可说明拟用插座及施工范围。"
+    },
+    {
+      "sourceFile": "data/problem-content/electrical.ts",
+      "previousText": "The correct switch is fitted, terminals tightened, and the faceplate secured.",
+      "revisedText": "If replacement is recommended and agreed, the contractor can explain the proposed switch and work."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/electrical.ts",
+      "previousText": "Suis baharu dipasang, dikemaskan dan plate dipasang rata.",
+      "revisedText": "Jika penggantian disyorkan dan dipersetujui, kontraktor boleh menerangkan suis dan kerja yang dicadangkan."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/electrical.ts",
+      "previousText": "安装新开关，面板贴合墙面。",
+      "revisedText": "如建议并同意更换，承包商可说明拟用开关及施工范围。"
+    },
+    {
+      "sourceFile": "data/problem-content/electrical.ts",
+      "previousText": "A failed socket is removed and replaced with a new, correctly rated outlet, tidily fitted and tested.",
+      "revisedText": "If replacement is appropriate, request the proposed outlet, scope and cost in writing before agreeing to work."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/electrical.ts",
+      "previousText": "Soket yang haus atau rosak diganti dengan unit baharu yang sesuai.",
+      "revisedText": "Jika penggantian sesuai, minta butiran soket, skop dan kos secara bertulis sebelum bersetuju dengan kerja."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/electrical.ts",
+      "previousText": "老化或损坏的插座换上合适的新品。",
+      "revisedText": "如适合更换，请在同意施工前索取书面的插座、范围与费用详情。"
+    },
+    {
+      "sourceFile": "data/problem-content/electrical.ts",
+      "previousText": "A failed switch is replaced with a correctly rated unit, fitted tidily and tested.",
+      "revisedText": "If replacement is appropriate, request the proposed switch, scope and cost in writing before agreeing to work."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/electrical.ts",
+      "previousText": "Suis baharu dengan kadar yang betul dipasang dan dikemaskan.",
+      "revisedText": "Jika penggantian sesuai, minta butiran suis, skop dan kos secara bertulis sebelum bersetuju dengan kerja."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/electrical.ts",
+      "previousText": "换上额定值正确的新开关并固定妥当。",
+      "revisedText": "如适合更换，请在同意施工前索取书面的开关、范围与费用详情。"
+    },
+    {
+      "sourceFile": "data/problem-content/electrical.ts",
+      "previousText": "The circuit is re-energised and the socket tested before handover so you can use it with confidence.",
+      "revisedText": "The contractor should explain any testing, whether restoration is appropriate, and outstanding concerns before handover."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/electrical.ts",
+      "previousText": "Titik diuji semula sebelum bekalan dipulihkan.",
+      "revisedText": "Kontraktor patut menerangkan ujian, sama ada bekalan sesuai dipulihkan, dan kebimbangan yang masih ada sebelum penyerahan."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/electrical.ts",
+      "previousText": "复测后再恢复该回路供电。",
+      "revisedText": "承包商应在交付前说明测试情况、是否适合恢复供电及任何尚存问题。"
+    },
+    {
+      "sourceFile": "data/problem-content/electrical.ts",
+      "previousText": "The lights are tested again to confirm the flicker is gone and the supply is steady.",
+      "revisedText": "The contractor should explain the findings, any checks completed and any remaining concerns."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/electrical.ts",
+      "previousText": "Litar diperhatikan di bawah beban untuk memastikan kelipan berhenti.",
+      "revisedText": "Kontraktor patut menerangkan dapatan, pemeriksaan yang dibuat dan kebimbangan yang masih ada."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/electrical.ts",
+      "previousText": "在带载状态下观察，确认闪烁停止。",
+      "revisedText": "承包商应说明检查结果、已完成的测试及任何尚存问题。"
+    },
+    {
+      "sourceFile": "data/problem-content/electrical.ts",
+      "previousText": "The switch flicks the light or runs it dimmer than it should.",
+      "revisedText": "The light flickers or dims when the switch is used; do not operate it to test."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/electrical.ts",
+      "previousText": "Lampu berkelip atau malap apabila suis digunakan.",
+      "revisedText": "Lampu berkelip atau malap apabila suis digunakan; jangan kendalikannya untuk menguji."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/electrical.ts",
+      "previousText": "操作时灯光闪烁或亮度偏低。",
+      "revisedText": "使用开关时灯光闪烁或变暗；不要操作开关进行测试。"
+    },
+    {
+      "sourceFile": "data/problem-content/electrical.ts",
+      "previousText": "A spark or crackle when a plug is inserted.",
+      "revisedText": "A spark or crackle has occurred at the socket; do not insert a plug to check."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/electrical.ts",
+      "previousText": "Percikan atau bunyi berdetik apabila plug dimasukkan.",
+      "revisedText": "Percikan atau bunyi berdetik pernah berlaku pada soket; jangan masukkan plug untuk memeriksa."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/electrical.ts",
+      "previousText": "插入插头时出现火花或噼啪声。",
+      "revisedText": "插座曾出现火花或噼啪声；不要插入插头进行检查。"
+    },
+    {
+      "sourceFile": "data/problem-content/electrical.ts",
+      "previousText": "The plug fits loosely or falls out of the socket.",
+      "revisedText": "A plug has fitted loosely or fallen out; do not insert it again to check."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/electrical.ts",
+      "previousText": "Plug longgar atau mudah tertanggal daripada soket.",
+      "revisedText": "Plug pernah longgar atau tertanggal daripada soket; jangan masukkannya semula untuk memeriksa."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/electrical.ts",
+      "previousText": "插头插上去松松的，容易掉出来。",
+      "revisedText": "插头曾松动或脱落；不要重新插入进行检查。"
+    },
+    {
+      "sourceFile": "data/problem-content/electrical.ts",
+      "previousText": "We test whether the flicker is confined to one fitting or affects a whole circuit, which points to the likely source.",
+      "revisedText": "Report the observed pattern without approaching or operating affected equipment. The pattern alone does not establish the cause."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/electrical.ts",
+      "previousText": "Kami menyemak sama ada satu lampu sahaja atau beberapa lampu pada litar yang sama terjejas.",
+      "revisedText": "Laporkan corak yang diperhatikan tanpa mendekati atau mengendalikan peralatan terjejas. Corak sahaja tidak menentukan punca."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/electrical.ts",
+      "previousText": "先判断是单一灯具，还是同一回路上的多盏灯受影响。",
+      "revisedText": "报告观察到的情况，不要靠近或操作受影响设备。单凭变化规律无法确定原因。"
+    },
+    {
+      "sourceFile": "data/problem-content/electrical.ts",
+      "previousText": "Flickering lights affect every property type, and are especially common in older homes and times of high appliance use.",
+      "revisedText": "Flickering can affect different property types; the cause and any work needed require assessment."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/electrical.ts",
+      "previousText": "闪烁的模式很关键：单一房间的灯闪，与开冷气或热水器时全屋灯变暗，代表的是不同的问题。",
+      "revisedText": "单盏或多盏灯闪烁的情况可供报告，但单凭这种模式不能确定故障原因。"
+    }
+  ]
+}
