@@ -86,7 +86,7 @@ export const zhPricingTranslations: Record<string, PricingTranslation> = {
   },
   "tiling-porcelain": {
     subService: "瓷砖铺设",
-    scope: "供应并铺设中档 60x60cm 瓷质地砖，包含水平检查。",
+    scope: "瓷质地砖铺贴的参考价格；请在书面报价中确认瓷砖供应、规格和基层处理。",
     duration: "每 100–200 平方英尺 3–5 天",
     factors: ["瓷砖尺寸（60x60 与 80x80+）", "大规格高级砖 RM22–45/平方英尺", "表面处理", "铺法复杂度"],
   },

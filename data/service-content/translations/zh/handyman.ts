@@ -13,7 +13,7 @@ export const translation: ServiceTranslation = {
   overviewTitle: "家中的小型维修与安装",
   overviewIntro: "小工程也要做对：用对膨胀件、量准尺寸、收口干净。",
   overviewParagraphs: [
-    "把您的清单发给我们，我们会确认哪些可以在一次上门中完成。把几件小事合并处理，通常比逐件单独预约来得实际。",
+    "请提供工作清单以便讨论。上门次数取决于工作范围、出入、配件和专业人员的安排；同意施工前请确认安排。",
     "我们会带齐工具，依墙体类型——混凝土、砖墙或石膏板——选用合适的固定件，收工前清理现场。若某项工作需要特定材料，我们会提前告知，方便您先行选购。",
   ],
   highlights: [
@@ -45,7 +45,7 @@ export const translation: ServiceTranslation = {
     { title: "电视与屏幕还没上墙", description: "因不确定墙体承重而一直搁置。" },
     { title: "家具还没组装", description: "平板包装的家具还堆在箱子里。" },
     { title: "墙上什么都还没装", description: "层架、镜子与相框都还在等安装。" },
-    { title: "一堆小工作累积", description: "几件小事，其实一次就能处理完。" },
+    { title: "一堆小工作累积", description: "多项小工作可一起讨论，所需上门次数视情况而定。" },
   ],
   propertyTypesIntro: "墙体类型与建筑规定，决定我们采用哪种固定方式。",
   propertyTypes: [
@@ -68,7 +68,7 @@ export const translation: ServiceTranslation = {
   whyIntro: "小事做对，能省下时间，也避免更大的损坏。",
   whyChoose: [
     { title: "一次就做对", description: "依墙体类型选用正确的固定件与做法。" },
-    { title: "多项一次完成", description: "把几件小工作安排在同一次上门。" },
+    { title: "讨论多项工作", description: "可一起讨论多项工作；上门次数取决于范围和安排。" },
     { title: "干净细致", description: "施工区域先做防护，完工后清理干净。" },
     { title: "如实建议", description: "工作范围更大时，会建议正确的工程类别。" },
     { title: "弹性预约", description: "上门时间依您的方便安排。" },
@@ -76,7 +76,7 @@ export const translation: ServiceTranslation = {
   ],
   areasNote: "家居维修服务覆盖吉隆坡、雪兰莪与巴生谷的住宅、出租单位与小型办公室。",
   faqs: [
-    { question: "家居维修服务包含哪些工作？", answer: "包括电视上墙、层架与窗帘安装、家具组装、门扇调整、更换门锁、墙面补洞，以及简单的水管与电气小修。" },
+    { question: "家居维修服务包含哪些工作？", answer: "可讨论电视上墙、层架与家具安装以及小型维修。请先确认范围和安排；电气工程须经过评估，并由具备适当资格的人员处理。" },
     { question: "可以一次预约多项小工作吗？", answer: "请提供工作清单以便讨论。能否合并处理取决于工作范围、配件、出入安排和专业人员需求；开工前请确认上门次数及报价。" },
     { question: "石膏板墙可以挂电视吗？", answer: "可以，但要看板后龙骨的位置与电视重量。我们会先检查墙体，选用合适的固定方式；若该面墙不安全，会建议其他位置。" },
     { question: "材料与配件需要我准备吗？", answer: "门锁、层架、电视支架这类有指定款式的物品，建议由您准备。基本五金与补墙材料我们可以自行携带。" },
@@ -155,7 +155,7 @@ export const translation: ServiceTranslation = {
     },
   ],
   duration: {
-    intro: "吉隆坡与雪兰莪的多数万能工项目视工作量安排隔天上门。",
+    intro: "安排时间取决于地点、范围、出入、配件及人员是否有空；询问时请确认建议日期。",
     items: [
       { label: "门铰 / 门锁", value: "每扇门 30 分钟 – 2 小时" },
       { label: "电视挂装 / 层架", value: "每件 30 分钟 – 2 小时" },
@@ -199,7 +199,7 @@ export const translation: ServiceTranslation = {
     {
       question: "万能工多快能上门？",
       answer:
-        "视工作量而定，吉隆坡与雪兰莪的多数小型项目可安排隔天上门。询问时我们会给出实际日期，并在出发前再确认。如门锁问题较急，请在询问时说明，我们会安排最早可约的时间。把照片、地点与任务清单发到 WhatsApp，可最快取得固定报价。",
+        "请询问您所在地点及所需工作的安排，包括所需配件或专业人员。如果问题紧急，请在询问时说明；如有即时危险，应寻求适当的紧急援助，而不是等待一般报价。照片有助于说明情况，但仍可能需要现场检查。",
     },
   ],
 };

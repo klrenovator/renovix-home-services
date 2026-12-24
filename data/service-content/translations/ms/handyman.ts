@@ -14,7 +14,7 @@ export const translation: ServiceTranslation = {
   overviewIntro:
     "Kerja kecil pun perlu dibuat dengan betul — penambat yang sesuai, ukuran yang tepat dan kemasan yang kemas.",
   overviewParagraphs: [
-    "Beritahu kami senarai kerja yang anda perlukan dan kami akan sahkan apa yang boleh disiapkan dalam satu lawatan. Menggabungkan beberapa kerja kecil sekali gus lazimnya lebih praktikal berbanding menempah lawatan berasingan untuk setiap satu.",
+    "Kongsikan senarai kerja untuk perbincangan. Bilangan lawatan bergantung pada skop, akses, alat ganti dan ketersediaan pakar; sahkan susunan sebelum bersetuju.",
     "Kami membawa peralatan yang sesuai, menggunakan penambat yang betul untuk jenis dinding anda — konkrit, bata atau papan gypsum — dan mengemas kawasan kerja sebelum pulang. Jika sesuatu kerja memerlukan bahan tertentu, kami maklumkan lebih awal supaya anda boleh memilih dan menyediakannya.",
   ],
   highlights: [
@@ -69,7 +69,7 @@ export const translation: ServiceTranslation = {
   whyIntro: "Kerja kecil yang dibuat betul menjimatkan masa dan mengelakkan kerosakan tambahan.",
   whyChoose: [
     { title: "Betul dari kali pertama", description: "Penambat dan kaedah yang sesuai dengan jenis dinding anda." },
-    { title: "Gabungkan beberapa kerja", description: "Beberapa kerja kecil diselesaikan dalam satu lawatan." },
+    { title: "Gabungkan beberapa kerja", description: "Bincangkan beberapa kerja bersama; bilangan lawatan bergantung pada skop dan ketersediaan." },
     { title: "Bersih dan berhemah", description: "Kawasan kerja dilindungi dan dikemas selepas siap." },
     { title: "Rujukan yang jujur", description: "Jika kerja itu lebih besar, kami cadangkan skop yang betul." },
     { title: "Penjadualan fleksibel", description: "Waktu lawatan diaturkan mengikut kesesuaian anda." },
@@ -78,7 +78,7 @@ export const translation: ServiceTranslation = {
   areasNote:
     "Servis handyman tersedia di seluruh Kuala Lumpur, Selangor dan Lembah Klang untuk rumah, unit sewa dan pejabat kecil.",
   faqs: [
-    { question: "Kerja apa yang termasuk dalam servis handyman?", answer: "Kerja pemasangan dan pembaikan kecil seperti melekap TV, memasang rak dan langsir, memasang perabot, melaraskan pintu, menukar kunci, menampal dinding serta pembaikan paip dan elektrik yang mudah." },
+    { question: "Kerja apa yang termasuk dalam servis handyman?", answer: "Kerja yang boleh dibincangkan termasuk pemasangan TV, rak dan perabot serta pembaikan kecil. Sahkan skop dan ketersediaan; kerja elektrik memerlukan penilaian dan pihak yang berkelayakan sewajarnya." },
     { question: "Boleh saya tempah beberapa kerja kecil dalam satu lawatan?", answer: "Hantar senarai kerja untuk perbincangan. Sama ada kerja boleh digabungkan bergantung pada skop, alat ganti, akses dan keperluan pakar; sahkan bilangan lawatan dan sebut harga sebelum kerja bermula." },
     { question: "Boleh lekap TV pada dinding papan gypsum?", answer: "Boleh, tetapi ia bergantung pada kedudukan rangka di sebalik papan dan berat TV. Kami akan periksa dinding dahulu dan gunakan penambat yang sesuai, atau cadangkan lokasi lain jika dinding itu tidak selamat." },
     { question: "Perlukah saya sediakan bahan dan kelengkapan?", answer: "Untuk barang khusus seperti kunci, rak atau bracket TV pilihan anda, lebih baik anda sediakan. Untuk kelengkapan asas dan bahan tampalan, kami boleh bawa sendiri." },
@@ -157,7 +157,7 @@ export const translation: ServiceTranslation = {
     },
   ],
   duration: {
-    intro: "Kebanyakan kerja handyman dijadualkan pada hari berikutnya di KL & Selangor, bergantung pada beban kerja.",
+    intro: "Penjadualan bergantung pada lokasi, skop, akses, alat ganti dan ketersediaan; sahkan tarikh yang dicadangkan semasa bertanya.",
     items: [
       { label: "Engsel / Kunci Pintu", value: "30 minit – 2 jam setiap pintu" },
       { label: "Pemasangan TV / Rak", value: "30 minit – 2 jam setiap item" },
@@ -201,7 +201,7 @@ export const translation: ServiceTranslation = {
     {
       question: "Berapa cepat handyman boleh datang?",
       answer:
-        "Kebanyakan kerja kecil boleh dijadualkan pada hari berikutnya di KL & Selangor bergantung pada beban kerja. Kami beri tarikh yang realistik semasa anda bertanya dan sahkan sebelum tiba. Untuk masalah pintu atau kunci yang mendesak, maklumkan semasa bertanya dan slot paling awal akan ditawarkan. Hantar gambar, lokasi dan senarai tugas di WhatsApp untuk sebut harga tetap paling pantas.",
+        "Tanya tentang ketersediaan untuk lokasi dan skop anda, termasuk alat ganti atau kerja pakar yang diperlukan. Jika masalah mendesak, maklumkan semasa bertanya; bahaya segera memerlukan bantuan kecemasan yang sesuai, bukan sebut harga biasa. Gambar membantu menerangkan kerja tetapi pemeriksaan mungkin masih diperlukan.",
     },
   ],
 };

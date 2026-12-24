@@ -149,7 +149,7 @@ export const tilingSubServices: SubServiceDefinition[] = [
     en: {
       name: "Porcelain Tile Installation",
       h1: "Porcelain Tile Installation in Kuala Lumpur & Selangor",
-      metaDescription: "Porcelain floor and wall tile laying in Kuala Lumpur & Selangor with full adhesive coverage and levelled setting out. Porcelain tile installation from RM14 per sqft, labour only.",
+      metaDescription: "Porcelain floor and wall tile installation in Kuala Lumpur and Selangor. Confirm materials, preparation and the scope of your quotation.",
       title: "Renovix Home Services | Porcelain Tile Installation",
       lead: "Porcelain generally absorbs less water than non-porcelain ceramic, but suitability depends on the specific product and intended use. Check the manufacturer’s specifications, substrate and installation system; tile alone is not a waterproofing system.",
       suitableFor: [
@@ -164,7 +164,7 @@ export const tilingSubServices: SubServiceDefinition[] = [
         "Grouting and cleaning down",
       ],
       excludes: [
-        "Supply of the tiles themselves unless agreed",
+        "Tile supply if not specified in the written quotation",
         "Hacking off existing tiles, quoted separately",
         "Screeding or levelling a badly out-of-level floor",
         "Waterproofing beneath the tile bed",
@@ -178,7 +178,7 @@ export const tilingSubServices: SubServiceDefinition[] = [
       materials: [
         { title: "Tile adhesive", description: "Selected to suit porcelain and the substrate, applied to full coverage rather than dabs." },
         { title: "Grout and spacers", description: "Joint width is set with spacers and grouted in a colour you choose." },
-        { title: "Your own tiles", description: "Tiles are usually supplied by the customer; we lay and finish them." },
+        { title: "Tile supply", description: "Confirm who supplies the tiles, product specifications and whether they are included in the written quotation." },
       ],
       process: [
         { title: "Check the substrate", description: "We confirm the base is sound and flat enough before any adhesive is mixed." },
@@ -190,7 +190,7 @@ export const tilingSubServices: SubServiceDefinition[] = [
       faqs: [
         { question: "Why does hollow-sounding tile matter?", answer: "A hollow sound can have several causes and does not by itself prove poor adhesion or predict failure. If tiles are loose, cracked or changing, arrange an assessment of the floor and underlying conditions before choosing a repair." },
         { question: "Can you lay porcelain over my existing tiles?", answer: "Sometimes, but the existing surface, levels, doors and compatibility of the proposed installation system need assessment first. Loose or damaged tiles and underlying defects need investigation; the appropriate preparation or removal depends on the findings." },
-        { question: "Do you supply the tiles?", answer: "Most customers choose and supply their own, because tile selection is personal and prices vary widely. Our rate is for laying. If you would prefer us to source them, we can quote the tiles separately so you can see both figures." },
+        { question: "Do you supply the tiles?", answer: "Ask whether tile supply is available and included for your project. Confirm the product, quantity, labour and any separately priced items in the written quotation before work begins." },
         { question: "How should I choose between ceramic and porcelain?", answer: "Check the specific product’s suitability for the intended floor or wall, traffic and wet conditions, including its surface characteristics. Discuss substrate preparation and installation requirements with the installer. In wet areas, tiles and grout do not replace a suitable waterproofing and drainage system." },
         { question: "How much extra tile should I buy?", answer: "Allow for cuts and breakage beyond the measured area, and buy it all in one batch. Tile shades vary between production batches, so topping up later often gives a visible difference — and that matters more than the small saving from ordering exactly." },
       ],
@@ -198,7 +198,7 @@ export const tilingSubServices: SubServiceDefinition[] = [
     ms: {
       name: "Pemasangan Jubin Porselin",
       h1: "Pemasangan Jubin Porselin di Kuala Lumpur & Selangor",
-      metaDescription: "Pemasangan jubin porselin lantai dan dinding di Kuala Lumpur & Selangor dengan liputan pelekat penuh dan susun atur rata. Dari RM14 sekaki persegi, upah sahaja.",
+      metaDescription: "Pemasangan jubin porselin lantai dan dinding di Kuala Lumpur dan Selangor. Sahkan bahan, penyediaan dan skop sebut harga anda.",
       title: "Renovix Home Services | Pemasangan Jubin Porselin",
       lead: "Porselin umumnya menyerap kurang air berbanding seramik bukan porselin, tetapi kesesuaian bergantung pada produk dan penggunaannya. Semak spesifikasi pengilang, substrat dan sistem pemasangan; jubin sahaja bukan sistem kalis air.",
       suitableFor: [
@@ -213,7 +213,7 @@ export const tilingSubServices: SubServiceDefinition[] = [
         "Grouting dan pembersihan",
       ],
       excludes: [
-        "Bekalan jubin itu sendiri melainkan dipersetujui",
+        "Bekalan jubin jika tidak dinyatakan dalam sebut harga bertulis",
         "Memecah jubin sedia ada, disebut harga berasingan",
         "Screed atau meratakan lantai yang sangat tidak rata",
         "Kalis air di bawah lapisan jubin",
@@ -227,7 +227,7 @@ export const tilingSubServices: SubServiceDefinition[] = [
       materials: [
         { title: "Pelekat jubin", description: "Dipilih sesuai dengan porselin dan substrat, disapu liputan penuh dan bukan bertompok." },
         { title: "Grout dan spacer", description: "Lebar sambungan ditetapkan dengan spacer dan digrout dalam warna pilihan anda." },
-        { title: "Jubin anda sendiri", description: "Jubin biasanya dibekalkan pelanggan; kami memasang dan menyiapkannya." },
+        { title: "Bekalan jubin", description: "Sahkan siapa membekalkan jubin, spesifikasi produk dan sama ada ia termasuk dalam sebut harga bertulis." },
       ],
       process: [
         { title: "Semak substrat", description: "Kami mengesahkan alas kukuh dan cukup rata sebelum sebarang pelekat dibancuh." },
@@ -239,7 +239,7 @@ export const tilingSubServices: SubServiceDefinition[] = [
       faqs: [
         { question: "Kenapa jubin berbunyi kosong penting?", answer: "Bunyi kosong boleh mempunyai beberapa punca dan dengan sendirinya tidak membuktikan lekatan lemah atau meramalkan kerosakan. Jika jubin longgar, retak atau berubah, dapatkan penilaian lantai dan keadaan di bawahnya sebelum memilih pembaikan." },
         { question: "Bolehkah anda pasang porselin atas jubin sedia ada saya?", answer: "Kadangkala boleh, tetapi permukaan sedia ada, aras, pintu dan keserasian sistem pemasangan perlu dinilai dahulu. Jubin longgar atau rosak dan kecacatan di bawahnya perlu disiasat; penyediaan atau pembuangan bergantung pada hasil penilaian." },
-        { question: "Adakah anda membekalkan jubin?", answer: "Kebanyakan pelanggan memilih dan membekalkan sendiri, kerana pemilihan jubin bersifat peribadi dan harga sangat berbeza. Kadar kami untuk pemasangan. Jika anda mahu kami mendapatkannya, kami boleh sebut harga jubin berasingan supaya anda nampak kedua-dua angka." },
+        { question: "Adakah anda membekalkan jubin?", answer: "Tanya sama ada bekalan jubin tersedia dan termasuk untuk projek anda. Sahkan produk, kuantiti, kos kerja dan item yang disebut harga berasingan dalam sebut harga bertulis sebelum kerja bermula." },
         { question: "Bagaimana memilih antara jubin seramik dan porselin?", answer: "Semak kesesuaian produk untuk lantai atau dinding, trafik dan keadaan basah, termasuk ciri permukaannya. Bincangkan penyediaan substrat dan keperluan pemasangan dengan pemasang. Di kawasan basah, jubin dan grout tidak menggantikan sistem kalis air dan saliran yang sesuai." },
         { question: "Berapa banyak jubin lebihan patut saya beli?", answer: "Sediakan untuk potongan dan pecah melebihi luas diukur, dan beli semua dalam satu batch. Warna jubin berbeza antara batch pengeluaran, jadi menambah kemudian selalunya memberi perbezaan ketara — dan itu lebih penting daripada penjimatan kecil daripada memesan tepat." },
       ],
@@ -247,7 +247,7 @@ export const tilingSubServices: SubServiceDefinition[] = [
     zh: {
       name: "瓷砖（瓷质砖）铺贴",
       h1: "吉隆坡与雪兰莪瓷质砖铺贴",
-      metaDescription: "吉隆坡与雪兰莪的瓷质地砖与墙砖铺贴，采用满浆铺贴与放线找平。瓷质砖铺贴每平方尺从 RM14 起（工资）。",
+      metaDescription: "吉隆坡与雪兰莪瓷质地砖及墙砖铺贴；请确认材料、基层处理和报价范围。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪瓷质砖铺贴",
       lead: "瓷质砖的吸水率一般低于非瓷质陶砖，但是否适用仍取决于具体产品和用途。请核对厂家规格、基层和铺贴系统；瓷砖本身并非防水系统。",
       suitableFor: [
@@ -262,7 +262,7 @@ export const tilingSubServices: SubServiceDefinition[] = [
         "填缝并清洁收尾",
       ],
       excludes: [
-        "瓷砖本身的供应，另行约定除外",
+        "书面报价未注明时的瓷砖供应",
         "敲除既有瓷砖，另行报价",
         "严重不平地面的找平或水泥砂浆找平层",
         "砖底下的防水层",
@@ -276,7 +276,7 @@ export const tilingSubServices: SubServiceDefinition[] = [
       materials: [
         { title: "瓷砖粘结剂", description: "按瓷质砖与基层条件选用，满浆涂布而非点粘。" },
         { title: "填缝剂与十字架", description: "以十字架控制缝宽，并以您选定的颜色填缝。" },
-        { title: "您自备的瓷砖", description: "瓷砖通常由客户提供；我们负责铺贴与收口。" },
+        { title: "瓷砖供应", description: "请确认由谁提供瓷砖、产品规格以及书面报价是否包含瓷砖。" },
       ],
       process: [
         { title: "检查基层", description: "在调配任何粘结剂之前，先确认基层坚实且够平。" },
@@ -288,7 +288,7 @@ export const tilingSubServices: SubServiceDefinition[] = [
       faqs: [
         { question: "瓷砖敲起来空空的，为什么要紧？", answer: "空鼓声可能有多种原因，单凭声音不能证明粘结不良或预测瓷砖何时损坏。如果瓷砖松动、开裂或出现变化，应先评估地面及底层状况，再决定如何修复。" },
         { question: "能直接铺在我现有的瓷砖上吗？", answer: "有时可以，但需先评估现有表面、地面标高、门扇以及拟用铺贴系统的兼容性。松动或破损的砖及底层缺陷需要调查；如何处理基层或拆除旧砖应视评估结果而定。" },
-        { question: "瓷砖由你们提供吗？", answer: "多数客户自行挑选与采购，因为选砖很个人化、价差也大。我们的单价是铺贴工资。若希望由我们代购，我们可以把砖料分开报价，让您看到两个数字。" },
+        { question: "瓷砖由你们提供吗？", answer: "请询问您的工程是否可提供瓷砖，以及报价是否包含瓷砖。开工前在书面报价中确认产品、数量、人工及另行收费的项目。" },
         { question: "如何选择陶质砖或瓷质砖？", answer: "请核对具体产品是否适用于拟铺设的地面或墙面、使用流量及潮湿状况，包括其表面特性。与铺贴人员讨论基层处理和施工要求。湿区的瓷砖与填缝不能替代合适的防水和排水系统。" },
         { question: "我该多买多少砖？", answer: "除了实测面积外，要预留切割与破损的量，而且一次买齐同一批号。不同生产批次的色差是存在的，事后补货常常看得出差异——这比精算下单省下的那点钱重要得多。" },
       ],
@@ -455,7 +455,7 @@ export const tilingSubServices: SubServiceDefinition[] = [
     en: {
       name: "Tile Repair & Replacement",
       h1: "Tile Repair & Replacement in Kuala Lumpur & Selangor",
-      metaDescription: "Cracked, loose and hollow tile replacement in Kuala Lumpur & Selangor — individual tiles lifted and re-laid with full adhesive coverage. Tile repair from RM120 per job.",
+      metaDescription: "Tile repair and replacement in Kuala Lumpur and Selangor. Discuss the condition, proposed work and quotation after assessment.",
       title: "Renovix Home Services | Tile Repair & Replacement",
       lead: "Replacing a few tiles is worthwhile when the rest of the floor is sound. What matters is finding out why those particular tiles failed, because a cracked tile is usually a symptom of what is underneath.",
       suitableFor: [
@@ -496,7 +496,7 @@ export const tilingSubServices: SubServiceDefinition[] = [
     ms: {
       name: "Pembaikan & Penggantian Jubin",
       h1: "Pembaikan & Penggantian Jubin di Kuala Lumpur & Selangor",
-      metaDescription: "Penggantian jubin retak, longgar dan kosong di Kuala Lumpur & Selangor — jubin diangkat dan dipasang semula dengan liputan pelekat penuh. Dari RM120 sekerja.",
+      metaDescription: "Pembaikan dan penggantian jubin di Kuala Lumpur dan Selangor. Bincangkan keadaan, kerja yang dicadangkan dan sebut harga selepas penilaian.",
       title: "Renovix Home Services | Pembaikan & Penggantian Jubin",
       lead: "Menggantikan beberapa jubin berbaloi apabila selebihnya kukuh. Yang penting ialah mengetahui kenapa jubin tertentu itu gagal, kerana jubin retak biasanya gejala apa yang ada di bawahnya.",
       suitableFor: [
@@ -537,7 +537,7 @@ export const tilingSubServices: SubServiceDefinition[] = [
     zh: {
       name: "瓷砖修补与更换",
       h1: "吉隆坡与雪兰莪瓷砖修补与更换",
-      metaDescription: "吉隆坡与雪兰莪的开裂、松动与空鼓瓷砖更换——逐块取出并以满浆重铺。瓷砖修补每次从 RM120 起。",
+      metaDescription: "吉隆坡与雪兰莪的瓷砖修补及更换。评估后可讨论现场状况、拟议工作和报价。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪瓷砖修补与更换",
       lead: "当其余地面仍然完好时，换掉几块砖是划算的。关键是弄清楚为什么偏偏那几块坏了，因为裂砖通常是底下问题的症状。",
       suitableFor: [

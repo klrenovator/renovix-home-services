@@ -9,7 +9,7 @@ export const handyman: ServiceDetail = {
   h1: "Handyman Services in Kuala Lumpur & Selangor",
   intro: [
     "Every home has a list of small jobs that never seem to get done — a door that sticks, a curtain rod that needs hanging, furniture that arrived in boxes, a shelf that needs to go up. Each one is too small for a contractor and too awkward to leave. Renovix provides handyman services across Kuala Lumpur, Selangor and the Klang Valley for exactly these jobs: practical home repairs, mounting, assembly and general maintenance. The number of visits depends on the scope and site conditions.",
-    "Our handyman service covers doors and locks, curtain rods, TV wall mounting, furniture assembly, shelves, drilling and mounting, minor wall repairs and a range of small plumbing and electrical jobs. You can book a single task or bundle several small jobs into one visit. Where a job turns out to need a specialist trade — [plumbing](/services/plumbing), [electrical](/services/electrical) or [painting](/services/painting) — we can connect it to the right service rather than leaving you to find someone else.",
+    "Discuss individual tasks or a list of small repairs, mounting and assembly work. The number of visits depends on scope, access, parts and specialist availability. Electrical requests require assessment and appropriately qualified personnel. Confirm availability for [plumbing](/services/plumbing), [electrical](/services/electrical) or [painting](/services/painting) work before agreeing to a quotation.",
   ],
   overviewTitle: "Everyday Home Repairs, Mounting & Maintenance",
   overviewIntro:
@@ -41,7 +41,7 @@ export const handyman: ServiceDetail = {
     },
   ],
   subServicesIntro:
-    "The handyman service covers the everyday jobs below. Each can be booked alone, or several can be combined into one visit.",
+    "Discuss the jobs below individually or together; confirm the scope, availability and number of visits before booking.",
   subServices: [
     {
       name: "Door Installation & Repair",
@@ -136,7 +136,7 @@ export const handyman: ServiceDetail = {
     {
       title: "A backlog of small fixes",
       description:
-        "The small repairs around the house handled together in one visit.",
+        "A list of small repairs to discuss together, with visits depending on scope and availability.",
     },
   ],
   propertyTypesIntro:
@@ -204,7 +204,7 @@ export const handyman: ServiceDetail = {
     {
       title: "Bundle several jobs",
       description:
-        "Combine small tasks into one visit instead of arranging several.",
+        "Discuss several tasks together; the schedule depends on scope, access, parts and specialist availability.",
     },
     {
       title: "Clean & careful",
@@ -330,7 +330,7 @@ export const handyman: ServiceDetail = {
     },
   ],
   duration: {
-    intro: "Most handyman jobs are scheduled next-day in KL & Selangor, depending on workload.",
+    intro: "Scheduling depends on location, scope, access, parts and availability; confirm the proposed date when enquiring.",
     items: [
       { label: "Door Hinge / Lock", value: "30 minutes – 2 hours per door" },
       { label: "TV Mounting / Shelf", value: "30 minutes – 2 hours per item" },
@@ -370,7 +370,7 @@ export const handyman: ServiceDetail = {
     },
     {
       question: "How quickly can handyman come?",
-      answer: "Most small jobs next-day in KL & Selangor depending on workload. We give realistic date when you enquire and confirm before arriving. For urgent door or lock issues, mention it when you enquire and the earliest available slot will be offered. Share photos, location and task list on WhatsApp for fastest fixed quote.",
+      answer: "Ask about availability for your location and scope, including any necessary parts or specialist work. If the issue is urgent, explain this when enquiring; immediate danger requires appropriate emergency help rather than a routine quotation. Photos can help describe the work, but inspection may still be needed.",
     },
   ],
   searchIntents: [
