@@ -164,7 +164,7 @@ export const zhPricingTranslations: Record<string, PricingTranslation> = {
   },
   "electrical-troubleshoot": {
     subService: "电力故障排查与跳闸维修",
-    scope: "跳电、短路、插座或开关故障的诊断与维修。",
+    scope: "电气故障评估参考价格；请在书面报价中确认测试、任何维修、配件及费用。",
     duration: "1–3 小时",
     factors: ["故障复杂程度", "出入通道", "所需配件"],
   },

@@ -164,7 +164,7 @@ export const msPricingTranslations: Record<string, PricingTranslation> = {
   },
   "electrical-troubleshoot": {
     subService: "Diagnosis Elektrik & Pembaikan Trip Kuasa",
-    scope: "Diagnosis dan pembaikan masalah trip kuasa, litar pintas, soket atau suis rosak.",
+    scope: "Anggaran penilaian kerosakan elektrik; sahkan ujian, sebarang pembaikan, alat ganti dan caj dalam sebut harga bertulis.",
     duration: "1–3 jam",
     factors: ["Kerumitan kerosakan", "Akses", "Alat ganti yang diperlukan"],
   },

@@ -1,0 +1,310 @@
+{
+  "status": "pending electrical-safety, owner and professional language review",
+  "revisions": [
+    {
+      "sourceFile": "data/sub-services/content/electrical.ts",
+      "previousText": "You can narrow it down usefully. Unplug everything on the affected circuit, reset, then reconnect one appliance at a time. If it trips on a specific appliance, the fault is the appliance, not your wiring. Tell us what you found — it shortens our time on site.",
+      "revisedText": "Do not attempt to diagnose the fault or repeatedly reset the breaker. Avoid the affected circuit and do not touch hot, damaged or wet equipment. Contact a registered electrical contractor for assessment; if there is immediate danger, move away and contact emergency services."
+    },
+    {
+      "sourceFile": "data/sub-services/content/electrical.ts",
+      "previousText": "Anda boleh mempersempitkannya dengan berguna. Cabut semua pada litar terjejas, reset, kemudian sambung satu perkakas pada satu masa. Jika ia trip pada perkakas tertentu, kerosakannya perkakas itu, bukan pendawaian anda. Beritahu kami apa yang anda temui — ia memendekkan masa kami di tapak.",
+      "revisedText": "Jangan cuba mendiagnosis kerosakan atau reset breaker berulang kali. Elakkan litar terjejas dan jangan sentuh peralatan panas, rosak atau basah. Hubungi kontraktor elektrik berdaftar untuk penilaian; jika ada bahaya segera, jauhi kawasan itu dan hubungi perkhidmatan kecemasan."
+    },
+    {
+      "sourceFile": "data/sub-services/content/electrical.ts",
+      "previousText": "可以，而且很有帮助。把该回路上的电器全部拔掉、复位，然后一次接回一件。如果接到某一件就跳，故障出在那件电器，而不是您的线路。把您的发现告诉我们，能缩短我们在现场的时间。",
+      "revisedText": "不要自行诊断故障或反复复位断路器。避免使用受影响回路，不要触碰发烫、损坏或潮湿的设备。联系注册电气承包商评估；如有即时危险，请远离现场并联系紧急服务。"
+    },
+    {
+      "sourceFile": "data/problem-content/electrical.ts",
+      "previousText": "Switch off the affected circuit and avoid using it. Do not keep resetting the breaker — the fault is still there and can cause damage. Call an electrician.",
+      "revisedText": "Avoid using the affected circuit and do not repeatedly reset the breaker. Do not touch hot, damaged or wet equipment. Contact a registered electrical contractor for assessment; if there is immediate danger, move away and contact emergency services."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/electrical.ts",
+      "previousText": "Biarkan breaker dalam keadaan mati, cabut peralatan pada litar itu, jangan reset berulang kali, dan hubungi juruelektrik.",
+      "revisedText": "Elakkan litar terjejas dan jangan reset breaker berulang kali. Jangan sentuh peralatan panas, rosak atau basah. Hubungi kontraktor elektrik berdaftar untuk penilaian; jika ada bahaya segera, jauhi kawasan itu dan hubungi perkhidmatan kecemasan."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/electrical.ts",
+      "previousText": "让断路器保持在断开状态，拔掉该回路上的电器，不要反复复位，并联系电工。",
+      "revisedText": "避免使用受影响回路，也不要反复复位断路器。不要触碰发烫、损坏或潮湿的设备。联系注册电气承包商评估；如有即时危险，请远离现场并联系紧急服务。"
+    },
+    {
+      "sourceFile": "data/sub-services/content/electrical.ts",
+      "previousText": "Fault finding is a diagnostic job, not a repair job. You are paying for the process of isolating the fault to one circuit and one cause — and that is what makes the repair afterwards straightforward instead of guesswork.",
+      "revisedText": "Electrical fault finding requires assessment by appropriately qualified personnel. A cause may need further investigation, particularly if the fault is intermittent. Confirm inspection, testing and any repair scope in writing before work begins."
+    },
+    {
+      "sourceFile": "data/sub-services/content/electrical.ts",
+      "previousText": "Mencari kerosakan ialah kerja diagnostik, bukan kerja pembaikan. Anda membayar untuk proses mengasingkan kerosakan kepada satu litar dan satu punca — dan itulah yang menjadikan pembaikan selepasnya mudah dan bukan tekaan.",
+      "revisedText": "Pencarian kerosakan elektrik memerlukan penilaian oleh pihak yang berkelayakan sewajarnya. Punca mungkin memerlukan siasatan lanjut, terutama jika kerosakan berlaku berselang. Sahkan skop pemeriksaan, ujian dan pembaikan secara bertulis sebelum kerja bermula."
+    },
+    {
+      "sourceFile": "data/sub-services/content/electrical.ts",
+      "previousText": "故障排查是诊断工作，不是维修工作。您付的是把故障收敛到某一条回路、某一个原因的过程——正因为有这一步，后面的维修才是明确的，而不是靠猜。",
+      "revisedText": "电气故障排查须由具备适当资格的人员评估。原因可能需要进一步调查，尤其是间歇性故障。开工前请书面确认检查、测试及任何维修的范围。"
+    },
+    {
+      "sourceFile": "data/sub-services/content/electrical.ts",
+      "previousText": "That pattern usually points to water reaching something it should not: an outdoor socket, a garden light, an external light fitting, or damp getting into cabling. It is a genuinely useful clue, because it lets us start with the circuits serving outdoor and wet areas rather than testing everything.",
+      "revisedText": "Rain may be a useful observation, but it does not identify the cause. Avoid the affected circuit and do not touch wet or damaged equipment; arrange an assessment by a registered electrical contractor. For immediate danger, move away and contact emergency services."
+    },
+    {
+      "sourceFile": "data/sub-services/content/electrical.ts",
+      "previousText": "Corak itu biasanya menunjukkan air sampai ke tempat yang tidak sepatutnya: soket luar, lampu taman, lekapan lampu luaran, atau lembap masuk ke kabel. Ia petunjuk yang benar-benar berguna, kerana ia membolehkan kami bermula dengan litar yang melayani kawasan luar dan basah dan bukan menguji semuanya.",
+      "revisedText": "Hujan boleh menjadi pemerhatian yang berguna tetapi tidak menentukan punca. Elakkan litar terjejas dan jangan sentuh peralatan basah atau rosak; dapatkan penilaian kontraktor elektrik berdaftar. Jika ada bahaya segera, jauhi kawasan itu dan hubungi perkhidmatan kecemasan."
+    },
+    {
+      "sourceFile": "data/sub-services/content/electrical.ts",
+      "previousText": "这种规律通常指向水进到了不该进的地方：室外插座、庭院灯、外墙灯具，或线缆受潮。这是很有价值的线索，因为我们可以从服务室外与潮湿区域的回路查起，而不必全部测一遍。",
+      "revisedText": "雨天发生的情况可作为记录，但不能据此确定原因。避免使用受影响回路，不要触碰潮湿或损坏的设备；请注册电气承包商评估。如有即时危险，请远离现场并联系紧急服务。"
+    },
+    {
+      "sourceFile": "data/sub-services/content/electrical.ts",
+      "previousText": "Intermittent faults are the hard case, and we will say so plainly rather than keep charging for hours. Sometimes the practical answer is to monitor it, or to isolate a suspect circuit until the fault reappears. We would rather tell you that honestly than replace parts and hope.",
+      "revisedText": "Intermittent faults may need further investigation. Ask the qualified contractor to explain the findings, any safety restrictions and the proposed scope and charges before further work; do not assume an unresolved circuit is safe to use."
+    },
+    {
+      "sourceFile": "data/sub-services/content/electrical.ts",
+      "previousText": "Kerosakan berselang ialah kes sukar, dan kami akan menyatakannya dengan jelas dan bukan terus mengenakan bayaran berjam-jam. Kadangkala jawapan praktikal ialah memantaunya, atau mengasingkan litar disyaki sehingga kerosakan muncul semula. Kami lebih rela memberitahu itu dengan jujur berbanding menggantikan bahagian dan berharap.",
+      "revisedText": "Kerosakan berselang mungkin memerlukan siasatan lanjut. Minta kontraktor yang berkelayakan menerangkan hasil, sekatan keselamatan serta skop dan caj yang dicadangkan sebelum kerja lanjut; jangan anggap litar yang belum selesai selamat digunakan."
+    },
+    {
+      "sourceFile": "data/sub-services/content/electrical.ts",
+      "previousText": "间歇性故障确实是难题，我们会照实说，而不是继续按小时收费。有时务实的做法是持续观察，或先隔离可疑回路，等故障再次出现。比起换一堆零件然后祈祷，我们更愿意坦白告诉您。",
+      "revisedText": "间歇性故障可能需要进一步调查。请合资格承包商在继续工作前说明检查结果、安全限制、拟议范围及费用；不要假定未解决故障的回路可以安全使用。"
+    },
+    {
+      "sourceFile": "data/sub-services/content/electrical.ts",
+      "previousText": "We ask when it trips, what is running at the time and whether weather affects it — this often halves the search.",
+      "revisedText": "Ask when the problem occurs and whether weather or other conditions are relevant; these observations do not establish the cause."
+    },
+    {
+      "sourceFile": "data/sub-services/content/electrical.ts",
+      "previousText": "Kami bertanya bila ia trip, apa yang berjalan ketika itu dan sama ada cuaca mempengaruhinya — ini selalunya memendekkan pencarian separuh.",
+      "revisedText": "Tanya bila masalah berlaku dan sama ada cuaca atau keadaan lain berkaitan; pemerhatian ini tidak menentukan punca."
+    },
+    {
+      "sourceFile": "data/sub-services/content/electrical.ts",
+      "previousText": "我们会问什么时候跳、当时开着什么、天气有没有影响——这往往能把搜索范围减半。",
+      "revisedText": "询问问题何时发生，以及天气或其他情况是否相关；这些记录不能确定原因。"
+    },
+    {
+      "sourceFile": "data/pricing/pricing.ts",
+      "previousText": "Diagnosis and repair of power tripping, short circuit, faulty socket/switch.",
+      "revisedText": "Indicative electrical fault assessment; confirm testing, any repair, parts and charges in the written quotation."
+    },
+    {
+      "sourceFile": "data/pricing/pricing.ts",
+      "previousText": "[\"Inspection\", \"Fault tracing\", \"Minor repair\"]",
+      "revisedText": "[\"Inspection and fault tracing as agreed\", \"Repair and parts if specified in the quotation\"]"
+    },
+    {
+      "sourceFile": "data/pricing/translations/ms.ts",
+      "previousText": "Diagnosis dan pembaikan masalah trip kuasa, litar pintas, soket atau suis rosak.",
+      "revisedText": "Anggaran penilaian kerosakan elektrik; sahkan ujian, sebarang pembaikan, alat ganti dan caj dalam sebut harga bertulis."
+    },
+    {
+      "sourceFile": "data/pricing/translations/zh.ts",
+      "previousText": "跳电、短路、插座或开关故障的诊断与维修。",
+      "revisedText": "电气故障评估参考价格；请在书面报价中确认测试、任何维修、配件及费用。"
+    },
+    {
+      "sourceFile": "data/sub-services/content/electrical.ts",
+      "previousText": "A quote for the repair if it is beyond a minor fix",
+      "revisedText": "Confirm any repair and parts separately in the written quotation"
+    },
+    {
+      "sourceFile": "data/sub-services/content/electrical.ts",
+      "previousText": "Sebut harga pembaikan jika melebihi pembaikan kecil",
+      "revisedText": "Sahkan sebarang pembaikan dan alat ganti secara berasingan dalam sebut harga bertulis"
+    },
+    {
+      "sourceFile": "data/sub-services/content/electrical.ts",
+      "previousText": "若超出小修范围，提供维修报价",
+      "revisedText": "在书面报价中另行确认任何维修和配件"
+    },
+    {
+      "sourceFile": "data/sub-services/content/electrical.ts",
+      "previousText": "The repair itself where it is substantial, which is quoted separately",
+      "revisedText": "Repair work and parts where not included in the written quotation"
+    },
+    {
+      "sourceFile": "data/sub-services/content/electrical.ts",
+      "previousText": "Pembaikan itu sendiri jika ia besar, yang disebut harga berasingan",
+      "revisedText": "Kerja pembaikan dan alat ganti jika tidak termasuk dalam sebut harga bertulis"
+    },
+    {
+      "sourceFile": "data/sub-services/content/electrical.ts",
+      "previousText": "较大规模的维修本身，另行报价",
+      "revisedText": "书面报价未包含的维修和配件"
+    },
+    {
+      "sourceFile": "data/blog/content/old-house-wiring-warning-signs.ts",
+      "previousText": "Unplug appliances on that circuit one at a time to isolate; if it still trips, have the circuit tested",
+      "revisedText": "Avoid the affected circuit; do not repeatedly reset the breaker. Arrange assessment by a registered electrical contractor."
+    },
+    {
+      "sourceFile": "data/blog/content/old-house-wiring-warning-signs.ts",
+      "previousText": "Cabut peralatan pada litar itu satu demi satu untuk mengasingkan; jika masih trip, minta litar diuji",
+      "revisedText": "Elakkan litar terjejas; jangan reset breaker berulang kali. Dapatkan penilaian kontraktor elektrik berdaftar."
+    },
+    {
+      "sourceFile": "data/blog/content/old-house-wiring-warning-signs.ts",
+      "previousText": "逐一拔掉该回路上的电器以缩小范围；若仍跳闸，请安排回路检测",
+      "revisedText": "避免使用受影响回路，不要反复复位断路器；请注册电气承包商评估。"
+    },
+    {
+      "sourceFile": "data/blog/content/old-house-wiring-warning-signs.ts",
+      "previousText": "Isolate by elimination",
+      "revisedText": "Avoid the affected circuit"
+    },
+    {
+      "sourceFile": "data/blog/content/old-house-wiring-warning-signs.ts",
+      "previousText": "Asingkan secara penghapusan",
+      "revisedText": "Elakkan litar terjejas"
+    },
+    {
+      "sourceFile": "data/blog/content/old-house-wiring-warning-signs.ts",
+      "previousText": "用排除法定位",
+      "revisedText": "避免使用受影响回路"
+    },
+    {
+      "sourceFile": "data/blog/content/old-house-wiring-warning-signs.ts",
+      "previousText": "Unplug everything on that circuit, reset, and reintroduce appliances one by one. A single faulty appliance is a very common answer and costs nothing to rule out.",
+      "revisedText": "Do not attempt to diagnose the fault or repeatedly reset the breaker. Do not touch hot, damaged or wet equipment. Contact a registered electrical contractor; if there is immediate danger, move away and contact emergency services."
+    },
+    {
+      "sourceFile": "data/blog/content/old-house-wiring-warning-signs.ts",
+      "previousText": "Cabut semua peralatan pada litar itu, reset, dan pasangkan semula satu demi satu. Satu peralatan rosak ialah jawapan yang sangat biasa dan tidak memerlukan kos untuk disingkirkan.",
+      "revisedText": "Jangan cuba mendiagnosis kerosakan atau reset breaker berulang kali. Jangan sentuh peralatan panas, rosak atau basah. Hubungi kontraktor elektrik berdaftar; jika ada bahaya segera, jauhi kawasan itu dan hubungi perkhidmatan kecemasan."
+    },
+    {
+      "sourceFile": "data/blog/content/old-house-wiring-warning-signs.ts",
+      "previousText": "拔掉该回路上所有电器，复位后再逐一接回。某一件电器故障是非常常见的答案，而且排除它不需要任何费用。",
+      "revisedText": "不要自行诊断故障或反复复位断路器。不要触碰发烫、损坏或潮湿的设备。联系注册电气承包商；如有即时危险，请远离现场并联系紧急服务。"
+    },
+    {
+      "sourceFile": "data/blog/content/old-house-wiring-warning-signs.ts",
+      "previousText": "A burning smell or visible scorching is not something to monitor — switch the affected circuit off and get it checked.",
+      "revisedText": "A burning smell or visible scorching warrants prompt attention: avoid the affected area, do not touch damaged equipment and contact a registered electrical contractor. For immediate danger, move away and contact emergency services."
+    },
+    {
+      "sourceFile": "data/blog/content/old-house-wiring-warning-signs.ts",
+      "previousText": "Bau terbakar atau kesan hangus bukan perkara untuk dipantau — matikan litar berkenaan dan minta ia diperiksa.",
+      "revisedText": "Bau terbakar atau kesan hangus memerlukan perhatian segera: jauhi kawasan terjejas, jangan sentuh peralatan rosak dan hubungi kontraktor elektrik berdaftar. Jika ada bahaya segera, jauhi kawasan itu dan hubungi perkhidmatan kecemasan."
+    },
+    {
+      "sourceFile": "data/blog/content/old-house-wiring-warning-signs.ts",
+      "previousText": "闻到焦味或看到焦痕不属于「继续观察」的情况 —— 请关闭该回路电源并安排检查。",
+      "revisedText": "闻到焦味或看到焦痕应及时处理：避开受影响区域，不要触碰损坏设备，并联系注册电气承包商。如有即时危险，请远离现场并联系紧急服务。"
+    },
+    {
+      "sourceFile": "data/blog/content/old-house-wiring-warning-signs.ts",
+      "previousText": "A burning smell, sparking or a socket too hot to touch is a safety-critical fault — isolate that circuit and call an electrician.",
+      "revisedText": "A burning smell, sparking or overheating requires prompt attention. Avoid the affected area and contact a registered electrical contractor; for immediate danger, move away and contact emergency services."
+    },
+    {
+      "sourceFile": "data/blog/content/old-house-wiring-warning-signs.ts",
+      "previousText": "Bau terbakar, percikan api atau soket terlalu panas untuk disentuh ialah kerosakan kritikal keselamatan — asingkan litar itu dan hubungi juruelektrik.",
+      "revisedText": "Bau terbakar, percikan api atau kepanasan melampau memerlukan perhatian segera. Jauhi kawasan terjejas dan hubungi kontraktor elektrik berdaftar; jika ada bahaya segera, jauhi kawasan itu dan hubungi perkhidmatan kecemasan."
+    },
+    {
+      "sourceFile": "data/blog/content/old-house-wiring-warning-signs.ts",
+      "previousText": "焦味、打火花或插座烫手属于安全关键故障 —— 请切断该回路并联系电工。",
+      "revisedText": "焦味、打火花或过热需要及时处理。避开受影响区域并联系注册电气承包商；如有即时危险，请远离现场并联系紧急服务。"
+    },
+    {
+      "sourceFile": "data/blog/content/old-house-wiring-warning-signs.ts",
+      "previousText": "Switch off that circuit at the board and call an electrician before using it again",
+      "revisedText": "Avoid the affected area, do not touch damaged equipment, and contact a registered electrical contractor; for immediate danger, move away and contact emergency services"
+    },
+    {
+      "sourceFile": "data/blog/content/old-house-wiring-warning-signs.ts",
+      "previousText": "Matikan litar itu di papan dan hubungi juruelektrik sebelum menggunakannya semula",
+      "revisedText": "Jauhi kawasan terjejas, jangan sentuh peralatan rosak, dan hubungi kontraktor elektrik berdaftar; jika ada bahaya segera, jauhi kawasan itu dan hubungi perkhidmatan kecemasan"
+    },
+    {
+      "sourceFile": "data/blog/content/old-house-wiring-warning-signs.ts",
+      "previousText": "在配电箱切断该回路，并在再次使用前联系电工",
+      "revisedText": "避开受影响区域，不要触碰损坏设备，并联系注册电气承包商；如有即时危险，请远离现场并联系紧急服务"
+    },
+    {
+      "sourceFile": "data/blog/content/old-house-wiring-warning-signs.ts",
+      "previousText": "Replace the accessory and check the termination behind it",
+      "revisedText": "Avoid using the point and arrange inspection and any replacement by appropriately qualified personnel"
+    },
+    {
+      "sourceFile": "data/blog/content/old-house-wiring-warning-signs.ts",
+      "previousText": "Ganti aksesori itu dan periksa sambungan di belakangnya",
+      "revisedText": "Elakkan penggunaan titik itu dan aturkan pemeriksaan serta sebarang penggantian oleh pihak yang berkelayakan sewajarnya"
+    },
+    {
+      "sourceFile": "data/blog/content/old-house-wiring-warning-signs.ts",
+      "previousText": "更换该配件并检查其背后接线",
+      "revisedText": "停止使用该点位，并安排具备适当资格的人员检查及处理"
+    },
+    {
+      "sourceFile": "data/blog/content/old-house-wiring-warning-signs.ts",
+      "previousText": "Warmth, browning or scorch marks at a socket or switch indicate a loose or overloaded connection.",
+      "revisedText": "Warmth, browning or scorch marks at a socket or switch may have several causes and require assessment; do not touch damaged or hot equipment."
+    },
+    {
+      "sourceFile": "data/blog/content/old-house-wiring-warning-signs.ts",
+      "previousText": "Kepanasan, warna perang atau kesan hangus pada soket atau suis menunjukkan sambungan longgar atau terlebih beban.",
+      "revisedText": "Kepanasan, warna perang atau kesan hangus pada soket atau suis boleh mempunyai beberapa punca dan memerlukan penilaian; jangan sentuh peralatan panas atau rosak."
+    },
+    {
+      "sourceFile": "data/blog/content/old-house-wiring-warning-signs.ts",
+      "previousText": "插座或开关处发热、变褐或有焦痕，代表接点松动或过载。",
+      "revisedText": "插座或开关处发热、变褐或有焦痕可能有多种原因，需要评估；不要触碰发烫或损坏的设备。"
+    },
+    {
+      "sourceFile": "data/blog/content/old-house-wiring-warning-signs.ts",
+      "previousText": "Wiring rarely fails all at once — it warns you first.",
+      "revisedText": "Electrical faults can arise with or without obvious warning."
+    },
+    {
+      "sourceFile": "data/blog/content/old-house-wiring-warning-signs.ts",
+      "previousText": "Pendawaian jarang gagal serentak — ia memberi amaran dahulu.",
+      "revisedText": "Kerosakan elektrik boleh berlaku dengan atau tanpa tanda amaran yang jelas."
+    },
+    {
+      "sourceFile": "data/blog/content/old-house-wiring-warning-signs.ts",
+      "previousText": "电线很少会毫无预警地整体失效 —— 它会先发出信号。",
+      "revisedText": "电气故障可能有明显警示，也可能没有。"
+    },
+    {
+      "sourceFile": "data/blog/content/old-house-wiring-warning-signs.ts",
+      "previousText": "Where the fault is in the installation rather than an appliance, testing identifies which circuit and roughly where, so the repair is targeted instead of speculative.",
+      "revisedText": "A qualified professional can assess the installation and appliances as appropriate; an intermittent issue may need further investigation. Confirm the scope and quote before any repair."
+    },
+    {
+      "sourceFile": "data/blog/content/old-house-wiring-warning-signs.ts",
+      "previousText": "Jika kerosakan pada pemasangan dan bukan peralatan, ujian mengenal pasti litar mana dan lebih kurang di mana, supaya pembaikan disasarkan dan bukan spekulatif.",
+      "revisedText": "Profesional yang berkelayakan boleh menilai pemasangan dan peralatan mengikut keperluan; masalah berselang mungkin memerlukan siasatan lanjut. Sahkan skop dan sebut harga sebelum pembaikan."
+    },
+    {
+      "sourceFile": "data/blog/content/old-house-wiring-warning-signs.ts",
+      "previousText": "若故障在线路本身而非电器，检测能确定是哪个回路、大致位置在哪，让维修有的放矢而不是靠猜。",
+      "revisedText": "具备适当资格的专业人员可按需要评估线路和电器；间歇性问题可能需要进一步调查。维修前请确认范围及报价。"
+    },
+    {
+      "sourceFile": "data/sub-services/content/electrical.ts",
+      "previousText": "Minor fixes are often done on the spot; larger repairs are quoted.",
+      "revisedText": "Confirm whether any repair, parts or return visit are included in the written quotation."
+    },
+    {
+      "sourceFile": "data/sub-services/content/electrical.ts",
+      "previousText": "Pembaikan kecil selalunya dibuat di tempat; pembaikan besar disebut harga.",
+      "revisedText": "Sahkan sama ada pembaikan, alat ganti atau lawatan susulan termasuk dalam sebut harga bertulis."
+    },
+    {
+      "sourceFile": "data/sub-services/content/electrical.ts",
+      "previousText": "小修常当场完成；较大的维修会另行报价。",
+      "revisedText": "请在书面报价中确认是否包含维修、配件或再次上门。"
+    }
+  ]
+}
