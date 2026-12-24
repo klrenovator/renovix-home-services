@@ -524,10 +524,10 @@ export const waterproofingProblems: ProblemDetail[] = [
       "Damp walls in KL & Selangor — condensation and rising damp causing mould, peeling paint and stains. Learn the causes, warning signs and treatments.",
     h1: "Damp Walls",
     subtitle:
-      "A damp wall is a persistent moisture problem. Renovix finds the reason it stays wet and treats the wall so it dries out for good.",
+      "A damp wall can have several causes. Assess the possible moisture source before choosing a treatment; no method guarantees a permanently dry wall.",
     whatItMeans: [
-      "A damp wall is a wall that retains moisture — it feels cool or damp to the touch, shows a dark or discoloured patch, or develops mould and peeling paint. Damp can come from condensation, from water moving through the wall, or from rising damp at the base. It is a chronic condition, meaning it does not simply dry out, and it often gets worse over time as the moisture encourages mould and damages the plaster.",
-      "Damp walls are common in Malaysian homes, particularly in bathrooms, kitchens and lower floors, and in homes with poor ventilation. The moisture can be from a leak, from rain soaking through an external wall, from condensation in a humid room, or from ground moisture rising. Treating damp requires identifying the type and source, improving the wall's protection, and only then repairing and repainting the surface.",
+      "Dark patches, mould or peeling paint may be associated with moisture. Possible causes include condensation, rain entry, plumbing leaks or ground moisture; appearance or location alone does not establish the source.",
+      "A professional can investigate accessible areas and advise if further assessment or another specialist is needed. Coatings and paint can conceal symptoms without resolving the source, and are not suitable for every condition.",
     ],
     commonCauses: [
       "Condensation from humidity and poor ventilation, especially in bathrooms.",
@@ -538,7 +538,7 @@ export const waterproofingProblems: ProblemDetail[] = [
       "A wall that was never properly waterproofed or sealed.",
     ],
     warningSigns: [
-      "A wall that feels damp, cool or dark to the touch.",
+      "A dark or discoloured patch on a wall; do not touch wet or damaged electrical equipment.",
       "Mould, mildew or a musty smell on the wall.",
       "Peeling, bubbling or stained paint on a persistent patch.",
       "A damp patch near the base of a wall or near a wet area.",
@@ -547,22 +547,22 @@ export const waterproofingProblems: ProblemDetail[] = [
       {
         title: "Identify the type of damp",
         description:
-          "We determine whether the damp is from condensation, penetrating water or rising damp, as each needs a different treatment.",
+          "Assess visible symptoms and possible sources within safe, permitted access; concealed conditions may need further investigation.",
       },
       {
         title: "Remove the moisture source",
         description:
-          "We address the leak, ventilation, drainage or damp course issue causing the problem.",
+          "Discuss the findings and whether plumbing, ventilation, drainage or other specialist work is needed.",
       },
       {
-        title: "Treat and waterproof the wall",
+        title: "Consider treatment options",
         description:
-          "We apply the appropriate treatment or waterproofing to keep the wall dry.",
+          "The suitable treatment depends on the findings and conditions. Discuss the proposed system and its limitations; waterproofing is not a universal remedy.",
       },
       {
-        title: "Repair and repaint",
+        title: "Discuss surface restoration",
         description:
-          "The damaged plaster is repaired and the wall repainted with a moisture-resistant finish.",
+          "Discuss drying conditions, suitable finishes and whether plastering and painting are included in the written quotation.",
       },
     ],
     whenToCall: [
@@ -572,59 +572,59 @@ export const waterproofingProblems: ProblemDetail[] = [
       "The damp is at the base of a wall and you suspect rising damp.",
     ],
     relatedServiceNote:
-      "Damp wall treatment is a waterproofing job, coordinated with painting to complete the surface repair.",
-    processTitle: "How We Treat Damp Walls",
+      "Dampness may require waterproofing, plumbing, ventilation or other specialist assessment. Confirm responsibilities, permissions and any separate trades or costs in writing.",
+    processTitle: "How Damp Walls Can Be Assessed",
     processIntro:
-      "Treating a damp wall means stopping the moisture, not just drying it. Here is the process.",
+      "The approach depends on the moisture source, access and condition of the wall. Confirm the proposed scope, limitations and follow-up before work begins.",
     processSteps: [
       {
         title: "Assess the damp",
         description:
-          "We inspect the wall and identify whether the moisture is condensation, penetration or rising damp.",
+          "Inspect visible, safely accessible areas and discuss possible sources; further investigation may be necessary.",
       },
       {
         title: "Repair the source",
         description:
-          "We fix the leak, improve ventilation or correct the drainage issue feeding the wall.",
+          "Discuss findings, necessary specialists, permissions and the proposed repair scope before agreeing to work.",
       },
       {
-        title: "Treat and waterproof",
+        title: "Consider treatment options",
         description:
-          "We apply the right treatment to make the wall resist moisture.",
+          "If a treatment is suitable, confirm its scope, product requirements and limitations in writing.",
       },
       {
-        title: "Repair and repaint",
+        title: "Discuss surface restoration",
         description:
-          "The surface is repaired and repainted with a finish that resists damp.",
+          "Discuss drying, follow-up and any surface repair or painting as separate or included work in the quotation.",
       },
     ],
     propertyTypesIntro:
-      "Damp walls are common in older homes, and in bathrooms and lower floors where moisture is concentrated.",
+      "Dampness can affect different property types. Shared walls and external access may require permission and coordination.",
     faqs: [
       {
         question: "Is a damp wall the same as a leak?",
         answer:
-          "Not always. A leak is a direct source of water, while damp can also come from condensation, rain soaking through the wall or rising ground moisture. We identify which type it is.",
+          "Not necessarily. Dampness can be associated with a leak, condensation or other sources. Symptoms alone cannot confirm the cause; further assessment may be needed.",
       },
       {
         question: "How do I stop condensation on a wall?",
         answer:
-          "Improve ventilation, reduce humidity with an extractor or dehumidifier, and use a moisture-resistant finish. Treating the wall alone is not enough if the room stays humid.",
+          "Ventilation and humidity management may help where condensation is confirmed, but dampness has other possible causes. Ask a qualified professional to assess the source and suitable options.",
       },
       {
         question: "What is rising damp?",
         answer:
-          "Rising damp is ground moisture moving up through a wall, often where there is no damp course. It usually appears near the base of a wall and needs a specific treatment.",
+          "Rising damp describes ground moisture moving upward through a wall. A patch near the base does not establish this diagnosis; have other possible sources investigated before selecting a treatment.",
       },
       {
         question: "Can a damp wall be fixed permanently?",
         answer:
-          "Yes, if the moisture source is found and stopped and the wall is correctly treated. The key is addressing the cause rather than just the symptoms.",
+          "No permanent result can be guaranteed. Investigate the source and discuss suitable treatment, limitations and follow-up with a qualified professional.",
       },
       {
         question: "Why does paint peel on a damp wall?",
         answer:
-          "Water behind the paint lifts the film and causes bubbling and peeling. The underlying damp needs to be stopped before repainting will last.",
+          "Peeling paint may have several causes, including moisture or surface preparation. Assess the condition and discuss drying and product requirements before repainting.",
       },
     ],
     relatedProblems: [
