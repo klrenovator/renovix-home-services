@@ -68,7 +68,7 @@ export const msPricingTranslations: Record<string, PricingTranslation> = {
   },
   "waterproofing-balcony": {
     subService: "Kalis Air Balkoni & Halaman",
-    scope: "Kalis air untuk balkoni atau yard berjubin, termasuk pecah jubin, membran dan pasang semula jubin atau screed.",
+    scope: "Anggaran kalis air balkoni atau halaman; sahkan pembuangan jubin, penyediaan, kalis air dan pemasangan semula dalam sebut harga bertulis.",
     duration: "3–6 hari",
     factors: ["Saiz balkoni (30–60 kaki persegi)", "Pendedahan kepada cuaca", "Keadaan saliran", "Kemasan jubin"],
   },

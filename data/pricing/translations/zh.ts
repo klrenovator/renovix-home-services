@@ -68,7 +68,7 @@ export const zhPricingTranslations: Record<string, PricingTranslation> = {
   },
   "waterproofing-balcony": {
     subService: "阳台与庭院防水",
-    scope: "已铺砖阳台或后院防水，包含敲砖、防水层及重铺瓷砖或找平层。",
+    scope: "阳台或庭院防水参考价格；请在书面报价中确认拆砖、基层处理、防水及恢复饰面的范围。",
     duration: "3–6 天",
     factors: ["阳台面积（30–60 平方英尺）", "日晒雨淋程度", "排水状况", "瓷砖饰面"],
   },
