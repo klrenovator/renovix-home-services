@@ -91,7 +91,7 @@ export const handyman: ServiceDetail = {
     {
       name: "Minor Electrical Works",
       description:
-        "Small electrical jobs such as replacing switches, socket covers and light fittings.",
+        "Electrical requests require assessment and appropriately qualified personnel; confirm the proposed scope before work.",
     },
     {
       name: "General Home Repairs",
@@ -243,7 +243,7 @@ export const handyman: ServiceDetail = {
     {
       question: "Can I book several small jobs in one visit?",
       answer:
-        "Yes — bundling is the best way to use the service. Tell us all the tasks when you enquire, and we will confirm the time the visit will take.",
+        "Share the full list when enquiring. Whether tasks can be combined depends on the scope, parts, access and any specialist work; confirm the proposed visits and quotation before work begins.",
     },
     {
       question: "Can you mount a TV on a plasterboard wall?",
@@ -258,12 +258,20 @@ export const handyman: ServiceDetail = {
     {
       question: "Are minor electrical and plumbing jobs included?",
       answer:
-        "Small jobs such as replacing switches, socket covers, tap washers and simple fittings are covered. Anything more involved is referred to the dedicated electrical or plumbing service so it is done properly.",
+        "Describe the work when requesting a quotation so the scope and availability can be confirmed. Electrical work, including changes to switches or fittings, requires appropriately qualified personnel. Plumbing needs depend on the task and site conditions.",
     },
     {
       question: "Do you assemble furniture from any brand?",
       answer:
         "We assemble standard flat-pack and ready-to-assemble furniture from common brands. For unusual or complex items, let us know what it is when you enquire and we will confirm.",
+    },
+    {
+      question: "What should I prepare for maintenance in a rental property?",
+      answer: "Describe the reported issues and agree access with the occupant and the responsible party. Check the tenancy terms and building rules, and share photographs only with appropriate permission. Request a written scope and quotation before work begins.",
+    },
+    {
+      question: "How should maintenance be planned in an occupied office?",
+      answer: "Discuss access, work areas, management requirements and timing with the responsible contact. Keep exits clear and do not alter fire-safety systems as part of an informal repair. Immediate danger needs appropriate emergency help, not a routine quote.",
     },
   ],
 

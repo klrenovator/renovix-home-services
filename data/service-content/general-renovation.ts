@@ -254,7 +254,7 @@ export const generalRenovation: ServiceDetail = {
     {
       title: "Honest scoping",
       description:
-        "Clear scope and realistic timelines before work begins — no surprises mid-project.",
+        "Agree a written scope and discuss how unforeseen conditions, timing and changes will be handled.",
     },
     {
       title: "Quality building works",
@@ -277,7 +277,7 @@ export const generalRenovation: ServiceDetail = {
   faqs: [
     {
       question: "How much does house renovation cost in Malaysia?",
-      answer: "The per-sqft bands above are a budgeting tool, not a quotation — your scope picks the band, not your floor area alone. Three things move a number the most: layout changes, because hacking and new partitions add structural work; wet areas, where plumbing, waterproofing and tiling trades stack on top of each other; and built-in joinery, which prices by the foot run rather than by appearance. The discipline that keeps a renovation predictable is agreed before day one — a defined scope, a phase order, and a clear written line between what is and is not included.",
+      answer: "Floor area alone cannot determine a renovation price. Scope, existing conditions, materials, access and the trades involved all matter. Layout changes may require assessment and approvals; not every partition is structural. Ask for a written breakdown of inclusions, exclusions and how unforeseen work will be approved.",
     },
 
     {
@@ -303,12 +303,16 @@ export const generalRenovation: ServiceDetail = {
     {
       question: "Can any wall be removed during renovation?",
       answer:
-        "Not all walls. Some walls are load-bearing and should only be altered after proper assessment. We can advise on the checks required before any wall removal is planned.",
+        "Do not assume a wall can be removed. Have the proposed change assessed by an appropriately qualified professional and obtain any applicable management and authority approvals before work begins.",
     },
     {
       question: "Do you handle all trades or just some?",
       answer:
         "We cover the core building works and coordinate the related trades — tiling, electrical, plumbing, painting and waterproofing — so the project is managed as one coordinated job.",
+    },
+    {
+      question: "How can I compare renovation quotations?",
+      answer: "Compare the rooms and tasks included, material specifications, protection and disposal, access restrictions and handover. Ask how concealed conditions and changes will be documented, priced and approved before extra work starts. A lower total may exclude items included elsewhere; request clarification in writing.",
     },
   ],
 

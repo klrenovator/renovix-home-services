@@ -51,7 +51,7 @@ export const tilingSubServices: SubServiceDefinition[] = [
         {
           title: "Ceramic vs porcelain",
           description:
-            "Ceramic is the common, cost-effective choice; porcelain is denser and better for heavy use or moisture.",
+            "Compare the specific products’ stated suitability for the surface, traffic and expected wet conditions; neither label alone guarantees performance.",
         },
         {
           title: "Patterns and cuts",
@@ -151,7 +151,7 @@ export const tilingSubServices: SubServiceDefinition[] = [
       h1: "Porcelain Tile Installation in Kuala Lumpur & Selangor",
       metaDescription: "Porcelain floor and wall tile laying in Kuala Lumpur & Selangor with full adhesive coverage and levelled setting out. Porcelain tile installation from RM14 per sqft, labour only.",
       title: "Renovix Home Services | Porcelain Tile Installation",
-      lead: "Porcelain is denser and less absorbent than ceramic, which makes it hard-wearing but also less forgiving: it needs a properly prepared bed and full adhesive coverage, or it sounds hollow within a year.",
+      lead: "Porcelain generally absorbs less water than non-porcelain ceramic, but suitability depends on the specific product and intended use. Check the manufacturer’s specifications, substrate and installation system; tile alone is not a waterproofing system.",
       suitableFor: [
         "Living areas, kitchens and bathrooms where durability matters.",
         "Large-format tiles that need a flat, prepared substrate.",
@@ -183,14 +183,15 @@ export const tilingSubServices: SubServiceDefinition[] = [
       process: [
         { title: "Check the substrate", description: "We confirm the base is sound and flat enough before any adhesive is mixed." },
         { title: "Set out", description: "Layout is planned dry so cuts land in the least visible positions." },
-        { title: "Lay to full coverage", description: "Adhesive is combed and back-buttered where needed so there are no voids." },
+        { title: "Lay to full coverage", description: "Select and apply adhesive appropriate to the tile, substrate and exposure, following the relevant product and installation guidance." },
         { title: "Grout", description: "Joints are grouted and the surface cleaned down." },
-        { title: "Check", description: "We tap through the finished floor to confirm there are no hollow spots." },
+        { title: "Check", description: "Discuss the agreed inspection and handover checks; sound alone does not confirm the condition beneath a tile." },
       ],
       faqs: [
-        { question: "Why does hollow-sounding tile matter?", answer: "A hollow sound means there is a void under the tile with no adhesive. That tile has nothing supporting it, so a dropped pan or a heavy point load cracks it, and the edges eventually lift. It is the single clearest sign that adhesive coverage was skimped on." },
-        { question: "Can you lay porcelain over my existing tiles?", answer: "Sometimes, if the existing tiles are firmly bonded, the floor level can rise, and doors still clear. It saves hacking cost. But if any existing tile is hollow or loose, tiling over it just carries the fault upward, and we would recommend hacking off instead." },
+        { question: "Why does hollow-sounding tile matter?", answer: "A hollow sound can have several causes and does not by itself prove poor adhesion or predict failure. If tiles are loose, cracked or changing, arrange an assessment of the floor and underlying conditions before choosing a repair." },
+        { question: "Can you lay porcelain over my existing tiles?", answer: "Sometimes, but the existing surface, levels, doors and compatibility of the proposed installation system need assessment first. Loose or damaged tiles and underlying defects need investigation; the appropriate preparation or removal depends on the findings." },
         { question: "Do you supply the tiles?", answer: "Most customers choose and supply their own, because tile selection is personal and prices vary widely. Our rate is for laying. If you would prefer us to source them, we can quote the tiles separately so you can see both figures." },
+        { question: "How should I choose between ceramic and porcelain?", answer: "Check the specific product’s suitability for the intended floor or wall, traffic and wet conditions, including its surface characteristics. Discuss substrate preparation and installation requirements with the installer. In wet areas, tiles and grout do not replace a suitable waterproofing and drainage system." },
         { question: "How much extra tile should I buy?", answer: "Allow for cuts and breakage beyond the measured area, and buy it all in one batch. Tile shades vary between production batches, so topping up later often gives a visible difference — and that matters more than the small saving from ordering exactly." },
       ],
     },
@@ -199,7 +200,7 @@ export const tilingSubServices: SubServiceDefinition[] = [
       h1: "Pemasangan Jubin Porselin di Kuala Lumpur & Selangor",
       metaDescription: "Pemasangan jubin porselin lantai dan dinding di Kuala Lumpur & Selangor dengan liputan pelekat penuh dan susun atur rata. Dari RM14 sekaki persegi, upah sahaja.",
       title: "Renovix Home Services | Pemasangan Jubin Porselin",
-      lead: "Porselin lebih padat dan kurang menyerap berbanding seramik, menjadikannya tahan lasak tetapi kurang bertolak ansur: ia perlukan alas disediakan dengan betul dan liputan pelekat penuh, atau ia berbunyi kosong dalam setahun.",
+      lead: "Porselin umumnya menyerap kurang air berbanding seramik bukan porselin, tetapi kesesuaian bergantung pada produk dan penggunaannya. Semak spesifikasi pengilang, substrat dan sistem pemasangan; jubin sahaja bukan sistem kalis air.",
       suitableFor: [
         "Ruang tamu, dapur dan bilik air yang memerlukan ketahanan.",
         "Jubin format besar yang perlukan substrat rata dan disediakan.",
@@ -231,14 +232,15 @@ export const tilingSubServices: SubServiceDefinition[] = [
       process: [
         { title: "Semak substrat", description: "Kami mengesahkan alas kukuh dan cukup rata sebelum sebarang pelekat dibancuh." },
         { title: "Susun atur", description: "Susunan dirancang kering supaya potongan jatuh di kedudukan paling kurang kelihatan." },
-        { title: "Pasang liputan penuh", description: "Pelekat disikat dan disapu belakang jika perlu supaya tiada rongga." },
+        { title: "Pasang liputan penuh", description: "Pilih dan gunakan pelekat yang sesuai dengan jubin, substrat dan pendedahan, mengikut panduan produk dan pemasangan yang berkaitan." },
         { title: "Grout", description: "Sambungan digrout dan permukaan dibersihkan." },
-        { title: "Semak", description: "Kami mengetuk seluruh lantai siap untuk mengesahkan tiada bahagian kosong." },
+        { title: "Semak", description: "Bincangkan pemeriksaan dan semakan serahan yang dipersetujui; bunyi sahaja tidak mengesahkan keadaan di bawah jubin." },
       ],
       faqs: [
-        { question: "Kenapa jubin berbunyi kosong penting?", answer: "Bunyi kosong bermakna ada rongga di bawah jubin tanpa pelekat. Jubin itu tiada sokongan, jadi periuk terjatuh atau beban titik berat akan meretakkannya, dan tepinya akhirnya terangkat. Ia tanda paling jelas liputan pelekat dijimatkan." },
-        { question: "Bolehkah anda pasang porselin atas jubin sedia ada saya?", answer: "Kadangkala, jika jubin sedia ada terikat kukuh, aras lantai boleh naik, dan pintu masih boleh dibuka. Ia menjimatkan kos memecah. Tetapi jika ada jubin sedia ada yang kosong atau longgar, memasang di atasnya hanya membawa kecacatan itu ke atas, dan kami akan sarankan memecah sebaliknya." },
+        { question: "Kenapa jubin berbunyi kosong penting?", answer: "Bunyi kosong boleh mempunyai beberapa punca dan dengan sendirinya tidak membuktikan lekatan lemah atau meramalkan kerosakan. Jika jubin longgar, retak atau berubah, dapatkan penilaian lantai dan keadaan di bawahnya sebelum memilih pembaikan." },
+        { question: "Bolehkah anda pasang porselin atas jubin sedia ada saya?", answer: "Kadangkala boleh, tetapi permukaan sedia ada, aras, pintu dan keserasian sistem pemasangan perlu dinilai dahulu. Jubin longgar atau rosak dan kecacatan di bawahnya perlu disiasat; penyediaan atau pembuangan bergantung pada hasil penilaian." },
         { question: "Adakah anda membekalkan jubin?", answer: "Kebanyakan pelanggan memilih dan membekalkan sendiri, kerana pemilihan jubin bersifat peribadi dan harga sangat berbeza. Kadar kami untuk pemasangan. Jika anda mahu kami mendapatkannya, kami boleh sebut harga jubin berasingan supaya anda nampak kedua-dua angka." },
+        { question: "Bagaimana memilih antara jubin seramik dan porselin?", answer: "Semak kesesuaian produk untuk lantai atau dinding, trafik dan keadaan basah, termasuk ciri permukaannya. Bincangkan penyediaan substrat dan keperluan pemasangan dengan pemasang. Di kawasan basah, jubin dan grout tidak menggantikan sistem kalis air dan saliran yang sesuai." },
         { question: "Berapa banyak jubin lebihan patut saya beli?", answer: "Sediakan untuk potongan dan pecah melebihi luas diukur, dan beli semua dalam satu batch. Warna jubin berbeza antara batch pengeluaran, jadi menambah kemudian selalunya memberi perbezaan ketara — dan itu lebih penting daripada penjimatan kecil daripada memesan tepat." },
       ],
     },
@@ -247,7 +249,7 @@ export const tilingSubServices: SubServiceDefinition[] = [
       h1: "吉隆坡与雪兰莪瓷质砖铺贴",
       metaDescription: "吉隆坡与雪兰莪的瓷质地砖与墙砖铺贴，采用满浆铺贴与放线找平。瓷质砖铺贴每平方尺从 RM14 起（工资）。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪瓷质砖铺贴",
-      lead: "瓷质砖比陶质砖更致密、吸水率更低，因此耐用，但也更不容错：它需要处理妥当的基层与满浆铺贴，否则一年内就会敲出空鼓声。",
+      lead: "瓷质砖的吸水率一般低于非瓷质陶砖，但是否适用仍取决于具体产品和用途。请核对厂家规格、基层和铺贴系统；瓷砖本身并非防水系统。",
       suitableFor: [
         "讲求耐用的客厅、厨房与浴室。",
         "需要平整基层的大规格砖。",
@@ -279,14 +281,15 @@ export const tilingSubServices: SubServiceDefinition[] = [
       process: [
         { title: "检查基层", description: "在调配任何粘结剂之前，先确认基层坚实且够平。" },
         { title: "放线排砖", description: "先干铺规划，让切割落在最不显眼的位置。" },
-        { title: "满浆铺贴", description: "粘结剂梳理成条，必要时背面也刮浆，确保没有空腔。" },
+        { title: "满浆铺贴", description: "根据瓷砖、基层及使用环境选择和使用粘结剂，并遵循相关产品和铺贴指南。" },
         { title: "填缝", description: "缝隙填实，表面清理干净。" },
-        { title: "敲检", description: "对完工地面逐块敲检，确认没有空鼓。" },
+        { title: "敲检", description: "商定检查及移交时的核查内容；单凭声音不能确认砖底状况。" },
       ],
       faqs: [
-        { question: "瓷砖敲起来空空的，为什么要紧？", answer: "空鼓声代表砖底下有一块没有粘结剂的空腔。那块砖底下没有支撑，掉个锅子或压到重物就会裂，边角最终会翘起。这是粘结剂用量被省掉最明显的迹象。" },
-        { question: "能直接铺在我现有的瓷砖上吗？", answer: "有时可以，前提是旧砖粘结牢固、地面标高允许抬高，而且门扇仍开得过去，这样能省下敲除费用。但只要有旧砖空鼓或松动，铺在上面只是把毛病带到新面层，那种情况我们会建议敲除重铺。" },
+        { question: "瓷砖敲起来空空的，为什么要紧？", answer: "空鼓声可能有多种原因，单凭声音不能证明粘结不良或预测瓷砖何时损坏。如果瓷砖松动、开裂或出现变化，应先评估地面及底层状况，再决定如何修复。" },
+        { question: "能直接铺在我现有的瓷砖上吗？", answer: "有时可以，但需先评估现有表面、地面标高、门扇以及拟用铺贴系统的兼容性。松动或破损的砖及底层缺陷需要调查；如何处理基层或拆除旧砖应视评估结果而定。" },
         { question: "瓷砖由你们提供吗？", answer: "多数客户自行挑选与采购，因为选砖很个人化、价差也大。我们的单价是铺贴工资。若希望由我们代购，我们可以把砖料分开报价，让您看到两个数字。" },
+        { question: "如何选择陶质砖或瓷质砖？", answer: "请核对具体产品是否适用于拟铺设的地面或墙面、使用流量及潮湿状况，包括其表面特性。与铺贴人员讨论基层处理和施工要求。湿区的瓷砖与填缝不能替代合适的防水和排水系统。" },
         { question: "我该多买多少砖？", answer: "除了实测面积外，要预留切割与破损的量，而且一次买齐同一批号。不同生产批次的色差是存在的，事后补货常常看得出差异——这比精算下单省下的那点钱重要得多。" },
       ],
     },
@@ -485,8 +488,8 @@ export const tilingSubServices: SubServiceDefinition[] = [
       ],
       faqs: [
         { question: "I do not have spare tiles. Can you still match them?", answer: "Sometimes, but be realistic: tile ranges change and shades vary between batches, so an exact match is not always possible. If it cannot be matched, the alternatives are taking tiles from a hidden area such as under a cabinet, or accepting a deliberate contrast." },
-        { question: "Why did just one or two tiles crack?", answer: "Usually because there was a void under them. With no adhesive supporting the tile, a point load cracks it. Occasionally it is movement in the substrate or a missing expansion joint. We tap the surrounding tiles because if the voids are widespread, patching a few is only a short reprieve." },
-        { question: "Is it worth repairing or should I retile the room?", answer: "If the failures are isolated and the rest sounds solid, repair is much cheaper and makes sense. If tapping reveals hollow tiles across the area, you would be repairing repeatedly, and hacking off and retiling gives a better outcome for the money." },
+        { question: "Why did just one or two tiles crack?", answer: "Cracks can have different causes, including impact, movement or installation conditions. Inspect the tile and surrounding area before choosing a repair; sound alone cannot establish the cause." },
+        { question: "Is it worth repairing or should I retile the room?", answer: "The choice depends on the extent of damage, underlying conditions, matching tiles and the costs of each option. Request an assessment and a written scope for repair or replacement; tapping alone cannot establish the condition beneath every tile." },
         { question: "Can you fix a tile that is only chipped, not loose?", answer: "A small chip in a floor tile can sometimes be filled to make it less visible, but it is a cosmetic improvement rather than a proper repair. If the tile is solid and the chip is minor, that is often the sensible choice. We will tell you honestly which one your tile is." },
       ],
     },
@@ -526,8 +529,8 @@ export const tilingSubServices: SubServiceDefinition[] = [
       ],
       faqs: [
         { question: "Saya tiada jubin simpanan. Bolehkah anda masih memadankannya?", answer: "Kadangkala, tetapi jadilah realistik: rangkaian jubin berubah dan warna berbeza antara batch, jadi padanan tepat tidak selalu mungkin. Jika tidak dapat dipadankan, alternatifnya ialah mengambil jubin dari kawasan tersembunyi seperti bawah kabinet, atau menerima kontras yang disengajakan." },
-        { question: "Kenapa hanya satu atau dua jubin retak?", answer: "Biasanya kerana ada rongga di bawahnya. Tanpa pelekat menyokong jubin, beban titik meretakkannya. Kadangkala ia pergerakan dalam substrat atau sambungan pengembangan yang tiada. Kami mengetuk jubin sekeliling kerana jika rongga meluas, menampal beberapa hanyalah penangguhan singkat." },
-        { question: "Berbaloikah dibaiki atau patut saya jubin semula bilik?", answer: "Jika kegagalan terpencil dan selebihnya berbunyi kukuh, pembaikan jauh lebih murah dan masuk akal. Jika ketukan mendedahkan jubin kosong merentasi kawasan, anda akan membaiki berulang kali, dan memecah serta menjubin semula memberi hasil lebih baik untuk wang itu." },
+        { question: "Kenapa hanya satu atau dua jubin retak?", answer: "Retak boleh mempunyai pelbagai punca, termasuk hentakan, pergerakan atau keadaan pemasangan. Periksa jubin dan kawasan sekeliling sebelum memilih pembaikan; bunyi sahaja tidak menentukan puncanya." },
+        { question: "Berbaloikah dibaiki atau patut saya jubin semula bilik?", answer: "Pilihan bergantung pada keluasan kerosakan, keadaan di bawah jubin, padanan jubin dan kos setiap pilihan. Minta penilaian serta skop bertulis untuk pembaikan atau penggantian; ketukan sahaja tidak mengesahkan keadaan di bawah setiap jubin." },
         { question: "Bolehkah anda baiki jubin yang hanya terkopek, bukan longgar?", answer: "Kopekan kecil pada jubin lantai kadangkala boleh ditampal supaya kurang kelihatan, tetapi ia penambahbaikan kosmetik dan bukan pembaikan sebenar. Jika jubin kukuh dan kopekan kecil, itu selalunya pilihan berhemat. Kami akan memberitahu dengan jujur yang mana satu jubin anda." },
       ],
     },
@@ -567,8 +570,8 @@ export const tilingSubServices: SubServiceDefinition[] = [
       ],
       faqs: [
         { question: "我没有留余砖，还配得到吗？", answer: "有时可以，但要有心理准备：瓷砖款式会停产、批次之间也有色差，完全一致并不总是做得到。若真的配不到，替代方案是从橱柜下方等隐蔽处取砖，或接受一种刻意的对比搭配。" },
-        { question: "为什么只有一两块砖裂？", answer: "多半是因为它们底下有空腔。没有粘结剂支撑，受到点状荷载就会裂。偶尔也可能是基层位移或缺少伸缩缝。我们会敲检周边砖，因为如果空鼓范围很广，补几块只是短暂缓解。" },
-        { question: "是该修补还是整间重铺？", answer: "如果只是零星失效、其余敲起来都实，修补便宜得多，也合理。若敲检发现整片都空鼓，您只会不停地修；敲除重铺才是这笔钱更好的去处。" },
+        { question: "为什么只有一两块砖裂？", answer: "开裂可能有多种原因，包括撞击、位移或铺贴状况。选择修复方式前应检查瓷砖及周围区域；单凭声音无法确定原因。" },
+        { question: "是该修补还是整间重铺？", answer: "选择取决于损坏范围、底层状况、配砖情况及各方案费用。请先评估并索取修补或更换的书面范围；单凭敲击不能确认每块砖的底层状况。" },
         { question: "只是崩了个角、没有松动，能修吗？", answer: "地砖上的小崩角有时可以填补到不明显，但那属于外观改善，不算真正的修复。若砖体牢固、崩角轻微，这往往是明智的选择。您那块属于哪一种，我们会照实告诉您。" },
       ],
     },

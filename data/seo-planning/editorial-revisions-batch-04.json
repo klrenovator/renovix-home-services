@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-09",
+  "status": "local editorial changes; electrical-safety, owner and professional language review pending",
+  "revisions": [
+    {
+      "sourceFile": "data/service-content/handyman.ts",
+      "previousText": "Small electrical jobs such as replacing switches, socket covers and light fittings.",
+      "revisedText": "Electrical requests require assessment and appropriately qualified personnel; confirm the proposed scope before work."
+    },
+    {
+      "sourceFile": "data/service-content/handyman.ts",
+      "previousText": "Small jobs such as replacing switches, socket covers, tap washers and simple fittings are covered. Anything more involved is referred to the dedicated electrical or plumbing service so it is done properly.",
+      "revisedText": "Describe the work when requesting a quotation so the scope and availability can be confirmed. Electrical work, including changes to switches or fittings, requires appropriately qualified personnel. Plumbing needs depend on the task and site conditions."
+    },
+    {
+      "sourceFile": "data/service-content/handyman.ts",
+      "previousText": "Yes — bundling is the best way to use the service. Tell us all the tasks when you enquire, and we will confirm the time the visit will take.",
+      "revisedText": "Share the full list when enquiring. Whether tasks can be combined depends on the scope, parts, access and any specialist work; confirm the proposed visits and quotation before work begins."
+    },
+    {
+      "sourceFile": "data/service-content/translations/ms/handyman.ts",
+      "previousText": "Renovix mengendalikan kerja-kerja kecil ini dalam satu lawatan untuk rumah, kondominium dan pejabat kecil di Kuala Lumpur, Selangor dan Lembah Klang. Jika sesuatu kerja itu ternyata lebih besar daripada kerja handyman, kami akan berterus terang dan cadangkan skop yang betul seperti [kerja elektrik](/services/electrical) atau [kerja paip](/services/plumbing).",
+      "revisedText": "Senaraikan kerja yang diperlukan dan sahkan ketersediaan untuk lokasi anda. Bilangan lawatan bergantung pada skop, akses dan bahan. Kerja [elektrik](/services/electrical) memerlukan pihak yang berkelayakan sewajarnya; keperluan [paip](/services/plumbing) pula bergantung pada tugas dan keadaan tapak."
+    },
+    {
+      "sourceFile": "data/service-content/translations/zh/handyman.ts",
+      "previousText": "Renovix 为吉隆坡、雪兰莪与巴生谷的住宅、公寓与小型办公室在一次上门中处理这些小工程。如果某项工作其实超出小修范围，我们会照实说明，并建议按[电气工程](/services/electrical)或[水管工程](/services/plumbing)来安排。",
+      "revisedText": "请列出需要处理的工作，并确认您所在地点是否可安排服务。上门次数取决于范围、出入及材料。涉及[电气工程](/services/electrical)时，须由具备适当资格的人员处理；[水管工程](/services/plumbing)的安排则视工作与现场状况而定。"
+    },
+    {
+      "sourceFile": "data/service-content/translations/ms/handyman.ts",
+      "previousText": "Ya, untuk kerja mudah seperti menukar suis, soket, lekapan lampu atau pili. Untuk kerja yang lebih besar, kami akan uruskan sebagai kerja elektrik atau kerja paip yang sewajarnya.",
+      "revisedText": "Terangkan kerja yang diperlukan untuk mengesahkan skop dan ketersediaan. Kerja elektrik, termasuk perubahan suis atau lekapan, memerlukan pihak yang berkelayakan sewajarnya. Keperluan kerja paip bergantung pada tugas dan keadaan tapak."
+    },
+    {
+      "sourceFile": "data/service-content/translations/zh/handyman.ts",
+      "previousText": "包含，例如更换开关、插座、灯具或水龙头等简单项目。范围更大的工作，我们会按电气或水管工程来安排。",
+      "revisedText": "请说明所需工作，以确认服务范围及安排。电气工程，包括更换开关或灯具，须由具备适当资格的人员处理；水管工程的要求取决于工作内容和现场情况。"
+    },
+    {
+      "sourceFile": "data/service-content/translations/ms/handyman.ts",
+      "previousText": "Boleh, dan itu memang cara paling praktikal. Hantar senarai kerja anda supaya kami boleh anggarkan masa yang diperlukan dan menyiapkan sebanyak mungkin dalam satu lawatan.",
+      "revisedText": "Hantar senarai kerja untuk perbincangan. Sama ada kerja boleh digabungkan bergantung pada skop, alat ganti, akses dan keperluan pakar; sahkan bilangan lawatan dan sebut harga sebelum kerja bermula."
+    },
+    {
+      "sourceFile": "data/service-content/translations/zh/handyman.ts",
+      "previousText": "可以，而且这样最实际。把清单发给我们，我们会估算所需时间，尽量在一次上门中完成。",
+      "revisedText": "请提供工作清单以便讨论。能否合并处理取决于工作范围、配件、出入安排和专业人员需求；开工前请确认上门次数及报价。"
+    },
+    {
+      "sourceFile": "data/problem-content/handyman.ts",
+      "previousText": "Often yes. Keeping the property in good condition protects your deposit and reduces the chance of a small issue becoming a bigger dispute.",
+      "revisedText": "Address reported issues with the responsible party and keep an agreed record of the work. Deposit and repair responsibilities depend on the tenancy terms and applicable requirements; maintenance does not guarantee a deposit return."
+    }
+  ],
+  "additions": [
+    {
+      "sourceFile": "data/service-content/handyman.ts",
+      "insertedText": "    {\n      question: \"What should I prepare for maintenance in a rental property?\",\n      answer: \"Describe the reported issues and agree access with the occupant and the responsible party. Check the tenancy terms and building rules, and share photographs only with appropriate permission. Request a written scope and quotation before work begins.\",\n    },\n    {\n      question: \"How should maintenance be planned in an occupied office?\",\n      answer: \"Discuss access, work areas, management requirements and timing with the responsible contact. Keep exits clear and do not alter fire-safety systems as part of an informal repair. Immediate danger needs appropriate emergency help, not a routine quote.\",\n    },\n"
+    },
+    {
+      "sourceFile": "data/service-content/translations/ms/handyman.ts",
+      "insertedText": "    { question: \"Apa perlu disediakan untuk penyelenggaraan rumah sewa?\", answer: \"Terangkan masalah yang dilaporkan dan persetujui akses bersama penghuni serta pihak yang bertanggungjawab. Semak syarat sewaan dan peraturan bangunan, dan kongsi gambar hanya dengan kebenaran yang sesuai. Minta skop dan sebut harga bertulis sebelum kerja bermula.\" },\n    { question: \"Bagaimana merancang penyelenggaraan di pejabat yang sedang digunakan?\", answer: \"Bincangkan akses, kawasan kerja, keperluan pengurusan dan masa dengan pihak yang bertanggungjawab. Pastikan laluan keluar tidak terhalang dan jangan ubah sistem keselamatan kebakaran sebagai pembaikan tidak formal. Bahaya segera memerlukan bantuan kecemasan yang sesuai, bukan sebut harga biasa.\" },\n"
+    },
+    {
+      "sourceFile": "data/service-content/translations/zh/handyman.ts",
+      "insertedText": "    { question: \"出租物业安排维修前应准备什么？\", answer: \"说明已报告的问题，并与住户及负责方商定进入安排。查阅租约和大楼规定，只在获得适当许可后分享照片。开工前请索取书面工作范围及报价。\" },\n    { question: \"如何安排仍在使用中的办公室维修？\", answer: \"与负责联系人讨论出入、工作区域、管理要求和时间安排。保持出口畅通，不要把消防系统改动当作一般小修。如有即时危险，应寻求适当的紧急援助，而不是等待一般报价。\" },\n"
+    }
+  ]
+}

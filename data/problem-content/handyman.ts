@@ -733,7 +733,7 @@ export const handymanProblems: ProblemDetail[] = [
       {
         question: "Is it worth getting minor repairs done in a rental home?",
         answer:
-          "Often yes. Keeping the property in good condition protects your deposit and reduces the chance of a small issue becoming a bigger dispute.",
+          "Address reported issues with the responsible party and keep an agreed record of the work. Deposit and repair responsibilities depend on the tenancy terms and applicable requirements; maintenance does not guarantee a deposit return.",
       },
       {
         question: "How many small jobs can be done in one visit?",
