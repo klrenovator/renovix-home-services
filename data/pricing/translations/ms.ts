@@ -86,7 +86,7 @@ export const msPricingTranslations: Record<string, PricingTranslation> = {
   },
   "tiling-porcelain": {
     subService: "Pemasangan Jubin Porselin",
-    scope: "Bekal dan pasang jubin porselin 60x60cm pertengahan untuk lantai, termasuk pemeriksaan kerataan.",
+    scope: "Anggaran pemasangan jubin porselin lantai; sahkan bekalan jubin, spesifikasi dan penyediaan dalam sebut harga bertulis.",
     duration: "3–5 hari setiap 100–200 kaki persegi",
     factors: ["Saiz jubin (60x60 berbanding 80x80+)", "Premium format besar RM22–45/kaki persegi", "Penyediaan permukaan", "Kerumitan corak"],
   },

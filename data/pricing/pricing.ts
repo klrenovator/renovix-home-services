@@ -291,7 +291,7 @@ export const pricingEntries: PricingEntry[] = [
     priceRange: { min: 14, max: 28 },
     currency: "MYR",
     pricingType: "starting_from",
-    scope: "Supply and lay mid-range 60x60cm porcelain tiles for floors, including leveling check.",
+    scope: "Indicative porcelain floor tiling; confirm tile supply, specifications and preparation in the written quotation.",
     includes: ["Adhesive", "Grout", "Cutting for edges", "Leveling"],
     factors: ["Tile size (60x60 vs 80x80+)", "Large-format premium RM22–45/psf", "Surface prep", "Pattern complexity"],
     disclaimer: DISCLAIMER,

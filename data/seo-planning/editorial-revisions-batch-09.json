@@ -1,0 +1,200 @@
+{
+  "status": "pending business, technical and professional language review",
+  "revisions": [
+    {
+      "sourceFile": "data/service-content/handyman.ts",
+      "previousText": "Our handyman service covers doors and locks, curtain rods, TV wall mounting, furniture assembly, shelves, drilling and mounting, minor wall repairs and a range of small plumbing and electrical jobs. You can book a single task or bundle several small jobs into one visit. Where a job turns out to need a specialist trade — [plumbing](/services/plumbing), [electrical](/services/electrical) or [painting](/services/painting) — we can connect it to the right service rather than leaving you to find someone else.",
+      "revisedText": "Discuss individual tasks or a list of small repairs, mounting and assembly work. The number of visits depends on scope, access, parts and specialist availability. Electrical requests require assessment and appropriately qualified personnel. Confirm availability for [plumbing](/services/plumbing), [electrical](/services/electrical) or [painting](/services/painting) work before agreeing to a quotation."
+    },
+    {
+      "sourceFile": "data/service-content/handyman.ts",
+      "previousText": "The handyman service covers the everyday jobs below. Each can be booked alone, or several can be combined into one visit.",
+      "revisedText": "Discuss the jobs below individually or together; confirm the scope, availability and number of visits before booking."
+    },
+    {
+      "sourceFile": "data/service-content/handyman.ts",
+      "previousText": "The small repairs around the house handled together in one visit.",
+      "revisedText": "A list of small repairs to discuss together, with visits depending on scope and availability."
+    },
+    {
+      "sourceFile": "data/service-content/handyman.ts",
+      "previousText": "Combine small tasks into one visit instead of arranging several.",
+      "revisedText": "Discuss several tasks together; the schedule depends on scope, access, parts and specialist availability."
+    },
+    {
+      "sourceFile": "data/service-content/handyman.ts",
+      "previousText": "Most handyman jobs are scheduled next-day in KL & Selangor, depending on workload.",
+      "revisedText": "Scheduling depends on location, scope, access, parts and availability; confirm the proposed date when enquiring."
+    },
+    {
+      "sourceFile": "data/service-content/handyman.ts",
+      "previousText": "Most small jobs next-day in KL & Selangor depending on workload. We give realistic date when you enquire and confirm before arriving. For urgent door or lock issues, mention it when you enquire and the earliest available slot will be offered. Share photos, location and task list on WhatsApp for fastest fixed quote.",
+      "revisedText": "Ask about availability for your location and scope, including any necessary parts or specialist work. If the issue is urgent, explain this when enquiring; immediate danger requires appropriate emergency help rather than a routine quotation. Photos can help describe the work, but inspection may still be needed."
+    },
+    {
+      "sourceFile": "data/service-content/translations/ms/handyman.ts",
+      "previousText": "Beritahu kami senarai kerja yang anda perlukan dan kami akan sahkan apa yang boleh disiapkan dalam satu lawatan. Menggabungkan beberapa kerja kecil sekali gus lazimnya lebih praktikal berbanding menempah lawatan berasingan untuk setiap satu.",
+      "revisedText": "Kongsikan senarai kerja untuk perbincangan. Bilangan lawatan bergantung pada skop, akses, alat ganti dan ketersediaan pakar; sahkan susunan sebelum bersetuju."
+    },
+    {
+      "sourceFile": "data/service-content/translations/ms/handyman.ts",
+      "previousText": "Beberapa kerja kecil diselesaikan dalam satu lawatan.",
+      "revisedText": "Bincangkan beberapa kerja bersama; bilangan lawatan bergantung pada skop dan ketersediaan."
+    },
+    {
+      "sourceFile": "data/service-content/translations/ms/handyman.ts",
+      "previousText": "Kebanyakan kerja handyman dijadualkan pada hari berikutnya di KL & Selangor, bergantung pada beban kerja.",
+      "revisedText": "Penjadualan bergantung pada lokasi, skop, akses, alat ganti dan ketersediaan; sahkan tarikh yang dicadangkan semasa bertanya."
+    },
+    {
+      "sourceFile": "data/service-content/translations/ms/handyman.ts",
+      "previousText": "Kebanyakan kerja kecil boleh dijadualkan pada hari berikutnya di KL & Selangor bergantung pada beban kerja. Kami beri tarikh yang realistik semasa anda bertanya dan sahkan sebelum tiba. Untuk masalah pintu atau kunci yang mendesak, maklumkan semasa bertanya dan slot paling awal akan ditawarkan. Hantar gambar, lokasi dan senarai tugas di WhatsApp untuk sebut harga tetap paling pantas.",
+      "revisedText": "Tanya tentang ketersediaan untuk lokasi dan skop anda, termasuk alat ganti atau kerja pakar yang diperlukan. Jika masalah mendesak, maklumkan semasa bertanya; bahaya segera memerlukan bantuan kecemasan yang sesuai, bukan sebut harga biasa. Gambar membantu menerangkan kerja tetapi pemeriksaan mungkin masih diperlukan."
+    },
+    {
+      "sourceFile": "data/service-content/translations/ms/handyman.ts",
+      "previousText": "Kerja pemasangan dan pembaikan kecil seperti melekap TV, memasang rak dan langsir, memasang perabot, melaraskan pintu, menukar kunci, menampal dinding serta pembaikan paip dan elektrik yang mudah.",
+      "revisedText": "Kerja yang boleh dibincangkan termasuk pemasangan TV, rak dan perabot serta pembaikan kecil. Sahkan skop dan ketersediaan; kerja elektrik memerlukan penilaian dan pihak yang berkelayakan sewajarnya."
+    },
+    {
+      "sourceFile": "data/service-content/translations/zh/handyman.ts",
+      "previousText": "把您的清单发给我们，我们会确认哪些可以在一次上门中完成。把几件小事合并处理，通常比逐件单独预约来得实际。",
+      "revisedText": "请提供工作清单以便讨论。上门次数取决于工作范围、出入、配件和专业人员的安排；同意施工前请确认安排。"
+    },
+    {
+      "sourceFile": "data/service-content/translations/zh/handyman.ts",
+      "previousText": "多项一次完成",
+      "revisedText": "讨论多项工作"
+    },
+    {
+      "sourceFile": "data/service-content/translations/zh/handyman.ts",
+      "previousText": "把几件小工作安排在同一次上门。",
+      "revisedText": "可一起讨论多项工作；上门次数取决于范围和安排。"
+    },
+    {
+      "sourceFile": "data/service-content/translations/zh/handyman.ts",
+      "previousText": "几件小事，其实一次就能处理完。",
+      "revisedText": "多项小工作可一起讨论，所需上门次数视情况而定。"
+    },
+    {
+      "sourceFile": "data/service-content/translations/zh/handyman.ts",
+      "previousText": "吉隆坡与雪兰莪的多数万能工项目视工作量安排隔天上门。",
+      "revisedText": "安排时间取决于地点、范围、出入、配件及人员是否有空；询问时请确认建议日期。"
+    },
+    {
+      "sourceFile": "data/service-content/translations/zh/handyman.ts",
+      "previousText": "视工作量而定，吉隆坡与雪兰莪的多数小型项目可安排隔天上门。询问时我们会给出实际日期，并在出发前再确认。如门锁问题较急，请在询问时说明，我们会安排最早可约的时间。把照片、地点与任务清单发到 WhatsApp，可最快取得固定报价。",
+      "revisedText": "请询问您所在地点及所需工作的安排，包括所需配件或专业人员。如果问题紧急，请在询问时说明；如有即时危险，应寻求适当的紧急援助，而不是等待一般报价。照片有助于说明情况，但仍可能需要现场检查。"
+    },
+    {
+      "sourceFile": "data/service-content/translations/zh/handyman.ts",
+      "previousText": "包括电视上墙、层架与窗帘安装、家具组装、门扇调整、更换门锁、墙面补洞，以及简单的水管与电气小修。",
+      "revisedText": "可讨论电视上墙、层架与家具安装以及小型维修。请先确认范围和安排；电气工程须经过评估，并由具备适当资格的人员处理。"
+    },
+    {
+      "sourceFile": "data/sub-services/content/tiling.ts",
+      "previousText": "Cracked, loose and hollow tile replacement in Kuala Lumpur & Selangor — individual tiles lifted and re-laid with full adhesive coverage. Tile repair from RM120 per job.",
+      "revisedText": "Tile repair and replacement in Kuala Lumpur and Selangor. Discuss the condition, proposed work and quotation after assessment."
+    },
+    {
+      "sourceFile": "data/sub-services/content/tiling.ts",
+      "previousText": "Penggantian jubin retak, longgar dan kosong di Kuala Lumpur & Selangor — jubin diangkat dan dipasang semula dengan liputan pelekat penuh. Dari RM120 sekerja.",
+      "revisedText": "Pembaikan dan penggantian jubin di Kuala Lumpur dan Selangor. Bincangkan keadaan, kerja yang dicadangkan dan sebut harga selepas penilaian."
+    },
+    {
+      "sourceFile": "data/sub-services/content/tiling.ts",
+      "previousText": "吉隆坡与雪兰莪的开裂、松动与空鼓瓷砖更换——逐块取出并以满浆重铺。瓷砖修补每次从 RM120 起。",
+      "revisedText": "吉隆坡与雪兰莪的瓷砖修补及更换。评估后可讨论现场状况、拟议工作和报价。"
+    },
+    {
+      "sourceFile": "data/pricing/pricing.ts",
+      "previousText": "Supply and lay mid-range 60x60cm porcelain tiles for floors, including leveling check.",
+      "revisedText": "Indicative porcelain floor tiling; confirm tile supply, specifications and preparation in the written quotation."
+    },
+    {
+      "sourceFile": "data/pricing/translations/ms.ts",
+      "previousText": "Bekal dan pasang jubin porselin 60x60cm pertengahan untuk lantai, termasuk pemeriksaan kerataan.",
+      "revisedText": "Anggaran pemasangan jubin porselin lantai; sahkan bekalan jubin, spesifikasi dan penyediaan dalam sebut harga bertulis."
+    },
+    {
+      "sourceFile": "data/pricing/translations/zh.ts",
+      "previousText": "供应并铺设中档 60x60cm 瓷质地砖，包含水平检查。",
+      "revisedText": "瓷质地砖铺贴的参考价格；请在书面报价中确认瓷砖供应、规格和基层处理。"
+    },
+    {
+      "sourceFile": "data/sub-services/content/tiling.ts",
+      "previousText": "Porcelain floor and wall tile laying in Kuala Lumpur & Selangor with full adhesive coverage and levelled setting out. Porcelain tile installation from RM14 per sqft, labour only.",
+      "revisedText": "Porcelain floor and wall tile installation in Kuala Lumpur and Selangor. Confirm materials, preparation and the scope of your quotation."
+    },
+    {
+      "sourceFile": "data/sub-services/content/tiling.ts",
+      "previousText": "Pemasangan jubin porselin lantai dan dinding di Kuala Lumpur & Selangor dengan liputan pelekat penuh dan susun atur rata. Dari RM14 sekaki persegi, upah sahaja.",
+      "revisedText": "Pemasangan jubin porselin lantai dan dinding di Kuala Lumpur dan Selangor. Sahkan bahan, penyediaan dan skop sebut harga anda."
+    },
+    {
+      "sourceFile": "data/sub-services/content/tiling.ts",
+      "previousText": "吉隆坡与雪兰莪的瓷质地砖与墙砖铺贴，采用满浆铺贴与放线找平。瓷质砖铺贴每平方尺从 RM14 起（工资）。",
+      "revisedText": "吉隆坡与雪兰莪瓷质地砖及墙砖铺贴；请确认材料、基层处理和报价范围。"
+    },
+    {
+      "sourceFile": "data/sub-services/content/tiling.ts",
+      "previousText": "Supply of the tiles themselves unless agreed",
+      "revisedText": "Tile supply if not specified in the written quotation"
+    },
+    {
+      "sourceFile": "data/sub-services/content/tiling.ts",
+      "previousText": "Bekalan jubin itu sendiri melainkan dipersetujui",
+      "revisedText": "Bekalan jubin jika tidak dinyatakan dalam sebut harga bertulis"
+    },
+    {
+      "sourceFile": "data/sub-services/content/tiling.ts",
+      "previousText": "瓷砖本身的供应，另行约定除外",
+      "revisedText": "书面报价未注明时的瓷砖供应"
+    },
+    {
+      "sourceFile": "data/sub-services/content/tiling.ts",
+      "previousText": "Your own tiles",
+      "revisedText": "Tile supply"
+    },
+    {
+      "sourceFile": "data/sub-services/content/tiling.ts",
+      "previousText": "Tiles are usually supplied by the customer; we lay and finish them.",
+      "revisedText": "Confirm who supplies the tiles, product specifications and whether they are included in the written quotation."
+    },
+    {
+      "sourceFile": "data/sub-services/content/tiling.ts",
+      "previousText": "Jubin anda sendiri",
+      "revisedText": "Bekalan jubin"
+    },
+    {
+      "sourceFile": "data/sub-services/content/tiling.ts",
+      "previousText": "Jubin biasanya dibekalkan pelanggan; kami memasang dan menyiapkannya.",
+      "revisedText": "Sahkan siapa membekalkan jubin, spesifikasi produk dan sama ada ia termasuk dalam sebut harga bertulis."
+    },
+    {
+      "sourceFile": "data/sub-services/content/tiling.ts",
+      "previousText": "您自备的瓷砖",
+      "revisedText": "瓷砖供应"
+    },
+    {
+      "sourceFile": "data/sub-services/content/tiling.ts",
+      "previousText": "瓷砖通常由客户提供；我们负责铺贴与收口。",
+      "revisedText": "请确认由谁提供瓷砖、产品规格以及书面报价是否包含瓷砖。"
+    },
+    {
+      "sourceFile": "data/sub-services/content/tiling.ts",
+      "previousText": "Most customers choose and supply their own, because tile selection is personal and prices vary widely. Our rate is for laying. If you would prefer us to source them, we can quote the tiles separately so you can see both figures.",
+      "revisedText": "Ask whether tile supply is available and included for your project. Confirm the product, quantity, labour and any separately priced items in the written quotation before work begins."
+    },
+    {
+      "sourceFile": "data/sub-services/content/tiling.ts",
+      "previousText": "Kebanyakan pelanggan memilih dan membekalkan sendiri, kerana pemilihan jubin bersifat peribadi dan harga sangat berbeza. Kadar kami untuk pemasangan. Jika anda mahu kami mendapatkannya, kami boleh sebut harga jubin berasingan supaya anda nampak kedua-dua angka.",
+      "revisedText": "Tanya sama ada bekalan jubin tersedia dan termasuk untuk projek anda. Sahkan produk, kuantiti, kos kerja dan item yang disebut harga berasingan dalam sebut harga bertulis sebelum kerja bermula."
+    },
+    {
+      "sourceFile": "data/sub-services/content/tiling.ts",
+      "previousText": "多数客户自行挑选与采购，因为选砖很个人化、价差也大。我们的单价是铺贴工资。若希望由我们代购，我们可以把砖料分开报价，让您看到两个数字。",
+      "revisedText": "请询问您的工程是否可提供瓷砖，以及报价是否包含瓷砖。开工前在书面报价中确认产品、数量、人工及另行收费的项目。"
+    }
+  ]
+}
