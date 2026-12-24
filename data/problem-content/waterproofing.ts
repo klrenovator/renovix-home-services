@@ -643,10 +643,10 @@ export const waterproofingProblems: ProblemDetail[] = [
       "Water stains on walls or ceilings in KL & Selangor — yellow-brown marks and recurring discolouration. Learn the causes, warning signs and treatments.",
     h1: "Water Stains",
     subtitle:
-      "A water stain is a moisture mark that should be traced, not just painted over. Renovix finds the cause and restores a clean surface.",
+      "A stain may have several causes and can need investigation before refinishing. Keep clear of sagging ceilings and water near electrical equipment; seek professional help, or contact emergency services if there is immediate danger.",
     whatItMeans: [
-      "A water stain is a discolouration left on a wall or ceiling by moisture. It usually appears as a yellow-brown, ring-shaped or spreading mark, but can also be a darker damp patch. The stain is a remnant of water that has soaked into the surface, staining it as it dries. A water stain can be old and inactive, or active — still growing because there is a live leak feeding it.",
-      "Water stains are a common sign of a leak, seepage or condensation problem. Painting over a stain without finding the cause is not a lasting fix, because the moisture will continue to feed it and, in time, the stain will bleed through or the paint will bubble. Because water can come from a roof, a pipe, a wall or a fixture, a stain is most reliably solved by tracing the source and treating the surface correctly.",
+      "Discolouration on a wall or ceiling may be associated with present or past moisture, but appearance alone cannot establish its source or whether moisture is ongoing.",
+      "Possible moisture sources include roof or plumbing leaks, rain entry and condensation. Paint may conceal a symptom without resolving its cause. Safe access, further investigation and specialist input may be needed before choosing a repair.",
     ],
     commonCauses: [
       "A slow leak from a roof, pipe or fitting above the stained surface.",
@@ -664,24 +664,24 @@ export const waterproofingProblems: ProblemDetail[] = [
     ],
     solutions: [
       {
-        title: "Identify the type of stain",
+        title: "Assess possible moisture sources",
         description:
-          "We determine whether the stain is active or old and what kind of moisture created it.",
+          "Assess visible symptoms and possible sources within safe, permitted access; further investigation may be needed.",
       },
       {
-        title: "Find and stop the source",
+        title: "Discuss the findings",
         description:
-          "We trace the leak or seepage causing the stain and coordinate the repair before treating the surface.",
+          "Discuss the findings, safe access, required permissions, specialist involvement and proposed scope before work is agreed.",
       },
       {
-        title: "Treat and seal the stain",
+        title: "Consider treatment options",
         description:
-          "The stain is treated or sealed with a stain blocker so it cannot bleed through the new paint.",
+          "A stain-blocking product may be appropriate in some conditions; discuss substrate preparation, product requirements and limitations after assessment.",
       },
       {
         title: "Repaint the area",
         description:
-          "The surface is repainted and matched so the stain is no longer visible.",
+          "Discuss drying, colour matching, finish limitations and whether repainting is included in the written quotation.",
       },
     ],
     whenToCall: [
@@ -691,59 +691,59 @@ export const waterproofingProblems: ProblemDetail[] = [
       "You want to treat a stain properly before repainting.",
     ],
     relatedServiceNote:
-      "Water stain treatment is handled by our waterproofing team with painting to complete the surface repair. Where a leak is the cause, we coordinate with plumbing.",
-    processTitle: "How We Treat Water Stains",
+      "Stains may require roofing, plumbing, waterproofing, ventilation or other specialist assessment. Confirm responsibilities, permissions and any separate trades or costs in writing.",
+    processTitle: "How Water Stains Can Be Assessed",
     processIntro:
-      "Treating a water stain correctly means stopping the source before sealing it. Here is the process.",
+      "The approach depends on the cause, access and condition of the surface. Confirm the proposed scope, limitations and follow-up before work begins.",
     processSteps: [
       {
         title: "Assess the stain",
         description:
-          "We look at the stain and check whether it is active, old or from a specific moisture source.",
+          "Inspect visible, safely accessible areas and discuss possible sources; concealed conditions may require further investigation.",
       },
       {
         title: "Stop the source",
         description:
-          "We locate the leak or seepage and coordinate the repair so the water stops.",
+          "Discuss the findings and whether roofing, plumbing or other specialist work is needed.",
       },
       {
         title: "Treat and seal",
         description:
-          "The stain is treated or sealed so it will not bleed through the new finish.",
+          "If a treatment is suitable, confirm its scope, product requirements and limitations in writing.",
       },
       {
         title: "Repaint the surface",
         description:
-          "The area is repainted and blended to restore a clean, even look.",
+          "Discuss drying, follow-up, colour matching and whether repainting is included in the quotation.",
       },
     ],
     propertyTypesIntro:
-      "Water stains affect every property type, most often on ceilings below a wet area and on walls prone to seepage.",
+      "Stains can affect different property types. Shared areas or external access may require permission and coordination.",
     faqs: [
       {
         question: "Can I just paint over a water stain?",
         answer:
-          "Painting directly over a water stain rarely works — it will bleed back through or the paint will bubble. A stain blocker and stopping the moisture source give a lasting result.",
+          "Paint can conceal symptoms without addressing moisture. Discuss the source, drying conditions and product requirements before restoration; no lasting result is guaranteed.",
       },
       {
         question: "Why does my water stain keep coming back?",
         answer:
-          "That means the moisture feeding it is still present. The leak or seepage needs to be found and stopped before the stain is treated.",
+          "A returning mark may have several causes, including moisture or surface conditions. Ask a suitable professional to assess it before selecting treatment.",
       },
       {
         question: "Are water stains always an active leak?",
         answer:
-          "Some stains are old and inactive, but many are the sign of a slow, ongoing leak. We check whether the moisture is still coming through before deciding on the fix.",
+          "No. A mark may be associated with past or current moisture, condensation or another condition. Its appearance alone does not establish an active leak.",
       },
       {
         question: "How can I tell if a stain is active?",
         answer:
-          "An active stain tends to grow, darken or spread after rain or after the room above is used. It may also feel slightly damp or have a musty smell.",
+          "Changes in size or colour are useful to report but do not confirm a current leak or its source. Do not touch wet electrical equipment; seek professional assessment.",
       },
       {
         question: "Should I fix the stain before or after waterproofing?",
         answer:
-          "After the cause is fixed. The right order is to stop the water source, then treat and repaint the stain, so it does not simply recur.",
+          "Assess the source and surface before choosing repair and refinishing. Waterproofing may not be appropriate for every cause; discuss drying and follow-up with a qualified professional.",
       },
     ],
     relatedProblems: [

@@ -308,10 +308,10 @@ export const translations: ProblemTranslations = {
       "Tompok air pada dinding dan siling dijejaki serta dirawat di Kuala Lumpur & Selangor. Punca, tanda amaran dan penyelesaian.",
     h1: "Tompok Air",
     subtitle:
-      "Tompok air ialah kesan kelembapan yang patut dijejaki, bukan sekadar ditutup dengan cat. Renovix mencari puncanya dan memulihkan permukaan.",
+      "Tompok boleh mempunyai beberapa punca dan mungkin perlu disiasat sebelum kerja kemasan. Jauhi siling melendut dan air berhampiran peralatan elektrik; dapatkan bantuan profesional, atau hubungi perkhidmatan kecemasan jika ada bahaya segera.",
     whatItMeans: [
-      "Tompok air ialah kesan berwarna kuning kecoklatan atau gelap pada dinding atau siling yang menunjukkan air pernah, atau masih, meresap ke kawasan itu.",
-      "Tompok yang masih aktif akan menembusi cat baharu, jadi langkah pertama ialah menentukan sama ada sumber air sudah berhenti atau belum.",
+      "Perubahan warna pada dinding atau siling mungkin berkaitan kelembapan dahulu atau sekarang, tetapi rupa sahaja tidak menentukan sumber atau sama ada kelembapan masih berlaku.",
+      "Kemungkinan sumber termasuk kebocoran bumbung atau paip, air hujan dan pemeluwapan. Cat mungkin menyembunyikan tanda tanpa menangani puncanya. Akses selamat, siasatan lanjut dan pandangan pakar mungkin diperlukan sebelum memilih pembaikan.",
     ],
     commonCauses: [
       "Kebocoran perlahan daripada bumbung, paip atau kelengkapan di atas.",
@@ -328,10 +328,10 @@ export const translations: ProblemTranslations = {
       "Beberapa tompok muncul pada dinding atau siling.",
     ],
     solutions: [
-      { title: "Kenal pasti jenis tompok", description: "Kami membezakan kesan air aktif dan tompok lama." },
-      { title: "Kesan dan hentikan sumber", description: "Punca air dihentikan sebelum kemasan dibuat." },
-      { title: "Rawat dan tutup tompok", description: "Primer penghalang tompok disapu supaya ia tidak menembusi." },
-      { title: "Cat semula kawasan", description: "Kawasan dicat sehingga sekata dengan permukaan sedia ada." },
+      { title: "Nilai kemungkinan sumber kelembapan", description: "Nilai tanda dan kemungkinan punca dalam kawasan yang selamat dan dibenarkan; siasatan lanjut mungkin diperlukan." },
+      { title: "Bincangkan dapatan", description: "Bincangkan dapatan, akses selamat, kebenaran, pakar yang diperlukan dan skop sebelum kerja dipersetujui." },
+      { title: "Pertimbangkan pilihan rawatan", description: "Primer penghalang tompok mungkin sesuai dalam sesetengah keadaan; bincangkan penyediaan permukaan, syarat produk dan batasannya selepas penilaian." },
+      { title: "Cat semula kawasan", description: "Bincangkan pengeringan, padanan warna, batasan kemasan dan sama ada cat semula termasuk dalam sebut harga bertulis." },
     ],
     whenToCall: [
       "Tompok kembali selepas dicat.",
@@ -340,20 +340,20 @@ export const translations: ProblemTranslations = {
       "Anda tidak pasti dari mana air itu datang.",
     ],
     relatedServiceNote:
-      "Kerja ini dikendalikan oleh pasukan kalis air dan cat kami mengikut punca kebocoran.",
+      "Tompok mungkin memerlukan penilaian bumbung, paip, kalis air, pengudaraan atau pakar lain. Sahkan tanggungjawab, kebenaran, kerja berasingan dan kos secara bertulis.",
     processTitle: "Cara Kami Merawat Tompok Air",
-    processIntro: "Tompok hanya berhenti selepas sumber airnya berhenti.",
+    processIntro: "Pendekatan bergantung pada punca, akses dan keadaan permukaan. Sahkan skop, batasan dan susulan sebelum kerja bermula.",
     processSteps: [
-      { title: "Nilai tompok", description: "Kami menyemak sama ada tompok masih aktif." },
-      { title: "Hentikan sumber", description: "Kebocoran atau resapan dibaiki." },
-      { title: "Rawat dan tutup", description: "Kawasan dibersihkan dan di-primer." },
-      { title: "Cat semula permukaan", description: "Kemasan akhir disapu sehingga warna sekata." },
+      { title: "Nilai tompok", description: "Periksa kawasan yang kelihatan dengan akses selamat dan dibenarkan; keadaan tersembunyi mungkin memerlukan siasatan lanjut." },
+      { title: "Hentikan sumber", description: "Bincangkan dapatan dan sama ada kerja bumbung, paip atau pakar lain diperlukan." },
+      { title: "Rawat dan tutup", description: "Jika rawatan sesuai, sahkan skop, keperluan produk dan batasannya secara bertulis." },
+      { title: "Cat semula permukaan", description: "Bincangkan pengeringan, susulan, padanan warna dan sama ada kerja cat termasuk dalam sebut harga." },
     ],
     faqs: [
-      { question: "Boleh saya cat sahaja di atas tompok air?", answer: "Hanya jika sumber air sudah berhenti dan primer khas digunakan. Jika tidak, tompok akan muncul semula." },
-      { question: "Bagaimana saya tahu tompok masih aktif?", answer: "Jika ia membesar, menjadi lebih gelap selepas hujan, atau terasa lembap, ia masih aktif." },
-      { question: "Adakah tompok air sentiasa bermakna kebocoran?", answer: "Selalunya ya, tetapi kondensasi berat juga boleh meninggalkan kesan pada permukaan tertentu." },
-      { question: "Perlukah plaster diganti?", answer: "Jika plaster sudah reput atau lembut, ia perlu dibuang dan diganti sebelum dicat." },
+      { question: "Boleh saya cat sahaja di atas tompok air?", answer: "Cat boleh menyembunyikan tanda tanpa menangani kelembapan. Bincangkan punca, keadaan pengeringan dan syarat produk sebelum pemulihan; tiada hasil berkekalan dijamin." },
+      { question: "Bagaimana saya tahu tompok masih aktif?", answer: "Perubahan saiz atau warna boleh dilaporkan tetapi tidak mengesahkan kebocoran atau sumbernya. Jangan sentuh peralatan elektrik yang basah; dapatkan penilaian profesional." },
+      { question: "Adakah tompok air sentiasa bermakna kebocoran?", answer: "Tidak semestinya. Tanda mungkin berkaitan kelembapan dahulu atau sekarang, pemeluwapan atau keadaan lain; rupa sahaja tidak mengesahkan kebocoran aktif." },
+      { question: "Perlukah plaster diganti?", answer: "Plaster yang lembut atau rosak perlu dinilai sebelum kerja ditetapkan. Jika siling melendut, jauhi kawasan itu dan dapatkan bantuan profesional; jangan mengusiknya." },
     ],
   },
 };
