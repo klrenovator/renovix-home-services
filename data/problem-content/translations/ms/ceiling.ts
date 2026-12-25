@@ -80,13 +80,13 @@ export const translations: ProblemTranslations = {
     name: "Siling Melendut",
     title: "Renovix Home Services | Siling Melendut di KL & Selangor",
     metaDescription:
-      "Siling melendut diperiksa dan dibaiki di Kuala Lumpur & Selangor sebelum ia gugur. Punca, tanda amaran dan penyelesaian.",
+      "Siling melendut di Kuala Lumpur & Selangor? Jauhi kawasan terjejas dan dapatkan penilaian profesional segera.",
     h1: "Siling Melendut",
     subtitle:
-      "Siling yang melendut ialah amaran keselamatan. Renovix mencari puncanya dan membaiki atau menggantikan siling sebelum ia gagal.",
+      "Siling melendut boleh gugur tanpa amaran. Jauhkan orang, jangan berdiri di bawah atau menyentuhnya, dan dapatkan penilaian profesional segera. Jika ada bahaya segera, tinggalkan kawasan itu dan hubungi perkhidmatan kecemasan.",
     whatItMeans: [
-      "Siling melendut ialah siling yang turun, membonjol atau melentur di bawah aras asalnya. Ia berbeza daripada retak kecil kerana bentuk siling itu sendiri sudah berubah.",
-      "Lendutan bermakna papan atau sokongannya sedang gagal. Ia patut diambil serius kerana bahagian yang melendut boleh terus turun sehingga gugur.",
+      "Siling yang jelas melendut atau membonjol mungkin mempunyai bahan atau sokongan yang rosak dan boleh gugur. Punca dan risikonya tidak dapat ditentukan daripada rupa sahaja. Jauhi kawasan itu dan jangan cuba menyokong, menebuk atau memeriksanya sendiri.",
+      "Kemungkinan punca termasuk kerosakan lembapan, pengikat atau sokongan yang lemah, dan beban tambahan. Jangan masuk ke kawasan terjejas untuk memeriksa air atau mengambil barang. Dapatkan penilaian segera oleh profesional yang sesuai.",
     ],
     commonCauses: [
       "Air bertakung di atas atau di sebalik papan akibat bumbung atau paip bocor.",
@@ -103,10 +103,10 @@ export const translations: ProblemTranslations = {
       "Serbuk atau serpihan plaster gugur dari siling. Jangan sentuh atau berdiri di bawah kawasan yang melendut.",
     ],
     solutions: [
-      { title: "Nilai tahap dan punca", description: "Kami memeriksa keluasan lendutan dan keadaan sokongan di atas." },
-      { title: "Hentikan punca air", description: "Kebocoran dikesan dan dihentikan sebelum pembaikan siling." },
-      { title: "Baiki atau ganti siling", description: "Bahagian yang lemah dibuang dan papan baharu dipasang." },
-      { title: "Pasang semula dan kemas", description: "Sambungan ditampal, diratakan dan dicat semula." },
+      { title: "Nilai tahap dan punca", description: "Profesional yang sesuai perlu menilai risiko, kemungkinan punca dan akses selamat; keadaan tersembunyi mungkin memerlukan siasatan lanjut." },
+      { title: "Bincangkan kemungkinan sumber air", description: "Jika air terlibat, bincangkan dapatan dan sama ada pakar paip, bumbung atau lain diperlukan. Jangan dekati air berhampiran peralatan elektrik." },
+      { title: "Baiki atau ganti siling", description: "Pembaikan atau penggantian bergantung pada penilaian, bahan dan keadaan sokongan. Jangan cuba sendiri; sahkan skop dan kos secara bertulis." },
+      { title: "Pasang semula dan kemas", description: "Bincangkan sama ada kerja kemasan dan cat termasuk dalam skop, batasan padanan warna dan sebarang kos berasingan." },
     ],
     whenToCall: [
       "Siling melendut atau membonjol dengan jelas.",
@@ -115,20 +115,20 @@ export const translations: ProblemTranslations = {
       "Anda bimbang siling itu boleh gugur.",
     ],
     relatedServiceNote:
-      "Kerja ini dikendalikan oleh pasukan siling kami, dengan sokongan kerja paip atau kalis air jika air menjadi punca.",
+      "Puncanya mungkin memerlukan kepakaran siling, struktur, bumbung, paip atau elektrik. Sahkan profesional yang sesuai, kebenaran akses, skop dan kos sebelum kerja.",
     processTitle: "Cara Kami Membaiki Siling Melendut",
-    processIntro: "Keselamatan dahulu: kawasan yang melendut diperiksa sebelum sebarang kerja bermula.",
+    processIntro: "Jauhi kawasan itu sehingga profesional yang sesuai menilai keadaan dan menyediakan pelan selamat. Kerja yang sesuai bergantung pada dapatan.",
     processSteps: [
-      { title: "Nilai siling", description: "Kami menyemak keluasan lendutan dan keadaan rangka." },
-      { title: "Tangani puncanya", description: "Kebocoran atau sokongan yang gagal diselesaikan dahulu." },
-      { title: "Ganti bahagian terjejas", description: "Papan yang rosak dibuang dan diganti dengan sokongan betul." },
-      { title: "Kemas dan cat", description: "Permukaan diratakan, dicat dan tapak dibersihkan." },
+      { title: "Nilai siling", description: "Profesional perlu menilai risiko segera, akses dan kemungkinan punca tanpa meminta penghuni masuk ke kawasan terjejas." },
+      { title: "Tangani puncanya", description: "Bincangkan dapatan, pakar yang diperlukan dan urutan kerja; kebimbangan struktur memerlukan penilaian profesional serta kelulusan yang sesuai." },
+      { title: "Bincangkan pembaikan atau penggantian", description: "Jika penggantian disyorkan, sahkan bahan, sokongan, skop dan kos secara bertulis sebelum bersetuju dengan kerja." },
+      { title: "Kemas dan cat", description: "Sahkan sama ada kemasan, cat dan pembersihan termasuk dalam skop, serta bincangkan batasan padanan warna." },
     ],
     faqs: [
-      { question: "Adakah siling melendut satu kecemasan?", answer: "Ia perlu diperiksa segera. Elakkan kawasan di bawahnya dan alihkan barang sehingga ia diperiksa." },
-      { question: "Apa punca siling melendut?", answer: "Paling kerap air daripada kebocoran, papan yang lemah, atau pengikat dan sokongan yang sudah gagal." },
-      { question: "Boleh siling melendut dibaiki atau perlu diganti?", answer: "Lendutan kecil kadangkala boleh disokong semula, tetapi papan yang sudah lembut atau rosak air lebih selamat diganti." },
-      { question: "Adakah lendutan akan bertambah teruk?", answer: "Ya, jika puncanya masih ada. Papan yang lembap akan terus turun sehingga sebahagiannya gugur." },
+      { question: "Adakah siling melendut satu kecemasan?", answer: "Siling melendut boleh gugur tanpa amaran. Jauhkan orang; jangan masuk ke bawahnya, sentuh atau ambil barang. Tinggalkan kawasan itu dan hubungi perkhidmatan kecemasan jika ada bahaya segera, serta dapatkan penilaian profesional segera." },
+      { question: "Apa punca siling melendut?", answer: "Kemungkinan punca termasuk kerosakan lembapan, sokongan lemah atau beban tambahan. Rupa sahaja tidak menentukan punca; jauhi kawasan itu dan dapatkan penilaian profesional segera." },
+      { question: "Boleh siling melendut dibaiki atau perlu diganti?", answer: "Pilihan bergantung pada penilaian profesional terhadap bahan dan sokongan. Jauhi kawasan itu dan jangan cuba menyokong atau menggantikannya sendiri." },
+      { question: "Adakah lendutan akan bertambah teruk?", answer: "Ia boleh bertambah teruk atau gugur tanpa amaran, tetapi masanya tidak dapat diramal daripada rupa. Jauhi kawasan itu dan dapatkan penilaian segera; hubungi perkhidmatan kecemasan jika ada bahaya segera." },
     ],
   },
   "water-damaged-ceiling": {

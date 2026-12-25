@@ -167,10 +167,10 @@ export const ceilingProblems: ProblemDetail[] = [
       "A sagging, drooping or bowing ceiling in Kuala Lumpur & Selangor? Learn the causes, warning signs, repair and replacement solutions, and when to call a professional urgently.",
     h1: "Sagging Ceiling",
     subtitle:
-      "A sagging ceiling is a safety warning. Renovix finds why the ceiling is drooping and repairs or replaces it before it fails.",
+      "A sagging ceiling may fall without warning. Keep people away, do not stand underneath or touch it, and seek urgent professional assessment. If there is immediate danger, leave the area and contact emergency services.",
     whatItMeans: [
-      "A sagging ceiling is one that droops, bows or dips visibly below its normal level. This is different from a small crack: it is a change in the shape of the ceiling, and it is usually a sign that the board or its support is failing. Sagging can affect a small patch or a whole section, and it should be taken seriously because a ceiling that sags can continue to drop until a section falls.",
-      "The most common causes of a sagging ceiling are water pooling on top of the board or behind it, a board that is unsupported over a span, or an old ceiling whose fixing has weakened. In a home with a roof leak, water can soak into the joists and board, increasing its weight and causing it to droop. A sagging ceiling should be assessed rather than left, especially if it is accompanied by a water stain or a bulge.",
+      "A ceiling that visibly bows or droops may have compromised material or support and could fall. Its cause and risk cannot be determined from appearance alone. Keep clear and do not attempt to support, pierce or inspect it yourself.",
+      "Possible causes include moisture damage, weakened fixings or support, and additional loads. Do not enter the affected area to check for water or retrieve belongings. A suitably qualified professional should assess it urgently.",
     ],
     commonCauses: [
       "Water pooling on or behind the board, often from a leaking roof or pipe.",
@@ -190,22 +190,22 @@ export const ceilingProblems: ProblemDetail[] = [
       {
         title: "Assess the extent and cause",
         description:
-          "We check what is causing the sag — water, support, or age — and how much of the ceiling is affected.",
+          "A suitably qualified professional should assess the risk, possible causes and safe access; hidden conditions may require further investigation.",
       },
       {
-        title: "Fix the water source",
+        title: "Discuss possible moisture sources",
         description:
-          "Where a leak is the cause, we coordinate with waterproofing or plumbing to stop it before the ceiling is repaired.",
+          "If water is involved, discuss the findings and whether plumbing, roofing or other specialists are needed. Do not approach water near electrical equipment.",
       },
       {
         title: "Repair or replace the ceiling",
         description:
-          "A small sag may be fixed by reinforcing the board; a large or water-damaged sag usually needs the section replaced.",
+          "Repair or replacement depends on the assessment, materials and support condition. Do not attempt either yourself; agree the scope and costs in writing.",
       },
       {
         title: "Reinstall and finish",
         description:
-          "The replacement ceiling is installed, finished and painted to match the rest of the room.",
+          "Discuss whether finishing and painting are included, along with colour-matching limits and any separate costs.",
       },
     ],
     whenToCall: [
@@ -215,59 +215,59 @@ export const ceilingProblems: ProblemDetail[] = [
       "You are concerned the ceiling could give way.",
     ],
     relatedServiceNote:
-      "Sagging ceiling repair is a ceiling and partition job. Where a leak is the cause, we coordinate with waterproofing and plumbing.",
-    processTitle: "How We Fix a Sagging Ceiling",
+      "The cause may require ceiling, structural, roofing, plumbing or electrical expertise. Confirm the right professionals, access permissions, scope and costs before work.",
+    processTitle: "How a Sagging Ceiling Can Be Assessed",
     processIntro:
-      "A sagging ceiling needs the cause addressed and the board made sound. Here is the process.",
+      "Keep clear until a suitably qualified professional has assessed the area and established a safe plan. The appropriate work depends on the findings.",
     processSteps: [
       {
         title: "Assess the ceiling",
         description:
-          "We inspect the sag, its extent and likely cause, including any water or support problems.",
+          "The professional should evaluate immediate risks, access and possible causes without requiring occupants to enter the affected area.",
       },
       {
         title: "Address the source",
         description:
-          "We fix any water source or support issue before replacing the ceiling.",
+          "Discuss the findings, necessary specialists and proposed sequence; structural concerns require appropriate professional assessment and approvals.",
       },
       {
-        title: "Replace the affected section",
+        title: "Discuss repair or replacement",
         description:
-          "The sagging board is removed and replaced with new, properly supported board.",
+          "If replacement is recommended, confirm the materials, support, scope and costs in writing before agreeing to work.",
       },
       {
         title: "Finish and paint",
         description:
-          "The new ceiling is finished and painted to blend with the room.",
+          "Confirm whether finishing, painting and cleanup are included, and discuss any colour-matching limitations.",
       },
     ],
     propertyTypesIntro:
-      "Sagging ceilings are most common in older homes and areas with a history of roof leakage, across all property types.",
+      "Sagging can occur in different property types. Shared areas or access to another unit may require permission and coordination.",
     faqs: [
       {
         question: "Is a sagging ceiling an emergency?",
         answer:
-          "A visibly sagging ceiling should be addressed promptly. It can continue to drop, and if water is involved it can fail suddenly. It is best to have it assessed.",
+          "A sagging ceiling can fall without warning. Keep people away; do not go underneath, touch it or retrieve belongings. Leave the area and contact emergency services if there is immediate danger, and seek urgent professional assessment.",
       },
       {
         question: "What causes a ceiling to sag?",
         answer:
-          "The most common cause is water pooling on or behind the board. It can also be from a board that is unsupported over too long a span, or an old ceiling with weakened fixings.",
+          "Possible causes include moisture damage, weakened support or added loads. Appearance alone does not establish the cause; keep clear and seek urgent professional assessment.",
       },
       {
         question: "Can a sagging ceiling be repaired, or does it need replacing?",
         answer:
-          "A small sag from a minor support issue can sometimes be repaired and reinforced. A larger or water-damaged sag usually needs the section replaced.",
+          "The choice depends on a professional assessment of the materials and support. Keep clear and do not attempt to reinforce or replace it yourself.",
       },
       {
         question: "Will the sag get worse over time?",
         answer:
-          "Often yes. As the board weakens or more water pools, the sag tends to worsen. That is why it is best to address it rather than wait.",
+          "It may worsen or fall without warning, but timing cannot be predicted from appearance. Keep clear and seek urgent assessment; contact emergency services if there is immediate danger.",
       },
       {
         question: "Should I be concerned about ceiling sag in a bathroom?",
         answer:
-          "Yes. A bathroom ceiling is exposed to humidity and, in some units, a leaking pipe or shower above. Sagging there often signals water intrusion that should be checked.",
+          "Treat any sagging ceiling as a potential falling hazard. Keep clear, do not approach water near electrical equipment, and seek urgent professional assessment.",
       },
     ],
     relatedProblems: [
