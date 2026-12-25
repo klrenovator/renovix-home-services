@@ -1,0 +1,431 @@
+{
+  "status": "pending structural, materials and electrical safety, business and professional language review",
+  "revisions": [
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "Old plaster ceilings crack, sag and lose strength with age. Renovix repairs or replaces them with a safe, modern ceiling.",
+      "revisedText": "Age alone does not establish a ceiling’s condition. If it sags, bulges or sheds material, keep clear and seek urgent professional assessment; leave and contact emergency services if there is immediate danger."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "Siling plaster lama retak, melendut dan hilang kekuatan dengan usia. Renovix membaiki atau menggantikannya dengan siling moden yang selamat.",
+      "revisedText": "Usia sahaja tidak menentukan keadaan siling. Jika ia melendut, membonjol atau mengeluarkan serpihan, jauhi kawasan dan dapatkan penilaian profesional segera; keluar dan hubungi perkhidmatan kecemasan jika ada bahaya segera."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "老旧批荡天花会开裂、下垂、逐渐失去强度。Renovix 会修复它，或换成安全的现代天花。",
+      "revisedText": "单凭年限无法确定天花板状况。如出现下垂、鼓起或材料掉落，请远离并尽快寻求专业评估；如有即时危险，请离开并联系紧急服务。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "An old plaster ceiling is a traditional ceiling finished with plaster, often in an older terraced house or a building from an earlier era. Over time, plaster ceilings can crack, become brittle, develop a powdery surface, or sag where the plaster has lost its grip on the lath or board beneath. They can also hold heat poorly and are more difficult to work with when adding modern lighting or a false ceiling.",
+      "revisedText": "An older plaster ceiling may develop cracks or damage, but age or appearance alone cannot establish its construction, material, condition or safety. A suitable professional can assess accessible areas and determine whether further investigation is necessary."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "Siling plaster lama ialah siling tradisional berkemasan plaster, biasa ditemui di rumah teres lama dan bangunan era terdahulu. Dengan usia, plaster menjadi rapuh, berdebu dan boleh hilang cengkaman pada rangka di sebaliknya.",
+      "revisedText": "Siling plaster lama mungkin mengalami retak atau kerosakan, tetapi usia atau rupa sahaja tidak menentukan pembinaan, bahan, keadaan atau keselamatannya. Profesional yang sesuai boleh menilai kawasan yang boleh diakses dan keperluan siasatan lanjut."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "老旧批荡天花是以传统批荡工艺完成的天花，常见于旧式排屋与早期建筑。年久之后，批荡变脆、起粉，也可能与背后的基层脱开。",
+      "revisedText": "较旧的批荡天花板可能出现裂缝或损坏，但单凭年限或外观无法确定构造、材料、状况或安全性。合适的专业人员可评估可进入区域及是否需要进一步调查。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "Old plaster ceilings are not simply a cosmetic issue. As the plaster weakens, small sections can drop or a whole ceiling can be at risk, especially if it has been exposed to moisture over the years. Many homeowners choose to replace an old plaster ceiling with a modern plasterboard ceiling, which is lighter, safer and easier to fit with insulation and downlights, while others prefer to repair and preserve the original look.",
+      "revisedText": "If the ceiling sags, bulges or sheds material, it may fall without warning. Keep people away; do not touch, support, cut or disturb it, or enter to retrieve belongings. Unknown older materials may require specialist assessment before any work."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "Siling jenis ini juga lebih sukar diubah suai apabila anda mahu menambah lampu tersembunyi atau siling palsu moden.",
+      "revisedText": "Jika siling melendut, membonjol atau mengeluarkan serpihan, ia boleh gugur tanpa amaran. Jauhkan orang; jangan sentuh, sokong, potong, usik atau masuk untuk mengambil barang. Bahan lama yang tidak diketahui mungkin memerlukan penilaian pakar sebelum kerja."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "这类天花在加装筒灯或现代吊顶时，改造起来也更麻烦。",
+      "revisedText": "如天花板下垂、鼓起或有材料掉落，可能毫无预警地掉落。让人员远离；不要触碰、支撑、切割、扰动或进入取回物品。未知的旧材料可能需要在施工前由专业人员评估。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "The ceiling sagging or sections that feel loose or spongy.",
+      "revisedText": "Visible sagging or loose sections; do not touch the ceiling to check."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "Siling melendut atau bahagian yang terasa longgar.",
+      "revisedText": "Siling melendut atau bahagian kelihatan longgar; jangan sentuh untuk memeriksanya."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "天花下垂，或某些部位摸起来松动。",
+      "revisedText": "天花板下垂或有部位明显松动；不要触碰进行检查。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "A section is sagging or feels loose.",
+      "revisedText": "A section visibly sags or appears loose; keep clear and seek urgent assessment."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "Sebahagian siling melendut atau terasa longgar.",
+      "revisedText": "Sebahagian siling kelihatan melendut atau longgar; jauhi kawasan dan dapatkan penilaian segera."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "某些部位下垂或摸起来松动。",
+      "revisedText": "部分天花板明显下垂或松动；请远离并尽快评估。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "We inspect whether the old plaster ceiling can be repaired and preserved or is better replaced.",
+      "revisedText": "A suitably qualified professional should assess risks, safe access, materials and support; concealed conditions may require further investigation."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "Kami menyemak kekuatan plaster dan rangka di atasnya.",
+      "revisedText": "Profesional yang sesuai perlu menilai risiko, akses selamat, bahan dan sokongan; keadaan tersembunyi mungkin memerlukan siasatan lanjut."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "检查批荡强度与上方基层。",
+      "revisedText": "应由合适的专业人员评估风险、安全作业条件、材料及支撑；隐蔽情况可能需要进一步调查。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "Where a sound ceiling is retained, we can overboard with new plasterboard; where it is failing, we replace it.",
+      "revisedText": "Repair, retention or replacement depends on the assessment, materials and support. Do not attempt work yourself; confirm the proposed scope and costs in writing."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "Bergantung pada keadaan, siling ditampal atau diganti sepenuhnya.",
+      "revisedText": "Pembaikan, pengekalan atau penggantian bergantung pada penilaian, bahan dan sokongan. Jangan cuba sendiri; sahkan skop dan kos secara bertulis."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "视状况决定局部修补还是全面更换。",
+      "revisedText": "维修、保留或更换取决于评估、材料及支撑状况。不要自行施工；请以书面确认范围和费用。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "We can install a modern plasterboard ceiling with insulation and downlight cut-outs for a clean finish.",
+      "revisedText": "Any proposed ceiling, insulation or lighting work requires an assessment of support, electrical work, materials and required approvals. Confirm availability and scope."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "Siling gypsum baharu dipasang dengan rangka yang betul.",
+      "revisedText": "Cadangan siling, penebat atau lampu memerlukan penilaian sokongan, kerja elektrik, bahan dan kelulusan yang diperlukan. Sahkan ketersediaan dan skop."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "以正确龙骨安装新的石膏板天花。",
+      "revisedText": "拟议天花板、保温或照明工程需要评估支撑、电气工作、材料及所需批准。请确认服务及范围。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "The new or repaired ceiling is finished, skimmed and painted to match the room.",
+      "revisedText": "Discuss finish and colour-matching limitations and whether painting is included in the written quotation."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "Permukaan diratakan dan dicat untuk kemasan bersih.",
+      "revisedText": "Bincangkan batasan kemasan dan padanan warna serta sama ada cat termasuk dalam sebut harga bertulis."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "整平并上漆，做出干净的成品。",
+      "revisedText": "请讨论饰面和颜色匹配限制及油漆是否包含在书面报价内。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "Old plaster ceiling work is a ceiling and partition job. We also coordinate with electrical and painting where wiring and finishing are involved.",
+      "revisedText": "Depending on the findings, ceiling, structural, electrical, materials or heritage expertise may be needed. Confirm permissions, scope and costs in writing."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "Penggantian siling dikendalikan oleh pasukan siling kami dan diselaraskan dengan kerja elektrik serta cat.",
+      "revisedText": "Bergantung pada dapatan, kepakaran siling, struktur, elektrik, bahan atau warisan mungkin diperlukan. Sahkan kebenaran, skop dan kos secara bertulis."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "天花更换由天花团队负责，并与电气与油漆工序统一安排。",
+      "revisedText": "根据检查结果，可能需要天花、结构、电气、材料或文物保护专业人员。请以书面确认许可、范围及费用。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "Replacing an old plaster ceiling is safer and cleaner when it is done properly. Here is the process.",
+      "revisedText": "Keep clear of hazards until a suitably qualified professional assesses the area and establishes a safe plan. Do not assume a building can remain occupied during work."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "Kami merancang urutan kerja supaya rumah kekal boleh didiami sepanjang projek.",
+      "revisedText": "Jauhi bahaya sehingga profesional yang sesuai menilai kawasan dan menyediakan pelan selamat. Jangan anggap bangunan boleh terus didiami semasa kerja."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "我们会安排施工顺序，让家里在工程期间仍可正常使用。",
+      "revisedText": "请远离危险，直到合适的专业人员评估并制定安全方案。不要假定施工期间建筑仍可入住。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "We inspect the ceiling and agree on whether to repair, overboard or replace it.",
+      "revisedText": "Discuss immediate risks, safe access, materials and support. Structural concerns require appropriate professional assessment and approvals."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "Kami menyemak keadaan siling dan mencadangkan skop kerja.",
+      "revisedText": "Bincangkan risiko segera, akses selamat, bahan dan sokongan. Kebimbangan struktur memerlukan penilaian profesional serta kelulusan yang sesuai."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "检查天花状况并提出施工范围。",
+      "revisedText": "请讨论即时风险、安全作业条件、材料及支撑。如涉及结构问题，应取得适当专业评估及批准。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "We protect the room and plan the work, including any wiring for lights and fans.",
+      "revisedText": "Discuss safe access, exposure controls, occupancy, electrical work and permissions before any work begins."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "Perabot dilindungi dan kawasan kerja ditutup.",
+      "revisedText": "Bincangkan akses selamat, kawalan pendedahan, penggunaan bangunan, kerja elektrik dan kebenaran sebelum kerja bermula."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "覆盖家具，围合施工区域。",
+      "revisedText": "施工前请讨论安全作业条件、暴露控制、建筑使用、电气工作及许可。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "The old ceiling is removed or overboarded, and a new plasterboard ceiling is installed with proper support.",
+      "revisedText": "If repair or replacement is recommended, confirm materials, support, specialist involvement, scope and cost in writing."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "Rangka dan papan baharu dipasang mengikut aras yang betul.",
+      "revisedText": "Jika pembaikan atau penggantian disyorkan, sahkan bahan, sokongan, penglibatan pakar, skop dan kos secara bertulis."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "按正确水平安装龙骨与板材。",
+      "revisedText": "如建议维修或更换，请以书面确认材料、支撑、专业人员、范围及费用。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "The ceiling is finished, skimmed and painted so it is smooth and clean.",
+      "revisedText": "Discuss whether finishing, painting and cleanup are included, plus any finish-matching limitations."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "Sambungan ditampal, dicat dan tapak dibersihkan.",
+      "revisedText": "Bincangkan sama ada kemasan, cat dan pembersihan termasuk dalam skop serta batasan padanan kemasan."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "接缝处理、上漆并清理现场。",
+      "revisedText": "请讨论饰面、油漆及清理是否包含在范围内，以及饰面匹配限制。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "Old plaster ceilings are most common in older terraced houses, semi-Ds and older commercial buildings.",
+      "revisedText": "Older ceilings can occur in different property types. Shared areas, heritage requirements or access to another unit may require permission and coordination."
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "It depends on its condition. If the plaster is sound, it can be repaired or overboarded. If it is cracking, crumbling or sagging, replacement is often safer and cheaper in the long run.",
+      "revisedText": "The choice depends on professional assessment of the materials, support, condition and required approvals. Keep clear of a sagging or shedding ceiling and do not touch it."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "Jika kerosakan setempat dan plaster masih kukuh, pembaikan memadai. Jika ia rapuh atau melendut, penggantian lebih selamat.",
+      "revisedText": "Pilihan bergantung pada penilaian profesional terhadap bahan, sokongan, keadaan dan kelulusan yang diperlukan. Jauhi siling melendut atau yang mengeluarkan serpihan dan jangan sentuh."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "若只是局部损坏、整体仍牢固，修补即可；若已变脆或下垂，更换更安全。",
+      "revisedText": "选择取决于专业人员对材料、支撑、状况及所需批准的评估。请远离下垂或有材料掉落的天花板，不要触碰。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "They can weaken with age, crack, sag and hold less heat. Replacing with a modern plasterboard ceiling is lighter, safer and easier to fit with insulation, downlights and a cleaner finish.",
+      "revisedText": "Some ceilings are repaired or replaced because of condition or renovation plans, but neither age nor appearance determines the best option. Assess materials, support and requirements first."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "Kerana ia lebih berat, lebih mudah retak, dan lebih sukar diubah suai untuk lampu dan pendawaian moden.",
+      "revisedText": "Sesetengah siling dibaiki atau diganti kerana keadaan atau rancangan renovasi, tetapi usia atau rupa tidak menentukan pilihan terbaik. Nilai bahan, sokongan dan keperluan dahulu."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "因为它更重、更易开裂，也不方便配合现代照明与线路改造。",
+      "revisedText": "有些天花板因状况或装修计划而维修或更换，但年限或外观不能决定最佳方案。应先评估材料、支撑及要求。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "Yes, and it is worth doing if you are seeing cracking, powdering or sagging. Checking it early can prevent a section from dropping.",
+      "revisedText": "A qualified professional should assess the risks and safe access. Keep clear of sagging, bulging or falling material; no inspection can guarantee against sudden failure."
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "It can be done, but cutting into an old ceiling is riskier and requires care. Replacing or overboarding often gives a cleaner result when you want to add lighting.",
+      "revisedText": "Do not cut or disturb an unknown or damaged ceiling. Seek appropriate assessment of the materials and support, and use a registered electrical contractor for electrical work."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "Kadangkala boleh, tetapi selalunya lebih mudah dan kemas dengan memasang siling gypsum baharu.",
+      "revisedText": "Jangan potong atau usik siling yang rosak atau bahannya tidak diketahui. Dapatkan penilaian bahan dan sokongan serta gunakan kontraktor elektrik berdaftar untuk kerja elektrik."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "有时可以，但通常改装新的石膏板天花，效果更整齐也更省事。",
+      "revisedText": "不要切割或扰动受损或材料未知的天花板。请评估材料及支撑，电气工作应由注册电气承包商处理。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "It is best planned at the renovation stage. Replacing a ceiling is quicker during a renovation before painting and other finishing work, and it lets wiring run cleanly.",
+      "revisedText": "Timing and occupancy depend on site conditions, access, safety measures, approvals and scope. Confirm the schedule and arrangements in writing."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "Ia berhabuk dan bising, jadi kami bekerja mengikut bilik supaya bahagian lain rumah kekal boleh digunakan.",
+      "revisedText": "Masa dan penggunaan bangunan bergantung pada keadaan tapak, akses, langkah keselamatan, kelulusan dan skop. Sahkan jadual dan aturan secara bertulis."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "施工会有粉尘与噪音，因此我们按房间分区施工，让其他区域照常使用。",
+      "revisedText": "时间和建筑使用安排取决于现场条件、作业条件、安全措施、批准及范围。请以书面确认时间表和安排。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "How We Replace an Old Plaster Ceiling",
+      "revisedText": "How an Older Ceiling Can Be Assessed"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "Siling plaster lama dibaiki atau diganti di Kuala Lumpur & Selangor dengan sistem siling moden yang lebih selamat. Punca dan penyelesaian.",
+      "revisedText": "Siling plaster lama di Kuala Lumpur & Selangor? Ketahui tanda bahaya, penilaian dan pilihan yang perlu dibincangkan."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "在吉隆坡与雪兰莪修复或更换老旧批荡天花，改用更安全的现代天花系统。了解成因与解决方式。",
+      "revisedText": "吉隆坡与雪兰莪老旧批荡天花板？了解危险迹象、评估及需要讨论的方案。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "Overboard or replace",
+      "revisedText": "Discuss repair or replacement"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "Tampal semula atau ganti",
+      "revisedText": "Bincangkan pembaikan atau penggantian"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "修补或整体更换",
+      "revisedText": "讨论维修或更换"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "Install a modern false ceiling",
+      "revisedText": "Consider proposed alterations"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "Pasang siling moden",
+      "revisedText": "Pertimbangkan cadangan perubahan"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "安装现代天花",
+      "revisedText": "考虑拟议改造"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "Install the new ceiling",
+      "revisedText": "Discuss the proposed work"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "Pasang siling baharu",
+      "revisedText": "Bincangkan kerja yang dicadangkan"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "old-plaster-ceiling",
+      "previousText": "安装新天花",
+      "revisedText": "讨论拟议工程"
+    }
+  ]
+}
