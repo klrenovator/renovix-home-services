@@ -405,10 +405,10 @@ export const ceilingProblems: ProblemDetail[] = [
       "Stained ceiling in Kuala Lumpur & Selangor — water marks, yellowing and discolouration repaired. Learn the causes, warning signs, the right treatment and when to call a professional.",
     h1: "Ceiling Stains",
     subtitle:
-      "Ceiling stains are usually a moisture mark, not just a cosmetic blemish. Renovix treats the cause and restores a clean ceiling.",
+      "Ceiling stains can have several causes. Keep clear of sagging or bulging areas and water near electrical equipment; seek professional assessment. If there is immediate danger, leave and contact emergency services.",
     whatItMeans: [
-      "A ceiling stain is a discolouration on the ceiling, most often a yellow-brown water mark, but it can also be a dark patch from mould, a damp spot, or a greyish area from old smoke or dirt. A water mark is the most common type and is a sign that moisture is coming through the ceiling from above. Left untreated, that moisture can spread, weaken the board and, in some cases, lead to a sag or a leak.",
-      "Ceiling stains are easy to ignore because they are often high up and out of the way, but they should not be painted over without finding the cause. If the underlying moisture is still present, the stain will bleed back through, the paint will bubble, or the damp will spread. A lasting fix finds and stops the moisture, then cleans and repaints the affected area.",
+      "Ceiling discolouration may be associated with past or current moisture, condensation, smoke, dirt or other conditions. Colour and appearance alone cannot establish the source or whether a leak is active.",
+      "Paint may conceal a symptom without addressing its cause. A sagging or bulging ceiling may fall without warning: keep away, do not touch or stand beneath it, and do not enter the affected area to retrieve belongings.",
     ],
     commonCauses: [
       "A slow leak from a roof, pipe or fixture above the ceiling.",
@@ -422,28 +422,28 @@ export const ceilingProblems: ProblemDetail[] = [
       "A yellow-brown or dark patch on the ceiling that grows slowly.",
       "The stain darkening or spreading after a heavy rain.",
       "A stain accompanied by bubbling paint or a damp smell.",
-      "Multiple stains or a stain that is soft to the touch.",
+      "Multiple stains or visible bulging; do not touch a damaged ceiling to check it.",
     ],
     solutions: [
       {
         title: "Identify the stain type",
         description:
-          "We determine whether the stain is from water, mould, smoke or age so it is treated correctly.",
+          "A suitably qualified professional can assess visible conditions and possible sources from safe, permitted access; further investigation may be needed.",
       },
       {
         title: "Find and stop the moisture",
         description:
-          "Where water is the cause, we trace the source and coordinate the repair before treating the stain.",
+          "Discuss findings, permissions and whether roofing, plumbing, electrical or other specialists are needed. Do not approach water near electrical equipment.",
       },
       {
         title: "Treat and seal the stain",
         description:
-          "The stain is cleaned or sealed with a stain blocker so it cannot bleed through the new paint.",
+          "A stain-blocking product may be appropriate in some conditions; discuss preparation, product requirements and limitations after assessment.",
       },
       {
         title: "Repaint the ceiling",
         description:
-          "The affected area is repainted and matched to give the ceiling a clean, even finish.",
+          "Discuss drying, finish and colour-matching limits, and whether painting is included in the written quotation.",
       },
     ],
     whenToCall: [
@@ -453,59 +453,59 @@ export const ceilingProblems: ProblemDetail[] = [
       "You cannot tell what is causing the discolouration.",
     ],
     relatedServiceNote:
-      "Ceiling stain treatment is handled by our ceiling and painting teams. Where a leak is the cause, we coordinate with waterproofing.",
-    processTitle: "How We Treat Ceiling Stains",
+      "Depending on the findings, ceiling, structural, roofing, plumbing, electrical or mould expertise may be needed. Confirm permissions, scope and costs in writing.",
+    processTitle: "How Ceiling Stains Can Be Assessed",
     processIntro:
-      "Treating a ceiling stain properly means stopping the cause and sealing it before painting. Here is the process.",
+      "Keep clear of hazards until a suitably qualified professional assesses the area and establishes a safe plan. Work depends on the findings.",
     processSteps: [
       {
         title: "Assess the stain",
         description:
-          "We look at the type of stain and whether it is active or old.",
+          "Assess immediate risks, safe access and possible sources; hidden conditions may require further investigation.",
       },
       {
         title: "Find the moisture source",
         description:
-          "If water is involved, we locate the leak and coordinate its repair.",
+          "Discuss findings, required specialists and permissions before agreeing to work.",
       },
       {
         title: "Treat and seal",
         description:
-          "The stain is treated and sealed so it will not bleed through.",
+          "If a treatment is suitable, confirm its scope, product requirements and limitations in writing.",
       },
       {
         title: "Repaint the area",
         description:
-          "The ceiling is repainted and finished to match the surrounding surface.",
+          "Discuss drying, follow-up, finish matching and whether painting is included.",
       },
     ],
     propertyTypesIntro:
-      "Ceiling stains affect every property type, and are common in top-floor homes and rooms below a bathroom or roof.",
+      "Ceiling stains can occur in different property types. Shared areas or access to another unit may require permission and coordination.",
     faqs: [
       {
         question: "Can I just paint over a ceiling stain?",
         answer:
-          "Not reliably. If the stain is from water, the moisture can still be present and the stain will bleed through. A stain blocker and stopping the cause give a lasting result.",
+          "Paint can conceal a symptom without addressing its cause. Discuss assessment, drying and product requirements before restoration; no lasting result is guaranteed.",
       },
       {
         question: "Why does a brown stain keep coming back?",
         answer:
-          "That usually means there is still a moisture source feeding the stain. Painting over it repeatedly will not help — the leak needs to be found and fixed.",
+          "A returning mark may have several causes, including moisture or surface conditions. Ask a suitable professional to assess it before choosing treatment.",
       },
       {
         question: "Are ceiling stains always water damage?",
         answer:
-          "Most water-mark stains are, but stains can also come from mould, smoke or age. We identify the type so the right treatment is used.",
+          "No. Discolouration may involve past or current moisture, condensation, smoke, dirt or other conditions. Its appearance alone does not establish the cause.",
       },
       {
         question: "How do I know if a stain is active?",
         answer:
-          "An active stain tends to grow, darken or spread after rain or heavy use. If it feels damp or smells musty, the moisture is probably still there.",
+          "Changes in size or colour are useful to report but do not confirm an active leak or its source. Do not touch a damaged ceiling or wet electrical equipment; seek assessment.",
       },
       {
         question: "Will the stain show through again after repainting?",
         answer:
-          "If the stain is properly treated and sealed and the moisture source is stopped, it should not show through. That is why we treat the cause, not just the surface.",
+          "No result can be guaranteed. Discuss the findings, suitable treatment, drying and follow-up with a qualified professional.",
       },
     ],
     relatedProblems: [
@@ -524,10 +524,10 @@ export const ceilingProblems: ProblemDetail[] = [
       "Old, cracked or crumbling plaster ceilings in Kuala Lumpur & Selangor? Learn the causes, warning signs, repair and replacement solutions, and when to call a ceiling professional.",
     h1: "Old Plaster Ceiling",
     subtitle:
-      "Old plaster ceilings crack, sag and lose strength with age. Renovix repairs or replaces them with a safe, modern ceiling.",
+      "Age alone does not establish a ceiling’s condition. If it sags, bulges or sheds material, keep clear and seek urgent professional assessment; leave and contact emergency services if there is immediate danger.",
     whatItMeans: [
-      "An old plaster ceiling is a traditional ceiling finished with plaster, often in an older terraced house or a building from an earlier era. Over time, plaster ceilings can crack, become brittle, develop a powdery surface, or sag where the plaster has lost its grip on the lath or board beneath. They can also hold heat poorly and are more difficult to work with when adding modern lighting or a false ceiling.",
-      "Old plaster ceilings are not simply a cosmetic issue. As the plaster weakens, small sections can drop or a whole ceiling can be at risk, especially if it has been exposed to moisture over the years. Many homeowners choose to replace an old plaster ceiling with a modern plasterboard ceiling, which is lighter, safer and easier to fit with insulation and downlights, while others prefer to repair and preserve the original look.",
+      "An older plaster ceiling may develop cracks or damage, but age or appearance alone cannot establish its construction, material, condition or safety. A suitable professional can assess accessible areas and determine whether further investigation is necessary.",
+      "If the ceiling sags, bulges or sheds material, it may fall without warning. Keep people away; do not touch, support, cut or disturb it, or enter to retrieve belongings. Unknown older materials may require specialist assessment before any work.",
     ],
     commonCauses: [
       "Age, with the plaster and lath degrading over many years.",
@@ -540,91 +540,91 @@ export const ceilingProblems: ProblemDetail[] = [
     warningSigns: [
       "A powdery, crumbling or flaking plaster surface.",
       "Cracks that run through the ceiling and are widening.",
-      "The ceiling sagging or sections that feel loose or spongy.",
+      "Visible sagging or loose sections; do not touch the ceiling to check.",
       "Loose or falling plaster dust or small pieces.",
     ],
     solutions: [
       {
         title: "Assess the ceiling condition",
         description:
-          "We inspect whether the old plaster ceiling can be repaired and preserved or is better replaced.",
+          "A suitably qualified professional should assess risks, safe access, materials and support; concealed conditions may require further investigation.",
       },
       {
-        title: "Overboard or replace",
+        title: "Discuss repair or replacement",
         description:
-          "Where a sound ceiling is retained, we can overboard with new plasterboard; where it is failing, we replace it.",
+          "Repair, retention or replacement depends on the assessment, materials and support. Do not attempt work yourself; confirm the proposed scope and costs in writing.",
       },
       {
-        title: "Install a modern false ceiling",
+        title: "Consider proposed alterations",
         description:
-          "We can install a modern plasterboard ceiling with insulation and downlight cut-outs for a clean finish.",
+          "Any proposed ceiling, insulation or lighting work requires an assessment of support, electrical work, materials and required approvals. Confirm availability and scope.",
       },
       {
         title: "Finish and paint",
         description:
-          "The new or repaired ceiling is finished, skimmed and painted to match the room.",
+          "Discuss finish and colour-matching limitations and whether painting is included in the written quotation.",
       },
     ],
     whenToCall: [
       "The plaster ceiling is cracking, crumbling or powdery.",
-      "A section is sagging or feels loose.",
+      "A section visibly sags or appears loose; keep clear and seek urgent assessment.",
       "You are replacing the ceiling to update a renovation.",
       "You want to add downlights or insulation to an old ceiling.",
     ],
     relatedServiceNote:
-      "Old plaster ceiling work is a ceiling and partition job. We also coordinate with electrical and painting where wiring and finishing are involved.",
-    processTitle: "How We Replace an Old Plaster Ceiling",
+      "Depending on the findings, ceiling, structural, electrical, materials or heritage expertise may be needed. Confirm permissions, scope and costs in writing.",
+    processTitle: "How an Older Ceiling Can Be Assessed",
     processIntro:
-      "Replacing an old plaster ceiling is safer and cleaner when it is done properly. Here is the process.",
+      "Keep clear of hazards until a suitably qualified professional assesses the area and establishes a safe plan. Do not assume a building can remain occupied during work.",
     processSteps: [
       {
         title: "Assess and plan",
         description:
-          "We inspect the ceiling and agree on whether to repair, overboard or replace it.",
+          "Discuss immediate risks, safe access, materials and support. Structural concerns require appropriate professional assessment and approvals.",
       },
       {
         title: "Prepare the room",
         description:
-          "We protect the room and plan the work, including any wiring for lights and fans.",
+          "Discuss safe access, exposure controls, occupancy, electrical work and permissions before any work begins.",
       },
       {
-        title: "Install the new ceiling",
+        title: "Discuss the proposed work",
         description:
-          "The old ceiling is removed or overboarded, and a new plasterboard ceiling is installed with proper support.",
+          "If repair or replacement is recommended, confirm materials, support, specialist involvement, scope and cost in writing.",
       },
       {
         title: "Finish and paint",
         description:
-          "The ceiling is finished, skimmed and painted so it is smooth and clean.",
+          "Discuss whether finishing, painting and cleanup are included, plus any finish-matching limitations.",
       },
     ],
     propertyTypesIntro:
-      "Old plaster ceilings are most common in older terraced houses, semi-Ds and older commercial buildings.",
+      "Older ceilings can occur in different property types. Shared areas, heritage requirements or access to another unit may require permission and coordination.",
     faqs: [
       {
         question: "Should I repair or replace an old plaster ceiling?",
         answer:
-          "It depends on its condition. If the plaster is sound, it can be repaired or overboarded. If it is cracking, crumbling or sagging, replacement is often safer and cheaper in the long run.",
+          "The choice depends on professional assessment of the materials, support, condition and required approvals. Keep clear of a sagging or shedding ceiling and do not touch it.",
       },
       {
         question: "Why are old plaster ceilings replaced?",
         answer:
-          "They can weaken with age, crack, sag and hold less heat. Replacing with a modern plasterboard ceiling is lighter, safer and easier to fit with insulation, downlights and a cleaner finish.",
+          "Some ceilings are repaired or replaced because of condition or renovation plans, but neither age nor appearance determines the best option. Assess materials, support and requirements first.",
       },
       {
         question: "Is it safe to have an old plaster ceiling checked?",
         answer:
-          "Yes, and it is worth doing if you are seeing cracking, powdering or sagging. Checking it early can prevent a section from dropping.",
+          "A qualified professional should assess the risks and safe access. Keep clear of sagging, bulging or falling material; no inspection can guarantee against sudden failure.",
       },
       {
         question: "Can I add downlights to an old plaster ceiling?",
         answer:
-          "It can be done, but cutting into an old ceiling is riskier and requires care. Replacing or overboarding often gives a cleaner result when you want to add lighting.",
+          "Do not cut or disturb an unknown or damaged ceiling. Seek appropriate assessment of the materials and support, and use a registered electrical contractor for electrical work.",
       },
       {
         question: "Does replacing a ceiling affect my renovation timeline?",
         answer:
-          "It is best planned at the renovation stage. Replacing a ceiling is quicker during a renovation before painting and other finishing work, and it lets wiring run cleanly.",
+          "Timing and occupancy depend on site conditions, access, safety measures, approvals and scope. Confirm the schedule and arrangements in writing.",
       },
     ],
     relatedProblems: [

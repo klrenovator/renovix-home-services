@@ -1,0 +1,359 @@
+{
+  "status": "pending structural and electrical safety, business and professional language review",
+  "revisions": [
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "Ceiling stains are usually a moisture mark, not just a cosmetic blemish. Renovix treats the cause and restores a clean ceiling.",
+      "revisedText": "Ceiling stains can have several causes. Keep clear of sagging or bulging areas and water near electrical equipment; seek professional assessment. If there is immediate danger, leave and contact emergency services."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "Tompok siling selalunya kesan kelembapan, bukan sekadar masalah rupa. Renovix merawat puncanya dan memulihkan siling yang bersih.",
+      "revisedText": "Tompok siling boleh mempunyai beberapa punca. Jauhi kawasan melendut atau membonjol serta air berhampiran peralatan elektrik; dapatkan penilaian profesional. Jika ada bahaya segera, keluar dan hubungi perkhidmatan kecemasan."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "天花污渍多半是潮气留下的痕迹，而不只是好不好看的问题。Renovix 会处理源头，恢复干净的天花。",
+      "revisedText": "天花板污渍可能有多种原因。请远离下垂或鼓起的区域及电气设备附近的水，寻求专业评估。如有即时危险，请离开并联系紧急服务。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "A ceiling stain is a discolouration on the ceiling, most often a yellow-brown water mark, but it can also be a dark patch from mould, a damp spot, or a greyish area from old smoke or dirt. A water mark is the most common type and is a sign that moisture is coming through the ceiling from above. Left untreated, that moisture can spread, weaken the board and, in some cases, lead to a sag or a leak.",
+      "revisedText": "Ceiling discolouration may be associated with past or current moisture, condensation, smoke, dirt or other conditions. Colour and appearance alone cannot establish the source or whether a leak is active."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "Tompok siling ialah perubahan warna pada siling, paling kerap tanda air berwarna kuning kecoklatan, tetapi juga boleh berupa tompok gelap akibat kulat atau kawasan kelabu akibat habuk dan usia.",
+      "revisedText": "Perubahan warna siling mungkin berkaitan dengan kelembapan dahulu atau sekarang, pemeluwapan, asap, kotoran atau keadaan lain. Warna dan rupa sahaja tidak menentukan punca atau sama ada kebocoran aktif."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "天花污渍是天花上的变色区域，最常见的是黄褐色水渍，也可能是霉斑造成的深色块，或油烟与积尘造成的灰色区域。",
+      "revisedText": "天花板变色可能与过去或现在的潮湿、冷凝、烟尘、污垢或其他情况有关。单凭颜色和外观无法确定来源或是否仍在漏水。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "Ceiling stains are easy to ignore because they are often high up and out of the way, but they should not be painted over without finding the cause. If the underlying moisture is still present, the stain will bleed back through, the paint will bubble, or the damp will spread. A lasting fix finds and stops the moisture, then cleans and repaints the affected area.",
+      "revisedText": "Paint may conceal a symptom without addressing its cause. A sagging or bulging ceiling may fall without warning: keep away, do not touch or stand beneath it, and do not enter the affected area to retrieve belongings."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "Tanda air adalah jenis paling biasa dan bermakna kelembapan sedang masuk dari atas. Jika dibiarkan, ia boleh melemahkan papan siling.",
+      "revisedText": "Cat boleh menyembunyikan tanda tanpa menangani puncanya. Siling melendut atau membonjol boleh gugur tanpa amaran: jauhi kawasan itu, jangan sentuh atau berdiri di bawahnya dan jangan masuk untuk mengambil barang."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "水渍最常见，代表潮气正从上方渗入。放着不管，会削弱板材，甚至导致下垂。",
+      "revisedText": "油漆可能遮住迹象却未处理原因。下垂或鼓起的天花板可能毫无预警地掉落：请远离，不要触碰、站在下方或进入取回物品。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "Multiple stains or a stain that is soft to the touch.",
+      "revisedText": "Multiple stains or visible bulging; do not touch a damaged ceiling to check it."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "Beberapa tompok muncul, atau tompok terasa lembut apabila disentuh.",
+      "revisedText": "Beberapa tompok atau bonjolan kelihatan; jangan sentuh siling rosak untuk memeriksanya."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "多处出现污渍，或摸起来发软。",
+      "revisedText": "出现多处污渍或可见鼓起；不要触碰受损天花板进行检查。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "We determine whether the stain is from water, mould, smoke or age so it is treated correctly.",
+      "revisedText": "A suitably qualified professional can assess visible conditions and possible sources from safe, permitted access; further investigation may be needed."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "Kami membezakan tanda air, kulat dan kotoran biasa.",
+      "revisedText": "Profesional yang sesuai boleh menilai keadaan dan kemungkinan punca dengan akses selamat dan dibenarkan; siasatan lanjut mungkin diperlukan."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "区分水渍、霉斑与一般污垢。",
+      "revisedText": "合适的专业人员可在安全且获许可的条件下评估可见情况及可能来源；可能需要进一步调查。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "Where water is the cause, we trace the source and coordinate the repair before treating the stain.",
+      "revisedText": "Discuss findings, permissions and whether roofing, plumbing, electrical or other specialists are needed. Do not approach water near electrical equipment."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "Punca air dikesan sebelum kerja kemasan dibuat.",
+      "revisedText": "Bincangkan dapatan, kebenaran dan sama ada pakar bumbung, paip, elektrik atau lain diperlukan. Jangan dekati air berhampiran peralatan elektrik."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "先确认水源，再做饰面。",
+      "revisedText": "请讨论检查结果、许可及是否需要屋顶、水管、电气或其他专业人员。不要靠近电气设备附近的水。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "The stain is cleaned or sealed with a stain blocker so it cannot bleed through the new paint.",
+      "revisedText": "A stain-blocking product may be appropriate in some conditions; discuss preparation, product requirements and limitations after assessment."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "Primer penghalang tompok digunakan supaya ia tidak menembusi cat.",
+      "revisedText": "Primer penghalang tompok mungkin sesuai dalam sesetengah keadaan; bincangkan penyediaan, syarat produk dan batasannya selepas penilaian."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "使用封渍底漆，防止渗色透出。",
+      "revisedText": "封渍底漆可能适用于某些情况；评估后请讨论准备工作、产品要求及限制。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "The affected area is repainted and matched to give the ceiling a clean, even finish.",
+      "revisedText": "Discuss drying, finish and colour-matching limits, and whether painting is included in the written quotation."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "Kawasan dicat sehingga sekata dengan siling sedia ada.",
+      "revisedText": "Bincangkan pengeringan, batasan kemasan dan padanan warna serta sama ada cat termasuk dalam sebut harga bertulis."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "补漆到与周围颜色一致。",
+      "revisedText": "请讨论干燥、饰面及颜色匹配限制，以及油漆是否包含在书面报价内。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "Ceiling stain treatment is handled by our ceiling and painting teams. Where a leak is the cause, we coordinate with waterproofing.",
+      "revisedText": "Depending on the findings, ceiling, structural, roofing, plumbing, electrical or mould expertise may be needed. Confirm permissions, scope and costs in writing."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "Kerja ini dikendalikan oleh pasukan siling dan cat kami, dengan sokongan kerja kalis air jika perlu.",
+      "revisedText": "Bergantung pada dapatan, kepakaran siling, struktur, bumbung, paip, elektrik atau kulat mungkin diperlukan. Sahkan kebenaran, skop dan kos secara bertulis."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "由天花与油漆团队处理，必要时配合防水工程。",
+      "revisedText": "根据检查结果，可能需要天花、结构、屋顶、水管、电气或霉菌治理专业人员。请以书面确认许可、范围及费用。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "Treating a ceiling stain properly means stopping the cause and sealing it before painting. Here is the process.",
+      "revisedText": "Keep clear of hazards until a suitably qualified professional assesses the area and establishes a safe plan. Work depends on the findings."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "Tompok yang masih aktif akan menembusi cat baharu jika puncanya tidak dihentikan.",
+      "revisedText": "Jauhi bahaya sehingga profesional yang sesuai menilai kawasan itu dan menyediakan pelan selamat. Kerja bergantung pada dapatan."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "若源头仍在，污渍会透过新漆再次浮现。",
+      "revisedText": "请远离危险，直到合适的专业人员评估该区域并制定安全方案。施工取决于检查结果。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "We look at the type of stain and whether it is active or old.",
+      "revisedText": "Assess immediate risks, safe access and possible sources; hidden conditions may require further investigation."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "Kami menyemak sama ada tompok masih aktif atau sudah kering.",
+      "revisedText": "Nilai risiko segera, akses selamat dan kemungkinan punca; keadaan tersembunyi mungkin memerlukan siasatan lanjut."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "判断污渍是仍在扩大还是已经干燥。",
+      "revisedText": "评估即时风险、安全作业条件及可能原因；隐蔽情况可能需要进一步调查。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "If water is involved, we locate the leak and coordinate its repair.",
+      "revisedText": "Discuss findings, required specialists and permissions before agreeing to work."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "Ruang di atas siling diperiksa untuk mencari sumber air.",
+      "revisedText": "Bincangkan dapatan, pakar dan kebenaran yang diperlukan sebelum bersetuju dengan kerja."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "检查天花上方，找出水的来源。",
+      "revisedText": "商定施工前，请讨论检查结果、所需专业人员及许可。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "The stain is treated and sealed so it will not bleed through.",
+      "revisedText": "If a treatment is suitable, confirm its scope, product requirements and limitations in writing."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "Kawasan dibersihkan dan primer penghalang tompok disapu.",
+      "revisedText": "Jika rawatan sesuai, sahkan skop, keperluan produk dan batasannya secara bertulis."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "清洁后涂上封渍底漆。",
+      "revisedText": "如处理方式合适，请以书面确认范围、产品要求及限制。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "The ceiling is repainted and finished to match the surrounding surface.",
+      "revisedText": "Discuss drying, follow-up, finish matching and whether painting is included."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "Cat akhir disapu sehingga warna sekata.",
+      "revisedText": "Bincangkan pengeringan, susulan, padanan kemasan dan sama ada cat termasuk dalam skop."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "上面漆直到色泽一致。",
+      "revisedText": "请讨论干燥、后续观察、饰面匹配及油漆是否包含在范围内。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "Ceiling stains affect every property type, and are common in top-floor homes and rooms below a bathroom or roof.",
+      "revisedText": "Ceiling stains can occur in different property types. Shared areas or access to another unit may require permission and coordination."
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "Not reliably. If the stain is from water, the moisture can still be present and the stain will bleed through. A stain blocker and stopping the cause give a lasting result.",
+      "revisedText": "Paint can conceal a symptom without addressing its cause. Discuss assessment, drying and product requirements before restoration; no lasting result is guaranteed."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "Jika tompok masih aktif, ia akan menembusi cat baharu. Punca perlu dihentikan dan primer khas digunakan.",
+      "revisedText": "Cat boleh menyembunyikan tanda tanpa menangani puncanya. Bincangkan penilaian, pengeringan dan syarat produk sebelum pemulihan; tiada hasil berkekalan dijamin."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "若污渍仍在活动，它会透过新漆再现。必须先止住源头，并使用封渍底漆。",
+      "revisedText": "油漆可能遮住迹象却未处理原因。修复前请讨论评估、干燥及产品要求；不能保证持久效果。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "That usually means there is still a moisture source feeding the stain. Painting over it repeatedly will not help — the leak needs to be found and fixed.",
+      "revisedText": "A returning mark may have several causes, including moisture or surface conditions. Ask a suitable professional to assess it before choosing treatment."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "Kerana air masih masuk. Tompok hanya berhenti selepas kebocoran dibaiki.",
+      "revisedText": "Tompok yang kembali boleh mempunyai beberapa punca, termasuk kelembapan atau keadaan permukaan. Dapatkan penilaian profesional sebelum memilih rawatan."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "因为水还在渗。只有修好渗漏，污渍才会停止。",
+      "revisedText": "反复出现的污渍可能有多种原因，包括潮湿或表面状况。选择处理方式前请寻求专业评估。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "Most water-mark stains are, but stains can also come from mould, smoke or age. We identify the type so the right treatment is used.",
+      "revisedText": "No. Discolouration may involve past or current moisture, condensation, smoke, dirt or other conditions. Its appearance alone does not establish the cause."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "Tidak semua. Ada tompok akibat kulat, asap dapur atau habuk, tetapi tanda air adalah yang paling biasa.",
+      "revisedText": "Tidak semestinya. Perubahan warna boleh melibatkan kelembapan dahulu atau sekarang, pemeluwapan, asap, kotoran atau keadaan lain. Rupa sahaja tidak menentukan punca."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "不一定。霉斑、油烟与积尘也会造成污渍，但水渍最常见。",
+      "revisedText": "不一定。变色可能与过去或现在的潮湿、冷凝、烟尘、污垢或其他情况有关。单凭外观无法确定原因。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "An active stain tends to grow, darken or spread after rain or heavy use. If it feels damp or smells musty, the moisture is probably still there.",
+      "revisedText": "Changes in size or colour are useful to report but do not confirm an active leak or its source. Do not touch a damaged ceiling or wet electrical equipment; seek assessment."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "Jika ia membesar atau menjadi lebih gelap selepas hujan, atau terasa lembap, ia masih aktif.",
+      "revisedText": "Perubahan saiz atau warna boleh dilaporkan tetapi tidak mengesahkan kebocoran atau sumbernya. Jangan sentuh siling rosak atau peralatan elektrik basah; dapatkan penilaian."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "如果雨后颜色变深、范围变大，或摸起来潮湿，就代表它仍在活动。",
+      "revisedText": "大小或颜色变化值得报告，但不能确定是否仍在漏水或其来源。不要触碰受损天花板或潮湿电气设备；请寻求评估。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "If the stain is properly treated and sealed and the moisture source is stopped, it should not show through. That is why we treat the cause, not just the surface.",
+      "revisedText": "No result can be guaranteed. Discuss the findings, suitable treatment, drying and follow-up with a qualified professional."
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "How We Treat Ceiling Stains",
+      "revisedText": "How Ceiling Stains Can Be Assessed"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "Tompok siling dirawat di Kuala Lumpur & Selangor dengan mengesan punca kelembapan dan menutup tompok dengan betul. Punca dan penyelesaian.",
+      "revisedText": "Tompok siling di Kuala Lumpur & Selangor? Ketahui tanda bahaya, kemungkinan punca dan penilaian yang sesuai."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "ceiling-stains",
+      "previousText": "在吉隆坡与雪兰莪处理天花污渍：找出潮湿源头并做封渍处理。了解成因、警示迹象与解决方式。",
+      "revisedText": "吉隆坡与雪兰莪天花板污渍？了解危险迹象、可能原因及适当评估。"
+    }
+  ]
+}
