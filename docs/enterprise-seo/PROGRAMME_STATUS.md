@@ -1,5 +1,7 @@
 # SEO programme status and next production batches
 
+**Historical snapshot:** For the latest branch pre-publication blockers, local audit results and the new offline preflight, see `PUBLICATION_PREFLIGHT.md`. The older numbers and phase descriptions below are not live state.
+
 Snapshot: 2026-12-09. Counts below describe the local working branch, not the live site or Google index. Refresh the commands listed below before relying on them later.
 
 ## Where the 2,000+ goal stands

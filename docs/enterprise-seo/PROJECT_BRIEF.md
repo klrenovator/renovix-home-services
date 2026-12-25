@@ -107,3 +107,5 @@ See `BASELINE_AUDIT.md` for evidence and immediate next actions. Update the chan
 - Reviewed gate-hinge and ceramic/porcelain overlap; revised six EN/MS/ZH gate excerpts with cautious safety and diagnostic wording, retaining originals. Specialist and language review pending; no deployment.
 
 - Reviewed condo approval/bathroom overlap and revised 15 EN/MS/ZH existing-guide excerpts to avoid blanket approval, common-property and deposit-deduction assumptions. Local legal and language review remain pending; no deployment.
+
+- Subsequent branch: added an offline consolidated publication preflight and local audit handoff; no new route, sitemap migration, approval or production indexing integration. See `PUBLICATION_PREFLIGHT.md`.
