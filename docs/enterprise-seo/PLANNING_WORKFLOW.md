@@ -2,6 +2,10 @@
 
 This is an **initial editorial tool**, not a CMS, website page generator, production publication gate, live dashboard or Search Console integration. It does not change routes, sitemaps, canonicals, hreflang or indexing. The existing site continues using its existing registries and checks. Decisions recorded here do not automatically affect the website.
 
+## Release preflight
+
+`npm run seo:release-preflight` reports additional offline blockers across reviews, source-linked intent evidence, related overlap and route reconciliation. It is not a production gate and does not authenticate approvals or verify evidence. See `PUBLICATION_PREFLIGHT.md` for inputs, strict mode, limitations and remaining requirements.
+
 ## Run
 
 - `npm run seo:planning` — validate `data/seo-planning/opportunities.json` and print an inventory-only dashboard. A zero indexed count means no record in this planning inventory has recorded indexing evidence; it is not a statement about the website's Google index.

@@ -18,6 +18,7 @@
 import { readFileSync, readdirSync, statSync } from "node:fs";
 import { join, relative } from "node:path";
 import { fileURLToPath } from "node:url";
+import { findForbiddenHoursClaims } from "../lib/qa/business-hours-claims.mjs";
 
 const ROOT = join(fileURLToPath(new URL(".", import.meta.url)), "..");
 
@@ -52,21 +53,6 @@ const SOURCE_DIRS = ["app", "components", "data", "i18n", "lib"];
 const SOURCE_EXTENSIONS = new Set([".ts", ".tsx"]);
 const SITE_FILE = "data/site.ts";
 const SCHEMA_FILE = "components/seo/schema.ts";
-
-/**
- * Strings that would claim hours or capabilities the business never stated.
- * ("Open every day" is NOT forbidden: the owner supplied it on 2026-10-15.
- * Round-the-clock / emergency availability has never been supplied.)
- */
-const FORBIDDEN_HOURS_CLAIMS = [
-  "24/7",
-  "24 hours",
-  "24-hour",
-  "open 24",
-  "around the clock",
-  "overnight service",
-  "emergency service",
-];
 
 /** Business-contact placeholders from the pre-Phase-10 era. */
 const FORBIDDEN_PLACEHOLDERS = [
@@ -235,10 +221,8 @@ for (const email of foundEmails) {
 /* ------------------------------------------------------------------ */
 for (const [file, text] of sourceText) {
   if (relative(ROOT, file) === SITE_FILE) continue; // site.ts comments only
-  for (const phrase of FORBIDDEN_HOURS_CLAIMS) {
-    if (text.includes(phrase)) {
-      fail(`Conflicting opening-hours claim "${phrase}" in ${relative(ROOT, file)}.`);
-    }
+  for (const phrase of findForbiddenHoursClaims(text)) {
+    fail(`Potential conflicting opening-hours claim "${phrase}" in ${relative(ROOT, file)}.`);
   }
 }
 
@@ -296,4 +280,4 @@ if (errors.length > 0) {
   process.exit(1);
 }
 
-console.log("\nPASS — no conflicting, placeholder or invented business information found.");
+console.log("\nPASS — selected mechanical checks found no conflicting or placeholder business information. Human verification is still required.");
