@@ -73,8 +73,7 @@ export function ProblemPage({ problem, lang }: ProblemPageProps) {
         name={problem.name}
         lang={lang}
       />
-      {/* Phase 30 — photographed proof: projects whose mapped scope declares
-          this problem. Omitted entirely when no such project exists. */}
+      {/* Related-service project links are navigational, not problem-specific proof. */}
       <ProblemProjectsSection problem={problem} lang={lang} />
       <ProblemProcessSection problem={problem} lang={lang} />
       <PropertyTypesSection problem={problem} lang={lang} />

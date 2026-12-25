@@ -286,10 +286,10 @@ export const ceilingProblems: ProblemDetail[] = [
       "Water damage on a ceiling in Kuala Lumpur & Selangor — stains, bubbling, sagging and leaking roofs or pipes. Learn the causes, warning signs, repair solutions and when to call a professional.",
     h1: "Water-Damaged Ceiling",
     subtitle:
-      "Water damage on a ceiling signals a leak above. Renovix finds the source, repairs the damage and stops it recurring.",
+      "Ceiling stains or dampness can have several causes. Keep clear of sagging or bulging areas and water near electrical equipment; seek urgent professional assessment. If there is immediate danger, leave and contact emergency services.",
     whatItMeans: [
-      "A water-damaged ceiling is one that has been affected by water coming from above — from a leaking roof, a burst or leaking pipe, a plumbing fixture above, or water pooling on the ceiling slab. The damage can show as a yellow-brown stain, bubbling or peeling paint, a soft or spongy patch, or in the worst case a sagging or dropping section. Because the ceiling hides the space above it, a small stain can be the first visible sign of a bigger leak.",
-      "Water damage should be addressed quickly for two reasons. First, the leak itself can damage the structure, wiring and the ceiling board. Second, the longer the water sits, the more it spreads and the more expensive the repair becomes. In a multi-storey home or a condominium, a ceiling leak may also come from the unit above or from the roof, so tracing the source accurately is essential.",
+      "Staining, peeling paint or visible damage may be associated with current or past moisture, condensation or other conditions. Appearance alone does not establish the source or whether a leak is active.",
+      "A sagging or bulging ceiling may fall without warning. Do not stand below, touch, pierce or support it, or enter the affected area to retrieve belongings. Water near electrical equipment is also hazardous; keep clear and arrange appropriate professional help.",
     ],
     commonCauses: [
       "A leaking or damaged roof allowing rainwater through.",
@@ -307,24 +307,24 @@ export const ceilingProblems: ProblemDetail[] = [
     ],
     solutions: [
       {
-        title: "Locate and stop the leak",
+        title: "Assess possible moisture sources",
         description:
-          "We trace the moisture back to the source — a roof, pipe or fixture — and coordinate the repair before touching the ceiling.",
+          "A suitably qualified professional should assess the hazard, safe access and possible sources; hidden conditions may require further investigation.",
       },
       {
         title: "Repair the damaged ceiling",
         description:
-          "The affected board is cut out and replaced, or repaired if the damage is limited, then finished.",
+          "Repair or replacement depends on the professional assessment, materials and support. Do not attempt work yourself; agree the scope and costs in writing.",
       },
       {
         title: "Address any mould",
         description:
-          "If the damp area has developed mould, we treat it as part of the repair to keep the room healthy.",
+          "Do not disturb suspected mould. Discuss exposure concerns and whether a qualified mould remediation specialist is needed.",
       },
       {
         title: "Refinish and repaint",
         description:
-          "The repaired ceiling is finished and repainted so it is clean and even.",
+          "Discuss drying, finish limitations and whether painting is included in the written quotation.",
       },
     ],
     whenToCall: [
@@ -334,59 +334,59 @@ export const ceilingProblems: ProblemDetail[] = [
       "You need the source traced — especially if it may come from a neighbouring unit.",
     ],
     relatedServiceNote:
-      "Water-damaged ceiling repair is handled by our ceiling team, coordinating with waterproofing and plumbing to fix the source.",
-    processTitle: "How We Repair a Water-Damaged Ceiling",
+      "The cause may require ceiling, structural, roofing, plumbing or electrical expertise. Confirm appropriate professionals, permissions, scope and costs in writing.",
+    processTitle: "How Ceiling Moisture Can Be Assessed",
     processIntro:
-      "Repairing a water-damaged ceiling starts with the source. Here is the approach.",
+      "Keep clear of hazards until a suitably qualified professional assesses the area and establishes a safe plan. Work depends on the findings.",
     processSteps: [
       {
         title: "Trace the water source",
         description:
-          "We identify where the water is coming from before any ceiling work is done.",
+          "Assess the immediate risks, safe access and possible moisture sources; further investigation may be needed.",
       },
       {
-        title: "Stop the leak",
+        title: "Discuss the findings",
         description:
-          "We coordinate the repair of the roof, pipe or fixture that is leaking.",
+          "Discuss the findings, necessary specialists and proposed sequence; structural concerns require appropriate professional assessment and approvals.",
       },
       {
         title: "Repair the ceiling",
         description:
-          "The damaged board is cut out and replaced, then finished flush.",
+          "If repair or replacement is recommended, confirm the materials, support, scope and cost in writing.",
       },
       {
         title: "Repaint the area",
         description:
-          "The repaired section is primed and repainted to match the ceiling.",
+          "Discuss drying, suitable finishes, colour-matching limits and whether painting is included.",
       },
     ],
     propertyTypesIntro:
-      "Water-damaged ceilings affect every property type. They are especially common in top-floor homes and condos with a unit or roof above.",
+      "Ceiling moisture concerns can occur in different property types. Shared areas or access to another unit may require permission and coordination.",
     faqs: [
       {
         question: "Why has a brown stain appeared on my ceiling?",
         answer:
-          "A brown or yellow stain is usually water marking from a leak above. It is worth finding the source, because the water will keep coming through and the damage will spread.",
+          "A stain may have several causes, including past or current moisture or condensation. Colour alone does not establish its source or whether a leak is active.",
       },
       {
         question: "Do I need to fix the leak or the ceiling first?",
         answer:
-          "The leak first. Repairing the ceiling while water is still coming through simply leads to repeat damage. We trace and stop the source, then repair the ceiling.",
+          "First keep clear of hazards and get a professional assessment. Discuss the moisture source, any necessary specialist work and the repair sequence before agreeing to work.",
       },
       {
         question: "Can a water-damaged ceiling be repaired without replacing it?",
         answer:
-          "If the damage is a small stain with a sound board, it can sometimes be treated and repainted. If the board is soft, bulging or sagging, it usually needs to be replaced.",
+          "Repair or replacement depends on a professional assessment of materials, support and moisture. Do not touch or stand beneath a sagging or bulging ceiling.",
       },
       {
         question: "Is a ceiling leak the responsibility of the unit above?",
         answer:
-          "It depends on where the leak originates and the building's rules. We can assess the source and advise on how to coordinate with the management or the other unit.",
+          "Responsibility depends on the findings, relevant rules and circumstances. Contact building management or the property owner and obtain necessary permissions; seek appropriate advice where responsibility is disputed.",
       },
       {
         question: "How quickly should I act on a ceiling leak?",
         answer:
-          "The sooner the better. A small stain can quickly become a sagging ceiling or a mould problem, and the source may worsen. Acting early limits the damage.",
+          "Seek prompt assessment. If the ceiling sags or bulges, keep clear and do not touch it; stay away from water near electrical equipment. For immediate danger, leave and contact emergency services.",
       },
     ],
     relatedProblems: [

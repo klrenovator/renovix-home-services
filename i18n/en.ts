@@ -467,9 +467,9 @@ export const en: Dictionary = {
     relatedProblemsDescription:
       "These issues frequently appear together in Kuala Lumpur and Selangor homes.",
     projectsEyebrow: "Our Work",
-    projectsTitle: "Project work connected to {name}",
+    projectsTitle: "Projects linked through services related to {name}",
     projectsDescription:
-      "Real photographed jobs from our portfolio whose scope genuinely covers this kind of problem.",
+      "These portfolio projects are linked through related services. The link does not establish that a project involved this specific problem.",
     ctaHeading: "Need help with {name} in Kuala Lumpur & Selangor?",
     ctaTitle: "Dealing with this problem at home?",
     ctaDescription:
