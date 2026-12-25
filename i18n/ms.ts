@@ -473,9 +473,9 @@ export const ms: Dictionary = {
     relatedProblemsDescription:
       "Masalah-masalah ini kerap berlaku bersama di rumah-rumah sekitar Kuala Lumpur dan Selangor.",
     projectsEyebrow: "Kerja Kami",
-    projectsTitle: "Kerja projek yang berkaitan dengan {name}",
+    projectsTitle: "Projek yang dipaut melalui perkhidmatan berkaitan {name}",
     projectsDescription:
-      "Projek sebenar bergambar daripada portfolio kami yang skop kerjanya benar-benar merangkumi jenis masalah ini.",
+      "Projek portfolio ini dipaut melalui perkhidmatan berkaitan. Pautan itu tidak mengesahkan bahawa projek tersebut melibatkan masalah khusus ini.",
     ctaHeading: "Perlukan bantuan untuk {name} di Kuala Lumpur & Selangor?",
     ctaTitle: "Menghadapi masalah ini di rumah?",
     ctaDescription:

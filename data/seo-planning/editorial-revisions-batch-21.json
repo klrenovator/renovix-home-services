@@ -1,0 +1,35 @@
+{
+  "status": "pending business and professional language review",
+  "revisions": [
+    {
+      "sourceFile": "i18n/en.ts",
+      "previousText": "Project work connected to {name}",
+      "revisedText": "Projects linked through services related to {name}"
+    },
+    {
+      "sourceFile": "i18n/en.ts",
+      "previousText": "Real photographed jobs from our portfolio whose scope genuinely covers this kind of problem.",
+      "revisedText": "These portfolio projects are linked through related services. The link does not establish that a project involved this specific problem."
+    },
+    {
+      "sourceFile": "i18n/ms.ts",
+      "previousText": "Kerja projek yang berkaitan dengan {name}",
+      "revisedText": "Projek yang dipaut melalui perkhidmatan berkaitan {name}"
+    },
+    {
+      "sourceFile": "i18n/ms.ts",
+      "previousText": "Projek sebenar bergambar daripada portfolio kami yang skop kerjanya benar-benar merangkumi jenis masalah ini.",
+      "revisedText": "Projek portfolio ini dipaut melalui perkhidmatan berkaitan. Pautan itu tidak mengesahkan bahawa projek tersebut melibatkan masalah khusus ini."
+    },
+    {
+      "sourceFile": "i18n/zh.ts",
+      "previousText": "与{name}相关的工程实绩",
+      "revisedText": "通过{name}相关服务关联的项目"
+    },
+    {
+      "sourceFile": "i18n/zh.ts",
+      "previousText": "来自我们作品集的真实拍摄工程，其工作范围确实涵盖此类问题。",
+      "revisedText": "这些作品集项目通过相关服务关联。此关联并不能证明项目涉及这一具体问题。"
+    }
+  ]
+}

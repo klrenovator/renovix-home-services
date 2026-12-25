@@ -19,16 +19,8 @@ type ProblemProjectsSectionProps = {
 const MAX_PROJECTS = 6;
 
 /**
- * Phase 30 — project proof on problem guides (the Problem → Project edge).
- *
- * Project pages have linked to their related problem guides since Phase 21,
- * but the problem guides never linked back to photographed work. This section
- * closes that direction with the exact inverse of `ProjectProblemsSection`:
- * a project appears here only when a sub-service mapped to it declares this
- * problem in its own `relatedProblems` (Phase 19 registry). Problems whose
- * resolving scopes have no photographed work yet render nothing — the section
- * is omitted rather than borrowing projects from a parent service, the same
- * honesty rule the sub-service pages follow.
+ * Navigational project links derived from related sub-services. An association
+ * is not evidence that a project experienced or fixed the specific problem.
  */
 export function ProblemProjectsSection({
   problem,

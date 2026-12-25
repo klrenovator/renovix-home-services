@@ -604,12 +604,12 @@ for (const [category, count] of [...byCategory.entries()].sort()) {
   console.log(`  ${category}: ${count}`);
 }
 
-console.log("\nSub-service → project proof (genuine mappings only):");
+console.log("\nSub-service → project registry links (not independently verified):");
 for (const [slug, list] of [...projectsBySubService.entries()].sort()) {
   console.log(`  ✔ ${slug} (${subServices.get(slug)}): ${list.join(", ")}`);
 }
 
-console.log("\nSub-services with no genuinely matching project (section omitted on page):");
+console.log("\nSub-services with no mapped project (section omitted on page):");
 if (subServicesWithoutProjects.length === 0) {
   console.log("  (none)");
 } else {
@@ -618,7 +618,7 @@ if (subServicesWithoutProjects.length === 0) {
   }
 }
 
-console.log("\nServices with no real project (project section omitted on page):");
+console.log("\nServices with no mapped project (project section omitted on page):");
 if (servicesWithoutProjects.length === 0) {
   console.log("  (none)");
 } else {
@@ -632,7 +632,7 @@ const problemEdgeCount = [...projectsByProblem.values()].reduce(
   0,
 );
 console.log(
-  `\nProblem → project proof (Phase 30): ${projectsByProblem.size} problem guides link to ${problemEdgeCount} project edges`,
+  `\nProblem → project related-service associations (not problem-specific proof): ${projectsByProblem.size} problem guides link to ${problemEdgeCount} project edges`,
 );
 for (const [slug, list] of [...projectsByProblem.entries()].sort()) {
   console.log(`  ✔ ${slug}: ${list.join(", ")}`);
