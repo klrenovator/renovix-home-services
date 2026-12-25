@@ -1,0 +1,377 @@
+{
+  "status": "pending structural safety, business and professional language review",
+  "revisions": [
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "A sagging ceiling is a safety warning. Renovix finds why the ceiling is drooping and repairs or replaces it before it fails.",
+      "revisedText": "A sagging ceiling may fall without warning. Keep people away, do not stand underneath or touch it, and seek urgent professional assessment. If there is immediate danger, leave the area and contact emergency services."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "Siling yang melendut ialah amaran keselamatan. Renovix mencari puncanya dan membaiki atau menggantikan siling sebelum ia gagal.",
+      "revisedText": "Siling melendut boleh gugur tanpa amaran. Jauhkan orang, jangan berdiri di bawah atau menyentuhnya, dan dapatkan penilaian profesional segera. Jika ada bahaya segera, tinggalkan kawasan itu dan hubungi perkhidmatan kecemasan."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "天花下垂是安全警讯。Renovix 会找出原因，在它失效之前完成修复或更换。",
+      "revisedText": "下垂的天花板可能毫无预警地掉落。让人员远离，不要站在下方或触碰，尽快寻求专业评估。如有即时危险，请离开并联系紧急服务。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "A sagging ceiling is one that droops, bows or dips visibly below its normal level. This is different from a small crack: it is a change in the shape of the ceiling, and it is usually a sign that the board or its support is failing. Sagging can affect a small patch or a whole section, and it should be taken seriously because a ceiling that sags can continue to drop until a section falls.",
+      "revisedText": "A ceiling that visibly bows or droops may have compromised material or support and could fall. Its cause and risk cannot be determined from appearance alone. Keep clear and do not attempt to support, pierce or inspect it yourself."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "Siling melendut ialah siling yang turun, membonjol atau melentur di bawah aras asalnya. Ia berbeza daripada retak kecil kerana bentuk siling itu sendiri sudah berubah.",
+      "revisedText": "Siling yang jelas melendut atau membonjol mungkin mempunyai bahan atau sokongan yang rosak dan boleh gugur. Punca dan risikonya tidak dapat ditentukan daripada rupa sahaja. Jauhi kawasan itu dan jangan cuba menyokong, menebuk atau memeriksanya sendiri."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "天花下垂是指天花明显低于原本的水平线，出现下坠、弯曲或凹陷。这与小裂缝不同——天花本身的形状已经改变。",
+      "revisedText": "明显弯曲或下垂的天花板可能存在材料或支撑受损，并可能掉落。单凭外观无法确定原因和风险。请远离，不要自行支撑、刺穿或检查。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "The most common causes of a sagging ceiling are water pooling on top of the board or behind it, a board that is unsupported over a span, or an old ceiling whose fixing has weakened. In a home with a roof leak, water can soak into the joists and board, increasing its weight and causing it to droop. A sagging ceiling should be assessed rather than left, especially if it is accompanied by a water stain or a bulge.",
+      "revisedText": "Possible causes include moisture damage, weakened fixings or support, and additional loads. Do not enter the affected area to check for water or retrieve belongings. A suitably qualified professional should assess it urgently."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "Lendutan bermakna papan atau sokongannya sedang gagal. Ia patut diambil serius kerana bahagian yang melendut boleh terus turun sehingga gugur.",
+      "revisedText": "Kemungkinan punca termasuk kerosakan lembapan, pengikat atau sokongan yang lemah, dan beban tambahan. Jangan masuk ke kawasan terjejas untuk memeriksa air atau mengambil barang. Dapatkan penilaian segera oleh profesional yang sesuai."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "下垂意味着板材或其支撑正在失效。它可能继续下沉，直到局部掉落，因此必须认真对待。",
+      "revisedText": "可能原因包括受潮损坏、固定件或支撑变弱以及额外荷载。不要进入受影响区域查看积水或取回物品。应尽快由合适的专业人员评估。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "We check what is causing the sag — water, support, or age — and how much of the ceiling is affected.",
+      "revisedText": "A suitably qualified professional should assess the risk, possible causes and safe access; hidden conditions may require further investigation."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "Kami memeriksa keluasan lendutan dan keadaan sokongan di atas.",
+      "revisedText": "Profesional yang sesuai perlu menilai risiko, kemungkinan punca dan akses selamat; keadaan tersembunyi mungkin memerlukan siasatan lanjut."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "检查下垂范围以及上方支撑的状况。",
+      "revisedText": "应由合适的专业人员评估风险、可能原因和安全作业条件；隐蔽情况可能需要进一步调查。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "Where a leak is the cause, we coordinate with waterproofing or plumbing to stop it before the ceiling is repaired.",
+      "revisedText": "If water is involved, discuss the findings and whether plumbing, roofing or other specialists are needed. Do not approach water near electrical equipment."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "Kebocoran dikesan dan dihentikan sebelum pembaikan siling.",
+      "revisedText": "Jika air terlibat, bincangkan dapatan dan sama ada pakar paip, bumbung atau lain diperlukan. Jangan dekati air berhampiran peralatan elektrik."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "先找到并修复渗漏，再动天花。",
+      "revisedText": "如涉及水，请讨论检查结果及是否需要水管、屋顶或其他专业人员。不要靠近电气设备附近的水。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "A small sag may be fixed by reinforcing the board; a large or water-damaged sag usually needs the section replaced.",
+      "revisedText": "Repair or replacement depends on the assessment, materials and support condition. Do not attempt either yourself; agree the scope and costs in writing."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "Bahagian yang lemah dibuang dan papan baharu dipasang.",
+      "revisedText": "Pembaikan atau penggantian bergantung pada penilaian, bahan dan keadaan sokongan. Jangan cuba sendiri; sahkan skop dan kos secara bertulis."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "拆除失效部分，安装新板材。",
+      "revisedText": "维修还是更换取决于评估、材料及支撑状况。不要自行施工；请以书面确认范围和费用。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "The replacement ceiling is installed, finished and painted to match the rest of the room.",
+      "revisedText": "Discuss whether finishing and painting are included, along with colour-matching limits and any separate costs."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "Sambungan ditampal, diratakan dan dicat semula.",
+      "revisedText": "Bincangkan sama ada kerja kemasan dan cat termasuk dalam skop, batasan padanan warna dan sebarang kos berasingan."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "接缝处理、整平并重新上漆。",
+      "revisedText": "请讨论饰面和油漆是否包含在范围内、颜色匹配限制及额外费用。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "Sagging ceiling repair is a ceiling and partition job. Where a leak is the cause, we coordinate with waterproofing and plumbing.",
+      "revisedText": "The cause may require ceiling, structural, roofing, plumbing or electrical expertise. Confirm the right professionals, access permissions, scope and costs before work."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "Kerja ini dikendalikan oleh pasukan siling kami, dengan sokongan kerja paip atau kalis air jika air menjadi punca.",
+      "revisedText": "Puncanya mungkin memerlukan kepakaran siling, struktur, bumbung, paip atau elektrik. Sahkan profesional yang sesuai, kebenaran akses, skop dan kos sebelum kerja."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "由天花团队负责；若源头是渗水，会配合水管或防水工程。",
+      "revisedText": "原因可能涉及天花、结构、屋顶、水管或电气专业。施工前请确认合适的专业人员、出入许可、范围及费用。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "A sagging ceiling needs the cause addressed and the board made sound. Here is the process.",
+      "revisedText": "Keep clear until a suitably qualified professional has assessed the area and established a safe plan. The appropriate work depends on the findings."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "Keselamatan dahulu: kawasan yang melendut diperiksa sebelum sebarang kerja bermula.",
+      "revisedText": "Jauhi kawasan itu sehingga profesional yang sesuai menilai keadaan dan menyediakan pelan selamat. Kerja yang sesuai bergantung pada dapatan."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "安全优先：动工前先确认下垂区域的状况。",
+      "revisedText": "请远离该区域，直到合适的专业人员完成评估并制定安全方案。合适的施工取决于检查结果。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "We inspect the sag, its extent and likely cause, including any water or support problems.",
+      "revisedText": "The professional should evaluate immediate risks, access and possible causes without requiring occupants to enter the affected area."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "Kami menyemak keluasan lendutan dan keadaan rangka.",
+      "revisedText": "Profesional perlu menilai risiko segera, akses dan kemungkinan punca tanpa meminta penghuni masuk ke kawasan terjejas."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "检查下垂范围与龙骨状况。",
+      "revisedText": "专业人员应评估即时风险、作业条件及可能原因，不应要求住户进入受影响区域。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "We fix any water source or support issue before replacing the ceiling.",
+      "revisedText": "Discuss the findings, necessary specialists and proposed sequence; structural concerns require appropriate professional assessment and approvals."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "Kebocoran atau sokongan yang gagal diselesaikan dahulu.",
+      "revisedText": "Bincangkan dapatan, pakar yang diperlukan dan urutan kerja; kebimbangan struktur memerlukan penilaian profesional serta kelulusan yang sesuai."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "先解决渗漏或失效的支撑。",
+      "revisedText": "请讨论检查结果、所需专业人员和施工顺序；如涉及结构问题，应取得适当专业评估及批准。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "The sagging board is removed and replaced with new, properly supported board.",
+      "revisedText": "If replacement is recommended, confirm the materials, support, scope and costs in writing before agreeing to work."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "Papan yang rosak dibuang dan diganti dengan sokongan betul.",
+      "revisedText": "Jika penggantian disyorkan, sahkan bahan, sokongan, skop dan kos secara bertulis sebelum bersetuju dengan kerja."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "拆除受损板材，按正确支撑安装新板。",
+      "revisedText": "如建议更换，请在同意施工前以书面确认材料、支撑、范围及费用。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "The new ceiling is finished and painted to blend with the room.",
+      "revisedText": "Confirm whether finishing, painting and cleanup are included, and discuss any colour-matching limitations."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "Permukaan diratakan, dicat dan tapak dibersihkan.",
+      "revisedText": "Sahkan sama ada kemasan, cat dan pembersihan termasuk dalam skop, serta bincangkan batasan padanan warna."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "整平上漆并清理现场。",
+      "revisedText": "请确认饰面、油漆及清理是否包含在范围内，并讨论颜色匹配限制。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "Sagging ceilings are most common in older homes and areas with a history of roof leakage, across all property types.",
+      "revisedText": "Sagging can occur in different property types. Shared areas or access to another unit may require permission and coordination."
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "A visibly sagging ceiling should be addressed promptly. It can continue to drop, and if water is involved it can fail suddenly. It is best to have it assessed.",
+      "revisedText": "A sagging ceiling can fall without warning. Keep people away; do not go underneath, touch it or retrieve belongings. Leave the area and contact emergency services if there is immediate danger, and seek urgent professional assessment."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "Ia perlu diperiksa segera. Elakkan kawasan di bawahnya dan alihkan barang sehingga ia diperiksa.",
+      "revisedText": "Siling melendut boleh gugur tanpa amaran. Jauhkan orang; jangan masuk ke bawahnya, sentuh atau ambil barang. Tinggalkan kawasan itu dan hubungi perkhidmatan kecemasan jika ada bahaya segera, serta dapatkan penilaian profesional segera."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "应尽快检查。在检查前请避开下方区域，并把物品移开。",
+      "revisedText": "下垂的天花板可能毫无预警地掉落。让人员远离；不要走到下方、触碰或取回物品。如有即时危险，请离开并联系紧急服务，同时尽快寻求专业评估。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "The most common cause is water pooling on or behind the board. It can also be from a board that is unsupported over too long a span, or an old ceiling with weakened fixings.",
+      "revisedText": "Possible causes include moisture damage, weakened support or added loads. Appearance alone does not establish the cause; keep clear and seek urgent professional assessment."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "Paling kerap air daripada kebocoran, papan yang lemah, atau pengikat dan sokongan yang sudah gagal.",
+      "revisedText": "Kemungkinan punca termasuk kerosakan lembapan, sokongan lemah atau beban tambahan. Rupa sahaja tidak menentukan punca; jauhi kawasan itu dan dapatkan penilaian profesional segera."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "最常见的是渗水、板材变软，或固定件与支撑已经失效。",
+      "revisedText": "可能原因包括受潮损坏、支撑变弱或额外荷载。单凭外观无法确定原因；请远离并尽快寻求专业评估。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "A small sag from a minor support issue can sometimes be repaired and reinforced. A larger or water-damaged sag usually needs the section replaced.",
+      "revisedText": "The choice depends on a professional assessment of the materials and support. Keep clear and do not attempt to reinforce or replace it yourself."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "Lendutan kecil kadangkala boleh disokong semula, tetapi papan yang sudah lembut atau rosak air lebih selamat diganti.",
+      "revisedText": "Pilihan bergantung pada penilaian profesional terhadap bahan dan sokongan. Jauhi kawasan itu dan jangan cuba menyokong atau menggantikannya sendiri."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "轻微下垂有时可以重新支撑，但已经变软或受潮的板材，更换更安全。",
+      "revisedText": "选择取决于专业人员对材料及支撑的评估。请远离，不要自行支撑或更换。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "Often yes. As the board weakens or more water pools, the sag tends to worsen. That is why it is best to address it rather than wait.",
+      "revisedText": "It may worsen or fall without warning, but timing cannot be predicted from appearance. Keep clear and seek urgent assessment; contact emergency services if there is immediate danger."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "Ya, jika puncanya masih ada. Papan yang lembap akan terus turun sehingga sebahagiannya gugur.",
+      "revisedText": "Ia boleh bertambah teruk atau gugur tanpa amaran, tetapi masanya tidak dapat diramal daripada rupa. Jauhi kawasan itu dan dapatkan penilaian segera; hubungi perkhidmatan kecemasan jika ada bahaya segera."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "若源头仍在，会。受潮的板材会持续下沉，直到局部掉落。",
+      "revisedText": "情况可能恶化或毫无预警地掉落，但无法单凭外观预测时间。请远离并尽快评估；如有即时危险，请联系紧急服务。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "Yes. A bathroom ceiling is exposed to humidity and, in some units, a leaking pipe or shower above. Sagging there often signals water intrusion that should be checked.",
+      "revisedText": "Treat any sagging ceiling as a potential falling hazard. Keep clear, do not approach water near electrical equipment, and seek urgent professional assessment."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "Siling melendut diperiksa dan dibaiki di Kuala Lumpur & Selangor sebelum ia gugur. Punca, tanda amaran dan penyelesaian.",
+      "revisedText": "Siling melendut di Kuala Lumpur & Selangor? Jauhi kawasan terjejas dan dapatkan penilaian profesional segera."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "在吉隆坡与雪兰莪检查并修复下垂的天花，赶在掉落之前处理。了解成因、警示迹象与解决方式。",
+      "revisedText": "吉隆坡与雪兰莪天花板下垂？请远离受影响区域，尽快寻求专业评估。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "Fix the water source",
+      "revisedText": "Discuss possible moisture sources"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "Hentikan punca air",
+      "revisedText": "Bincangkan kemungkinan sumber air"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "止住水源",
+      "revisedText": "讨论可能的水分来源"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "Replace the affected section",
+      "revisedText": "Discuss repair or replacement"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "Ganti bahagian terjejas",
+      "revisedText": "Bincangkan pembaikan atau penggantian"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "更换受影响部位",
+      "revisedText": "讨论维修或更换"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "sagging-ceiling",
+      "previousText": "How We Fix a Sagging Ceiling",
+      "revisedText": "How a Sagging Ceiling Can Be Assessed"
+    }
+  ]
+}
