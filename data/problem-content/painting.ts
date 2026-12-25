@@ -286,17 +286,17 @@ export const paintingProblems: ProblemDetail[] = [
       "Mould on walls in Kuala Lumpur & Selangor — what it means, common causes, warning signs, treatment and prevention solutions, and when to call a painting and waterproofing professional.",
     h1: "Mouldy Walls",
     subtitle:
-      "Mould on walls is a damp problem, not a paint problem. Renovix treats the mould and addresses the moisture that feeds it.",
+      "Suspected mould may indicate a moisture problem. Avoid disturbing affected material and seek an assessment before deciding on cleaning or repairs.",
     whatItMeans: [
-      "Mould on a wall is dark, fuzzy growth that appears where there is persistent moisture and poor ventilation. It often shows as black, green or white patches on a wall, ceiling or corner, and is frequently accompanied by a musty smell. Mould thrives in the warm, humid climate of Kuala Lumpur, especially in bathrooms, kitchens, and rooms with poor airflow or recurring condensation.",
-      "Mould is more than a cosmetic issue. It is a sign that there is moisture in the wall or on the surface that is not drying out, whether from condensation, a leak, rising damp or a lack of waterproofing. Treating the mould with a cleaner alone will not stop it returning, because the moisture that feeds it remains. A lasting fix addresses the source of the damp and uses the right anti-mould paint or treatment.",
+      "Suspected mould can appear as patches or be accompanied by a musty smell, but colour or appearance alone cannot identify the material or moisture source. Condensation, leaks and other conditions may need investigation.",
+      "Moisture and mould concerns should be assessed, not simply covered with paint. The appropriate response depends on the conditions and extent; a coating alone does not address the moisture source and no permanent result can be guaranteed.",
     ],
     commonCauses: [
       "Poor ventilation and trapped humidity in bathrooms, kitchens and bedrooms.",
       "Condensation on cold walls that stays damp for long periods.",
       "A concealed leak from plumbing, a roof or a wall cavity.",
       "Rising damp from the ground in a home without a damp course.",
-      "Aircond or drying clothes creating moisture that cannot escape.",
+      "Indoor moisture sources and ventilation conditions that can contribute to condensation.",
       "Painting over a surface that was still damp, trapping moisture behind the paint.",
     ],
     warningSigns: [
@@ -309,22 +309,22 @@ export const paintingProblems: ProblemDetail[] = [
       {
         title: "Identify the moisture source",
         description:
-          "We investigate whether the mould is from condensation, a leak or rising damp, so the fix targets the cause.",
+          "Assess visible symptoms and possible moisture sources within safe, permitted access; further investigation may be needed.",
       },
       {
         title: "Treat and clean the surface",
         description:
-          "The mould is treated and cleaned, and any affected paint or plaster is prepared before repainting.",
+          "Discuss the extent, affected materials, exposure concerns and whether a qualified mould remediation specialist is needed before work is agreed.",
       },
       {
-        title: "Use anti-mould paint",
+        title: "Consider suitable finishes",
         description:
-          "We repaint treated areas with a moisture-resistant and anti-mould coating suited to humid interiors.",
+          "A coating is not a substitute for addressing moisture or appropriate remediation. Discuss suitability, limitations and product instructions after assessment.",
       },
       {
         title: "Fix the underlying damp",
         description:
-          "Where a leak or rising damp is the cause, we coordinate with waterproofing and plumbing to stop it.",
+          "Depending on the findings, plumbing, ventilation, waterproofing or other specialist work may be needed. Confirm responsibilities and costs in writing.",
       },
     ],
     whenToCall: [
@@ -334,59 +334,59 @@ export const paintingProblems: ProblemDetail[] = [
       "You have a health concern and the mould is spreading.",
     ],
     relatedServiceNote:
-      "Mould treatment is handled by our painting team, working with waterproofing where a damp source is the cause.",
-    processTitle: "How We Treat Mouldy Walls",
+      "Assess the moisture and affected materials before choosing work. Confirm specialist involvement, access permissions, scope and separate costs in writing.",
+    processTitle: "How Suspected Mould Can Be Assessed",
     processIntro:
-      "Treating mould means removing it and stopping the moisture that feeds it. Here is the approach.",
+      "The approach depends on the extent, affected materials and moisture source. Discuss exposure precautions, scope, limitations and follow-up with a suitable professional.",
     processSteps: [
       {
         title: "Check the damp source",
         description:
-          "We look at the room, the ventilation and any signs of a leak to find why the wall is staying damp.",
+          "Assess visible conditions and possible moisture sources with safe, permitted access; concealed conditions may require further investigation.",
       },
       {
         title: "Treat the mould",
         description:
-          "The mould is treated and the affected surface cleaned and prepared.",
+          "Discuss whether specialist assessment or remediation is appropriate and how exposure will be controlled.",
       },
       {
         title: "Repair and prime",
         description:
-          "Any damaged plaster is repaired and the surface primed to accept the new finish.",
+          "Discuss the affected materials, repair options, drying and whether surface restoration is included in the written scope.",
       },
       {
-        title: "Repaint with anti-mould paint",
+        title: "Consider a suitable finish",
         description:
-          "A moisture-resistant, anti-mould coating is applied so the surface resists future growth.",
+          "If a coating is suitable after assessment and remediation, confirm product instructions and limitations; it does not guarantee against recurrence.",
       },
     ],
     propertyTypesIntro:
-      "Mould is most common in bathrooms, kitchens and rooms with poor airflow across every property type.",
+      "Suspected mould can affect different property types. Shared walls and access to other areas may require permission and coordination.",
     faqs: [
       {
         question: "Does bleaching mould fix the problem?",
         answer:
-          "A cleaner can remove the visible mould, but it will often return if the moisture is still there. Addressing the damp source and using an anti-mould finish gives a lasting result.",
+          "Bleach or a coating alone does not resolve the underlying moisture issue and no permanent result is guaranteed. Avoid disturbing affected materials; discuss appropriate assessment and remediation with a suitable professional.",
       },
       {
         question: "Why does mould grow in one specific corner?",
         answer:
-          "A specific corner is often where condensation, a leak or poor airflow is concentrated. We look at the position to find the moisture source.",
+          "A corner may be affected for several reasons, including condensation or a leak. Position alone does not establish the source; further assessment may be needed.",
       },
       {
         question: "Is mould dangerous to health?",
         answer:
-          "Mould can cause or worsen allergies and respiratory irritation, especially for sensitive people. It is worth dealing with promptly and at the source.",
+          "Mould exposure can cause or worsen allergic and respiratory symptoms, particularly in sensitive people. For health concerns, speak to a healthcare professional; seek emergency care for severe symptoms.",
       },
       {
         question: "Can mould be painted over?",
         answer:
-          "No. Painting over mould hides it but the moisture remains and the growth will continue beneath and reappear. The mould and its cause need to be treated first.",
+          "Paint can conceal the problem without addressing affected materials or moisture. Seek appropriate assessment and remediation before considering a finish.",
       },
       {
         question: "Will anti-mould paint stop all mould?",
         answer:
-          "Anti-mould paint helps resist growth, but it is not a substitute for fixing the moisture. Combined with good ventilation and treating the damp source, it is far more effective.",
+          "No coating guarantees that mould will not return. Discuss product suitability and limitations after moisture assessment and appropriate remediation.",
       },
     ],
     relatedProblems: [

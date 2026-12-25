@@ -136,20 +136,20 @@ export const translations: ProblemTranslations = {
     name: "Dinding Berkulat",
     title: "Renovix Home Services | Dinding Berkulat di KL & Selangor",
     metaDescription:
-      "Dinding berkulat dirawat di Kuala Lumpur & Selangor dengan menangani punca kelembapan dan menggunakan cat anti-kulat. Punca, tanda dan penyelesaian.",
+      "Dinding disyaki berkulat di Kuala Lumpur & Selangor? Ketahui tanda kelembapan, penilaian dan perkara yang perlu dibincangkan sebelum rawatan.",
     h1: "Dinding Berkulat",
     subtitle:
-      "Kulat pada dinding ialah masalah kelembapan, bukan masalah cat. Renovix merawat kulat dan menangani kelembapan yang menghidupkannya.",
+      "Kulat yang disyaki mungkin menunjukkan masalah kelembapan. Elakkan mengusik bahan terjejas dan dapatkan penilaian sebelum memilih pembersihan atau pembaikan.",
     whatItMeans: [
-      "Kulat pada dinding ialah pertumbuhan gelap dan berbulu yang muncul di tempat yang sentiasa lembap dan kurang pengudaraan. Ia biasanya kelihatan sebagai tompok hitam, hijau atau putih, selalunya disertai bau hapak.",
-      "Iklim panas dan lembap di Lembah Klang menjadikan kulat masalah biasa, terutamanya di bilik air, dapur dan bilik yang kurang aliran udara.",
+      "Kulat yang disyaki boleh kelihatan sebagai tompok atau disertai bau hapak, tetapi warna atau rupa sahaja tidak mengenal pasti bahan atau sumber kelembapan. Pemeluwapan, kebocoran dan keadaan lain mungkin perlu disiasat.",
+      "Masalah kelembapan dan kulat perlu dinilai, bukan sekadar ditutup dengan cat. Tindakan sesuai bergantung pada keadaan dan keluasan; salutan sahaja tidak menangani sumber kelembapan dan tiada hasil kekal dijamin.",
     ],
     commonCauses: [
       "Pengudaraan yang lemah dan kelembapan terperangkap.",
       "Kondensasi pada dinding sejuk yang kekal lembap.",
       "Kebocoran tersembunyi daripada paip, bumbung atau rongga dinding.",
       "Kelembapan naik dari lantai di rumah tanpa lapisan penghalang.",
-      "Menyidai pakaian di dalam rumah atau penghawa dingin yang menambah kelembapan.",
+      "Sumber kelembapan dalaman dan keadaan pengudaraan yang boleh menyumbang kepada pemeluwapan.",
       "Mengecat di atas permukaan yang masih lembap.",
     ],
     warningSigns: [
@@ -159,10 +159,10 @@ export const translations: ProblemTranslations = {
       "Kulat kembali tidak lama selepas dibersihkan.",
     ],
     solutions: [
-      { title: "Kenal pasti punca kelembapan", description: "Kami menyemak sama ada ia berpunca daripada kebocoran, kondensasi atau pengudaraan." },
-      { title: "Rawat dan bersihkan permukaan", description: "Kulat dibersihkan dan permukaan dirawat sebelum sebarang cat disapu." },
-      { title: "Gunakan cat anti-kulat", description: "Primer dan cat anti-kulat digunakan untuk melambatkan pertumbuhan semula." },
-      { title: "Baiki punca kelembapan", description: "Kebocoran atau kalis air yang gagal dibaiki supaya masalah tidak berulang." },
+      { title: "Kenal pasti punca kelembapan", description: "Nilai tanda dan kemungkinan sumber kelembapan dalam kawasan yang selamat dan dibenarkan; siasatan lanjut mungkin diperlukan." },
+      { title: "Rawat dan bersihkan permukaan", description: "Bincangkan keluasan, bahan terjejas, kebimbangan pendedahan dan sama ada pakar pemulihan kulat yang sesuai diperlukan sebelum kerja dipersetujui." },
+      { title: "Pertimbangkan kemasan yang sesuai", description: "Salutan bukan pengganti usaha menangani kelembapan atau pemulihan yang sesuai. Bincangkan kesesuaian, batasan dan arahan produk selepas penilaian." },
+      { title: "Baiki punca kelembapan", description: "Bergantung pada dapatan, kerja paip, pengudaraan, kalis air atau pakar lain mungkin diperlukan. Sahkan tanggungjawab dan kos secara bertulis." },
     ],
     whenToCall: [
       "Kulat kembali setiap kali selepas dibersihkan.",
@@ -171,20 +171,20 @@ export const translations: ProblemTranslations = {
       "Kulat semakin merebak dan anda bimbang tentang kesihatan penghuni.",
     ],
     relatedServiceNote:
-      "Kerja ini dikendalikan oleh pasukan cat kami bersama kerja kalis air apabila kelembapan datang daripada kebocoran.",
+      "Nilai kelembapan dan bahan terjejas sebelum memilih kerja. Sahkan penglibatan pakar, kebenaran akses, skop dan kos berasingan secara bertulis.",
     processTitle: "Cara Kami Merawat Dinding Berkulat",
-    processIntro: "Tanpa menyelesaikan kelembapan, kulat akan kembali walaupun selepas dicat semula.",
+    processIntro: "Pendekatan bergantung pada keluasan, bahan terjejas dan sumber kelembapan. Bincangkan langkah mengurangkan pendedahan, skop, batasan dan susulan dengan profesional yang sesuai.",
     processSteps: [
-      { title: "Semak punca kelembapan", description: "Kami memeriksa kebocoran, pengudaraan dan corak kondensasi." },
-      { title: "Rawat kulat", description: "Permukaan dibersihkan dan dirawat sehingga bersih." },
-      { title: "Baiki dan primer", description: "Plaster yang rosak dibaiki dan primer sesuai disapu." },
-      { title: "Cat dengan cat anti-kulat", description: "Lapisan akhir menggunakan cat yang direka untuk kawasan lembap." },
+      { title: "Semak punca kelembapan", description: "Nilai keadaan yang kelihatan dan kemungkinan sumber kelembapan dengan akses selamat dan dibenarkan; keadaan tersembunyi mungkin memerlukan siasatan lanjut." },
+      { title: "Rawat kulat", description: "Bincangkan sama ada penilaian atau pemulihan pakar sesuai dan bagaimana pendedahan akan dikawal." },
+      { title: "Baiki dan primer", description: "Bincangkan bahan terjejas, pilihan pembaikan, pengeringan dan sama ada pemulihan permukaan termasuk dalam skop bertulis." },
+      { title: "Pertimbangkan kemasan yang sesuai", description: "Jika salutan sesuai selepas penilaian dan pemulihan, sahkan arahan serta batasan produk; ia tidak menjamin masalah tidak berulang." },
     ],
     faqs: [
-      { question: "Cukupkah membersih kulat dengan peluntur?", answer: "Peluntur menghilangkan warna kulat di permukaan, tetapi tidak menyelesaikan kelembapan yang menghidupkannya. Kulat akan kembali jika punca tidak dirawat." },
-      { question: "Kenapa kulat tumbuh di satu sudut sahaja?", answer: "Sudut selalunya lebih sejuk dan kurang aliran udara, jadi kondensasi berkumpul di situ terlebih dahulu." },
-      { question: "Adakah kulat berbahaya kepada kesihatan?", answer: "Kulat boleh menjejaskan penghidap alahan dan masalah pernafasan. Kawasan yang luas patut dirawat dan puncanya diselesaikan." },
-      { question: "Boleh kulat ditutup dengan cat?", answer: "Tidak. Mengecat di atas kulat hanya menyembunyikannya buat sementara; ia akan muncul semula melalui lapisan cat baharu." },
+      { question: "Cukupkah membersih kulat dengan peluntur?", answer: "Peluntur atau salutan sahaja tidak menangani masalah kelembapan dan tiada hasil kekal dijamin. Elakkan mengusik bahan terjejas; bincangkan penilaian dan pemulihan dengan profesional yang sesuai." },
+      { question: "Kenapa kulat tumbuh di satu sudut sahaja?", answer: "Sudut mungkin terjejas atas beberapa sebab, termasuk pemeluwapan atau kebocoran. Lokasi sahaja tidak menentukan punca; penilaian lanjut mungkin diperlukan." },
+      { question: "Adakah kulat berbahaya kepada kesihatan?", answer: "Pendedahan kepada kulat boleh menyebabkan atau memburukkan gejala alahan dan pernafasan, terutama bagi individu sensitif. Jika bimbang tentang kesihatan, hubungi profesional kesihatan; dapatkan rawatan kecemasan jika gejala teruk." },
+      { question: "Boleh kulat ditutup dengan cat?", answer: "Cat boleh menyembunyikan masalah tanpa menangani bahan terjejas atau kelembapan. Dapatkan penilaian dan pemulihan yang sesuai sebelum memilih kemasan." },
     ],
   },
   "faded-paint": {
