@@ -48,10 +48,10 @@ export const ceilingProblems: ProblemDetail[] = [
       "Cracked ceilings in Kuala Lumpur & Selangor — hairline cracks, drops and plaster cracks repaired. Learn the causes, warning signs, repair solutions and when to call a professional.",
     h1: "Cracked Ceiling",
     subtitle:
-      "A cracked ceiling can spread or, in the worst case, give way. Renovix repairs ceiling cracks and tells you when to replace the board.",
+      "Ceiling cracks can have several causes. If there is sagging, bulging or falling material, keep clear and seek urgent professional assessment; leave and contact emergency services if there is immediate danger.",
     whatItMeans: [
-      "A cracked ceiling is a break in the finish of the ceiling — most often in plasterboard (drywall) or a plaster ceiling. Cracks range from fine hairline cracks that appear with age and movement, to wider cracks along the board joints. In many homes, hairline cracks are a natural result of the building settling or the ceiling framing moving slightly. Wider or growing cracks, and cracks that are accompanied by sagging or a water stain, need more attention.",
-      "Ceiling cracks are worth fixing for safety as well as appearance. A crack can widen and allow a section of the ceiling to drop, especially if there is a water issue or an old, weakened board. Cracks also let dust and, in a wet area, moisture into the space above the ceiling. Understanding which cracks are cosmetic and which need investigation is the key first step.",
+      "Cracks can appear in different ceiling materials and have several possible causes, including movement, damaged supports or moisture. Width or appearance alone does not establish the cause or safety of the ceiling.",
+      "If a ceiling sags, bulges or sheds material, it may fall without warning. Keep people away; do not stand underneath, touch, support or inspect it yourself, or enter the area to retrieve belongings. Avoid water near electrical equipment and seek urgent help.",
     ],
     commonCauses: [
       "Settling and movement of the building over time.",
@@ -71,22 +71,22 @@ export const ceilingProblems: ProblemDetail[] = [
       {
         title: "Assess the crack",
         description:
-          "We identify whether the crack is cosmetic causes or points to movement or a water problem.",
+          "A suitably qualified professional can assess risks, accessible conditions and possible causes; hidden conditions may require further investigation.",
       },
       {
         title: "Repair the joint or board",
         description:
-          "Hairline cracks are filled and finished; wider cracks or joint failures are repaired or the board is replaced.",
+          "Repair or replacement depends on the professional assessment, materials and support. Do not attempt work yourself; confirm scope and costs in writing.",
       },
       {
         title: "Address a water issue",
         description:
-          "Where a stain or sagging is present, we coordinate with waterproofing to fix the source before repairing the ceiling.",
+          "If moisture is suspected, discuss the findings and whether roofing, plumbing, electrical or other specialists are needed. Do not approach water near electrical equipment.",
       },
       {
         title: "Refinish and repaint",
         description:
-          "The repaired area is finished smooth and repainted so the ceiling looks clean and even.",
+          "Discuss finish and colour-matching limitations and whether painting is included in the written quotation.",
       },
     ],
     whenToCall: [
@@ -96,59 +96,59 @@ export const ceilingProblems: ProblemDetail[] = [
       "The ceiling is old and you are concerned about its condition.",
     ],
     relatedServiceNote:
-      "Cracked ceiling repair is handled by our ceiling and partition team. Where water is involved, we coordinate with waterproofing.",
-    processTitle: "How We Repair a Cracked Ceiling",
+      "Depending on the findings, ceiling, structural, roofing, plumbing or electrical expertise may be needed. Confirm professionals, permissions, scope and costs in writing.",
+    processTitle: "How Ceiling Cracks Can Be Assessed",
     processIntro:
-      "Repairing a cracked ceiling is about a sound board, not just a skim of filler. Here is the approach.",
+      "Keep clear of hazards until a suitably qualified professional assesses the area and establishes a safe plan. Work depends on the findings.",
     processSteps: [
       {
         title: "Inspect the crack and board",
         description:
-          "We check the type and extent of the crack and the condition of the board beneath.",
+          "The professional should consider immediate risks, safe access and possible causes without requiring occupants to enter an affected area.",
       },
       {
         title: "Repair or replace",
         description:
-          "We reinforce and finish the joint, or replace the board if it is compromised.",
+          "Discuss the findings and options; structural concerns require appropriate professional assessment and approvals.",
       },
       {
         title: "Skim and finish",
         description:
-          "The repaired area is skimmed and sanded so it is smooth and flush.",
+          "If work is recommended, confirm the materials, preparation, scope and costs in writing.",
       },
       {
         title: "Paint and hand over",
         description:
-          "The ceiling is repainted to match, and the area is left clean.",
+          "Discuss whether painting and cleanup are included and any colour-matching limitations.",
       },
     ],
     propertyTypesIntro:
-      "Cracked ceilings affect every property type. Older plaster ceilings and homes that are still settling are most prone.",
+      "Ceiling cracks can affect different property types. Shared areas or access to another unit may require permission and coordination.",
     faqs: [
       {
         question: "Are ceiling cracks normal?",
         answer:
-          "Fine hairline cracks are very common and often cosmetic, caused by the building settling. The concern is when a crack is growing, sagging or accompanied by a water stain.",
+          "A crack can have several causes; size alone does not establish safety or whether it is cosmetic. Seek professional assessment, and keep clear if there is sagging, bulging or falling material.",
       },
       {
         question: "Can a cracked ceiling fall down?",
         answer:
-          "A small hairline crack is unlikely to cause a collapse, but a wider crack or a sagging section could indicate a board that is weakening. It is worth having it checked.",
+          "Crack width alone cannot rule out a hazard. If a ceiling sags, bulges or sheds material, keep clear and seek urgent professional assessment; leave and contact emergency services if there is immediate danger.",
       },
       {
         question: "Why do cracks form along the ceiling joints?",
         answer:
-          "Joint lines are the weakest point in a plasterboard ceiling. Movement or drying can open the joint, which is why we reinforce these when repairing.",
+          "A crack at a joint may have several causes, including movement or changes in the materials. Its location alone does not establish the cause.",
       },
       {
         question: "Should I repair ceiling cracks before repainting?",
         answer:
-          "Yes. Painting over an open crack will hide it briefly, but it will re-appear. Repairing the crack and finishing it before painting is the lasting fix.",
+          "Paint may conceal a crack without addressing its cause. Assess the condition and discuss repair, finish and limitations before agreeing to work; no permanent result is guaranteed.",
       },
       {
         question: "Is a ceiling crack related to the crack on the wall?",
         answer:
-          "Sometimes, if both are caused by the same movement or settling. We assess the whole area to see whether a single cause or separate repairs are needed.",
+          "They may be related or have different causes. An appropriately qualified professional should assess concerning movement or structural symptoms and identify any required approvals.",
       },
     ],
     relatedProblems: [
