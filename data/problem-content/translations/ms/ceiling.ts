@@ -24,13 +24,13 @@ export const translations: ProblemTranslations = {
     name: "Siling Retak",
     title: "Renovix Home Services | Siling Retak di KL & Selangor",
     metaDescription:
-      "Siling retak dibaiki di Kuala Lumpur & Selangor, dengan nasihat jujur bila papan siling perlu diganti. Punca, tanda amaran dan penyelesaian.",
+      "Siling retak di Kuala Lumpur & Selangor? Ketahui tanda bahaya, kemungkinan punca dan bila perlu mendapatkan penilaian profesional.",
     h1: "Siling Retak",
     subtitle:
-      "Siling yang retak boleh merebak dan dalam kes terburuk, gugur. Renovix membaiki retak siling dan memberitahu bila papan perlu diganti.",
+      "Retak siling boleh mempunyai beberapa punca. Jika terdapat lendutan, bonjolan atau bahan gugur, jauhi kawasan itu dan dapatkan penilaian profesional segera; keluar dan hubungi perkhidmatan kecemasan jika ada bahaya segera.",
     whatItMeans: [
-      "Siling retak ialah keretakan pada kemasan siling, selalunya pada papan gipsum atau siling plaster. Ia berbeza daripada retak rambut halus sehinggalah retak yang lebih lebar di sepanjang sambungan papan.",
-      "Retak halus selalunya kesan enapan bangunan atau pergerakan rangka siling. Retak yang membesar, atau yang disertai lendutan dan tompok air, perlu perhatian lebih segera.",
+      "Retak boleh muncul pada pelbagai bahan siling dan mempunyai beberapa kemungkinan punca, termasuk pergerakan, sokongan rosak atau kelembapan. Lebar atau rupa sahaja tidak menentukan punca atau keselamatan siling.",
+      "Jika siling melendut, membonjol atau mengeluarkan serpihan, ia boleh gugur tanpa amaran. Jauhkan orang; jangan berdiri di bawah, sentuh, sokong, periksa sendiri atau masuk untuk mengambil barang. Jauhi air berhampiran peralatan elektrik dan dapatkan bantuan segera.",
     ],
     commonCauses: [
       "Enapan dan pergerakan bangunan dari masa ke masa.",
@@ -47,10 +47,10 @@ export const translations: ProblemTranslations = {
       "Sebahagian siling kelihatan mula melendut.",
     ],
     solutions: [
-      { title: "Nilai retakan", description: "Kami menyemak sama ada ia retak kemasan atau tanda papan sudah lemah." },
-      { title: "Baiki sambungan atau papan", description: "Sambungan diperkukuh semula, atau papan yang rosak diganti." },
-      { title: "Selesaikan isu air", description: "Jika terdapat kebocoran, sumbernya perlu dihentikan dahulu." },
-      { title: "Kemas dan cat semula", description: "Permukaan diratakan dan dicat supaya kelihatan seperti asal." },
+      { title: "Nilai retakan", description: "Profesional yang sesuai boleh menilai risiko, keadaan yang boleh diakses dan kemungkinan punca; keadaan tersembunyi mungkin memerlukan siasatan lanjut." },
+      { title: "Baiki sambungan atau papan", description: "Pembaikan atau penggantian bergantung pada penilaian profesional, bahan dan sokongan. Jangan cuba sendiri; sahkan skop dan kos secara bertulis." },
+      { title: "Selesaikan isu air", description: "Jika kelembapan disyaki, bincangkan dapatan dan sama ada pakar bumbung, paip, elektrik atau lain diperlukan. Jangan dekati air berhampiran peralatan elektrik." },
+      { title: "Kemas dan cat semula", description: "Bincangkan batasan kemasan dan padanan warna serta sama ada cat termasuk dalam sebut harga bertulis." },
     ],
     whenToCall: [
       "Retak siling semakin melebar atau muncul dalam corak tertentu.",
@@ -59,20 +59,20 @@ export const translations: ProblemTranslations = {
       "Siling sudah lama dan anda bimbang tentang keadaannya.",
     ],
     relatedServiceNote:
-      "Kerja ini dikendalikan oleh pasukan siling kami, termasuk kerja cat selepas pembaikan.",
+      "Bergantung pada dapatan, kepakaran siling, struktur, bumbung, paip atau elektrik mungkin diperlukan. Sahkan profesional, kebenaran, skop dan kos secara bertulis.",
     processTitle: "Cara Kami Membaiki Siling Retak",
-    processIntro: "Kami menyemak keadaan papan dahulu supaya pembaikan tidak sekadar menutup masalah.",
+    processIntro: "Jauhi bahaya sehingga profesional yang sesuai menilai kawasan itu dan menyediakan pelan selamat. Kerja bergantung pada dapatan.",
     processSteps: [
-      { title: "Periksa retak dan papan", description: "Kami menilai keadaan papan dan sokongan di atasnya." },
-      { title: "Baiki atau ganti", description: "Bahagian yang lemah diperkukuh atau diganti." },
-      { title: "Kemas permukaan", description: "Sambungan ditampal dan diratakan." },
-      { title: "Cat dan serahkan", description: "Kawasan dicat semula dan tapak dibersihkan." },
+      { title: "Periksa retak dan papan", description: "Profesional perlu menilai risiko segera, akses selamat dan kemungkinan punca tanpa meminta penghuni masuk ke kawasan terjejas." },
+      { title: "Baiki atau ganti", description: "Bincangkan dapatan dan pilihan; kebimbangan struktur memerlukan penilaian profesional serta kelulusan yang sesuai." },
+      { title: "Kemas permukaan", description: "Jika kerja disyorkan, sahkan bahan, penyediaan, skop dan kos secara bertulis." },
+      { title: "Cat dan serahkan", description: "Bincangkan sama ada kerja cat dan pembersihan termasuk dalam skop serta batasan padanan warna." },
     ],
     faqs: [
-      { question: "Adakah retak siling perkara biasa?", answer: "Retak rambut halus adalah biasa akibat pergerakan bangunan. Retak yang membesar atau disertai lendutan perlu diperiksa." },
-      { question: "Bolehkah siling retak gugur?", answer: "Retak halus jarang membahayakan, tetapi retak yang disertai lendutan atau kerosakan air boleh membawa kepada sebahagian siling gugur." },
-      { question: "Kenapa retak muncul di garis sambungan?", answer: "Sambungan papan ialah titik paling banyak bergerak, jadi tekanan terkumpul di situ terlebih dahulu." },
-      { question: "Perlukah retak dibaiki sebelum mengecat?", answer: "Ya. Mengecat di atas retak hanya menyembunyikannya buat sementara sebelum ia muncul semula." },
+      { question: "Adakah retak siling perkara biasa?", answer: "Retak boleh mempunyai beberapa punca; saiz sahaja tidak menentukan keselamatan atau sama ada ia sekadar kemasan. Dapatkan penilaian profesional dan jauhi kawasan jika ada lendutan, bonjolan atau bahan gugur." },
+      { question: "Bolehkah siling retak gugur?", answer: "Lebar retak sahaja tidak menolak bahaya. Jika siling melendut, membonjol atau mengeluarkan serpihan, jauhi kawasan dan dapatkan penilaian segera; keluar dan hubungi perkhidmatan kecemasan jika ada bahaya segera." },
+      { question: "Kenapa retak muncul di garis sambungan?", answer: "Retak pada sambungan mungkin mempunyai beberapa punca, termasuk pergerakan atau perubahan bahan. Lokasi sahaja tidak menentukan punca." },
+      { question: "Perlukah retak dibaiki sebelum mengecat?", answer: "Cat mungkin menyembunyikan retak tanpa menangani puncanya. Nilai keadaan dan bincangkan pembaikan, kemasan serta batasannya sebelum bersetuju; tiada hasil kekal dijamin." },
     ],
   },
   "sagging-ceiling": {

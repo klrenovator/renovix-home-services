@@ -1,0 +1,341 @@
+{
+  "status": "pending structural and electrical safety, business and professional language review",
+  "revisions": [
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "A cracked ceiling can spread or, in the worst case, give way. Renovix repairs ceiling cracks and tells you when to replace the board.",
+      "revisedText": "Ceiling cracks can have several causes. If there is sagging, bulging or falling material, keep clear and seek urgent professional assessment; leave and contact emergency services if there is immediate danger."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "Siling yang retak boleh merebak dan dalam kes terburuk, gugur. Renovix membaiki retak siling dan memberitahu bila papan perlu diganti.",
+      "revisedText": "Retak siling boleh mempunyai beberapa punca. Jika terdapat lendutan, bonjolan atau bahan gugur, jauhi kawasan itu dan dapatkan penilaian profesional segera; keluar dan hubungi perkhidmatan kecemasan jika ada bahaya segera."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "天花的裂缝会扩大，严重时甚至掉落。Renovix 修补天花裂缝，也会告诉您什么时候该换板。",
+      "revisedText": "天花板裂缝可能有多种原因。如出现下垂、鼓起或材料掉落，请远离并尽快寻求专业评估；如有即时危险，请离开并联系紧急服务。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "A cracked ceiling is a break in the finish of the ceiling — most often in plasterboard (drywall) or a plaster ceiling. Cracks range from fine hairline cracks that appear with age and movement, to wider cracks along the board joints. In many homes, hairline cracks are a natural result of the building settling or the ceiling framing moving slightly. Wider or growing cracks, and cracks that are accompanied by sagging or a water stain, need more attention.",
+      "revisedText": "Cracks can appear in different ceiling materials and have several possible causes, including movement, damaged supports or moisture. Width or appearance alone does not establish the cause or safety of the ceiling."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "Siling retak ialah keretakan pada kemasan siling, selalunya pada papan gipsum atau siling plaster. Ia berbeza daripada retak rambut halus sehinggalah retak yang lebih lebar di sepanjang sambungan papan.",
+      "revisedText": "Retak boleh muncul pada pelbagai bahan siling dan mempunyai beberapa kemungkinan punca, termasuk pergerakan, sokongan rosak atau kelembapan. Lebar atau rupa sahaja tidak menentukan punca atau keselamatan siling."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "天花开裂是指天花饰面出现裂痕，多见于石膏板或批荡天花，从细微的发丝裂纹到板缝处的宽裂缝都有。",
+      "revisedText": "不同天花板材料都可能出现裂缝，可能原因包括位移、支撑受损或潮湿。单凭宽度或外观无法确定原因或天花板是否安全。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "Ceiling cracks are worth fixing for safety as well as appearance. A crack can widen and allow a section of the ceiling to drop, especially if there is a water issue or an old, weakened board. Cracks also let dust and, in a wet area, moisture into the space above the ceiling. Understanding which cracks are cosmetic and which need investigation is the key first step.",
+      "revisedText": "If a ceiling sags, bulges or sheds material, it may fall without warning. Keep people away; do not stand underneath, touch, support or inspect it yourself, or enter the area to retrieve belongings. Avoid water near electrical equipment and seek urgent help."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "Retak halus selalunya kesan enapan bangunan atau pergerakan rangka siling. Retak yang membesar, atau yang disertai lendutan dan tompok air, perlu perhatian lebih segera.",
+      "revisedText": "Jika siling melendut, membonjol atau mengeluarkan serpihan, ia boleh gugur tanpa amaran. Jauhkan orang; jangan berdiri di bawah, sentuh, sokong, periksa sendiri atau masuk untuk mengambil barang. Jauhi air berhampiran peralatan elektrik dan dapatkan bantuan segera."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "细裂纹多半来自建筑沉降或天花龙骨的轻微位移。若裂缝持续扩大，或伴随下垂与水渍，就需要尽快处理。",
+      "revisedText": "如天花板下垂、鼓起或有材料掉落，可能毫无预警地掉落。让人员远离；不要站在下方、触碰、自行支撑或检查，也不要进入取回物品。远离电气设备附近的水并紧急求助。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "We identify whether the crack is cosmetic causes or points to movement or a water problem.",
+      "revisedText": "A suitably qualified professional can assess risks, accessible conditions and possible causes; hidden conditions may require further investigation."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "Kami menyemak sama ada ia retak kemasan atau tanda papan sudah lemah.",
+      "revisedText": "Profesional yang sesuai boleh menilai risiko, keadaan yang boleh diakses dan kemungkinan punca; keadaan tersembunyi mungkin memerlukan siasatan lanjut."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "判断是饰面裂纹，还是板材已经受损的信号。",
+      "revisedText": "合适的专业人员可评估风险、可进入区域的状况及可能原因；隐蔽情况可能需要进一步调查。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "Hairline cracks are filled and finished; wider cracks or joint failures are repaired or the board is replaced.",
+      "revisedText": "Repair or replacement depends on the professional assessment, materials and support. Do not attempt work yourself; confirm scope and costs in writing."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "Sambungan diperkukuh semula, atau papan yang rosak diganti.",
+      "revisedText": "Pembaikan atau penggantian bergantung pada penilaian profesional, bahan dan sokongan. Jangan cuba sendiri; sahkan skop dan kos secara bertulis."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "重新处理接缝，或更换受损的天花板。",
+      "revisedText": "维修或更换取决于专业评估、材料及支撑状况。不要自行施工；请以书面确认范围和费用。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "Where a stain or sagging is present, we coordinate with waterproofing to fix the source before repairing the ceiling.",
+      "revisedText": "If moisture is suspected, discuss the findings and whether roofing, plumbing, electrical or other specialists are needed. Do not approach water near electrical equipment."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "Jika terdapat kebocoran, sumbernya perlu dihentikan dahulu.",
+      "revisedText": "Jika kelembapan disyaki, bincangkan dapatan dan sama ada pakar bumbung, paip, elektrik atau lain diperlukan. Jangan dekati air berhampiran peralatan elektrik."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "若有渗漏，先止水再修天花。",
+      "revisedText": "如怀疑潮湿，请讨论检查结果及是否需要屋顶、水管、电气或其他专业人员。不要靠近电气设备附近的水。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "The repaired area is finished smooth and repainted so the ceiling looks clean and even.",
+      "revisedText": "Discuss finish and colour-matching limitations and whether painting is included in the written quotation."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "Permukaan diratakan dan dicat supaya kelihatan seperti asal.",
+      "revisedText": "Bincangkan batasan kemasan dan padanan warna serta sama ada cat termasuk dalam sebut harga bertulis."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "整平后上漆，恢复原本的观感。",
+      "revisedText": "请讨论饰面和颜色匹配限制及油漆是否包含在书面报价内。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "Cracked ceiling repair is handled by our ceiling and partition team. Where water is involved, we coordinate with waterproofing.",
+      "revisedText": "Depending on the findings, ceiling, structural, roofing, plumbing or electrical expertise may be needed. Confirm professionals, permissions, scope and costs in writing."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "Kerja ini dikendalikan oleh pasukan siling kami, termasuk kerja cat selepas pembaikan.",
+      "revisedText": "Bergantung pada dapatan, kepakaran siling, struktur, bumbung, paip atau elektrik mungkin diperlukan. Sahkan profesional, kebenaran, skop dan kos secara bertulis."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "由天花团队负责，修补后的油漆一并完成。",
+      "revisedText": "根据检查结果，可能需要天花、结构、屋顶、水管或电气专业人员。请以书面确认人员、许可、范围及费用。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "Repairing a cracked ceiling is about a sound board, not just a skim of filler. Here is the approach.",
+      "revisedText": "Keep clear of hazards until a suitably qualified professional assesses the area and establishes a safe plan. Work depends on the findings."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "Kami menyemak keadaan papan dahulu supaya pembaikan tidak sekadar menutup masalah.",
+      "revisedText": "Jauhi bahaya sehingga profesional yang sesuai menilai kawasan itu dan menyediakan pelan selamat. Kerja bergantung pada dapatan."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "先看板材状况，避免只是把问题盖起来。",
+      "revisedText": "请远离危险，直到合适的专业人员评估该区域并制定安全方案。施工取决于检查结果。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "We check the type and extent of the crack and the condition of the board beneath.",
+      "revisedText": "The professional should consider immediate risks, safe access and possible causes without requiring occupants to enter an affected area."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "Kami menilai keadaan papan dan sokongan di atasnya.",
+      "revisedText": "Profesional perlu menilai risiko segera, akses selamat dan kemungkinan punca tanpa meminta penghuni masuk ke kawasan terjejas."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "评估板材与上方支撑的状况。",
+      "revisedText": "专业人员应考虑即时风险、安全作业条件和可能原因，不应要求住户进入受影响区域。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "We reinforce and finish the joint, or replace the board if it is compromised.",
+      "revisedText": "Discuss the findings and options; structural concerns require appropriate professional assessment and approvals."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "Bahagian yang lemah diperkukuh atau diganti.",
+      "revisedText": "Bincangkan dapatan dan pilihan; kebimbangan struktur memerlukan penilaian profesional serta kelulusan yang sesuai."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "补强薄弱部位，或更换受损板材。",
+      "revisedText": "请讨论检查结果和方案；如涉及结构问题，应取得适当专业评估及批准。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "The repaired area is skimmed and sanded so it is smooth and flush.",
+      "revisedText": "If work is recommended, confirm the materials, preparation, scope and costs in writing."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "Sambungan ditampal dan diratakan.",
+      "revisedText": "Jika kerja disyorkan, sahkan bahan, penyediaan, skop dan kos secara bertulis."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "填补接缝并打磨整平。",
+      "revisedText": "如建议施工，请以书面确认材料、准备工作、范围及费用。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "The ceiling is repainted to match, and the area is left clean.",
+      "revisedText": "Discuss whether painting and cleanup are included and any colour-matching limitations."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "Kawasan dicat semula dan tapak dibersihkan.",
+      "revisedText": "Bincangkan sama ada kerja cat dan pembersihan termasuk dalam skop serta batasan padanan warna."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "重新上漆并清理现场。",
+      "revisedText": "请讨论油漆和清理是否包含在范围内以及颜色匹配限制。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "Cracked ceilings affect every property type. Older plaster ceilings and homes that are still settling are most prone.",
+      "revisedText": "Ceiling cracks can affect different property types. Shared areas or access to another unit may require permission and coordination."
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "Fine hairline cracks are very common and often cosmetic, caused by the building settling. The concern is when a crack is growing, sagging or accompanied by a water stain.",
+      "revisedText": "A crack can have several causes; size alone does not establish safety or whether it is cosmetic. Seek professional assessment, and keep clear if there is sagging, bulging or falling material."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "Retak rambut halus adalah biasa akibat pergerakan bangunan. Retak yang membesar atau disertai lendutan perlu diperiksa.",
+      "revisedText": "Retak boleh mempunyai beberapa punca; saiz sahaja tidak menentukan keselamatan atau sama ada ia sekadar kemasan. Dapatkan penilaian profesional dan jauhi kawasan jika ada lendutan, bonjolan atau bahan gugur."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "细微裂纹在建筑位移中很常见。若裂缝扩大或伴随下垂，就该检查。",
+      "revisedText": "裂缝可能有多种原因；单凭大小无法确定安全性或是否只是饰面问题。请寻求专业评估；如下垂、鼓起或有材料掉落，请远离。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "A small hairline crack is unlikely to cause a collapse, but a wider crack or a sagging section could indicate a board that is weakening. It is worth having it checked.",
+      "revisedText": "Crack width alone cannot rule out a hazard. If a ceiling sags, bulges or sheds material, keep clear and seek urgent professional assessment; leave and contact emergency services if there is immediate danger."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "Retak halus jarang membahayakan, tetapi retak yang disertai lendutan atau kerosakan air boleh membawa kepada sebahagian siling gugur.",
+      "revisedText": "Lebar retak sahaja tidak menolak bahaya. Jika siling melendut, membonjol atau mengeluarkan serpihan, jauhi kawasan dan dapatkan penilaian segera; keluar dan hubungi perkhidmatan kecemasan jika ada bahaya segera."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "细裂纹通常无碍，但伴随下垂或渗水时，确实可能出现局部掉落。",
+      "revisedText": "单凭裂缝宽度无法排除危险。如天花板下垂、鼓起或有材料掉落，请远离并尽快寻求专业评估；如有即时危险，请离开并联系紧急服务。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "Joint lines are the weakest point in a plasterboard ceiling. Movement or drying can open the joint, which is why we reinforce these when repairing.",
+      "revisedText": "A crack at a joint may have several causes, including movement or changes in the materials. Its location alone does not establish the cause."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "Sambungan papan ialah titik paling banyak bergerak, jadi tekanan terkumpul di situ terlebih dahulu.",
+      "revisedText": "Retak pada sambungan mungkin mempunyai beberapa punca, termasuk pergerakan atau perubahan bahan. Lokasi sahaja tidak menentukan punca."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "板缝是位移集中的位置，应力最先在那里释放。",
+      "revisedText": "接缝裂缝可能有多种原因，包括位移或材料变化。单凭位置无法确定原因。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "Yes. Painting over an open crack will hide it briefly, but it will re-appear. Repairing the crack and finishing it before painting is the lasting fix.",
+      "revisedText": "Paint may conceal a crack without addressing its cause. Assess the condition and discuss repair, finish and limitations before agreeing to work; no permanent result is guaranteed."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "Ya. Mengecat di atas retak hanya menyembunyikannya buat sementara sebelum ia muncul semula.",
+      "revisedText": "Cat mungkin menyembunyikan retak tanpa menangani puncanya. Nilai keadaan dan bincangkan pembaikan, kemasan serta batasannya sebelum bersetuju; tiada hasil kekal dijamin."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "需要。直接上漆只是暂时遮住，裂缝很快会再显现。",
+      "revisedText": "油漆可能遮住裂缝而未处理原因。商定施工前请评估状况，并讨论维修、饰面及限制；不能保证永久效果。"
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "Sometimes, if both are caused by the same movement or settling. We assess the whole area to see whether a single cause or separate repairs are needed.",
+      "revisedText": "They may be related or have different causes. An appropriately qualified professional should assess concerning movement or structural symptoms and identify any required approvals."
+    },
+    {
+      "sourceFile": "data/problem-content/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "How We Repair a Cracked Ceiling",
+      "revisedText": "How Ceiling Cracks Can Be Assessed"
+    },
+    {
+      "sourceFile": "data/problem-content/translations/ms/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "Siling retak dibaiki di Kuala Lumpur & Selangor, dengan nasihat jujur bila papan siling perlu diganti. Punca, tanda amaran dan penyelesaian.",
+      "revisedText": "Siling retak di Kuala Lumpur & Selangor? Ketahui tanda bahaya, kemungkinan punca dan bila perlu mendapatkan penilaian profesional."
+    },
+    {
+      "sourceFile": "data/problem-content/translations/zh/ceiling.ts",
+      "section": "cracked-ceiling",
+      "previousText": "在吉隆坡与雪兰莪修补开裂的天花，并如实说明何时应更换板材。了解成因、警示迹象与解决方式。",
+      "revisedText": "吉隆坡与雪兰莪天花板开裂？了解危险迹象、可能原因及何时需要专业评估。"
+    }
+  ]
+}

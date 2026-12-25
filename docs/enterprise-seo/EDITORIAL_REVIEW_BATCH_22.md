@@ -1,0 +1,5 @@
+# Editorial review — cracked ceiling
+
+Batch 22 revises 56 selected EN/MS/ZH excerpts in the existing cracked-ceiling guide. It removes selected assurances that small cracks are safe, deterministic diagnoses and guaranteed finishes. It directs readers away from sagging, bulging or shedding ceilings and nearby electrical hazards, and discusses urgent professional assessment, structural approvals, conditional work and written scope. Previous and revised wording is in `data/seo-planning/editorial-revisions-batch-22.json`. Routes and the homepage review block are unchanged.
+
+This is limited editorial work, not a structural inspection, electrical-safety assessment or engineering instruction. Qualified Malaysian structural/building and electrical-safety specialists, the business owner and professional EN/MS/ZH translators should review before publication. Other ceiling, capability and pricing claims remain unreviewed; tests only check selected text. Verify live pages and caches after any approved deployment.
