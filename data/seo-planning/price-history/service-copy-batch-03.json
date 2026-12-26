@@ -1,0 +1,44 @@
+{
+  "note": "Historical copy only, not current prices or scope.",
+  "files": {
+    "data/service-content/ceiling-partition.ts": [
+      "Decorative cornice RM6–10 per foot run, L-box light trough for ambient LED.",
+      "Green board for kitchens or near bathrooms RM12–15 psf.",
+      "For soundproof partition RM15–20 psf, reduces noise and heat.",
+      "Flat RM3.50–6.00 psf, L-box RM15–25 pfr, floating/island RM18+ psf, cornice RM6–10 pfr.",
+      "Standard drywall RM7.50–10, moisture RM12–15, soundproof with rockwool RM15–20, laminated/glass RM25+ psf.",
+      "Min 500 sqft for RM4.50 flat rate; high ceilings need scaffolding and extra labour.",
+      "Downlight wiring + install RM80 per point, LED strip, concealed wiring — not included in ceiling psf.",
+      "Ceiling repair minimum trip RM700, full replacement higher due to reinforcement.",
+      "Painting (RM1.20–2.50 psf interior)",
+      "Lighting fittings and wiring (downlight RM80 per point)",
+      "Flat plaster ceiling costs RM3.50–RM6.00 per sqft in KL & Selangor in 2026, with some contractors at RM5.50–RM8.00. L-box light trough RM15–RM25 per foot run, cornice RM6–10 pfr, floating/island from RM18 psf. Drywall partition from RM7.50–RM10 psf standard, RM12–15 moisture-resistant, RM15–20 soundproof with rockwool. Ceiling repair minimum RM700 per trip. Final price depends on area, height, design and lighting."
+    ],
+    "data/service-content/translations/ms/ceiling-partition.ts": [
+      "Cornice hiasan RM6–10 sekaki panjang, light trough L-box untuk LED ambien.",
+      "Green board untuk dapur atau berhampiran bilik air, RM12–15 sekaki persegi.",
+      "Untuk partition kedap bunyi RM15–20 sekaki persegi, mengurangkan bunyi dan haba.",
+      "Rata RM3.50–6.00 sekaki persegi, L-box RM15–25 sekaki panjang, floating atau island RM18+ sekaki persegi, cornice RM6–10 sekaki panjang.",
+      "Drywall standard RM7.50–10, kalis lembap RM12–15, kedap bunyi dengan rockwool RM15–20, laminated atau kaca RM25+ sekaki persegi.",
+      "Minimum 500 kaki persegi untuk kadar rata RM4.50; siling tinggi perlukan perancah dan kos kerja tambahan.",
+      "Pendawaian dan pemasangan downlight RM80 setiap titik, jalur LED dan pendawaian tersembunyi — tidak termasuk dalam kadar sekaki persegi siling.",
+      "Pembaikan siling minimum RM700 setiap trip, penggantian penuh lebih tinggi kerana kerja pengukuhan.",
+      "Kerja mengecat (RM1.20–2.50 sekaki persegi dalaman)",
+      "Lampu dan pendawaian (downlight RM80 setiap titik)",
+      "Siling plaster rata berharga RM3.50–RM6.00 sekaki persegi di KL & Selangor pada 2026, dengan sesetengah kontraktor pada RM5.50–RM8.00. Light trough L-box RM15–RM25 sekaki panjang, cornice RM6–10 sekaki panjang, floating atau island dari RM18 sekaki persegi. Partition drywall dari RM7.50–RM10 sekaki persegi standard, RM12–15 kalis lembap, RM15–20 kedap bunyi dengan rockwool. Pembaikan siling minimum RM700 setiap trip. Harga akhir bergantung pada luas, ketinggian, reka bentuk dan lampu."
+    ],
+    "data/service-content/translations/zh/ceiling-partition.ts": [
+      "装饰线条每英尺 RM6–10，L 型灯槽可安装氛围 LED。",
+      "厨房或靠近浴室位置使用的绿板，每平方英尺 RM12–15。",
+      "隔音间隔墙每平方英尺 RM15–20，可降低噪音与隔热。",
+      "平面每平方英尺 RM3.50–6.00，L 型灯槽每英尺 RM15–25，悬浮／岛型每平方英尺 RM18 起，线条每英尺 RM6–10。",
+      "标准石膏板 RM7.50–10、防潮 RM12–15、岩棉隔音 RM15–20、饰面板或玻璃每平方英尺 RM25 起。",
+      "RM4.50 统一价一般要求最少 500 平方英尺；高天花需要搭棚与额外人工。",
+      "筒灯布线连安装每点 RM80，LED 灯带与暗线 — 不含在天花每平方英尺价内。",
+      "天花维修每次上门最低 RM700，整体更换因需加固而费用更高。",
+      "油漆（室内每平方英尺 RM1.20–2.50）",
+      "灯具与布线（筒灯每点 RM80）",
+      "2026 年吉隆坡与雪兰莪的平面石膏天花为每平方英尺 RM3.50–RM6.00，部分承包商报 RM5.50–RM8.00。L 型灯槽每英尺 RM15–RM25，装饰线条每英尺 RM6–10，悬浮／岛型天花每平方英尺 RM18 起。石膏板间隔墙标准款每平方英尺 RM7.50–RM10，防潮 RM12–15，岩棉隔音 RM15–20。天花维修每次上门最低 RM700。最终价格取决于面积、高度、造型与灯光。"
+    ]
+  }
+}

@@ -9,8 +9,8 @@ import { getAiReadablePricing } from "@/data/pricing";
  * `data/pricing/pricing.ts` — so the feed can never drift from the site.
  *
  * Every figure is a *starting* price with its scope, unit and disclaimer
- * attached, and `lastReviewed` states when the figures were last checked, so a
- * consumer cannot honestly quote a number as a final price.
+ * attached. Historical review dates are not evidence that these owner-supplied
+ * prices were reviewed on those dates and are not published in this feed.
  *
  * `force-static`: the feed is prerendered at build time with the rest of the
  * site and served from the CDN.

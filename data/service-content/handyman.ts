@@ -1,3 +1,4 @@
+import { startingPrice } from "@/data/pricing/price-claim";
 import type { ServiceDetail } from "./types";
 
 export const handyman: ServiceDetail = {
@@ -279,23 +280,23 @@ export const handyman: ServiceDetail = {
   materials: [
     {
       title: "Door Hardware",
-      description: "Hinges, locks, handles, strike plates — door hinge RM80–180, lock change RM120–280.",
+      description: "Door hardware may include hinges, locks, handles and strike plates. Confirm parts, labour and scope in the quotation.",
     },
     {
       title: "Mounting Hardware",
-      description: "Wall plugs, screws, brackets for TV, shelf, curtain rail — TV mount RM150–300 with bracket.",
+      description: "TV mounts, shelves and curtain rails may need suitable wall fixings. Confirm the fixings, bracket and installation in the quotation.",
     },
     {
       title: "Grout & Silicone",
-      description: "Tile grout and silicone sealant for bathroom and kitchen — regrout RM250–550, silicone RM80–180.",
+      description: "Grout and sealant work depends on the condition and area. Confirm materials, removal and replacement in the quotation.",
     },
     {
       title: "Flat-Pack & Assembly Parts",
-      description: "Wardrobe, bed, shelf assembly RM120–250 standard, IKEA kitchen units per unit count.",
+      description: "Furniture assembly requirements depend on the item. Confirm the items and scope in the quotation.",
     },
     {
       title: "Sealant & Touch-up",
-      description: "Sealant, filler, touch-up paint for small repairs — single-wall painting RM200–500.",
+      description: "Small repairs may involve sealant, filler or touch-up paint. Confirm materials and work in the quotation.",
     },
     {
       title: "Basic Tools",
@@ -306,15 +307,15 @@ export const handyman: ServiceDetail = {
   costFactors: [
     {
       title: "Task Complexity",
-      description: "Simple picture hanging from RM60 vs TV mounting RM150–300 vs wardrobe assembly RM120–250.",
+      description: "The work and fixings needed vary by item and wall type. Confirm scope and pricing in the quotation.",
     },
     {
       title: "Skill Type",
-      description: "General handyman RM60–100/hour, specialist (electrical, plumbing) higher if needed.",
+      description: "Confirm whether work is quoted hourly or per job; specialist electrical work must be carried out by qualified personnel.",
     },
     {
       title: "Duration",
-      description: "Minimum 1 hour, small jobs fixed from photos on WhatsApp, call-out RM80 KL central waived if proceed, RM150 outlying.",
+      description: "Confirm minimum charges, call-out fees and any other charges in the quotation before work.",
     },
     {
       title: "Materials & Parts",
@@ -326,7 +327,7 @@ export const handyman: ServiceDetail = {
     },
     {
       title: "Number of Tasks",
-      description: "Multiple small tasks combined can be hourly RM60–100, more efficient than per job.",
+      description: "For multiple tasks, provide a list and confirm the combined scope and pricing in the quotation.",
     },
   ],
   duration: {
@@ -334,10 +335,10 @@ export const handyman: ServiceDetail = {
     items: [
       { label: "Door Hinge / Lock", value: "30 minutes – 2 hours per door" },
       { label: "TV Mounting / Shelf", value: "30 minutes – 2 hours per item" },
-      { label: "Picture Hanging", value: "15–30 minutes per piece, from RM60 for heavy pieces" },
-      { label: "Wardrobe Assembly", value: "1–3 hours standard, RM120–250" },
+      { label: "Picture Hanging", value: "Timing depends on the item and wall; confirm the quotation." },
+      { label: "Wardrobe Assembly", value: "Timing depends on the furniture and assembly scope; confirm the quotation." },
       { label: "Regrout / Silicone", value: "2–5 hours per bathroom" },
-      { label: "Minor Repairs (Multiple)", value: "Half day hourly RM60–100" },
+      { label: "Minor Repairs (Multiple)", value: "Timing depends on the tasks; confirm the quotation." },
     ],
     note: "Small jobs scheduled according to current workload; we give realistic date when you enquire and confirm before arriving.",
   },
@@ -358,7 +359,7 @@ export const handyman: ServiceDetail = {
   answerFirst: [
     {
       question: "What does handyman service typically cost in KL & Selangor?",
-      answer: "Handyman services in Malaysia typically charge RM60–RM200 per hour depending on complexity, with common rate RM60–RM100 per hour in KL & Selangor, minimum 1 hour. Fixed jobs: door hinge RM80–180, lock change RM120–280, picture hanging from RM60 per heavy piece, TV wall mount RM150–300 with bracket, wardrobe assembly RM120–250, regrout bathroom wall RM250–550, silicone redo RM80–180. Call-out RM80 KL central waived if you proceed, RM150 outlying. Final price depends on task, materials and access.",
+      answer: `Hourly handyman service starts from ${startingPrice("handyman-hourly")} per hour, door repair and lock replacement from ${startingPrice("handyman-door")} per job, TV mounting and shelf installation from ${startingPrice("handyman-mounting")} per unit, and regrouting and silicone recaulking from ${startingPrice("handyman-grout-silicone")} per job. Confirm the specific work, materials, minimum charges and call-out fees in the written quotation.`,
     },
     {
       question: "What does handyman service include?",
@@ -366,7 +367,7 @@ export const handyman: ServiceDetail = {
     },
     {
       question: "Can handyman do TV mounting and shelf installation?",
-      answer: "Yes, TV wall mount with bracket RM150–300, shelf installation and curtain rail similar, picture hanging from RM60 per heavy piece. We check wall type (concrete vs drywall), weight, height and include level check and testing. Takes 30 minutes to 2 hours per item. Bracket and shelf excluded if client supply, installation only.",
+      answer: "TV mounting or shelf installation depends on the wall, load and fixings. Confirm suitability, bracket, installation and scope in the written quotation.",
     },
     {
       question: "How quickly can handyman come?",

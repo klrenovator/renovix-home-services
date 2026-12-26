@@ -1,3 +1,4 @@
+import { startingPrice } from "@/data/pricing/price-claim";
 import type { ServiceTranslation } from "../types";
 
 export const translation: ServiceTranslation = {
@@ -110,7 +111,7 @@ export const translation: ServiceTranslation = {
     {
       title: "电线（1.5mm、2.5mm、4.0mm）",
       description:
-        "照明用 1.5mm 每米 RM1.80–2.50，电力用 2.5mm 每米 RM2.50–3.50，重负载 4mm 每米 RM4–5.50。",
+        "电缆尺寸与规格取决于电力设计；材料与费用以报价确认为准。",
     },
     {
       title: "插座与开关",
@@ -120,17 +121,17 @@ export const translation: ServiceTranslation = {
     {
       title: "灯具与筒灯",
       description:
-        "嵌入式筒灯、轨道灯、吊灯与 LED 灯带 — 灯具可选自备，安装每盏 RM30 起，最少 6 盏。",
+        "嵌入式筒灯、轨道灯、吊灯与 LED 灯带的要求不同；灯具与安装范围以报价确认为准。",
     },
     {
       title: "吊扇与吊钩",
       description:
-        "风扇吊钩、调速器与遥控接收器 — 含明线安装 RM150，仅安装 RM80。",
+        "风扇吊钩、调速器与遥控接收器可能影响施工；材料及安装范围以报价确认为准。",
     },
     {
       title: "配电箱、MCB、RCCB、ELCB",
       description:
-        "单相配电箱 RM400，三相 RM800，含 MCB、RCCB、ELCB，并包含标示与测试。",
+        "配电箱与保护装置视安装情况而定；设备、标示与测试以报价确认为准。",
     },
     {
       title: "线槽与穿线管",
@@ -149,7 +150,7 @@ export const translation: ServiceTranslation = {
     {
       title: "点位数量",
       description:
-        "灯位每点 RM60–120，插座每点 RM80–150，户外防水插座 RM120–200；数量多则单价较低。",
+        "灯位与插座工程取决于点位数量、布线路线及施工条件；范围与费用以报价确认为准。",
     },
     {
       title: "距离与墙体",
@@ -164,12 +165,12 @@ export const translation: ServiceTranslation = {
     {
       title: "配电箱与升级",
       description:
-        "配电箱 RM400–1500，含 TNB 申请的电箱升级 RM2500，全屋重新布线 RM5k–12k。",
+        "配电箱工程与全屋重新布线的要求不同；是否需要向公用事业机构申请及相关费用以报价确认为准。",
     },
     {
       title: "紧急与高度",
       description:
-        "紧急故障上门每小时 RM150–300，超过 12 尺高天花另计，检查 RM200–500。",
+        "故障评估、施工高度及可达性会影响报价。请勿假设提供紧急或非办公时间服务。",
     },
   ],
   duration: {
@@ -180,7 +181,7 @@ export const translation: ServiceTranslation = {
       { label: "更换配电箱", value: "半天，含测试" },
       { label: "故障排查 / 跳电", value: "诊断与小修 1–3 小时" },
       { label: "局部重新布线（厨房／客厅）", value: "1–3 天" },
-      { label: "全屋布线（排屋）", value: "5–10 天；单层 RM5k–8k，双层 RM8k–12k" },
+      { label: "全屋布线（排屋）", value: "施工时间须在评估后确认，取决于房产、范围与施工条件。" },
     ],
     note: "公寓施工时段、TNB 停电安排与批灰修补都可能延长工期。",
   },
@@ -194,7 +195,7 @@ export const translation: ServiceTranslation = {
   excludes: [
     "未注明的灯具、风扇与热水器机体",
     "超出标准的大面积开槽与批灰复原",
-    "TNB 申请与电表升级（RM2500）",
+    "如需申请 TNB 或升级电表，须另行报价",
     "暗线所需的批灰与油漆修补",
   ],
   includesTitle: "电力服务通常包含",
@@ -203,7 +204,7 @@ export const translation: ServiceTranslation = {
     {
       question: "马来西亚电力布线费用是多少？",
       answer:
-        "在吉隆坡与雪兰莪，新增电源插座每点从 RM80 起，灯位从 RM60 起，吊扇仅安装从 RM80 起、含明线 RM150，单相配电箱从 RM400 起、三相从 RM800 起，全屋布线单层排屋从 RM5,000 起、双层从 RM8,000 起。暗线比明线贵 30–50%。最终价格取决于点位数量、距离、墙体类型与相位。",
+        `新增电源插座每点从 ${startingPrice("electrical-socket-add")} 起，灯位每点从 ${startingPrice("electrical-light-point")} 起，吊扇安装每台从 ${startingPrice("electrical-fan-install")} 起，更换配电箱每台从 ${startingPrice("electrical-db-box")} 起，全屋布线每项工程从 ${startingPrice("electrical-full-wiring")} 起。工作范围、材料、人工与费用以书面报价确认为准。工程须由适当合格人员评估及执行。`,
     },
     {
       question: "电力安装包含哪些内容？",
@@ -213,7 +214,7 @@ export const translation: ServiceTranslation = {
     {
       question: "全屋布线需要多久？",
       answer:
-        "排屋全屋布线需 5–10 天 — 单层 RM5k–8k、双层 RM8k–12k，含配电箱与点位。厨房或客厅局部重新布线 1–3 天。新增插座或灯位每点 30–60 分钟。工期视暗线或明线，以及公寓施工时段而定。",
+        "施工时间取决于工程范围、房产、明暗线及大楼出入条件。开工前请先进行评估并取得书面报价。",
     },
     {
       question: "公寓做电力工程需要批准吗？",

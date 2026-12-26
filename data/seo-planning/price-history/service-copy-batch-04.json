@@ -1,0 +1,45 @@
+{
+  "note": "Historical copy only, not current prices or scope.",
+  "files": {
+    "data/service-content/flooring.ts": [
+      "A flooring quote has three layers — material, installation and the subfloor — and the third is where estimates become final numbers. The entry rate of RM5.50 psf supply & install assumes a base that is already level and dry; where the slab needs leveling, screeding or moisture correction first, that preparation is priced before any plank goes down. Across a whole home, SPC over vinyl runs RM500–RM1,500 more but carries a much longer life; in one small room, cutting and wastage do the pricing, so per-sqft comparisons flatter large jobs and understate tiny ones.",
+      "4+1mm entry RM5.50, 5+1mm RM6.00, 6+1mm RM6.50, 7.5mm IXPE RM7.50 supply & install, 100% waterproof, rigid core.",
+      "3mm entry RM4.70, premium 4–5mm RM4.50–7.00 supply & install, flexible PVC, softer underfoot.",
+      "RM6–12 supply & install, wood-look, needs dry conditions.",
+      "Ceramic RM8–15, porcelain RM14–28 supply & install; large-format quoted per job — alternative where tiles preferred.",
+      "For uneven subfloor, adds RM3–8 psf — biggest hidden variable in flooring cost.",
+      "Flat sound subfloor adds little; uneven needs levelling/screeding RM3–8 psf, old tile hacking RM2 psf.",
+      "Subfloor levelling and screeding RM3–8 psf",
+      "Hacking existing tiles RM2 psf",
+      "SPC flooring material costs RM4.70–RM9 per sqft, installation RM2–RM4 psf, supply & install from RM5.50 psf entry (4+1mm) to RM7.50 for 7.5mm IXPE in 2026. For 1000 sqft home, extra cost of SPC over vinyl is RM500–RM1,500 but lasts 5–10 years longer. Vinyl LVT starts from RM4.70 supply & install. Final price depends on thickness, area, subfloor condition and pattern.",
+      "Supply and install includes SPC/vinyl planks with 5–10% wastage allowance, underlay if not pre-attached, click-lock installation and basic cleaning. Furniture moving, old floor hacking RM2 psf, levelling RM3–8 psf and skirting are quoted separately. SPC can often be laid over existing flat tiles to avoid hacking.",
+      "Material cost of entry-level SPC and basic ceramic can be similar, but SPC installation is significantly lower and faster due to click-lock vs labour-intensive tiling. Total project budget for SPC is often more cost-effective for modern look without extended timeline. Tiles cost RM8–15 ceramic and RM14–28 porcelain supply & install."
+    ],
+    "data/service-content/translations/ms/flooring.ts": [
+      "4+1mm asas RM5.50, 5+1mm RM6.00, 6+1mm RM6.50, 7.5mm IXPE RM7.50 bekal dan pasang, 100% kalis air, teras tegar.",
+      "3mm asas RM4.70, premium 4–5mm RM4.50–7.00 bekal dan pasang, PVC fleksibel, lebih lembut dipijak.",
+      "RM6–12 bekal dan pasang, rupa kayu, memerlukan keadaan kering.",
+      "Seramik RM8–15, porselin RM14–28 bekal dan pasang; format besar dikira mengikut kerja — pilihan jika jubin lebih sesuai.",
+      "Untuk lantai asas tidak rata, menambah RM3–8 sekaki persegi — pemboleh ubah tersembunyi terbesar dalam kos lantai.",
+      "Lantai rata dan kukuh menambah sedikit sahaja; lantai tidak rata perlu levelling atau screeding RM3–8 sekaki persegi, hacking jubin lama RM2 sekaki persegi.",
+      "Levelling dan screeding lantai asas RM3–8 sekaki persegi",
+      "Hacking jubin sedia ada RM2 sekaki persegi",
+      "Bahan lantai SPC berharga RM4.70–RM9 sekaki persegi, pemasangan RM2–RM4 sekaki persegi, bekal dan pasang dari RM5.50 sekaki persegi untuk asas (4+1mm) sehingga RM7.50 untuk 7.5mm IXPE pada 2026. Untuk rumah 1000 kaki persegi, kos tambahan SPC berbanding vinyl ialah RM500–RM1,500 tetapi jangka hayatnya 5–10 tahun lebih panjang. Vinyl LVT bermula dari RM4.70 bekal dan pasang. Harga akhir bergantung pada ketebalan, luas kawasan, keadaan lantai asas dan corak.",
+      "Bekal dan pasang termasuk papan SPC atau vinyl dengan lebihan 5–10%, underlay jika tidak terlekat, pemasangan click-lock dan pembersihan asas. Memindahkan perabot, hacking lantai lama RM2 sekaki persegi, levelling RM3–8 sekaki persegi dan skirting disebut harga berasingan. SPC selalunya boleh dipasang atas jubin rata sedia ada untuk elak hacking.",
+      "Kos bahan SPC asas dan seramik biasa boleh hampir sama, tetapi pemasangan SPC jauh lebih rendah dan pantas kerana sistem click-lock berbanding kerja jubin yang intensif. Jumlah bajet projek SPC selalunya lebih berbaloi untuk rupa moden tanpa jadual yang panjang. Jubin pula RM8–15 seramik dan RM14–28 porselin bekal dan pasang."
+    ],
+    "data/service-content/translations/zh/flooring.ts": [
+      "4+1mm 入门 RM5.50、5+1mm RM6.00、6+1mm RM6.50、7.5mm IXPE RM7.50（供应连安装），100% 防水，刚性基材。",
+      "3mm 入门 RM4.70，4–5mm 高端 RM4.50–7.00（供应连安装），柔性 PVC，脚感更柔软。",
+      "供应连安装 RM6–12，木纹外观，需要干燥环境。",
+      "供应连安装：陶瓷 RM8–15、瓷质 RM14–28；大板按项目报价 — 偏好瓷砖时的替代方案。",
+      "用于不平整基层，每平方英尺增加 RM3–8 — 地板费用中最大的隐藏变量。",
+      "平整坚实的基层几乎不加价；不平整需找平／自流平每平方英尺 RM3–8，敲除旧砖每平方英尺 RM2。",
+      "基层找平与自流平每平方英尺 RM3–8",
+      "敲除既有瓷砖每平方英尺 RM2",
+      "2026 年 SPC 地板材料每平方英尺 RM4.70–RM9，安装 RM2–RM4，供应连安装从入门 4+1mm 每平方英尺 RM5.50 起，至 7.5mm IXPE RM7.50。以 1000 平方英尺住宅计算，SPC 比乙烯基多花 RM500–RM1,500，但使用寿命长 5–10 年。LVT 乙烯基地板供应连安装从 RM4.70 起。最终价格取决于厚度、面积、基层状况与花样。",
+      "供应连安装包含 SPC／乙烯基地板（含 5–10% 损耗）、未预贴时的静音垫、锁扣安装与基本清洁。搬移家具、拆除旧地板每平方英尺 RM2、找平每平方英尺 RM3–8 与踢脚线另行报价。若既有瓷砖平整，SPC 通常可直接铺上以免敲砖。",
+      "入门级 SPC 与普通陶瓷砖的材料成本可能相近，但 SPC 采用锁扣安装，比人工密集的铺砖更快也更省工钱。若想要现代外观又不想工期太长，SPC 的整体预算通常更划算。瓷砖供应连安装为陶瓷 RM8–15、瓷质 RM14–28。"
+    ]
+  }
+}

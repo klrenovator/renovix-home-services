@@ -1,3 +1,4 @@
+import { startingPrice } from "@/data/pricing/price-claim";
 import type { ServiceTranslation } from "../types";
 
 export const translation: ServiceTranslation = {
@@ -116,7 +117,7 @@ export const translation: ServiceTranslation = {
     {
       title: "Kabel (1.5mm, 2.5mm, 4.0mm)",
       description:
-        "1.5mm untuk lampu RM1.80–2.50/m, 2.5mm untuk kuasa RM2.50–3.50/m, 4mm untuk beban berat RM4–5.50/m.",
+        "Saiz dan spesifikasi kabel bergantung pada reka bentuk elektrik; sahkan bahan dan caj dalam sebut harga.",
     },
     {
       title: "Soket & Suis",
@@ -126,17 +127,17 @@ export const translation: ServiceTranslation = {
     {
       title: "Lampu & Downlight",
       description:
-        "Downlight tanam, track, pendant dan jalur LED — bekalan lampu pilihan, pemasangan dari RM30 minimum 6 unit.",
+        "Lampu downlight, trek, gantung dan jalur LED mempunyai keperluan berbeza; sahkan lampu dan pemasangan dalam sebut harga.",
     },
     {
       title: "Kipas Siling & Cangkuk",
       description:
-        "Cangkuk kipas, regulator dan penerima remote — pemasangan dengan casing RM150, pemasangan sahaja RM80.",
+        "Cangkuk, pengawal dan penerima kawalan jauh boleh mempengaruhi kerja; sahkan bahan dan pemasangan dalam sebut harga.",
     },
     {
       title: "Kotak DB, MCB, RCCB, ELCB",
       description:
-        "Unit pengguna satu fasa RM400, tiga fasa RM800, MCB, RCCB, ELCB — pelabelan dan ujian disertakan.",
+        "Kotak agihan dan peranti perlindungan berbeza mengikut pemasangan; sahkan peralatan, pelabelan dan ujian dalam sebut harga.",
     },
     {
       title: "Trunking & Konduit",
@@ -155,7 +156,7 @@ export const translation: ServiceTranslation = {
     {
       title: "Bilangan Titik",
       description:
-        "Lampu RM60–120 setiap titik, soket RM80–150 setiap titik, soket kalis air luar RM120–200; kerja pukal lebih rendah setiap titik.",
+        "Kerja lampu dan soket bergantung pada bilangan titik, laluan dan akses; sahkan skop dan caj dalam sebut harga.",
     },
     {
       title: "Jarak & Jenis Dinding",
@@ -170,12 +171,12 @@ export const translation: ServiceTranslation = {
     {
       title: "DB & Naik Taraf",
       description:
-        "Kotak DB RM400–1500, naik taraf panel dengan permohonan TNB RM2500, pendawaian semula rumah penuh RM5k–12k.",
+        "Kerja kotak agihan dan pendawaian semula rumah mempunyai keperluan berbeza; sahkan permohonan utiliti dan caj dalam sebut harga.",
     },
     {
       title: "Kecemasan & Ketinggian",
       description:
-        "Panggilan kecemasan kerosakan RM150–300 sejam, siling melebihi 12 kaki dikenakan tambahan, pemeriksaan RM200–500.",
+        "Penilaian kerosakan, ketinggian dan akses mempengaruhi sebut harga. Jangan andaikan perkhidmatan kecemasan atau luar waktu tersedia.",
     },
   ],
   duration: {
@@ -186,7 +187,7 @@ export const translation: ServiceTranslation = {
       { label: "Penggantian Kotak DB", value: "Setengah hari termasuk ujian" },
       { label: "Troubleshooting / Trip Kuasa", value: "1–3 jam diagnosis dan pembaikan kecil" },
       { label: "Pendawaian Separa (Dapur/Ruang Tamu)", value: "1–3 hari" },
-      { label: "Pendawaian Rumah Penuh (Teres)", value: "5–10 hari; 1 tingkat RM5k–8k, 2 tingkat RM8k–12k" },
+      { label: "Pendawaian Rumah Penuh (Teres)", value: "Sahkan jadual selepas penilaian; ia bergantung pada hartanah, skop dan akses." },
     ],
     note: "Waktu kerja kondominium, penutupan bekalan TNB dan tampalan plaster boleh melanjutkan jadual.",
   },
@@ -200,7 +201,7 @@ export const translation: ServiceTranslation = {
   excludes: [
     "Lampu, kipas dan pemanas air itu sendiri jika tidak dinyatakan",
     "Hacking besar dan pemasangan semula plaster melebihi standard",
-    "Permohonan TNB dan naik taraf meter (RM2500)",
+    "Permohonan TNB dan naik taraf meter jika diperlukan, tertakluk kepada sebut harga berasingan",
     "Tampalan plaster dan cat untuk pendawaian tersembunyi",
   ],
   includesTitle: "Apa yang biasanya termasuk dalam kerja elektrik",
@@ -209,7 +210,7 @@ export const translation: ServiceTranslation = {
     {
       question: "Berapa kos pendawaian elektrik di Malaysia?",
       answer:
-        "Penambahan soket kuasa bermula dari RM80 setiap titik, titik lampu dari RM60, pemasangan kipas siling dari RM80 untuk pemasangan sahaja dan RM150 dengan casing, kotak DB satu fasa dari RM400 dan tiga fasa dari RM800, pendawaian rumah penuh dari RM5,000 untuk teres 1 tingkat dan RM8,000 untuk 2 tingkat di KL & Selangor. Pendawaian tersembunyi 30–50% lebih mahal berbanding luaran. Harga akhir bergantung pada bilangan titik, jarak, jenis dinding dan fasa.",
+        `Penambahan soket bermula dari ${startingPrice("electrical-socket-add")} setiap titik, titik lampu dari ${startingPrice("electrical-light-point")} setiap titik, pemasangan kipas dari ${startingPrice("electrical-fan-install")} setiap unit, penggantian kotak DB dari ${startingPrice("electrical-db-box")} setiap unit dan pendawaian rumah penuh dari ${startingPrice("electrical-full-wiring")} setiap kerja. Skop, bahan, tenaga kerja dan caj disahkan dalam sebut harga bertulis. Kerja mesti dinilai dan dilakukan oleh pihak yang berkelayakan.`,
     },
     {
       question: "Apa yang termasuk dalam pemasangan elektrik?",
@@ -219,7 +220,7 @@ export const translation: ServiceTranslation = {
     {
       question: "Berapa lama pendawaian rumah penuh mengambil masa?",
       answer:
-        "Pendawaian rumah penuh mengambil 5–10 hari untuk rumah teres — 1 tingkat RM5k–8k dan 2 tingkat RM8k–12k termasuk kotak DB dan titik. Pendawaian separa untuk dapur atau ruang tamu mengambil 1–3 hari. Penambahan titik soket atau lampu 30–60 minit setiap titik. Jadual bergantung pada pendawaian tersembunyi atau luaran serta waktu kerja kondominium.",
+        "Jadual bergantung pada skop, hartanah, laluan tersembunyi atau luaran dan akses bangunan. Dapatkan penilaian dan sebut harga bertulis sebelum kerja bermula.",
     },
     {
       question: "Perlukah kelulusan untuk kerja elektrik di kondominium?",

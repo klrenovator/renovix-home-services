@@ -1,3 +1,4 @@
+import { startingPrice } from "@/data/pricing/price-claim";
 import type { ServiceTranslation } from "../types";
 
 export const translation: ServiceTranslation = {
@@ -104,32 +105,32 @@ export const translation: ServiceTranslation = {
     {
       title: "Jubin & Lantai",
       description:
-        "Seramik RM8–15, porselin RM14–28, SPC RM5.50–11.50, vinyl RM4.70–7.00 bekal dan pasang.",
+        "Pilihan seramik, porselin, SPC dan vinyl mempunyai keperluan bahan dan pemasangan berbeza. Sahkan bahan dan skop dalam sebut harga.",
     },
     {
       title: "Elektrik & Paip",
       description:
-        "Kabel, soket, kotak DB RM400–1500, paip PVC, penyambung dan titik pemanas air.",
+        "Keperluan elektrik dan paip bergantung pada reka bentuk dan tapak. Sahkan skop dan bahan; kerja elektrik memerlukan orang berkelayakan.",
     },
     {
       title: "Siling Plaster & Partition",
       description:
-        "Siling rata RM3.50–6 sekaki persegi, L-box RM15–25 sekaki panjang, partition drywall RM7.50–10 sekaki persegi.",
+        "Siling rata, L-box dan partition drywall mempunyai keperluan berbeza. Sahkan reka bentuk, bahan dan skop dalam sebut harga.",
     },
     {
       title: "Cat",
       description:
-        "Dalaman RM1.20–4.00 sekaki persegi, luaran RM1.50–6.00 sekaki persegi, jenama premium Nippon, Jotun, Dulux.",
+        "Cat dalaman dan luaran bergantung pada keadaan permukaan dan pilihan cat. Sahkan penyediaan, cat dan tenaga kerja dalam sebut harga.",
     },
     {
       title: "Kalis Air",
       description:
-        "Bilik air RM1500–5000 pakej penuh, cementitious RM8–14, torch-on RM10–18, PU RM12–20 sekaki persegi.",
+        "Keperluan kalis air bilik air bergantung pada keadaan tapak. Sahkan penyediaan, sistem, ujian dan pemasangan semula dalam sebut harga.",
     },
     {
       title: "Kabinet & Countertop",
       description:
-        "Kabinet dapur RM150–600 sekaki panjang, countertop granit atau kuarza RM250–1200 sekaki persegi — diselaraskan.",
+        "Kabinet dan countertop berbeza mengikut reka bentuk dan bahan. Sahkan ketersediaan, bekalan dan pemasangan dalam sebut harga.",
     },
   ],
   costFactorsIntro:
@@ -138,27 +139,27 @@ export const translation: ServiceTranslation = {
     {
       title: "Skop Kerja",
       description:
-        "Pengubahsuaian ringan RM20–60 sekaki persegi berbanding pertengahan RM70–150 dan renovasi besar RM160–300+ sekaki persegi.",
+        "Kos renovasi bergantung pada skop dan keadaan tapak. Sahkan kerja, bahan, tenaga kerja dan caj dalam sebut harga bertulis.",
     },
     {
       title: "Jenis & Saiz Hartanah",
       description:
-        "Kondominium RM20–40 ringan, RM50–150 penuh; teres RM20–30 ringan, RM30–120 penuh; semi-D RM20–25 ringan, RM25–100 penuh.",
+        "Jenis hartanah, akses, keadaan dan skop projek mempengaruhi sebut harga.",
     },
     {
       title: "Hacking & Struktur",
       description:
-        "Hacking jubin dinding atau lantai RM2000–3000 setiap kawasan, hacking dan bina semula dinding RM50–80 sekaki persegi, sambungan rumah RM150–300 sekaki persegi.",
+        "Pembuangan atau perubahan memerlukan penilaian. Kerja struktur memerlukan penilaian profesional dan kelulusan yang sesuai sebelum kerja; sahkan skop dan caj dalam sebut harga.",
     },
     {
       title: "Gred Bahan",
       description:
-        "Lantai RM8–50 sekaki persegi, countertop RM250–1200 sekaki persegi, kabinet RM150–600 sekaki panjang — premium berbanding bajet.",
+        "Pilihan lantai, countertop dan kabinet mempengaruhi sebut harga. Sahkan produk, bekalan dan pemasangan.",
     },
     {
       title: "Titik M&E",
       description:
-        "Titik lampu RM65–90, titik kuasa RM100–150, pemanas air atau penyaman udara RM200–280, paip baharu RM350–550 setiap titik.",
+        "Perubahan lampu, kuasa dan paip bergantung pada keperluan tapak. Sahkan skop dan bahan; kerja elektrik memerlukan orang berkelayakan.",
     },
     {
       title: "Kondominium vs Landed",
@@ -186,7 +187,7 @@ export const translation: ServiceTranslation = {
     "Pembersihan tapak dan serahan",
   ],
   excludes: [
-    "Kabinet dapur dan almari kecuali dinyatakan (RM150–600 sekaki panjang)",
+    "Kabinet dapur dan almari: sahkan sama ada termasuk dalam sebut harga",
     "Peralatan, kelengkapan sanitari, lampu dan kipas kecuali disenaraikan",
     "Kelulusan struktur besar dan yuran penyerahan pelan",
     "Perabot dan hiasan",
@@ -197,7 +198,7 @@ export const translation: ServiceTranslation = {
     {
       question: "Berapa kos renovasi rumah di Malaysia?",
       answer:
-        "Pengubahsuaian ringan berharga RM20–RM60 sekaki persegi, renovasi pertengahan RM70–RM150 sekaki persegi dan renovasi besar RM160–RM300+ sekaki persegi di KL & Selangor pada 2026. Untuk pangsapuri 800 kaki persegi pertengahan RM56k–RM120k, 1000–1200 kaki persegi tiga bilik RM70k–RM180k, teres dua tingkat 1600–2000 kaki persegi dalaman penuh RM60k–RM250k. Kabinet dapur RM150–600 sekaki panjang, bilik air penuh RM8k–25k setiap bilik air. Harga akhir bergantung pada skop, jenis hartanah, gred bahan dan keperluan hacking.",
+        `Pengubahsuaian ringan bermula dari ${startingPrice("renovation-minor")} setiap kaki persegi, renovasi pertengahan dari ${startingPrice("renovation-mid")} setiap kaki persegi, renovasi dapur dari ${startingPrice("renovation-kitchen")} setiap kerja dan renovasi penuh bilik air dari ${startingPrice("renovation-bathroom-full")} setiap bilik air. Sahkan ukuran, skop, bahan, tenaga kerja dan caj tambahan dalam sebut harga bertulis. Kerja struktur memerlukan penilaian profesional dan kelulusan yang sesuai.`,
     },
     {
       question: "Apa yang termasuk dalam renovasi am?",

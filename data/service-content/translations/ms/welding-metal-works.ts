@@ -1,3 +1,4 @@
+import { startingPrice } from "@/data/pricing/price-claim";
 import type { ServiceTranslation } from "../types";
 
 export const translation: ServiceTranslation = {
@@ -107,17 +108,17 @@ export const translation: ServiceTranslation = {
     {
       title: "Mild Steel",
       description:
-        "Paling biasa untuk grill dan pintu pagar, menjimatkan pada RM12–18 sekaki persegi grill tingkap dan RM18–30 pintu pagar, perlu dicat untuk elak karat.",
+        "Mild steel digunakan untuk sesetengah grill dan pintu pagar; sahkan gred, kemasan dan perlindungan karat dalam sebut harga.",
     },
     {
       title: "Wrought Iron",
       description:
-        "Corak berukir, RM13–20 sekaki persegi, lebih berat, rupa klasik untuk rumah landed.",
+        "Reka bentuk logam hiasan berbeza dari segi berat dan perincian. Sahkan bahan, reka bentuk dan kemasan dalam sebut harga.",
     },
     {
       title: "Keluli Tahan Karat",
       description:
-        "Tahan karat, dari RM30 sekaki persegi grill tingkap dikira mengikut reka bentuk, RM40–65 pintu pagar, tidak perlu dicat, rupa moden.",
+        "Gred dan kemasan keluli tahan karat berbeza dari segi ketahanan kakisan dan penjagaan. Sahkan bahan dan kemasan dalam sebut harga.",
     },
     {
       title: "Aluminium & Kaca",
@@ -166,7 +167,7 @@ export const translation: ServiceTranslation = {
     {
       title: "Baiki vs Fabrikasi",
       description:
-        "Pembaikan kimpalan RM150–800 setiap kerja berbanding fabrikasi baharu RM12–65 sekaki persegi dengan lead time 7–14 hari.",
+        "Pembaikan atau fabrikasi baharu bergantung pada keadaan dan penilaian. Sahkan skop, kos dan tempoh dalam sebut harga.",
     },
   ],
   duration: {
@@ -200,7 +201,7 @@ export const translation: ServiceTranslation = {
     {
       question: "Berapa kos grill dan pintu pagar di Malaysia?",
       answer:
-        "Grill tingkap mild steel bermula dari RM12–RM18 sekaki persegi, wrought iron RM13–RM20, keluli tahan karat dari RM30 sekaki persegi dikira mengikut reka bentuk pada 2026 di KL & Selangor. Pintu pagar utama mild steel dari RM18–RM30 sekaki persegi, keluli tahan karat RM40–RM65. Pakej grill rumah penuh disebut harga mengikut ukuran tapak bergantung pada bilangan tingkap dan pintu. Pembaikan kimpalan dari RM150 setiap kerja. Harga akhir bergantung pada bahan, reka bentuk bunga, saiz dan kemasan.",
+        `Fabrikasi grill tingkap bermula dari ${startingPrice("welding-grille-window")} setiap kaki persegi, fabrikasi pintu pagar utama dari ${startingPrice("welding-gate")} setiap kaki persegi dan pembaikan kimpalan dari ${startingPrice("welding-repair")} setiap kerja. Sahkan ukuran, bahan, kemasan, tenaga kerja dan kerja tambahan dalam sebut harga bertulis.`,
     },
     {
       question: "Apa yang termasuk dalam pemasangan grill tingkap?",
@@ -210,7 +211,7 @@ export const translation: ServiceTranslation = {
     {
       question: "Boleh baiki pintu pagar atau grill sedia ada?",
       answer:
-        "Boleh. Khidmat pembaikan kimpalan dari RM150 merangkumi kerja di tapak untuk pintu pagar, grill, railing, pagar atau struktur awning — engsel patah, pendakap dinding dan bahagian berkarat. Kami periksa, kimpal, kukuhkan dan sapu cat semula. Untuk pintu pagar yang terlalu berkarat atau bengkok, penggantian lebih berbaloi.",
+        "Penilaian tapak dapat menentukan sama ada pintu pagar, grill atau kerja logam lain boleh dibaiki. Sahkan kaedah pembaikan, kemasan dan kerja penggantian dalam sebut harga bertulis.",
     },
     {
       question: "Berapa lama fabrikasi pintu pagar mengambil masa?",

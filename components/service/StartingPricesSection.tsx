@@ -4,10 +4,9 @@ import { IconArrowRight } from "@/components/icons";
 import { getDictionary, format } from "@/i18n";
 import { contentHref } from "@/i18n/hrefs";
 import {
-  formatPricingAmount,
   getPricingDisclaimer,
   getServicePricingHeadline,
-  getStartingPriceForService,
+  getHeadlinePricingEntry,
 } from "@/data/pricing";
 import type { ServiceDetail } from "@/data/service-content/types";
 
@@ -32,7 +31,7 @@ export function StartingPricesSection({
   const t = getDictionary(lang);
 
   const headline = getServicePricingHeadline(detail.slug, lang);
-  const startingPrice = getStartingPriceForService(detail.slug);
+  const headlineEntry = getHeadlinePricingEntry(detail.slug, lang);
   const disclaimer = getPricingDisclaimer(lang);
   const pricingHref = contentHref("service", detail.slug, lang);
 
@@ -52,17 +51,17 @@ export function StartingPricesSection({
               <p className="text-sm font-medium text-secondary">
                 {format(t.servicePage.startingPricesThisService, { name: detail.name })}
               </p>
-              {startingPrice !== undefined ? (
+              {headline ? (
                 <p className="mt-2 text-3xl font-extrabold tracking-tight text-navy sm:text-4xl">
-                  {t.servicePage.startingFrom} RM{formatPricingAmount(startingPrice)}
+                  {headline}
                 </p>
               ) : (
                 <p className="mt-2 text-2xl font-bold tracking-tight text-navy">
                   {t.servicePage.startingPricesOnQuotation}
                 </p>
               )}
-              {headline ? (
-                <p className="mt-2 text-sm text-secondary">{headline}</p>
+              {headlineEntry?.subService ? (
+                <p className="mt-2 text-sm text-secondary">{headlineEntry.subService}</p>
               ) : null}
             </div>
             {pricingHref ? (
@@ -89,7 +88,8 @@ export function StartingPricesSection({
             </h3>
             <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
               {related.map((service) => {
-                const price = getStartingPriceForService(service.slug);
+                const price = getServicePricingHeadline(service.slug, lang);
+                const entry = getHeadlinePricingEntry(service.slug, lang);
                 const href = contentHref("service", service.slug, lang);
 
                 const inner = (
@@ -97,16 +97,16 @@ export function StartingPricesSection({
                     <h4 className="text-sm font-semibold leading-6 text-navy">
                       {service.name}
                     </h4>
-                    {price !== undefined ? (
+                    {price ? (
                       <p className="mt-3 text-lg font-extrabold text-brand">
-                        {t.servicePage.startingFrom}{" "}
-                        RM{formatPricingAmount(price)}
+                        {price}
                       </p>
                     ) : (
                       <p className="mt-3 text-sm font-semibold text-secondary">
                         {t.servicePage.startingPricesOnQuotation}
                       </p>
                     )}
+                    {entry?.subService ? <p className="mt-1 text-xs text-secondary">{entry.subService}</p> : null}
                     <span className="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-brand">
                       {t.cta.viewService}
                       <IconArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />

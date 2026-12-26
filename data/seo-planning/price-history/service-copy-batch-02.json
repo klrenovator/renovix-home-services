@@ -1,0 +1,57 @@
+{
+  "note": "Historical copy only, not current prices or scope.",
+  "files": {
+    "data/service-content/tiling.ts": [
+      "Tiling is measured in square feet, and the tile format is the main lever: standard ceramic starts from RM8 psf supply & lay, while large-format porcelain costs more because it demands a flatter base and slower laying. What sits under the tiles is the other variable — hacking off old tiles, new screed and waterproofing are each priced as separate stages, and that is where two quotes for the same bathroom genuinely differ. A few tiles or a small patch falls under a minimum job charge rather than the per-sqft rate.",
+      "Cost-effective 30x30 to 60x60cm, RM2–RM6 psf supply only, suitable for walls and low-traffic floors.",
+      "Dense, low-porosity 60x60cm mid-range RM5–12 psf supply, RM14–28 supply & lay, ideal for heavy use and wet areas.",
+      "80x80cm, 60x120cm+ RM10–22 psf supply; supply & lay quoted per job, needs perfectly level substrate to avoid lippage.",
+      "Full-body colour for high-traffic, RM15–40 psf supply, long-term durability.",
+      "Glass, stone, ceramic mosaic RM15–60 psf for feature walls, borders, shower niches.",
+      "Polymer-modified adhesive, grout, tile spacers and screed for leveling — prep adds RM3–8 psf if needed.",
+      "Large-format 80x80cm+ needs perfect leveling and skilled laying to avoid lippage, adding RM5–15 psf labour.",
+      "Ceramic RM8–15, porcelain RM14–28 supply & lay; large-format porcelain and marble quoted per job.",
+      "Straight lay is standard; herringbone or chevron adds RM5–12 psf for cutting and alignment.",
+      "Uneven or soft screed needs grinding or self-levelling at RM3–8 psf, discovered after hacking.",
+      "Small areas 10–100 sqft RM300–500 minimum, larger areas lower per sqft; condo lift and protection add time.",
+      "Bathroom tiling needs waterproofing before tiling; old tile hacking RM2–6 psf plus disposal.",
+      "Tiling costs start from RM8 per sqft for standard ceramic floor or wall tiling supply & lay in KL & Selangor, RM14–RM28 for mid-range 60x60cm porcelain. Large-format porcelain costs more and is quoted per job after checking the substrate. Small repair jobs start from RM150 for a few tiles, bathroom complete from RM1,700 for 120 sqft combined. Final price depends on tile size, material, pattern, surface condition and whether hacking or waterproofing is needed.",
+      "Complete bathroom tiling includes surface prep, leveling check, waterproofing coordination, floor and wall tile installation with clean joints, grout and skirting, and cleaning. Waterproofing membrane itself is quoted separately if needed, typically from RM8 per sqft, and takes 5–8 days including curing and flood test.",
+      "Yes. We remove only the damaged tiles, check the base for hollow or uneven screed, re-bed and secure new matching tiles with regrouting. Cost starts from RM150 for a few tiles. If many tiles are hollow, full retiling is recommended to avoid future cracking."
+    ],
+    "data/service-content/translations/ms/tiling.ts": [
+      "Menjimatkan, 30x30 hingga 60x60cm, RM2–RM6 sekaki persegi bekalan sahaja, sesuai untuk dinding dan lantai kurang sibuk.",
+      "Padat dan rendah keliangan, 60x60cm pertengahan RM5–12 bekalan, RM14–28 bekal dan pasang, sesuai untuk kegunaan berat dan kawasan basah.",
+      "80x80cm, 60x120cm ke atas, RM10–22 bekalan; bekal dan pasang dikira mengikut kerja, perlukan permukaan yang benar-benar rata untuk elak lippage.",
+      "Warna penuh untuk kawasan lalu lalang tinggi, RM15–40 sekaki persegi bekalan, tahan lama.",
+      "Mozek kaca, batu dan seramik RM15–60 sekaki persegi untuk dinding ciri, border dan niche pancuran.",
+      "Pelekat polimer, grout, spacer dan screed untuk leveling — kerja penyediaan menambah RM3–8 sekaki persegi jika perlu.",
+      "Format besar 80x80cm ke atas perlukan leveling sempurna dan pemasangan mahir untuk elak lippage, menambah RM5–15 sekaki persegi kos kerja.",
+      "Seramik RM8–15, porselin RM14–28 bekal dan pasang; format besar dan marmar dikira mengikut kerja.",
+      "Susunan lurus adalah standard; herringbone atau chevron menambah RM5–12 sekaki persegi untuk pemotongan dan penjajaran.",
+      "Screed tidak rata atau lembut perlu dicanai atau di-level, RM3–8 sekaki persegi, biasanya ditemui selepas hacking.",
+      "Kawasan kecil 10–100 kaki persegi minimum RM300–500, kawasan besar lebih rendah sekaki persegi; lif kondominium dan perlindungan menambah masa.",
+      "Jubin bilik air perlukan kalis air dahulu; hacking jubin lama RM2–6 sekaki persegi berserta pelupusan.",
+      "Kerja jubin bermula dari RM8 sekaki persegi untuk jubin seramik lantai atau dinding standard bekal dan pasang di KL & Selangor, RM14–RM28 untuk porselin 60x60cm pertengahan. Porselin format besar dan marmar berharga lebih tinggi dan dikira mengikut kerja selepas pemeriksaan substrat. Kerja pembaikan kecil bermula dari RM150 untuk beberapa keping jubin, bilik air lengkap dari RM1,700 untuk 120 kaki persegi gabungan. Harga akhir bergantung pada saiz jubin, bahan, corak, keadaan permukaan serta sama ada hacking atau kalis air diperlukan.",
+      "Kerja jubin bilik air lengkap termasuk penyediaan permukaan, pemeriksaan aras, penyelarasan kalis air, pemasangan jubin lantai dan dinding dengan sambungan kemas, grout dan skirting, serta pembersihan. Membran kalis air itu sendiri disebut harga berasingan jika perlu, biasanya dari RM8 sekaki persegi, dan mengambil 5–8 hari termasuk curing dan ujian banjir.",
+      "Boleh. Kami keluarkan hanya jubin yang rosak, periksa lapisan bawah untuk masalah berongga atau screed tidak rata, kemudian pasang semula jubin padanan berserta grouting. Kos bermula dari RM150 untuk beberapa keping. Jika terlalu banyak jubin berongga, kami cadangkan menjubin semula untuk elak retak berulang."
+    ],
+    "data/service-content/translations/zh/tiling.ts": [
+      "高性价比，30x30 至 60x60cm，仅材料每平方英尺 RM2–RM6，适合墙面与人流较少的地面。",
+      "密度高、吸水率低，60x60cm 中档材料每平方英尺 RM5–12，供应连铺贴 RM14–28，适合高使用率与潮湿区域。",
+      "80x80cm、60x120cm 以上，材料 RM10–22；供应连铺贴按项目报价，需要极平整基面以避免高低差。",
+      "通体色，适合高人流区域，材料每平方英尺 RM15–40，长期耐用。",
+      "玻璃、石材与陶瓷马赛克每平方英尺 RM15–60，用于造型墙、腰线与淋浴壁龛。",
+      "聚合物改性瓷砖胶、填缝剂、十字架与找平砂浆 — 需要时基面处理每平方英尺增加 RM3–8。",
+      "80x80cm 以上大板需要完美找平与熟练铺贴以避免高低差，工钱每平方英尺增加 RM5–15。",
+      "供应连铺贴：陶瓷 RM8–15、瓷质 RM14–28；大板与云石按项目报价。",
+      "直铺为标准；人字形或鱼骨拼因切割与对齐每平方英尺增加 RM5–12。",
+      "不平或酥松的找平层需要打磨或自流平，每平方英尺 RM3–8，通常敲砖后才发现。",
+      "10–100 平方英尺小面积起做 RM300–500，面积越大单价越低；公寓电梯与保护措施会增加时间。",
+      "浴室铺砖前需先做防水；敲除旧砖每平方英尺 RM2–6，另加清运。",
+      "在吉隆坡与雪兰莪，标准陶瓷地砖或墙砖供应连铺贴从每平方英尺 RM8 起，中档 60x60cm 瓷质砖 RM14–RM28。大板瓷质砖与云石价格更高，需检查基面后按项目报价。少量瓷砖维修从 RM150 起，浴室全套（合计约 120 平方英尺）从 RM1,700 起。最终价格取决于瓷砖尺寸、材质、花样、基面状况，以及是否需要敲砖或防水。",
+      "浴室全套铺砖包含基面处理、水平检查、防水协调、地墙砖铺贴与均匀缝隙、填缝与踢脚线，以及清洁。防水层本身在需要时另行报价，通常从每平方英尺 RM8 起，含养护与蓄水测试约需 5–8 天。",
+      "可以。我们只拆除受损瓷砖，检查底层是否空鼓或找平不实，再重新铺贴配对瓷砖并填缝。少量瓷砖从 RM150 起。若空鼓面积过大，建议整片重铺以免日后继续开裂。"
+    ]
+  }
+}

@@ -1,3 +1,4 @@
+import { startingPrice } from "@/data/pricing/price-claim";
 import type { ServiceTranslation } from "../types";
 
 export const translation: ServiceTranslation = {
@@ -92,27 +93,27 @@ export const translation: ServiceTranslation = {
     {
       title: "门用五金",
       description:
-        "铰链、门锁、把手与锁片 — 门铰 RM80–180，换锁 RM120–280。",
+        "门五金可能包括铰链、门锁、把手及锁片。请在报价中确认零件、人工及范围。",
     },
     {
       title: "安装五金",
       description:
-        "墙塞、螺丝与支架，用于电视、层架与窗帘轨 — 电视挂装连支架 RM150–300。",
+        "电视支架、层架和窗帘轨可能需要合适的墙面固定件。请在报价中确认固定件、支架和安装。",
     },
     {
       title: "填缝剂与玻璃胶",
       description:
-        "浴室与厨房的瓷砖填缝与密封胶 — 重新填缝 RM250–550，玻璃胶 RM80–180。",
+        "填缝和密封胶工程取决于状况及面积。请在报价中确认材料、拆除和更换。",
     },
     {
       title: "组合家具配件",
       description:
-        "衣柜、床架与层架组装标准 RM120–250，IKEA 厨柜按件数计算。",
+        "家具组装要求取决于物件。请在报价中确认物件和范围。",
     },
     {
       title: "密封胶与补漆",
       description:
-        "小型维修用的密封胶、填充剂与补漆 — 单面墙油漆 RM200–500。",
+        "小型维修可能涉及密封胶、填充剂或补漆。请在报价中确认材料和工作。",
     },
     {
       title: "基本工具",
@@ -126,17 +127,17 @@ export const translation: ServiceTranslation = {
     {
       title: "任务复杂度",
       description:
-        "简单挂画 RM60 起，电视挂装 RM150–300，衣柜组装 RM120–250。",
+        "所需工作及固定件视物件和墙体类型而定。请在报价中确认范围和价格。",
     },
     {
       title: "技术类别",
       description:
-        "一般万能工每小时 RM60–100；如需电力或水管专业人员则较高。",
+        "请确认按小时或按项目报价；专业电气工作必须由合资格人员进行。",
     },
     {
       title: "时长",
       description:
-        "最少 1 小时，小型项目可凭 WhatsApp 照片固定报价；吉隆坡市中心上门费 RM80（确认施工则豁免），外围地区 RM150。",
+        "请在开工前于报价中确认最低收费、上门费及其他费用。",
     },
     {
       title: "材料与配件",
@@ -151,7 +152,7 @@ export const translation: ServiceTranslation = {
     {
       title: "任务数量",
       description:
-        "多项小任务合并可按小时 RM60–100 计算，比逐项计价更划算。",
+        "如有多项任务，请提供清单并在报价中确认合并范围和价格。",
     },
   ],
   duration: {
@@ -159,10 +160,10 @@ export const translation: ServiceTranslation = {
     items: [
       { label: "门铰 / 门锁", value: "每扇门 30 分钟 – 2 小时" },
       { label: "电视挂装 / 层架", value: "每件 30 分钟 – 2 小时" },
-      { label: "挂画", value: "每幅 15–30 分钟，较重者 RM60 起" },
-      { label: "衣柜组装", value: "标准 1–3 小时，RM120–250" },
+      { label: "挂画", value: "时间取决于物件和墙面；请确认报价。" },
+      { label: "衣柜组装", value: "时间取决于家具和组装范围；请确认报价。" },
       { label: "重新填缝 / 玻璃胶", value: "每间浴室 2–5 小时" },
-      { label: "多项小修", value: "半天按小时 RM60–100" },
+      { label: "多项小修", value: "时间取决于任务；请确认报价。" },
     ],
     note: "小型项目按当前工作量安排；询问时我们会给出实际日期，并在出发前确认。",
   },
@@ -184,7 +185,7 @@ export const translation: ServiceTranslation = {
     {
       question: "马来西亚万能工服务费用是多少？",
       answer:
-        "马来西亚万能工按复杂度收费约每小时 RM60–RM200，吉隆坡与雪兰莪常见为每小时 RM60–RM100，最少 1 小时。固定项目：门铰 RM80–180、换锁 RM120–280、挂重画每幅 RM60 起、电视挂装连支架 RM150–300、衣柜组装 RM120–250、浴室墙面重新填缝 RM250–550、玻璃胶更新 RM80–180。吉隆坡市中心上门费 RM80，确认施工即豁免，外围地区 RM150。最终价格取决于任务、材料与出入条件。",
+        `万能工服务每小时从 ${startingPrice("handyman-hourly")} 起，门维修及换锁每项从 ${startingPrice("handyman-door")} 起，电视及层架安装每件从 ${startingPrice("handyman-mounting")} 起，重新填缝及打胶每项从 ${startingPrice("handyman-grout-silicone")} 起。具体工作、材料、最低收费及上门费请在书面报价中确认。`,
     },
     {
       question: "万能工服务包含什么？",
@@ -194,7 +195,7 @@ export const translation: ServiceTranslation = {
     {
       question: "万能工可以做电视挂装和层架安装吗？",
       answer:
-        "可以。电视挂装连支架 RM150–300，层架与窗帘轨相近，挂重画每幅 RM60 起。我们会确认墙体类型（混凝土或石膏板）、重量与高度，并进行水平检查与承重测试。每件约需 30 分钟至 2 小时。若支架与层架由您自备，则只收安装费。",
+        "电视或层架安装取决于墙体、负载和固定件。请在书面报价中确认适用性、支架、安装及范围。",
     },
     {
       question: "万能工多快能上门？",

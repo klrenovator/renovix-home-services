@@ -1,3 +1,4 @@
+import { startingPrice } from "@/data/pricing/price-claim";
 import type { ServiceTranslation } from "../types";
 
 export const translation: ServiceTranslation = {
@@ -104,12 +105,12 @@ export const translation: ServiceTranslation = {
     {
       title: "PU 灌浆",
       description:
-        "遇水膨胀，封堵天花或墙身裂缝的活跃渗漏。市场价每点 RM80–RM250，或按每间天花统一计价。",
+        "经评估后，PU 注浆可用于合适的渗漏情况。请在报价中确认方法、注浆点和范围。",
     },
     {
       title: "渗透结晶与环氧",
       description:
-        "结晶型渗入钢筋混凝土提供长效保护；环氧灌注用于结构裂缝，每道裂缝 RM150–400。",
+        "不同防水系统适用情况不同。疑似结构裂缝应先由适当的合资格专业人员评估，再决定维修方法。",
     },
     {
       title: "硅质弹性涂层",
@@ -128,12 +129,12 @@ export const translation: ServiceTranslation = {
     {
       title: "既有状况",
       description:
-        "旧防水层堆叠、积水与开裂找平层需要敲除重做，额外每平方英尺 RM2–5。",
+        "旧防水层、积水或损坏的找平层经评估后可能需要处理。请在报价中确认拆除及复原。",
     },
     {
       title: "防水系统",
       description:
-        "水泥基 RM8–14、PU RM12–20、热熔 RM10–18、结晶 RM15–25 每平方英尺；聚脲高端系统按项目报价。",
+        "系统选择取决于基面、暴露条件及现场情况。请在报价中确认材料、准备工作、测试和人工。",
     },
     {
       title: "基面处理",
@@ -182,7 +183,7 @@ export const translation: ServiceTranslation = {
     {
       question: "马来西亚防水工程费用是多少？",
       answer:
-        "在吉隆坡与雪兰莪，水泥基防水从每平方英尺 RM8 起，热熔卷材 RM8–RM15。浴室全面重做防水（含敲砖、防水层、蓄水测试与重铺瓷砖）从 RM1,500 至 RM5,000 起。天花漏水的 PU 灌浆按每间浴室天花统一价 RM350–RM650 起。平屋顶每平方英尺 RM8–RM25。最终价格取决于面积、既有损坏、系统与出入条件。",
+        `浴室防水连拆砖及重铺每间浴室从 ${startingPrice("waterproofing-bathroom-hack")} 起；天花漏水 PU 注浆每个注浆点从 ${startingPrice("waterproofing-pu-injection")} 起；平屋顶防水每平方英尺从 ${startingPrice("waterproofing-flat-roof")} 起。检查、范围、材料、测试及复原请在书面报价中确认。`,
     },
     {
       question: "浴室防水包含什么？",
@@ -197,7 +198,7 @@ export const translation: ServiceTranslation = {
     {
       question: "平屋顶用哪种防水系统最好？",
       answer:
-        "双层 SBS 热熔沥青卷材对大面积平屋顶最耐用，寿命 10–15 年，每平方英尺 RM10–18。若屋顶有很多管道与支架，无接缝的 PU 液体防水更合适，每平方英尺 RM12–20。平屋顶不要只做涂层，那只是临时方案。正确的基面处理与保护找平层决定使用寿命。",
+        "合适的屋顶防水系统取决于基面、排水、细部及暴露条件。请讨论准备工作、测试和保护，并在书面报价中确认建议的系统。",
     },
   ],
 };

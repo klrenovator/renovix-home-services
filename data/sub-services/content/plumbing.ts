@@ -141,25 +141,17 @@ export const plumbingSubServices: SubServiceDefinition[] = [
       name: "Plumbing Call-Out & Inspection",
       h1: "Plumbing Call-Out & Inspection in Kuala Lumpur & Selangor",
       metaDescription:
-        "On-site plumbing inspection and diagnosis in Kuala Lumpur & Selangor. Find out what is actually wrong before committing to a repair. Call-out from RM120 per job, waived if you proceed.",
+        "Plumbing call-out and inspection from RM120 per job in Kuala Lumpur and Selangor. Confirm the inspection scope and any fees in the written quotation.",
       title: "Renovix Home Services | Plumbing Call-Out & Inspection",
       lead:
-        "When you can see the symptom but not the cause, an inspection buys you a diagnosis — and the call-out fee is waived if you go ahead with the repair.",
+        "An inspection can help investigate a plumbing symptom and identify the next steps. Confirm the inspection scope, any call-out or diagnostic fees, and repair charges in the written quotation.",
       suitableFor: [
         "A damp patch, smell or water bill increase with no visible source.",
         "Deciding between repair and replacement before spending money.",
         "Getting a written scope you can compare against other quotations.",
       ],
-      includes: [
-        "Site visit and inspection of the reported issue",
-        "Basic diagnosis of the likely cause",
-        "A written quotation for the recommended repair",
-      ],
-      excludes: [
-        "The repair work itself, which is quoted separately",
-        "Opening up walls or floors during the inspection visit",
-        "Formal reports for insurance or legal purposes",
-      ],
+      includes: ["Confirm the reported issue and inspection scope","Confirm any diagnostic testing or access needed","Ask for the proposed repair scope and quotation"],
+      excludes: ["Confirm whether repair work is included","Confirm whether opening walls or floors is needed and its cost","Confirm whether a formal report is available and its cost"],
       costFactors: [
         { title: "Location", description: "Central KL and outlying Selangor differ in travel time, which affects the call-out." },
         { title: "Property type", description: "A condo unit with lift and loading bay access takes longer to reach than a terrace." },
@@ -171,9 +163,9 @@ export const plumbingSubServices: SubServiceDefinition[] = [
         { title: "Diagnose and quote", description: "You get a clear explanation of the cause and a written quotation for the fix." },
       ],
       faqs: [
-        { question: "Is the call-out fee refunded if I proceed?", answer: "The fee is waived if you go ahead with the repair we quote, so in practice you only pay it when you decide not to proceed or to use someone else. That way the inspection is not a cost on top of the job." },
+        { question: "Is the call-out fee refunded if I proceed?", answer: "Call-out fees and any waiver are not assumed. Confirm whether a charge applies or is credited toward repair in the written quotation before agreeing to the visit." },
         { question: "Can you tell me the problem over the phone instead?", answer: "Sometimes. If you send clear photos and describe what changed and when, we can often narrow it down and occasionally rule out the expensive possibilities. But a concealed leak or a pressure problem genuinely needs someone on site with instruments." },
-        { question: "Will you open up walls during the inspection?", answer: "No. The inspection visit is non-destructive — we diagnose from what is accessible and from testing. If opening up is needed to confirm, that is quoted as part of the repair so you decide before anything is cut." },
+        { question: "Will you open up walls during the inspection?", answer: "Discuss the inspection method and whether opening a wall or floor may be necessary. Confirm the proposed access work and any charges before authorising it." },
         { question: "Do I get anything in writing?", answer: "Yes. You receive a written quotation setting out what we found and what the repair involves, which is also what makes it possible to compare us fairly against another contractor." },
       ],
     },
@@ -181,25 +173,17 @@ export const plumbingSubServices: SubServiceDefinition[] = [
       name: "Panggilan & Pemeriksaan Paip",
       h1: "Panggilan & Pemeriksaan Paip di Kuala Lumpur & Selangor",
       metaDescription:
-        "Pemeriksaan dan diagnosis paip di tapak dalam Kuala Lumpur & Selangor. Ketahui masalah sebenar sebelum membuat pembaikan. Panggilan dari RM120 sekerja, dikecualikan jika anda teruskan.",
+        "Panggilan dan pemeriksaan paip dari RM120 setiap kerja di Kuala Lumpur dan Selangor. Sahkan skop pemeriksaan dan caj dalam sebut harga bertulis.",
       title: "Renovix Home Services | Panggilan & Pemeriksaan Paip",
       lead:
-        "Apabila anda nampak simptom tetapi bukan puncanya, pemeriksaan memberi anda diagnosis — dan yuran panggilan dikecualikan jika anda meneruskan pembaikan.",
+        "Pemeriksaan boleh membantu menyiasat gejala masalah paip dan menentukan langkah seterusnya. Sahkan skop pemeriksaan, caj panggilan atau diagnosis dan caj pembaikan dalam sebut harga bertulis.",
       suitableFor: [
         "Tompok lembap, bau atau bil air meningkat tanpa punca yang kelihatan.",
         "Memutuskan antara membaiki dan mengganti sebelum membelanjakan wang.",
         "Mendapatkan skop bertulis yang boleh anda banding dengan sebut harga lain.",
       ],
-      includes: [
-        "Lawatan tapak dan pemeriksaan isu yang dilaporkan",
-        "Diagnosis asas punca berkemungkinan",
-        "Sebut harga bertulis untuk pembaikan yang disyorkan",
-      ],
-      excludes: [
-        "Kerja pembaikan itu sendiri, yang disebut harga berasingan",
-        "Membuka dinding atau lantai semasa lawatan pemeriksaan",
-        "Laporan rasmi untuk tujuan insurans atau undang-undang",
-      ],
+      includes: ["Sahkan isu yang dilaporkan dan skop pemeriksaan","Sahkan sebarang ujian diagnosis atau akses yang diperlukan","Minta skop pembaikan yang dicadangkan dan sebut harga"],
+      excludes: ["Sahkan sama ada kerja pembaikan termasuk","Sahkan sama ada dinding atau lantai perlu dibuka dan kosnya","Sahkan sama ada laporan rasmi tersedia dan kosnya"],
       costFactors: [
         { title: "Lokasi", description: "KL tengah dan Selangor pinggir berbeza masa perjalanan, yang menjejaskan yuran panggilan." },
         { title: "Jenis hartanah", description: "Unit kondo dengan akses lif dan ruang muatan mengambil masa lebih lama berbanding rumah teres." },
@@ -211,9 +195,9 @@ export const plumbingSubServices: SubServiceDefinition[] = [
         { title: "Diagnosis dan sebut harga", description: "Anda mendapat penjelasan jelas tentang punca dan sebut harga bertulis untuk pembaikan." },
       ],
       faqs: [
-        { question: "Adakah yuran panggilan dikembalikan jika saya teruskan?", answer: "Yuran dikecualikan jika anda meneruskan pembaikan yang kami sebut harga, jadi dalam praktiknya anda hanya membayarnya apabila anda memutuskan untuk tidak meneruskan atau menggunakan orang lain. Dengan itu pemeriksaan bukan kos tambahan atas kerja." },
+        { question: "Adakah yuran panggilan dikembalikan jika saya teruskan?", answer: "Caj panggilan dan pengecualian tidak dianggap automatik. Sahkan sama ada caj dikenakan atau dikreditkan kepada pembaikan dalam sebut harga bertulis sebelum bersetuju dengan lawatan." },
         { question: "Bolehkah anda beritahu masalah melalui telefon sahaja?", answer: "Kadangkala. Jika anda hantar foto jelas dan terangkan apa yang berubah dan bila, kami selalunya boleh mempersempitkannya dan kadangkala menolak kemungkinan yang mahal. Tetapi kebocoran tersembunyi atau masalah tekanan memang perlu orang di tapak dengan alat." },
-        { question: "Adakah anda akan membuka dinding semasa pemeriksaan?", answer: "Tidak. Lawatan pemeriksaan tidak memusnahkan — kami mendiagnosis daripada apa yang boleh diakses dan daripada ujian. Jika pembukaan diperlukan untuk mengesahkan, itu disebut harga sebagai sebahagian pembaikan supaya anda memutuskan sebelum apa-apa dipotong." },
+        { question: "Adakah anda akan membuka dinding semasa pemeriksaan?", answer: "Bincangkan kaedah pemeriksaan dan sama ada dinding atau lantai perlu dibuka. Sahkan kerja akses dan caj sebelum memberi kebenaran." },
         { question: "Adakah saya mendapat apa-apa secara bertulis?", answer: "Ya. Anda menerima sebut harga bertulis yang menyatakan apa yang kami temui dan apa yang pembaikan libatkan, yang juga membolehkan anda membandingkan kami secara adil dengan kontraktor lain." },
       ],
     },
@@ -221,25 +205,17 @@ export const plumbingSubServices: SubServiceDefinition[] = [
       name: "水管上门检查",
       h1: "吉隆坡与雪兰莪水管上门检查",
       metaDescription:
-        "吉隆坡与雪兰莪的现场水管检查与诊断。在决定维修之前先弄清楚问题所在。上门费每次从 RM120 起，若继续施工则免收。",
+        "吉隆坡与雪兰莪水管上门检查每项从 RM120 起。请在书面报价中确认检查范围及费用。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪水管上门检查",
       lead:
-        "当您看得到症状却找不到原因时，检查换来的是一个诊断——而且若您继续进行维修，上门费会免收。",
+        "检查可帮助调查水管问题并确定下一步。请在书面报价中确认检查范围、上门或诊断费用以及维修费用。",
       suitableFor: [
         "有潮湿痕迹、异味或水费上升，却找不到明显来源。",
         "在花钱之前，先决定该修还是该换。",
         "取得一份书面范围，可以拿去与其他报价比较。",
       ],
-      includes: [
-        "上门查看并检查您反映的问题",
-        "对可能成因做基本诊断",
-        "针对建议维修方案提供书面报价",
-      ],
-      excludes: [
-        "维修工程本身，另行报价",
-        "在检查当次打开墙体或地板",
-        "供保险或法律用途的正式报告",
-      ],
+      includes: ["确认反映的问题和检查范围","确认所需诊断测试或施工通道","索取建议的维修范围及报价"],
+      excludes: ["确认是否包含维修工程","确认是否需要打开墙壁或地板及其费用","确认是否提供正式报告及其费用"],
       costFactors: [
         { title: "地点", description: "吉隆坡市中心与雪兰莪外围的车程不同，会影响上门费。" },
         { title: "房产类型", description: "需要电梯与卸货区通行的公寓单位，抵达时间比排屋长。" },
@@ -251,9 +227,9 @@ export const plumbingSubServices: SubServiceDefinition[] = [
         { title: "诊断与报价", description: "您会得到成因的清楚说明，以及维修的书面报价。" },
       ],
       faqs: [
-        { question: "如果我继续施工，上门费会退吗？", answer: "若您接受我们报价的维修，上门费会免收，所以实际上只有在您决定不做、或改找他人时才需支付。这样一来，检查就不会变成工程之外的额外开销。" },
+        { question: "如果我继续施工，上门费会退吗？", answer: "上门费及是否豁免不能预设。请在同意上门前，于书面报价中确认是否收费或可抵扣维修费用。" },
         { question: "可以直接在电话里告诉我问题吗？", answer: "有时可以。若您传来清楚的照片，并说明什么时候变了、怎么变的，我们通常能缩小范围，偶尔还能排除掉花费较高的可能。但隐蔽渗漏或水压问题，确实需要有人带仪器到现场。" },
-        { question: "检查时你们会打开墙壁吗？", answer: "不会。检查当次是非破坏性的——我们从可触及的部分与测试来诊断。若需要打开才能确认，那会列入维修报价，让您在动刀之前先决定。" },
+        { question: "检查时你们会打开墙壁吗？", answer: "请讨论检查方法以及是否需要打开墙壁或地板。在授权前确认建议的开口工作及费用。" },
         { question: "我会拿到书面文件吗？", answer: "会。您会收到一份书面报价，说明我们发现了什么、维修包含哪些内容，这也正是让您能公平比较我们与其他承包商的依据。" },
       ],
     },

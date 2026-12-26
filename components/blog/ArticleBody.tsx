@@ -54,9 +54,10 @@ function PricingTable({
                   </span>
                 </th>
                 <td className="whitespace-nowrap px-5 py-4 align-top font-semibold text-brand">
+                  {lang === "zh" ? null : <span className="mr-1 text-xs">{t.servicePage.startingFrom}</span>}
                   RM{formatPricingAmount(row.startingPrice)}
                   <span className="ml-1 text-xs font-medium text-secondary">
-                    {getPricingUnitsLabel(row.unit, lang)}
+                    {getPricingUnitsLabel(row.unit, lang)}{lang === "zh" ? " 起" : ""}
                   </span>
                 </td>
               </tr>

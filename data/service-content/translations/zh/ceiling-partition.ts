@@ -1,3 +1,4 @@
+import { startingPrice } from "@/data/pricing/price-claim";
 import type { ServiceTranslation } from "../types";
 
 export const translation: ServiceTranslation = {
@@ -135,17 +136,17 @@ export const translation: ServiceTranslation = {
     {
       title: "线条与灯槽",
       description:
-        "装饰线条每英尺 RM6–10，L 型灯槽可安装氛围 LED。",
+        "装饰线条和 L 型灯槽可纳入设计讨论；请在报价中确认工作范围和材料。",
     },
     {
       title: "防潮石膏板",
       description:
-        "厨房或靠近浴室位置使用的绿板，每平方英尺 RM12–15。",
+        "防潮板可考虑用于适合的位置；请在报价中确认材料和用途。",
     },
     {
       title: "岩棉隔音棉",
       description:
-        "隔音间隔墙每平方英尺 RM15–20，可降低噪音与隔热。",
+        "隔音材料可能有助于减少声音传播；效果取决于整个间隔墙设计和安装。",
     },
   ],
   costFactorsIntro:
@@ -154,22 +155,22 @@ export const translation: ServiceTranslation = {
     {
       title: "天花造型",
       description:
-        "平面每平方英尺 RM3.50–6.00，L 型灯槽每英尺 RM15–25，悬浮／岛型每平方英尺 RM18 起，线条每英尺 RM6–10。",
+        "平面、L 型、悬浮天花和装饰线条的施工要求不同。请在报价中确认设计与工作范围。",
     },
     {
       title: "间隔墙类型",
       description:
-        "标准石膏板 RM7.50–10、防潮 RM12–15、岩棉隔音 RM15–20、饰面板或玻璃每平方英尺 RM25 起。",
+        "间隔墙材料和隔音要求会影响报价。请在开工前确认系统和范围。",
     },
     {
       title: "面积与高度",
       description:
-        "RM4.50 统一价一般要求最少 500 平方英尺；高天花需要搭棚与额外人工。",
+        "面积、高度和施工通道会影响报价；请确认搭棚及人工需求。",
     },
     {
       title: "灯光与布线",
       description:
-        "筒灯布线连安装每点 RM80，LED 灯带与暗线 — 不含在天花每平方英尺价内。",
+        "请在书面报价中确认灯具、电气工程及暗线。电气工作应由合资格人员进行。",
     },
     {
       title: "基面与出入",
@@ -179,7 +180,7 @@ export const translation: ServiceTranslation = {
     {
       title: "维修 vs 新做",
       description:
-        "天花维修每次上门最低 RM700，整体更换因需加固而费用更高。",
+        "维修或更换取决于状况及评估结果。请在报价中确认范围及任何费用。",
     },
   ],
   duration: {
@@ -201,8 +202,8 @@ export const translation: ServiceTranslation = {
     "基本保护与清洁",
   ],
   excludes: [
-    "油漆（室内每平方英尺 RM1.20–2.50）",
-    "灯具与布线（筒灯每点 RM80）",
+    "油漆：请确认是否包含在报价内",
+    "灯具与布线：请确认是否包含在报价内",
     "除非注明，超出标准的装饰线条",
     "石膏板以外的玻璃与饰面板",
   ],
@@ -212,7 +213,7 @@ export const translation: ServiceTranslation = {
     {
       question: "马来西亚石膏天花多少钱？",
       answer:
-        "2026 年吉隆坡与雪兰莪的平面石膏天花为每平方英尺 RM3.50–RM6.00，部分承包商报 RM5.50–RM8.00。L 型灯槽每英尺 RM15–RM25，装饰线条每英尺 RM6–10，悬浮／岛型天花每平方英尺 RM18 起。石膏板间隔墙标准款每平方英尺 RM7.50–RM10，防潮 RM12–15，岩棉隔音 RM15–20。天花维修每次上门最低 RM700。最终价格取决于面积、高度、造型与灯光。",
+        `平面石膏天花每平方英尺从 ${startingPrice("ceiling-flat")} 起，L 型天花每延尺从 ${startingPrice("ceiling-lbox")} 起，石膏板间隔墙每平方英尺从 ${startingPrice("partition-drywall")} 起，天花维修每项从 ${startingPrice("ceiling-repair")} 起。工作范围、材料、人工、灯具及其他费用以书面报价确认为准。`,
     },
     {
       question: "石膏天花安装包含什么？",

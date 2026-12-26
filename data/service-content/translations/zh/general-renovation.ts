@@ -1,3 +1,4 @@
+import { startingPrice } from "@/data/pricing/price-claim";
 import type { ServiceTranslation } from "../types";
 
 export const translation: ServiceTranslation = {
@@ -101,32 +102,32 @@ export const translation: ServiceTranslation = {
     {
       title: "瓷砖与地板",
       description:
-        "供应连安装：陶瓷 RM8–15、瓷质 RM14–28、SPC RM5.50–11.50、乙烯基 RM4.70–7.00。",
+        "陶瓷、瓷质、SPC 和乙烯基地面的材料及安装要求不同。请在报价中确认所选材料和范围。",
     },
     {
       title: "电力与水管",
       description:
-        "电线、插座、配电箱 RM400–1500、PVC 水管、配件与热水器点位。",
+        "电气和水管要求取决于设计及现场。请确认范围和材料；电气工作需要合资格人员进行。",
     },
     {
       title: "石膏天花与间隔墙",
       description:
-        "平面天花每平方英尺 RM3.50–6，L 型灯槽每英尺 RM15–25，石膏板间隔墙每平方英尺 RM7.50–10。",
+        "平面天花、L 型灯槽及石膏板间隔墙的要求不同。请在报价中确认设计、材料及范围。",
     },
     {
       title: "油漆",
       description:
-        "室内每平方英尺 RM1.20–4.00，外墙 RM1.50–6.00，高端品牌 Nippon、Jotun、Dulux。",
+        "室内和外墙油漆取决于表面状况和油漆选择。请在报价中确认准备工作、油漆及人工。",
     },
     {
       title: "防水",
       description:
-        "浴室全包 RM1500–5000，水泥基 RM8–14、热熔 RM10–18、PU RM12–20 每平方英尺。",
+        "浴室防水要求取决于现场状况。请在报价中确认准备工作、系统、测试及复原。",
     },
     {
       title: "木工与台面",
       description:
-        "厨柜每英尺 RM150–600，花岗岩或石英台面每平方英尺 RM250–1200 — 由我们统筹协调。",
+        "橱柜及台面的设计和材料各不相同。请在报价中确认供应情况、供货和安装。",
     },
   ],
   costFactorsIntro:
@@ -135,27 +136,27 @@ export const translation: ServiceTranslation = {
     {
       title: "工程范围",
       description:
-        "轻度翻新每平方英尺 RM20–60，中档 RM70–150，大型改造 RM160–300 以上。",
+        "翻新费用取决于范围及现场状况。请在书面报价中确认施工、材料、人工及费用。",
     },
     {
       title: "房产类型与面积",
       description:
-        "公寓轻度 RM20–40、全屋 RM50–150；排屋轻度 RM20–30、全屋 RM30–120；半独立式轻度 RM20–25、全屋 RM25–100。",
+        "房产类型、出入条件、状况及项目范围会影响报价。",
     },
     {
       title: "敲除与结构",
       description:
-        "敲除墙地砖每区域 RM2000–3000，拆墙重建每平方英尺 RM50–80，扩建每平方英尺 RM150–300。",
+        "拆除或改动需要评估。结构工程须在施工前取得适当的专业评估和批准；请在报价中确认范围及费用。",
     },
     {
       title: "材料等级",
       description:
-        "地板每平方英尺 RM8–50，台面每平方英尺 RM250–1200，厨柜每英尺 RM150–600 — 高端与经济款差别明显。",
+        "地面、台面和橱柜的选择会影响报价。请确认产品、供应及安装。",
     },
     {
       title: "机电点位",
       description:
-        "灯位 RM65–90，电源点位 RM100–150，热水器或冷气 RM200–280，新增水管每点 RM350–550。",
+        "灯位、电源和水管改动取决于现场要求。请确认范围和材料；电气工作需要合资格人员进行。",
     },
     {
       title: "公寓 vs 有地房产",
@@ -183,7 +184,7 @@ export const translation: ServiceTranslation = {
     "工地清理与移交",
   ],
   excludes: [
-    "除非注明，厨柜与衣柜（每英尺 RM150–600）",
+    "厨柜及衣柜：请确认是否包含在报价内",
     "除非列明，电器、洁具、灯具与风扇",
     "重大结构审批与呈图费用",
     "家具与软装",
@@ -194,7 +195,7 @@ export const translation: ServiceTranslation = {
     {
       question: "马来西亚房屋装修费用是多少？",
       answer:
-        "2026 年吉隆坡与雪兰莪的轻度翻新为每平方英尺 RM20–RM60，中档装修 RM70–RM150，大型改造 RM160–RM300 以上。800 平方英尺公寓中档装修约 RM56k–RM120k，1000–1200 平方英尺三房 RM70k–RM180k，双层排屋 1600–2000 平方英尺全屋室内 RM60k–RM250k。厨柜每英尺 RM150–600，浴室全套每间 RM8k–25k。最终价格取决于范围、房产类型、材料等级与敲除需求。",
+        `小型翻新每平方英尺从 ${startingPrice("renovation-minor")} 起，中档翻新每平方英尺从 ${startingPrice("renovation-mid")} 起，厨房装修每项从 ${startingPrice("renovation-kitchen")} 起，全套浴室装修每间从 ${startingPrice("renovation-bathroom-full")} 起。尺寸、范围、材料、人工及额外费用请在书面报价中确认。结构工程需要适当的专业评估和批准。`,
     },
     {
       question: "一般装修包含什么？",

@@ -1,3 +1,4 @@
+import { startingPrice } from "@/data/pricing/price-claim";
 import type { ServiceTranslation } from "../types";
 
 export const translation: ServiceTranslation = {
@@ -149,32 +150,32 @@ export const translation: ServiceTranslation = {
     {
       title: "Jubin Seramik",
       description:
-        "Menjimatkan, 30x30 hingga 60x60cm, RM2–RM6 sekaki persegi bekalan sahaja, sesuai untuk dinding dan lantai kurang sibuk.",
+        "Jubin seramik tersedia dalam pelbagai saiz dan kemasan untuk dinding atau lantai; kesesuaian bergantung pada produk dan kegunaan. Sahkan bekalan jubin dalam sebut harga.",
     },
     {
       title: "Jubin Porselin",
       description:
-        "Padat dan rendah keliangan, 60x60cm pertengahan RM5–12 bekalan, RM14–28 bekal dan pasang, sesuai untuk kegunaan berat dan kawasan basah.",
+        "Jubin porselin mempunyai spesifikasi berbeza untuk lantai dan kawasan basah. Sahkan pilihan, bekalan dan pemasangan dalam sebut harga.",
     },
     {
       title: "Porselin Format Besar",
       description:
-        "80x80cm, 60x120cm ke atas, RM10–22 bekalan; bekal dan pasang dikira mengikut kerja, perlukan permukaan yang benar-benar rata untuk elak lippage.",
+        "Jubin format besar memerlukan penyediaan substrat yang sesuai dan pemasangan teliti. Sahkan bekalan dan kerja dalam sebut harga.",
     },
     {
       title: "Homogeneous & Full-Body",
       description:
-        "Warna penuh untuk kawasan lalu lalang tinggi, RM15–40 sekaki persegi bekalan, tahan lama.",
+        "Jubin berwarna penuh mungkin sesuai untuk kawasan sibuk bergantung pada spesifikasi. Sahkan bahan dan sebut harga.",
     },
     {
       title: "Mozek & Hiasan",
       description:
-        "Mozek kaca, batu dan seramik RM15–60 sekaki persegi untuk dinding ciri, border dan niche pancuran.",
+        "Mozek kaca, batu dan seramik boleh digunakan untuk dinding ciri, sempadan dan niche. Sahkan produk dan pemasangan dalam sebut harga.",
     },
     {
       title: "Pelekat Jubin, Grout & Screed",
       description:
-        "Pelekat polimer, grout, spacer dan screed untuk leveling — kerja penyediaan menambah RM3–8 sekaki persegi jika perlu.",
+        "Pelekat, grout, spacer dan screed mungkin diperlukan; sahkan penyediaan dan bahan dalam sebut harga.",
     },
   ],
   costFactorsIntro:
@@ -183,32 +184,32 @@ export const translation: ServiceTranslation = {
     {
       title: "Saiz Jubin",
       description:
-        "Format besar 80x80cm ke atas perlukan leveling sempurna dan pemasangan mahir untuk elak lippage, menambah RM5–15 sekaki persegi kos kerja.",
+        "Jubin format besar memerlukan penyediaan substrat yang sesuai dan pemasangan teliti. Sahkan penyediaan tambahan dan tenaga kerja dalam sebut harga.",
     },
     {
       title: "Bahan Jubin",
       description:
-        "Seramik RM8–15, porselin RM14–28 bekal dan pasang; format besar dan marmar dikira mengikut kerja.",
+        "Seramik dan porselin berbeza dari segi spesifikasi dan pemasangan. Sahkan bekalan jubin, bahan dan tenaga kerja dalam sebut harga.",
     },
     {
       title: "Kerumitan Corak",
       description:
-        "Susunan lurus adalah standard; herringbone atau chevron menambah RM5–12 sekaki persegi untuk pemotongan dan penjajaran.",
+        "Corak herringbone atau chevron melibatkan pemotongan dan penjajaran tambahan; sahkan corak dan kerja dalam sebut harga.",
     },
     {
       title: "Keadaan Permukaan",
       description:
-        "Screed tidak rata atau lembut perlu dicanai atau di-level, RM3–8 sekaki persegi, biasanya ditemui selepas hacking.",
+        "Screed tidak rata atau lembut mungkin perlu disediakan selepas penilaian. Sahkan kerja mengisar atau meratakan jika diperlukan dalam sebut harga.",
     },
     {
       title: "Saiz Kawasan & Akses",
       description:
-        "Kawasan kecil 10–100 kaki persegi minimum RM300–500, kawasan besar lebih rendah sekaki persegi; lif kondominium dan perlindungan menambah masa.",
+        "Kawasan kecil, akses tapak dan perlindungan boleh mempengaruhi sebut harga; sahkan caj minimum sebelum kerja bermula.",
     },
     {
       title: "Kalis Air & Hacking",
       description:
-        "Jubin bilik air perlukan kalis air dahulu; hacking jubin lama RM2–6 sekaki persegi berserta pelupusan.",
+        "Kerja bilik air mungkin memerlukan sistem kalis air yang sesuai. Sahkan pembuangan jubin, pelupusan dan kalis air dalam sebut harga.",
     },
   ],
   duration: {
@@ -242,17 +243,17 @@ export const translation: ServiceTranslation = {
     {
       question: "Berapa kos kerja jubin di Malaysia?",
       answer:
-        "Kerja jubin bermula dari RM8 sekaki persegi untuk jubin seramik lantai atau dinding standard bekal dan pasang di KL & Selangor, RM14–RM28 untuk porselin 60x60cm pertengahan. Porselin format besar dan marmar berharga lebih tinggi dan dikira mengikut kerja selepas pemeriksaan substrat. Kerja pembaikan kecil bermula dari RM150 untuk beberapa keping jubin, bilik air lengkap dari RM1,700 untuk 120 kaki persegi gabungan. Harga akhir bergantung pada saiz jubin, bahan, corak, keadaan permukaan serta sama ada hacking atau kalis air diperlukan.",
+        `Pemasangan jubin lantai seramik bermula dari ${startingPrice("tiling-floor-ceramic")} setiap kaki persegi, jubin lantai porselin dari ${startingPrice("tiling-porcelain")} setiap kaki persegi, pembaikan jubin dari ${startingPrice("tiling-repair")} setiap kerja dan jubin bilik air lengkap dari ${startingPrice("tiling-bathroom-complete")} setiap kerja. Skop, bekalan jubin, bahan, tenaga kerja dan kalis air disahkan dalam sebut harga bertulis.`,
     },
     {
       question: "Apa yang termasuk dalam kerja jubin bilik air?",
       answer:
-        "Kerja jubin bilik air lengkap termasuk penyediaan permukaan, pemeriksaan aras, penyelarasan kalis air, pemasangan jubin lantai dan dinding dengan sambungan kemas, grout dan skirting, serta pembersihan. Membran kalis air itu sendiri disebut harga berasingan jika perlu, biasanya dari RM8 sekaki persegi, dan mengambil 5–8 hari termasuk curing dan ujian banjir.",
+        "Kerja jubin bilik air mungkin melibatkan penyediaan, pemasangan jubin dan penyelarasan kalis air. Sahkan sama ada kalis air, ujian, bahan dan pemasangan semula termasuk dalam sebut harga bertulis.",
     },
     {
       question: "Boleh baiki jubin pecah atau berongga tanpa menjubin semula seluruh lantai?",
       answer:
-        "Boleh. Kami keluarkan hanya jubin yang rosak, periksa lapisan bawah untuk masalah berongga atau screed tidak rata, kemudian pasang semula jubin padanan berserta grouting. Kos bermula dari RM150 untuk beberapa keping. Jika terlalu banyak jubin berongga, kami cadangkan menjubin semula untuk elak retak berulang.",
+        "Penilaian dapat menentukan sama ada jubin tertentu boleh diganti atau pembaikan lebih luas diperlukan. Sahkan jubin padanan, penyediaan dan skop dalam sebut harga bertulis.",
     },
     {
       question: "Berapa lama kerja jubin mengambil masa?",

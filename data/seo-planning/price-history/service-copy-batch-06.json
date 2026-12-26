@@ -1,0 +1,29 @@
+{
+  "note": "Historical copy only, not current prices or scope.",
+  "files": {
+    "data/service-content/welding-metal-works.ts": [
+      "Most common for grilles and gates, cost-effective RM12–18 psf window grille, RM18–30 gate, needs paint for rust protection.",
+      "Decorative patterns, RM13–20 psf, heavier, classic look for landed houses.",
+      "Corrosion-resistant, RM30–50 psf window grille, RM40–65 gate, no painting needed, modern look.",
+      "Welding repair RM150–800 per job vs new fabrication RM12–65 psf plus 7–14 days lead time.",
+      "Window grille mild steel starts from RM12–RM18 per sqft, wrought iron RM13–RM20, stainless steel from RM30 per sqft quoted per design in 2026 KL & Selangor. Main gate mild steel from RM18–RM30 psf, stainless steel RM40–RM65. Full-house grille packages are quoted per site measurement depending on windows and doors. Welding repair from RM150 per job. Final price depends on material, design with bunga, size and finishing.",
+      "Yes, welding repair service from RM150 covers on-site repair for gate, grille, railing, fence or awning structure — broken hinges, wall brackets, rusted sections. We inspect, weld, reinforce and touch-up paint. For heavily rusted or bent gates, replacement is recommended."
+    ],
+    "data/service-content/translations/ms/welding-metal-works.ts": [
+      "Paling biasa untuk grill dan pintu pagar, menjimatkan pada RM12–18 sekaki persegi grill tingkap dan RM18–30 pintu pagar, perlu dicat untuk elak karat.",
+      "Corak berukir, RM13–20 sekaki persegi, lebih berat, rupa klasik untuk rumah landed.",
+      "Tahan karat, dari RM30 sekaki persegi grill tingkap dikira mengikut reka bentuk, RM40–65 pintu pagar, tidak perlu dicat, rupa moden.",
+      "Pembaikan kimpalan RM150–800 setiap kerja berbanding fabrikasi baharu RM12–65 sekaki persegi dengan lead time 7–14 hari.",
+      "Grill tingkap mild steel bermula dari RM12–RM18 sekaki persegi, wrought iron RM13–RM20, keluli tahan karat dari RM30 sekaki persegi dikira mengikut reka bentuk pada 2026 di KL & Selangor. Pintu pagar utama mild steel dari RM18–RM30 sekaki persegi, keluli tahan karat RM40–RM65. Pakej grill rumah penuh disebut harga mengikut ukuran tapak bergantung pada bilangan tingkap dan pintu. Pembaikan kimpalan dari RM150 setiap kerja. Harga akhir bergantung pada bahan, reka bentuk bunga, saiz dan kemasan.",
+      "Boleh. Khidmat pembaikan kimpalan dari RM150 merangkumi kerja di tapak untuk pintu pagar, grill, railing, pagar atau struktur awning — engsel patah, pendakap dinding dan bahagian berkarat. Kami periksa, kimpal, kukuhkan dan sapu cat semula. Untuk pintu pagar yang terlalu berkarat atau bengkok, penggantian lebih berbaloi."
+    ],
+    "data/service-content/translations/zh/welding-metal-works.ts": [
+      "窗花与大门最常用，性价比高，窗花每平方英尺 RM12–18、大门 RM18–30，需上漆防锈。",
+      "装饰花纹，每平方英尺 RM13–20，重量较大，适合有地房产的古典风格。",
+      "抗腐蚀，窗花每平方英尺 RM30 起、按设计报价，大门 RM40–65，无需上漆，外观现代。",
+      "焊接维修每次 RM150–800，新制作每平方英尺 RM12–65，另需 7–14 天制作周期。",
+      "2026 年吉隆坡与雪兰莪的低碳钢窗花从每平方英尺 RM12–RM18 起，锻铁 RM13–RM20，不锈钢每平方英尺 RM30 起、按设计报价。大门低碳钢从每平方英尺 RM18–RM30 起，不锈钢 RM40–RM65。全屋窗花配套视门窗数量按实地尺寸报价。焊接维修每次 RM150 起。最终价格取决于材料、花纹设计、尺寸与表面处理。",
+      "可以。焊接维修从 RM150 起，涵盖大门、窗花、扶手、围栏与遮雨棚结构的现场维修 — 包括断裂铰链、墙身支架与锈蚀部位。我们会检查、焊接、加固并补漆。若大门严重锈蚀或变形，则建议更换。"
+    ]
+  }
+}

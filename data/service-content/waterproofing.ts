@@ -1,3 +1,4 @@
+import { startingPrice } from "@/data/pricing/price-claim";
 import type { ServiceDetail } from "./types";
 
 export const waterproofing: ServiceDetail = {
@@ -201,7 +202,7 @@ export const waterproofing: ServiceDetail = {
     {
       question: "How much does waterproofing cost in Malaysia?",
       answer:
-        "What sits under the surface drives the cost more than the area size. A coating over sound screed follows a per-sqft rate — from RM8 for cementitious systems — while a full bathroom stripped and rebuilt is quoted as a package because hacking, membrane, flood test, screed and retiling all have to be right for each other. The flood test is the line worth insisting on in any quote: when two quotations for the same bathroom differ, it is usually because they assume different substrates or different tests — not because the sqft rate changed.",
+        "Waterproofing cost depends on the affected area, existing substrate, access and the system required after assessment. Confirm preparation, testing, materials and reinstatement in the written quotation.",
     },
     {
       question: "Why is waterproofing needed before bathroom tiling?",
@@ -221,7 +222,7 @@ export const waterproofing: ServiceDetail = {
     {
       question: "Can waterproofing be done without removing my tiles?",
       answer:
-        "For an existing seepage problem, the affected tiles usually need to be lifted to reach the failed waterproofing layer — treating the surface from above does not stop water that is already under the tiles. Non-hacking surface systems exist at RM1,500–RM3,500 per bathroom but are temporary for many cases. We assess and explain what the repair requires.",
+        "The source and extent of seepage need assessment before selecting a repair. Tile removal or other preparation may be necessary; confirm the proposed method and reinstatement in the quotation.",
     },
     {
       question: "My ceiling is stained from the unit above. What should I do?",
@@ -236,7 +237,7 @@ export const waterproofing: ServiceDetail = {
     {
       question: "What affects the final waterproofing quotation?",
       answer:
-        "Area size, existing membrane condition (old layers need hacking at extra RM2–5 psf), system chosen, surface preparation, height and access (scaffolding), drainage and ponding issues, and whether tiling reinstatement is included. All-in bathroom jobs include hacking, membrane, flood test and retiling; roof jobs may exclude protection screed — we itemise clearly.",
+        "Area, existing membrane condition, substrate, access and drainage can affect the quotation. Confirm removal, preparation, testing and reinstatement in the written quotation.",
     },
   ],
   relatedServices: ["tiling", "plumbing", "general-renovation", "painting"],
@@ -265,11 +266,11 @@ export const waterproofing: ServiceDetail = {
     },
     {
       title: "PU Injection Grout",
-      description: "Expands to seal active leaks and cracks at ceiling or wall. RM80–RM250 per point market, or flat rate per ceiling.",
+      description: "PU injection may be considered for suitable leaks after assessment. Confirm the proposed method, injection points and scope in the quotation.",
     },
     {
       title: "Crystalline & Epoxy",
-      description: "Crystalline penetrates RC slab for lifetime protection; epoxy injection for structural cracks at RM150–400 per crack.",
+      description: "Different waterproofing systems have different applications. Suspected structural cracks require assessment by an appropriate qualified professional before deciding on repairs.",
     },
     {
       title: "Silicone Elastomeric Coating",
@@ -285,11 +286,11 @@ export const waterproofing: ServiceDetail = {
     },
     {
       title: "Existing Condition",
-      description: "Old membrane layers, ponding, cracked screed need hacking and re-screeding at RM2–5 extra psf.",
+      description: "Existing membrane, ponding or damaged screed may require preparation after assessment. Confirm removal and reinstatement in the quotation.",
     },
     {
       title: "Waterproofing System",
-      description: "Cementitious RM8–14, PU RM12–20, torch-on RM10–18, crystalline RM15–25 psf; polyurea premium systems quoted per project.",
+      description: "System selection depends on the substrate, exposure and site conditions. Confirm materials, preparation, testing and labour in the quotation.",
     },
     {
       title: "Surface Preparation",
@@ -335,7 +336,7 @@ export const waterproofing: ServiceDetail = {
     {
       question: "What does waterproofing typically cost in KL & Selangor?",
       answer:
-        "Waterproofing costs start from RM8 per sqft for cementitious and RM8–RM15 for torch-on membrane in KL & Selangor. A full bathroom re-waterproofing with tile hack, membrane, flood test and retiling starts from RM1,500 to RM5,000. PU injection for ceiling leaks starts from RM350–RM650 flat per bathroom ceiling. Flat roof from RM8–RM25 per sqft. Final price depends on area size, existing damage, system and access.",
+        `Bathroom waterproofing with tile hacking and relay starts from ${startingPrice("waterproofing-bathroom-hack")} per bathroom; PU injection for a ceiling leak starts from ${startingPrice("waterproofing-pu-injection")} per injection point; flat roof waterproofing starts from ${startingPrice("waterproofing-flat-roof")} per sqft. Confirm inspection, scope, materials, testing and reinstatement in the written quotation.`,
     },
     {
       question: "What does bathroom waterproofing include?",
@@ -350,7 +351,7 @@ export const waterproofing: ServiceDetail = {
     {
       question: "Which waterproofing system is best for flat roof?",
       answer:
-        "Torch-on SBS bitumen membrane (2-layer) is most durable for large flat roofs, 10–15 year lifespan at RM10–18 per sqft. PU liquid membrane is better for roofs with many pipes and brackets as it is seamless at RM12–20 per sqft. Avoid coating only on flat roof — it is temporary. Proper preparation and protection screed decide longevity.",
+        "The appropriate roof waterproofing system depends on the substrate, drainage, details and exposure. Discuss preparation, testing and protection with the contractor; confirm the proposed system in the written quotation.",
     },
   ],
   searchIntents: [

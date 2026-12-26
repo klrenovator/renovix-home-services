@@ -1,3 +1,4 @@
+import { startingPrice } from "@/data/pricing/price-claim";
 import type { ServiceTranslation } from "../types";
 
 export const translation: ServiceTranslation = {
@@ -125,7 +126,7 @@ export const translation: ServiceTranslation = {
     {
       title: "防霉抗菌漆",
       description:
-        "适用于潮湿区域、浴室与厨房 — 加项 RM300–800，抑制霉菌生长。",
+        "潮湿区域应讨论合适的油漆并处理潮湿来源。请在报价中确认基面处理或霉菌处理；单靠油漆不能解决潮湿问题。",
     },
     {
       title: "腻子与批灰",
@@ -144,7 +145,7 @@ export const translation: ServiceTranslation = {
     {
       title: "墙面状况",
       description:
-        "新墙与需要补裂缝、铲除旧漆（每平方英尺 RM2.50）、防霉处理与批灰的旧墙差别很大。",
+        "新旧墙面可能需要不同的准备工作，包括铲漆、补裂缝或处理。请在评估后于报价中确认施工范围。",
     },
     {
       title: "油漆品牌与类型",
@@ -154,7 +155,7 @@ export const translation: ServiceTranslation = {
     {
       title: "面积与高度",
       description:
-        "小型公寓 500–800 平方英尺 RM1500 起，排屋 1000–1500 RM1500–2500，半独立式 RM3000–5000；双层屋需要搭棚。",
+        "房屋面积、墙面状况、出入及高度会影响报价。请在开工前确认计量面积及搭棚需求。",
     },
     {
       title: "颜色数量与涂层",
@@ -164,12 +165,12 @@ export const translation: ServiceTranslation = {
     {
       title: "室内 vs 外墙",
       description:
-        "室内基本每平方英尺 RM1.20–2.50，2026 年高端 RM2.50–4.00；外墙基本 RM1.50，市场价 RM5–6，高端 RM3.00–4.50。",
+        "室内和外墙需要不同的准备工作与产品。请在报价中确认油漆、人工及施工范围。",
     },
     {
       title: "出入与保护",
       description:
-        "家具遮盖、地面保护、高天花、铁花上漆每平方英尺 RM3、铲漆每平方英尺 RM2.50。",
+        "家具及地面保护、高度、铁花上漆及墙面处理可能影响报价。请在开工前确认各项工作。",
     },
   ],
   duration: {
@@ -178,7 +179,7 @@ export const translation: ServiceTranslation = {
       { label: "小型公寓（500–800 平方英尺）", value: "室内 2–3 天" },
       { label: "排屋（1000–1500 平方英尺）", value: "室内 3–5 天，全屋 4–7 天" },
       { label: "半独立式 / 洋房（2000 平方英尺以上）", value: "室内 5–8 天，全屋 7–12 天" },
-      { label: "单间 / 局部补漆", value: "每面墙半天至 1 天，RM200–500" },
+      { label: "单间 / 局部补漆", value: "特色墙工期取决于设计与准备工作；请确认时间表及报价。" },
       { label: "仅外墙", value: "排屋 3–6 天，视天气而定" },
       { label: "墙面修补 + 油漆", value: "裂缝、霉斑、批灰与干燥额外 1–3 天" },
     ],
@@ -203,12 +204,12 @@ export const translation: ServiceTranslation = {
     {
       question: "马来西亚房屋油漆费用是多少？",
       answer:
-        "2026 年室内油漆基本从每平方英尺 RM1.20–RM2.50 起，连漆全包 RM2.50–RM4.00。外墙基本从每平方英尺 RM1.50 起，高端 RM3.00–RM4.50。小型公寓 500–800 平方英尺 RM1,500 起，排屋 1000–1500 平方英尺 RM1,500–RM2,500，半独立式 RM3,000–RM5,000，20x70 全屋配套 RM3,500–RM7,000。最终价格取决于墙面状况、油漆品牌、颜色数量与高度。",
+        `室内墙面油漆每平方英尺从 ${startingPrice("painting-interior")} 起，外墙油漆每平方英尺从 ${startingPrice("painting-exterior")} 起，全屋油漆每项从 ${startingPrice("painting-full-house")} 起，墙面修补及补漆每项从 ${startingPrice("painting-touchup-repair")} 起。面积、准备工作、油漆、人工及额外费用请在书面报价中确认。`,
     },
     {
       question: "室内油漆包含什么？",
       answer:
-        "室内油漆包含表面清洁、轻度打磨、裂缝填补、底漆与两道中档乳胶漆，并含遮蔽与保护。1000 平方英尺约需 2–4 天。Nippon、Jotun、Dulux 等高端油漆、RM300–800 的防霉处理与大面积墙面修补另行报价。",
+        "准备工作、底漆、涂层次数、油漆选择及保护措施取决于工程。请在书面报价中确认这些事项以及墙面修补或处理。",
     },
     {
       question: "油漆需要多长时间？",
@@ -218,7 +219,7 @@ export const translation: ServiceTranslation = {
     {
       question: "我需要自己买油漆吗？",
       answer:
-        "可以自备，但我们的全包服务已含高端油漆（Nippon、Jotun、Dulux），每平方英尺 RM3.50 起，您无需自行估算用量。若由您供漆，仅工钱视面积与墙面状况报价，多买或少买的风险由您承担。",
+        "您可以讨论自备油漆。请在书面报价中确认适用性、数量、人工及材料责任。",
     },
   ],
 };

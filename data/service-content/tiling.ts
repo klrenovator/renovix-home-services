@@ -1,3 +1,4 @@
+import { startingPrice } from "@/data/pricing/price-claim";
 import type { ServiceDetail } from "./types";
 
 export const tiling: ServiceDetail = {
@@ -292,7 +293,7 @@ export const tiling: ServiceDetail = {
   faqs: [
     {
       question: "How much does tiling cost in Malaysia?",
-      answer: "Tiling is measured in square feet, and the tile format is the main lever: standard ceramic starts from RM8 psf supply & lay, while large-format porcelain costs more because it demands a flatter base and slower laying. What sits under the tiles is the other variable — hacking off old tiles, new screed and waterproofing are each priced as separate stages, and that is where two quotes for the same bathroom genuinely differ. A few tiles or a small patch falls under a minimum job charge rather than the per-sqft rate.",
+      answer: `Ceramic floor tile installation starts from ${startingPrice("tiling-floor-ceramic")} per sqft. Tile format, substrate preparation and the size of the affected area influence the quotation. Confirm tile supply, labour, hacking, screed and any waterproofing in the written quotation.`,
     },
 
     {
@@ -331,54 +332,54 @@ export const tiling: ServiceDetail = {
   materials: [
     {
       title: "Ceramic Tiles",
-      description: "Cost-effective 30x30 to 60x60cm, RM2–RM6 psf supply only, suitable for walls and low-traffic floors.",
+      description: "Ceramic tiles are available in different sizes and finishes for walls or floors; suitability depends on the product and intended use. Confirm tile supply in the quotation.",
     },
     {
       title: "Porcelain Tiles",
-      description: "Dense, low-porosity 60x60cm mid-range RM5–12 psf supply, RM14–28 supply & lay, ideal for heavy use and wet areas.",
+      description: "Porcelain tiles come in different specifications for floors and wet areas. Confirm tile selection, supply and installation in the quotation.",
     },
     {
       title: "Large-Format Porcelain",
-      description: "80x80cm, 60x120cm+ RM10–22 psf supply; supply & lay quoted per job, needs perfectly level substrate to avoid lippage.",
+      description: "Large-format tiles need suitable substrate preparation and careful installation. Confirm tile supply and the work in the quotation.",
     },
     {
       title: "Homogeneous & Full-Body",
-      description: "Full-body colour for high-traffic, RM15–40 psf supply, long-term durability.",
+      description: "Full-body tiles may be suitable for higher-traffic areas depending on their specification. Confirm the selected material and quotation.",
     },
     {
       title: "Mosaic & Decorative",
-      description: "Glass, stone, ceramic mosaic RM15–60 psf for feature walls, borders, shower niches.",
+      description: "Glass, stone and ceramic mosaics can be used for feature walls, borders and niches. Confirm product and installation in the quotation.",
     },
     {
       title: "Tile Adhesive, Grout & Screed",
-      description: "Polymer-modified adhesive, grout, tile spacers and screed for leveling — prep adds RM3–8 psf if needed.",
+      description: "Adhesive, grout, spacers and screed may be needed; confirm preparation and materials in the quotation.",
     },
   ],
   costFactorsIntro: "Tiling looks straightforward but prep, tile size and pattern decide the final cost and whether tiles stay flat.",
   costFactors: [
     {
       title: "Tile Size",
-      description: "Large-format 80x80cm+ needs perfect leveling and skilled laying to avoid lippage, adding RM5–15 psf labour.",
+      description: "Large-format tiles need suitable substrate preparation and careful installation. Confirm any additional preparation and labour in the quotation.",
     },
     {
       title: "Tile Material",
-      description: "Ceramic RM8–15, porcelain RM14–28 supply & lay; large-format porcelain and marble quoted per job.",
+      description: "Ceramic and porcelain differ in specification and installation requirements. Confirm tile supply, material and labour in the quotation.",
     },
     {
       title: "Pattern Complexity",
-      description: "Straight lay is standard; herringbone or chevron adds RM5–12 psf for cutting and alignment.",
+      description: "Herringbone or chevron patterns involve additional cutting and alignment; confirm the pattern and associated work in the quotation.",
     },
     {
       title: "Surface Condition",
-      description: "Uneven or soft screed needs grinding or self-levelling at RM3–8 psf, discovered after hacking.",
+      description: "Uneven or soft screed may need preparation after assessment. Confirm grinding or levelling, if required, in the quotation.",
     },
     {
       title: "Area Size & Access",
-      description: "Small areas 10–100 sqft RM300–500 minimum, larger areas lower per sqft; condo lift and protection add time.",
+      description: "Small areas, site access and protection can affect the job quotation; confirm any minimum charge before work starts.",
     },
     {
       title: "Waterproofing & Hacking",
-      description: "Bathroom tiling needs waterproofing before tiling; old tile hacking RM2–6 psf plus disposal.",
+      description: "Bathroom work may require a suitable waterproofing system. Confirm tile removal, disposal and waterproofing separately in the quotation.",
     },
   ],
   duration: {
@@ -411,15 +412,15 @@ export const tiling: ServiceDetail = {
   answerFirst: [
     {
       question: "What does tiling typically cost in KL & Selangor?",
-      answer: "Tiling costs start from RM8 per sqft for standard ceramic floor or wall tiling supply & lay in KL & Selangor, RM14–RM28 for mid-range 60x60cm porcelain. Large-format porcelain costs more and is quoted per job after checking the substrate. Small repair jobs start from RM150 for a few tiles, bathroom complete from RM1,700 for 120 sqft combined. Final price depends on tile size, material, pattern, surface condition and whether hacking or waterproofing is needed.",
+      answer: `Ceramic floor tile installation starts from ${startingPrice("tiling-floor-ceramic")} per sqft, porcelain floor tiling from ${startingPrice("tiling-porcelain")} per sqft, tile repair from ${startingPrice("tiling-repair")} per job, and complete bathroom tiling from ${startingPrice("tiling-bathroom-complete")} per job. Scope, tile supply, materials, labour and any waterproofing are confirmed in the written quotation.`,
     },
     {
       question: "What does bathroom tiling include?",
-      answer: "Complete bathroom tiling includes surface prep, leveling check, waterproofing coordination, floor and wall tile installation with clean joints, grout and skirting, and cleaning. Waterproofing membrane itself is quoted separately if needed, typically from RM8 per sqft, and takes 5–8 days including curing and flood test.",
+      answer: "Bathroom tiling may involve preparation, tiling and coordination with waterproofing. Confirm whether waterproofing, testing, materials and reinstatement are included in the written quotation.",
     },
     {
       question: "Can you repair broken or hollow tiles without retiling whole floor?",
-      answer: "Yes. We remove only the damaged tiles, check the base for hollow or uneven screed, re-bed and secure new matching tiles with regrouting. Cost starts from RM150 for a few tiles. If many tiles are hollow, full retiling is recommended to avoid future cracking.",
+      answer: "An assessment can establish whether individual tiles can be replaced or a wider repair is needed. Confirm matching tile availability, preparation and repair scope in the written quotation.",
     },
     {
       question: "How long does tiling take?",

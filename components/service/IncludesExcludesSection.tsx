@@ -1,5 +1,5 @@
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { getDictionary } from "@/i18n";
+import { getScopeDiscussionCopy } from "@/data/pricing/scope-wording";
 import type { ServiceDetail } from "@/data/service-content/types";
 
 type IncludesExcludesSectionProps = {
@@ -8,7 +8,7 @@ type IncludesExcludesSectionProps = {
 };
 
 export function IncludesExcludesSection({ detail, lang }: IncludesExcludesSectionProps) {
-  const t = getDictionary(lang);
+  const scopeCopy = getScopeDiscussionCopy(lang);
   const includes = detail.includes;
   const excludes = detail.excludes;
 
@@ -22,9 +22,9 @@ export function IncludesExcludesSection({ detail, lang }: IncludesExcludesSectio
         {includes && includes.length > 0 ? (
           <article className="card p-6 sm:p-7">
             <SectionHeading
-              eyebrow={t.servicePage.includesEyebrow}
-              title={detail.includesTitle ?? t.servicePage.includesTitle}
-              description=""
+              eyebrow={scopeCopy.eyebrow}
+              title={scopeCopy.first}
+              description={scopeCopy.note}
             />
             <ul className="mt-6 space-y-3">
               {includes.map((item) => (
@@ -39,9 +39,9 @@ export function IncludesExcludesSection({ detail, lang }: IncludesExcludesSectio
         {excludes && excludes.length > 0 ? (
           <article className="card p-6 sm:p-7">
             <SectionHeading
-              eyebrow={t.servicePage.includesEyebrow}
-              title={detail.excludesTitle ?? t.servicePage.excludesTitle}
-              description=""
+              eyebrow={scopeCopy.eyebrow}
+              title={scopeCopy.second}
+              description={scopeCopy.note}
             />
             <ul className="mt-6 space-y-3">
               {excludes.map((item) => (

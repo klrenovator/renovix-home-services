@@ -10,7 +10,6 @@ import {
   getPricingForService,
   getPricingUnitsLabel,
   getServicePricingHeadline,
-  LAST_REVIEWED as PRICING_LAST_REVIEWED,
 } from "@/data/pricing";
 import type { ServiceDetail } from "@/data/service-content/types";
 
@@ -32,7 +31,6 @@ export function PricingSection({ detail, lang }: PricingSectionProps) {
   // disclaimer and drift away from the table.
   const pricingIntro = t.servicePage.pricingDescription;
   const disclaimer = getPricingDisclaimer(lang);
-  const lastReviewed = PRICING_LAST_REVIEWED;
   const headline =
     getServicePricingHeadline(detail.slug, lang) ??
     `${t.servicePage.startingFrom} ${getPricingUnitsLabel("per_job", lang)}`;
@@ -56,7 +54,7 @@ export function PricingSection({ detail, lang }: PricingSectionProps) {
             {disclaimer}
           </p>
           <p className="mt-3 text-xs text-secondary">
-            {t.servicePage.lastReviewedLabel}: {lastReviewed} · {t.servicePage.pricingNote}
+            {t.servicePage.pricingNote}
           </p>
         </div>
 

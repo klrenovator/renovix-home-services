@@ -1,3 +1,4 @@
+import { startingPrice } from "@/data/pricing/price-claim";
 import type { ServiceDetail } from "./types";
 
 export const ceilingPartition: ServiceDetail = {
@@ -384,34 +385,34 @@ export const ceilingPartition: ServiceDetail = {
     },
     {
       title: "Cornice & Cove",
-      description: "Decorative cornice RM6–10 per foot run, L-box light trough for ambient LED.",
+      description: "Decorative cornices and L-box light troughs can be discussed as part of the design; confirm the scope and materials in the quotation.",
     },
     {
       title: "Moisture-Resistant Board",
-      description: "Green board for kitchens or near bathrooms RM12–15 psf.",
+      description: "Moisture-resistant board may be considered for suitable locations; confirm the material and application in the quotation.",
     },
     {
       title: "Rockwool Acoustic Insulation",
-      description: "For soundproof partition RM15–20 psf, reduces noise and heat.",
+      description: "Acoustic insulation may help reduce sound transmission; performance depends on the complete partition design and installation.",
     },
   ],
   costFactorsIntro: "Ceiling and partition cost is driven by design, height, lighting integration and insulation needs.",
   costFactors: [
     {
       title: "Ceiling Design",
-      description: "Flat RM3.50–6.00 psf, L-box RM15–25 pfr, floating/island RM18+ psf, cornice RM6–10 pfr.",
+      description: "Flat ceilings, L-boxes, floating designs and cornices have different requirements. Confirm the selected design and work in the quotation.",
     },
     {
       title: "Partition Type",
-      description: "Standard drywall RM7.50–10, moisture RM12–15, soundproof with rockwool RM15–20, laminated/glass RM25+ psf.",
+      description: "Partition materials and acoustic requirements affect the quotation. Confirm the selected system and scope before work.",
     },
     {
       title: "Area & Height",
-      description: "Min 500 sqft for RM4.50 flat rate; high ceilings need scaffolding and extra labour.",
+      description: "Area, height and access affect the quotation; confirm any scaffolding and labour requirements.",
     },
     {
       title: "Lighting & Wiring",
-      description: "Downlight wiring + install RM80 per point, LED strip, concealed wiring — not included in ceiling psf.",
+      description: "Confirm lighting fittings, electrical work and any concealed wiring separately in the written quotation. Electrical work should be performed by qualified personnel.",
     },
     {
       title: "Surface & Access",
@@ -419,7 +420,7 @@ export const ceilingPartition: ServiceDetail = {
     },
     {
       title: "Repair vs New",
-      description: "Ceiling repair minimum trip RM700, full replacement higher due to reinforcement.",
+      description: "Repair or replacement depends on the condition and assessment. Confirm the scope and any charges in the quotation.",
     },
   ],
   duration: {
@@ -441,8 +442,8 @@ export const ceilingPartition: ServiceDetail = {
     "Basic protection and cleaning",
   ],
   excludes: [
-    "Painting (RM1.20–2.50 psf interior)",
-    "Lighting fittings and wiring (downlight RM80 per point)",
+    "Painting: confirm whether included in the quotation",
+    "Lighting fittings and wiring: confirm whether included in the quotation",
     "Cornice beyond standard unless specified",
     "Glass, laminated finishes beyond gypsum",
   ],
@@ -451,7 +452,7 @@ export const ceilingPartition: ServiceDetail = {
   answerFirst: [
     {
       question: "How much does plaster ceiling cost in Malaysia?",
-      answer: "Flat plaster ceiling costs RM3.50–RM6.00 per sqft in KL & Selangor in 2026, with some contractors at RM5.50–RM8.00. L-box light trough RM15–RM25 per foot run, cornice RM6–10 pfr, floating/island from RM18 psf. Drywall partition from RM7.50–RM10 psf standard, RM12–15 moisture-resistant, RM15–20 soundproof with rockwool. Ceiling repair minimum RM700 per trip. Final price depends on area, height, design and lighting.",
+      answer: `Flat plaster ceiling starts from ${startingPrice("ceiling-flat")} per sqft, L-box ceiling from ${startingPrice("ceiling-lbox")} per foot run, drywall partition from ${startingPrice("partition-drywall")} per sqft and ceiling repair from ${startingPrice("ceiling-repair")} per job. Scope, materials, labour, lighting and any other charges are confirmed in the written quotation.`,
     },
     {
       question: "What does plaster ceiling installation include?",

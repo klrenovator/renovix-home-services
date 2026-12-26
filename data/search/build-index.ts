@@ -26,7 +26,7 @@ import { getLanguageCode, type LanguageCode } from "@/data/languages";
 import {
   formatPricingAmount,
   getHeadlinePricingEntry,
-  getPricingById,
+  getLocalizedPricingById,
   getPricingDisclaimer,
   getPricingUnitsLabel,
 } from "@/data/pricing";
@@ -105,7 +105,7 @@ function buildPricing(
 ): SearchDocumentPricing | undefined {
   if (!pricingId) return undefined;
 
-  const row = getPricingById(pricingId);
+  const row = getLocalizedPricingById(pricingId, lang);
   if (!row) return undefined;
 
   return {
@@ -113,13 +113,9 @@ function buildPricing(
     label: row.subService ?? row.id,
     currency: "MYR",
     startingPrice: row.startingPrice,
-    priceRange: {
-      min: row.priceRange?.min ?? row.startingPrice,
-      max: row.priceRange?.max ?? row.startingPrice,
-    },
+    ...(row.priceRange ? { priceRange: row.priceRange } : {}),
     unit: getPricingUnitsLabel(row.unit, lang),
     disclaimer: getPricingDisclaimer(lang),
-    lastReviewed: row.lastReviewed,
   };
 }
 

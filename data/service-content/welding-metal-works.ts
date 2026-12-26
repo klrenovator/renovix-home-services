@@ -1,3 +1,4 @@
+import { startingPrice } from "@/data/pricing/price-claim";
 import type { ServiceDetail } from "./types";
 
 export const weldingMetalWorks: ServiceDetail = {
@@ -321,15 +322,15 @@ export const weldingMetalWorks: ServiceDetail = {
   materials: [
     {
       title: "Mild Steel",
-      description: "Most common for grilles and gates, cost-effective RM12–18 psf window grille, RM18–30 gate, needs paint for rust protection.",
+      description: "Mild steel is used for some grilles and gates; confirm the grade, finish and corrosion protection in the quotation.",
     },
     {
       title: "Wrought Iron",
-      description: "Decorative patterns, RM13–20 psf, heavier, classic look for landed houses.",
+      description: "Decorative metal designs vary in weight and detailing. Confirm the material, design and finish in the quotation.",
     },
     {
       title: "Stainless Steel",
-      description: "Corrosion-resistant, RM30–50 psf window grille, RM40–65 gate, no painting needed, modern look.",
+      description: "Stainless steel grades and finishes differ in corrosion resistance and maintenance needs. Confirm the material and finish in the quotation.",
     },
     {
       title: "Aluminium & Glass",
@@ -368,7 +369,7 @@ export const weldingMetalWorks: ServiceDetail = {
     },
     {
       title: "Repair vs Fabrication",
-      description: "Welding repair RM150–800 per job vs new fabrication RM12–65 psf plus 7–14 days lead time.",
+      description: "Repair or new fabrication depends on the condition and assessment. Confirm the scope, cost and lead time in the quotation.",
     },
   ],
   duration: {
@@ -401,7 +402,7 @@ export const weldingMetalWorks: ServiceDetail = {
   answerFirst: [
     {
       question: "How much does grille and gate cost in Malaysia?",
-      answer: "Window grille mild steel starts from RM12–RM18 per sqft, wrought iron RM13–RM20, stainless steel from RM30 per sqft quoted per design in 2026 KL & Selangor. Main gate mild steel from RM18–RM30 psf, stainless steel RM40–RM65. Full-house grille packages are quoted per site measurement depending on windows and doors. Welding repair from RM150 per job. Final price depends on material, design with bunga, size and finishing.",
+      answer: `Window grille fabrication starts from ${startingPrice("welding-grille-window")} per sqft, main gate fabrication from ${startingPrice("welding-gate")} per sqft and welding repair from ${startingPrice("welding-repair")} per job. Confirm measurements, material, finish, labour and any additional work in the written quotation.`,
     },
     {
       question: "What does window grille installation include?",
@@ -409,7 +410,7 @@ export const weldingMetalWorks: ServiceDetail = {
     },
     {
       question: "Can you repair my existing gate or grille?",
-      answer: "Yes, welding repair service from RM150 covers on-site repair for gate, grille, railing, fence or awning structure — broken hinges, wall brackets, rusted sections. We inspect, weld, reinforce and touch-up paint. For heavily rusted or bent gates, replacement is recommended.",
+      answer: "A site assessment can determine whether a gate, grille or other metalwork can be repaired. Confirm the repair method, finish and any replacement work in the written quotation.",
     },
     {
       question: "How long does gate fabrication take?",

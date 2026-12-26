@@ -5,11 +5,12 @@ import { HeroBackdrop } from "@/components/ui/HeroBackdrop";
 import { Breadcrumbs } from "@/components/service/Breadcrumbs";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { AreasSection } from "@/components/service/AreasSection";
-import { IconArrowRight, IconCheck, IconClose, IconPhone } from "@/components/icons";
+import { IconArrowRight, IconCheck, IconPhone } from "@/components/icons";
 import { getPhoneHref, getWhatsAppHref } from "@/data/site";
 import { getDictionary, format } from "@/i18n";
 import { localizedHref, contentHref } from "@/i18n/hrefs";
 import { getPricingDisclaimer } from "@/data/pricing";
+import { getScopeDiscussionCopy } from "@/data/pricing/scope-wording";
 import { getProblemsBySlugs } from "@/data/problem-content";
 import type { ProblemDetail } from "@/data/problem-content/types";
 import { getSubServicesByService, formatSubServicePrice, type ResolvedSubService } from "@/data/sub-services";
@@ -54,6 +55,7 @@ export function SubServicePage({ detail, lang }: SubServicePageProps) {
   const heroIntro = text.lead;
   const includes = text.includes;
   const excludes = text.excludes;
+  const scopeCopy = getScopeDiscussionCopy(lang);
   const costFactors = text.costFactors;
   const materials = text.materials;
   const process = text.process;
@@ -266,11 +268,11 @@ export function SubServicePage({ detail, lang }: SubServicePageProps) {
           <div className="container-app grid gap-6 lg:grid-cols-2">
             {includes.length > 0 && (
               <article className="card p-6 sm:p-7">
-                <SectionHeading eyebrow={t.subServicePage.includedEyebrow} title={format(t.subServicePage.includedTitle, { name })} description="" />
+                <SectionHeading eyebrow={scopeCopy.eyebrow} title={scopeCopy.first} description={scopeCopy.note} />
                 <ul className="mt-6 space-y-3">
                   {includes.map((item) => (
                     <li key={item} className="flex gap-3 text-sm leading-6 text-secondary">
-                      <IconCheck className="mt-1 h-4 w-4 shrink-0 text-brand" aria-hidden />
+                      <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-brand" aria-hidden />
                       <span>{item}</span>
                     </li>
                   ))}
@@ -279,11 +281,11 @@ export function SubServicePage({ detail, lang }: SubServicePageProps) {
             )}
             {excludes.length > 0 && (
               <article className="card p-6 sm:p-7">
-                <SectionHeading eyebrow={t.subServicePage.includedEyebrow} title={format(t.subServicePage.excludedTitle, { name })} description="" />
+                <SectionHeading eyebrow={scopeCopy.eyebrow} title={scopeCopy.second} description={scopeCopy.note} />
                 <ul className="mt-6 space-y-3">
                   {excludes.map((item) => (
                     <li key={item} className="flex gap-3 text-sm leading-6 text-secondary">
-                      <IconClose className="mt-1 h-4 w-4 shrink-0 text-slate-400" aria-hidden />
+                      <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-slate-400" aria-hidden />
                       <span>{item}</span>
                     </li>
                   ))}

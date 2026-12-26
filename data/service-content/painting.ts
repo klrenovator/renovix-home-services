@@ -1,3 +1,4 @@
+import { startingPrice } from "@/data/pricing/price-claim";
 import type { ServiceDetail } from "./types";
 
 export const painting: ServiceDetail = {
@@ -332,7 +333,7 @@ export const painting: ServiceDetail = {
   faqs: [
     {
       question: "How much does house painting cost in Malaysia?",
-      answer: "Painting is priced by what the surface needs before any paint goes on. Walls that are sound and only need cleaning and sanding sit at the bottom of the per-sqft range; walls that need scraping, crack filling or skim coating carry real preparation work first. Grade is the second dial — standard emulsion, washable, anti-mould or premium lines like Jotun and Dulux each cost more per coat. Full service with paint starts from RM2.50 psf interior, and a quick site assessment decides which prep and grade combination applies before a figure is quoted.",
+      answer: "Painting costs depend on surface condition, preparation, paint selection and access. Cleaning, scraping, filling or other preparation may be needed after assessment. Confirm the work, paint and labour in the written quotation.",
     },
 
     {
@@ -383,7 +384,7 @@ export const painting: ServiceDetail = {
     },
     {
       title: "Anti-Mould & Anti-Fungal",
-      description: "For damp areas, bathrooms and kitchens — add-on RM300–800, prevents mould growth.",
+      description: "For damp areas, discuss suitable paint and address the moisture source. Confirm any preparation or mould treatment in the quotation; paint alone does not resolve a moisture problem.",
     },
     {
       title: "Putty & Skim Coat",
@@ -398,7 +399,7 @@ export const painting: ServiceDetail = {
   costFactors: [
     {
       title: "Wall Condition",
-      description: "New vs old walls needing crack patching, scraping old paint RM2.50 psf, mould treatment, skim coating.",
+      description: "New and old walls may require different preparation, including scraping, crack filling or treatment. Confirm the assessed work in the quotation.",
     },
     {
       title: "Paint Brand & Type",
@@ -406,7 +407,7 @@ export const painting: ServiceDetail = {
     },
     {
       title: "Area Size & Height",
-      description: "Small apartment 500–800 sqft from RM1500, terrace 1000–1500 RM1500–2500, semi-D RM3000–5000; double-storey needs scaffolding.",
+      description: "Property size, wall condition, access and height affect the quotation. Confirm the measured area and any scaffolding before work.",
     },
     {
       title: "Number of Colours & Coats",
@@ -414,11 +415,11 @@ export const painting: ServiceDetail = {
     },
     {
       title: "Interior vs Exterior",
-      description: "Interior RM1.20–2.50 psf basic, RM2.50–4.00 premium 2026; exterior RM1.50 psf basic, RM5–6 psf market, RM3.00–4.50 premium.",
+      description: "Interior and exterior surfaces require different preparation and products. Confirm the chosen paint, labour and scope in the quotation.",
     },
     {
       title: "Access & Protection",
-      description: "Furniture covering, floor protection, high ceilings, grille painting RM3 psf, scraping RM2.50 psf.",
+      description: "Furniture protection, floor protection, height, grille painting and surface preparation can affect the quotation. Confirm each item before work.",
     },
   ],
   duration: {
@@ -427,7 +428,7 @@ export const painting: ServiceDetail = {
       { label: "Small Apartment (500–800 sqft)", value: "2–3 days interior" },
       { label: "Terrace House (1000–1500 sqft)", value: "3–5 days interior, 4–7 days full house" },
       { label: "Semi-D / Bungalow (2000+ sqft)", value: "5–8 days interior, 7–12 days full house" },
-      { label: "Single Room / Touch-up", value: "Half day to 1 day per wall RM200–500" },
+      { label: "Single Room / Touch-up", value: "Feature-wall timing depends on the design and preparation; confirm the schedule and quote." },
       { label: "Exterior Only", value: "3–6 days for terrace, weather dependent" },
       { label: "Wall Repair + Painting", value: "1–3 days extra for crack, mould, skim and drying" },
     ],
@@ -451,11 +452,11 @@ export const painting: ServiceDetail = {
   answerFirst: [
     {
       question: "What does house painting typically cost in KL & Selangor?",
-      answer: "Interior painting starts from RM1.20–RM2.50 per sqft basic and RM2.50–RM4.00 per sqft full service with paint in 2026. Exterior starts from RM1.50 psf basic and RM3.00–RM4.50 premium. Small apartment 500–800 sqft from RM1,500, terrace 1000–1500 sqft RM1,500–RM2,500, semi-D RM3,000–RM5,000, full house 20x70 package RM3,500–RM7,000. Final price depends on wall condition, paint brand, colours and height.",
+      answer: `Interior wall painting starts from ${startingPrice("painting-interior")} per sqft, exterior wall painting from ${startingPrice("painting-exterior")} per sqft, full-house painting from ${startingPrice("painting-full-house")} per job and wall repair and touch-up painting from ${startingPrice("painting-touchup-repair")} per job. Confirm the area, preparation, paint, labour and any additional charges in the written quotation.`,
     },
     {
       question: "What does interior painting include?",
-      answer: "Interior painting includes surface cleaning, light sanding, crack filling, primer and 2 coats of mid-range emulsion paint with masking and protection. Takes 2–4 days for 1000 sqft. Premium paints like Nippon, Jotun and Dulux, anti-mould treatment RM300–800 and major wall repairs are quoted separately.",
+      answer: "Preparation, primer, number of coats, paint selection and protection depend on the job. Confirm these and any wall repairs or treatments in the written quotation.",
     },
     {
       question: "How long does painting take?",
@@ -463,7 +464,7 @@ export const painting: ServiceDetail = {
     },
     {
       question: "Do I need to buy paint myself?",
-      answer: "You can, but our full service includes premium paints (Nippon, Jotun, Dulux) in the price from RM3.50 per sqft, so you don't need to estimate quantity. If you supply paint, labour-only work is quoted by size and wall condition, and you carry risk of over/under ordering.",
+      answer: "You can discuss supplying your own paint. Confirm suitability, quantity, labour and responsibility for materials in the written quotation.",
     },
   ],
   searchIntents: [
