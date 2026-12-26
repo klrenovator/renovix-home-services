@@ -48,14 +48,12 @@ export type SearchDocumentPricing = {
   currency: "MYR";
   /** Starting price (integer ringgit) — read from the catalogue. */
   startingPrice: number;
-  /** Min/max range — read from the catalogue. */
-  priceRange: { min: number; max: number };
+  /** Only present when an approved catalogue range exists. */
+  priceRange?: { min: number; max: number };
   /** Localized unit, e.g. "per job", "per sqft". */
   unit: string;
   /** Localized disclaimer line (single sentence, catalogue-approved). */
   disclaimer: string;
-  /** ISO date the row was last reviewed. */
-  lastReviewed: string;
 };
 
 /** Cross-entity relationships — every slug resolves to a real entity. */

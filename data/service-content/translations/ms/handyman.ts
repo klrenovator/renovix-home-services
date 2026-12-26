@@ -1,3 +1,4 @@
+import { startingPrice } from "@/data/pricing/price-claim";
 import type { ServiceTranslation } from "../types";
 
 export const translation: ServiceTranslation = {
@@ -94,27 +95,27 @@ export const translation: ServiceTranslation = {
     {
       title: "Perkakasan Pintu",
       description:
-        "Engsel, kunci, tombol dan strike plate — engsel pintu RM80–180, tukar kunci RM120–280.",
+        "Perkakasan pintu mungkin merangkumi engsel, kunci, tombol dan strike plate. Sahkan alat ganti, tenaga kerja dan skop dalam sebut harga.",
     },
     {
       title: "Perkakasan Pemasangan",
       description:
-        "Wall plug, skru dan bracket untuk TV, rak dan rel langsir — pemasangan TV RM150–300 termasuk bracket.",
+        "Pemasangan TV, rak dan rel langsir mungkin memerlukan pengikat dinding yang sesuai. Sahkan pengikat, bracket dan pemasangan dalam sebut harga.",
     },
     {
       title: "Grout & Silikon",
       description:
-        "Grout jubin dan silikon untuk bilik air dan dapur — grouting semula RM250–550, silikon RM80–180.",
+        "Kerja grout dan silikon bergantung pada keadaan dan kawasan. Sahkan bahan, pembuangan dan penggantian dalam sebut harga.",
     },
     {
       title: "Pemasangan Perabot Flat-Pack",
       description:
-        "Almari, katil dan rak RM120–250 standard, unit dapur IKEA mengikut bilangan unit.",
+        "Keperluan pemasangan perabot bergantung pada item. Sahkan item dan skop dalam sebut harga.",
     },
     {
       title: "Sealant & Touch-up",
       description:
-        "Sealant, filler dan cat touch-up untuk pembaikan kecil — mengecat satu dinding RM200–500.",
+        "Pembaikan kecil mungkin melibatkan sealant, filler atau cat sentuhan. Sahkan bahan dan kerja dalam sebut harga.",
     },
     {
       title: "Alat Asas",
@@ -128,17 +129,17 @@ export const translation: ServiceTranslation = {
     {
       title: "Kerumitan Kerja",
       description:
-        "Gantung gambar ringkas dari RM60 berbanding pemasangan TV RM150–300 dan pemasangan almari RM120–250.",
+        "Kerja dan pengikat bergantung pada item dan jenis dinding. Sahkan skop dan harga dalam sebut harga.",
     },
     {
       title: "Jenis Kemahiran",
       description:
-        "Handyman am RM60–100 sejam, pakar elektrik atau paip lebih tinggi jika diperlukan.",
+        "Sahkan sama ada kerja dikira sejam atau setiap kerja; kerja elektrik khusus mesti dilakukan oleh orang berkelayakan.",
     },
     {
       title: "Tempoh",
       description:
-        "Minimum 1 jam, kerja kecil boleh disebut harga tetap daripada gambar di WhatsApp, panggilan RM80 di tengah KL (diketepikan jika teruskan), RM150 di kawasan luar.",
+        "Sahkan caj minimum, caj panggilan dan caj lain dalam sebut harga sebelum kerja.",
     },
     {
       title: "Bahan & Bahagian",
@@ -153,7 +154,7 @@ export const translation: ServiceTranslation = {
     {
       title: "Bilangan Tugas",
       description:
-        "Beberapa kerja kecil digabungkan boleh dikira sejam RM60–100, lebih menjimatkan berbanding kadar setiap kerja.",
+        "Untuk beberapa tugas, berikan senarai dan sahkan skop serta harga gabungan dalam sebut harga.",
     },
   ],
   duration: {
@@ -161,10 +162,10 @@ export const translation: ServiceTranslation = {
     items: [
       { label: "Engsel / Kunci Pintu", value: "30 minit – 2 jam setiap pintu" },
       { label: "Pemasangan TV / Rak", value: "30 minit – 2 jam setiap item" },
-      { label: "Gantung Gambar", value: "15–30 minit setiap keping, dari RM60 untuk yang berat" },
-      { label: "Pemasangan Almari", value: "1–3 jam standard, RM120–250" },
+      { label: "Gantung Gambar", value: "Tempoh bergantung pada item dan dinding; sahkan sebut harga." },
+      { label: "Pemasangan Almari", value: "Tempoh bergantung pada perabot dan skop pemasangan; sahkan sebut harga." },
       { label: "Grouting Semula / Silikon", value: "2–5 jam setiap bilik air" },
-      { label: "Pembaikan Kecil (Beberapa Tugas)", value: "Setengah hari kadar sejam RM60–100" },
+      { label: "Pembaikan Kecil (Beberapa Tugas)", value: "Tempoh bergantung pada tugas; sahkan sebut harga." },
     ],
     note: "Kerja kecil dijadualkan mengikut beban kerja semasa; kami beri tarikh yang realistik semasa anda bertanya dan sahkan sebelum tiba.",
   },
@@ -186,7 +187,7 @@ export const translation: ServiceTranslation = {
     {
       question: "Berapa kos khidmat handyman di Malaysia?",
       answer:
-        "Khidmat handyman di Malaysia biasanya dikenakan RM60–RM200 sejam bergantung kerumitan, dengan kadar biasa RM60–RM100 sejam di KL & Selangor, minimum 1 jam. Kerja kadar tetap: engsel pintu RM80–180, tukar kunci RM120–280, gantung gambar dari RM60 setiap keping berat, pemasangan TV RM150–300 termasuk bracket, pemasangan almari RM120–250, grouting semula dinding bilik air RM250–550, silikon RM80–180. Panggilan RM80 di tengah KL diketepikan jika anda teruskan, RM150 di kawasan luar. Harga akhir bergantung pada tugas, bahan dan akses.",
+        `Khidmat handyman bermula dari ${startingPrice("handyman-hourly")} setiap jam, pembaikan pintu dan penggantian kunci dari ${startingPrice("handyman-door")} setiap kerja, pemasangan TV dan rak dari ${startingPrice("handyman-mounting")} setiap unit, dan grout semula serta silikon dari ${startingPrice("handyman-grout-silicone")} setiap kerja. Sahkan kerja, bahan, caj minimum dan caj panggilan dalam sebut harga bertulis.`,
     },
     {
       question: "Apa yang termasuk dalam khidmat handyman?",
@@ -196,7 +197,7 @@ export const translation: ServiceTranslation = {
     {
       question: "Boleh handyman pasang TV dan rak dinding?",
       answer:
-        "Boleh. Pemasangan TV dengan bracket RM150–300, pemasangan rak dan rel langsir lebih kurang sama, gantung gambar dari RM60 setiap keping berat. Kami periksa jenis dinding (konkrit atau drywall), berat, ketinggian dan buat pemeriksaan aras serta ujian. Mengambil 30 minit hingga 2 jam setiap item. Bracket dan rak tidak termasuk jika dibekalkan pelanggan.",
+        "Pemasangan TV atau rak bergantung pada dinding, beban dan pengikat. Sahkan kesesuaian, bracket, pemasangan dan skop dalam sebut harga bertulis.",
     },
     {
       question: "Berapa cepat handyman boleh datang?",

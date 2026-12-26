@@ -1,3 +1,4 @@
+import { startingPrice } from "@/data/pricing/price-claim";
 import type { ServiceDetail } from "./types";
 
 export const electrical: ServiceDetail = {
@@ -366,7 +367,7 @@ export const electrical: ServiceDetail = {
   materials: [
     {
       title: "Cables (1.5mm, 2.5mm, 4mm)",
-      description: "1.5mm for lighting RM1.80–2.50/m, 2.5mm for power RM2.50–3.50/m, 4mm for heavy load RM4–5.50/m.",
+      description: "Cable size and specification depend on the electrical design; confirm materials and charges in the quotation.",
     },
     {
       title: "Sockets & Switches",
@@ -374,15 +375,15 @@ export const electrical: ServiceDetail = {
     },
     {
       title: "Light Fittings & Downlights",
-      description: "Recessed downlights, track, pendant, LED strip — fitting supply optional, installation from RM30 min 6 units.",
+      description: "Recessed downlights, track lights, pendants and LED strips may have different requirements; confirm fittings and installation in the quotation.",
     },
     {
       title: "Ceiling Fan & Hook",
-      description: "Fan hook, regulator, remote receiver — installation with casing RM150, install only RM80.",
+      description: "Fan hooks, regulators and remote receivers may affect the work; confirm materials and installation in the quotation.",
     },
     {
       title: "DB Box, MCB, RCCB, ELCB",
-      description: "Consumer unit single-phase RM400, 3-phase RM800, MCB, RCCB, ELCB — labelling and testing included.",
+      description: "Distribution boards and protective devices differ by installation; confirm equipment, labelling and testing in the quotation.",
     },
     {
       title: "Trunking & Conduit",
@@ -397,7 +398,7 @@ export const electrical: ServiceDetail = {
     },
     {
       title: "Number of Points",
-      description: "Lighting RM60–120 per point, socket RM80–150 per point, outdoor waterproof RM120–200; bulk lower per point.",
+      description: "Lighting and socket work depend on the number of points, routing and access; confirm the scope and charges in the quotation.",
     },
     {
       title: "Distance & Wall Type",
@@ -409,11 +410,11 @@ export const electrical: ServiceDetail = {
     },
     {
       title: "DB & Upgrades",
-      description: "DB box RM400–1500, panel upgrade with TNB application RM2500, full house rewiring RM5k–12k.",
+      description: "Distribution board work and full-house rewiring have different requirements; confirm any utility application and charges in the quotation.",
     },
     {
       title: "Emergency & Height",
-      description: "Urgent fault call-out RM150–300/hour, high ceiling >12ft extra, inspection RM200–500.",
+      description: "Fault assessment, working height and access affect the quotation. Do not assume emergency or after-hours availability.",
     },
   ],
   duration: {
@@ -424,7 +425,7 @@ export const electrical: ServiceDetail = {
       { label: "DB Box Replacement", value: "Half day including testing" },
       { label: "Troubleshooting / Power Trip", value: "1–3 hours diagnosis and minor repair" },
       { label: "Partial Rewiring (Kitchen/Living)", value: "1–3 days" },
-      { label: "Full House Wiring (Terrace)", value: "5–10 days for 1-storey RM5k–8k, 2-storey RM8k–12k" },
+      { label: "Full House Wiring (Terrace)", value: "Confirm the schedule after assessment; it depends on the property, scope and access." },
     ],
     note: "Condo management hours, TNB shutdown and plaster patching can extend timeline.",
   },
@@ -438,7 +439,7 @@ export const electrical: ServiceDetail = {
   excludes: [
     "Light fittings, fans, water heaters themselves if not specified",
     "Major hacking and plaster reinstatement beyond standard",
-    "TNB application and meter upgrade (RM2500)",
+    "TNB application and meter upgrade, if required, subject to a separate quotation",
     "Concealed wiring plaster and paint touch-up",
   ],
   includesTitle: "What electrical service usually includes",
@@ -446,7 +447,7 @@ export const electrical: ServiceDetail = {
   answerFirst: [
     {
       question: "What does electrical work typically cost in KL & Selangor?",
-      answer: "Power socket addition starts from RM80 per point, lighting point from RM60, ceiling fan installation from RM80 install only and RM150 with casing, DB box single-phase from RM400 and 3-phase from RM800, full house wiring from RM5,000 for 1-storey terrace and RM8,000 for 2-storey in KL & Selangor. Concealed wiring costs 30–50% more than exposed. Final price depends on number of points, distance, wall type and phase.",
+      answer: `Power socket additions start from ${startingPrice("electrical-socket-add")} per point, lighting points from ${startingPrice("electrical-light-point")} per point, fan installation from ${startingPrice("electrical-fan-install")} per unit, DB box replacement from ${startingPrice("electrical-db-box")} per unit and full-house wiring from ${startingPrice("electrical-full-wiring")} per job. Scope, materials, labour and charges are confirmed in the written quotation. Work must be assessed and performed by appropriately qualified personnel.`,
     },
     {
       question: "What does electrical installation include?",
@@ -454,7 +455,7 @@ export const electrical: ServiceDetail = {
     },
     {
       question: "How long does full house wiring take?",
-      answer: "Full house wiring takes 5–10 days for terrace houses — 1-storey RM5k–8k and 2-storey RM8k–12k including DB box and points. Partial rewiring for kitchen or living takes 1–3 days. Socket or light point addition is 30–60 minutes per point. Timeline depends on concealed vs exposed and condo management hours.",
+      answer: "The schedule depends on the scope, property, concealed or exposed routing and building access. Ask for an assessment and written quotation before work begins.",
     },
     {
       question: "Do I need approval for electrical work in condo?",

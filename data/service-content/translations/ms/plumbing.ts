@@ -1,3 +1,4 @@
+import { startingPrice } from "@/data/pricing/price-claim";
 import type { ServiceTranslation } from "../types";
 
 export const translation: ServiceTranslation = {
@@ -184,7 +185,7 @@ export const translation: ServiceTranslation = {
     {
       question: "Berapa kos pembaikan paip di Malaysia?",
       answer:
-        "Harga pembaikan paip boleh bermula dari RM150 untuk paip bocor yang kelihatan di KL & Selangor, dari RM100 untuk membersih saluran tersumbat dan dari RM160 untuk penggantian pili singki. Kebocoran tersembunyi dalam dinding bermula dari RM450 kerana memerlukan pengesanan, pembukaan dinding dan skim asas. Kos akhir bergantung pada bahan paip, akses, skop kerja serta sama ada hacking atau kerja jubin diperlukan.",
+        `Pembaikan paip bocor yang kelihatan bermula dari ${startingPrice("plumbing-pipe-leak-visible")} setiap kerja, saliran dan tandas tersumbat dari ${startingPrice("plumbing-drain-unblock")} setiap kerja, penggantian pili dari ${startingPrice("plumbing-tap-replacement")} setiap unit, dan kebocoran tersembunyi dalam dinding dari ${startingPrice("plumbing-hidden-leak")} setiap kerja. Skop, bahan, tenaga kerja dan caj disahkan dalam sebut harga bertulis.`,
     },
     {
       question: "Apa yang termasuk dalam khidmat kerja paip?",

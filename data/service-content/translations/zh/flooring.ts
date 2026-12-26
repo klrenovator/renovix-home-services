@@ -1,3 +1,4 @@
+import { startingPrice } from "@/data/pricing/price-claim";
 import type { ServiceTranslation } from "../types";
 
 export const translation: ServiceTranslation = {
@@ -88,22 +89,22 @@ export const translation: ServiceTranslation = {
     {
       title: "SPC 石塑复合地板",
       description:
-        "4+1mm 入门 RM5.50、5+1mm RM6.00、6+1mm RM6.50、7.5mm IXPE RM7.50（供应连安装），100% 防水，刚性基材。",
+        "SPC 地板有不同厚度和规格。请确认所选产品是否适合现场，并在报价中确认供应和安装。",
     },
     {
       title: "LVT 乙烯基地板",
       description:
-        "3mm 入门 RM4.70，4–5mm 高端 RM4.50–7.00（供应连安装），柔性 PVC，脚感更柔软。",
+        "乙烯基地板有不同厚度和表面。请在报价中确认所选产品、供应和安装。",
     },
     {
       title: "强化复合地板",
       description:
-        "供应连安装 RM6–12，木纹外观，需要干燥环境。",
+        "复合地板有木纹外观；请在报价中确认产品和现场要求。",
     },
     {
       title: "陶瓷与瓷质地砖",
       description:
-        "供应连安装：陶瓷 RM8–15、瓷质 RM14–28；大板按项目报价 — 偏好瓷砖时的替代方案。",
+        "陶瓷砖和瓷质砖可作为板材地面的替代选择。请在报价中确认瓷砖供应和安装。",
     },
     {
       title: "静音垫与踢脚线",
@@ -113,7 +114,7 @@ export const translation: ServiceTranslation = {
     {
       title: "自流平与找平层",
       description:
-        "用于不平整基层，每平方英尺增加 RM3–8 — 地板费用中最大的隐藏变量。",
+        "不平整的基层经评估后可能需要找平或批荡。请在报价中确认范围及费用。",
     },
   ],
   costFactorsIntro:
@@ -132,7 +133,7 @@ export const translation: ServiceTranslation = {
     {
       title: "基层状况",
       description:
-        "平整坚实的基层几乎不加价；不平整需找平／自流平每平方英尺 RM3–8，敲除旧砖每平方英尺 RM2。",
+        "基层状况和现有地面影响准备工作。请在报价中确认任何找平、批荡或拆除。",
     },
     {
       title: "铺贴花样",
@@ -170,9 +171,9 @@ export const translation: ServiceTranslation = {
   ],
   excludes: [
     "除非注明，搬移家具与拆除旧地板",
-    "基层找平与自流平每平方英尺 RM3–8",
+    "基层找平及批荡：请在报价中确认范围",
     "除非列明，踢脚线与过门条",
-    "敲除既有瓷砖每平方英尺 RM2",
+    "拆除现有瓷砖：请在报价中确认范围",
   ],
   includesTitle: "地板安装通常包含",
   excludesTitle: "可能另行报价的项目",
@@ -180,17 +181,17 @@ export const translation: ServiceTranslation = {
     {
       question: "马来西亚 SPC 地板多少钱？",
       answer:
-        "2026 年 SPC 地板材料每平方英尺 RM4.70–RM9，安装 RM2–RM4，供应连安装从入门 4+1mm 每平方英尺 RM5.50 起，至 7.5mm IXPE RM7.50。以 1000 平方英尺住宅计算，SPC 比乙烯基多花 RM500–RM1,500，但使用寿命长 5–10 年。LVT 乙烯基地板供应连安装从 RM4.70 起。最终价格取决于厚度、面积、基层状况与花样。",
+        `SPC 地板安装每平方英尺从 ${startingPrice("flooring-spc")} 起，乙烯基地板每平方英尺从 ${startingPrice("flooring-vinyl")} 起，复合地板每平方英尺从 ${startingPrice("flooring-laminate")} 起。材料供应、基层处理、人工及其他费用请在书面报价中确认。`,
     },
     {
       question: "地板安装包含什么？",
       answer:
-        "供应连安装包含 SPC／乙烯基地板（含 5–10% 损耗）、未预贴时的静音垫、锁扣安装与基本清洁。搬移家具、拆除旧地板每平方英尺 RM2、找平每平方英尺 RM3–8 与踢脚线另行报价。若既有瓷砖平整，SPC 通常可直接铺上以免敲砖。",
+        "请在书面报价中确认所选地板、材料、垫层、安装、家具搬移、拆除、找平及踢脚线。能否铺在现有地面上须视评估结果而定。",
     },
     {
       question: "SPC 地板比瓷砖便宜吗？",
       answer:
-        "入门级 SPC 与普通陶瓷砖的材料成本可能相近，但 SPC 采用锁扣安装，比人工密集的铺砖更快也更省工钱。若想要现代外观又不想工期太长，SPC 的整体预算通常更划算。瓷砖供应连安装为陶瓷 RM8–15、瓷质 RM14–28。",
+        "选择 SPC 或瓷砖取决于产品、基层、设计及现场状况。请就具体材料与工程索取报价，不要预设哪一种更便宜。",
     },
     {
       question: "地板安装需要多长时间？",

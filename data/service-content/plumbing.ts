@@ -1,3 +1,4 @@
+import { startingPrice } from "@/data/pricing/price-claim";
 import type { ServiceDetail } from "./types";
 
 export const plumbing: ServiceDetail = {
@@ -247,7 +248,7 @@ export const plumbing: ServiceDetail = {
     {
       question: "How much does plumbing repair cost in Malaysia?",
       answer:
-        "Plumbing is charged in two steps: an inspection visit (from RM100, credited back when you go ahead with the work), then the repair itself. Jobs whose scope is visible on site — a dripping tap, a fill valve, a blocked drain — have simple starting prices. Concealed leaks are different: finding the leak, opening the wall and making good are three separate cost items, which is why they are quoted only after the inspection — never from a phone description.",
+        `An inspection visit starts from ${startingPrice("plumbing-callout")} per job. The work, parts, any inspection charge or waiver, and reinstatement are confirmed in the written quotation. Concealed leaks may require investigation and access before the repair can be scoped.`,
     },
     {
       question: "How do I find a hidden water leak?",
@@ -267,7 +268,7 @@ export const plumbing: ServiceDetail = {
     {
       question: "What is involved in water heater installation?",
       answer:
-        "The heater needs correct water connections, secure mounting and an appropriate electrical supply. Storage heater installation labour starts from RM280, instant heater from RM150, excluding the heater unit and any electrical upgrade. We handle the plumbing side and coordinate the electrical connection so the installation is complete and tested.",
+        `Water heater installation starts from ${startingPrice("plumbing-water-heater-install")} per unit. The heater, plumbing connections and any electrical work or upgrade must be confirmed in the written quotation. Electrical work requires appropriately qualified personnel.`,
     },
     {
       question: "Why does my toilet keep running?",
@@ -377,7 +378,7 @@ export const plumbing: ServiceDetail = {
     {
       question: "What does plumbing repair typically cost in KL & Selangor?",
       answer:
-        "Plumbing repair prices can start from RM150 for visible pipe leaks in KL & Selangor, from RM100 for drain unblocking and from RM160 for basin tap replacement. Concealed in-wall leaks start from RM450 because they need detection, wall opening and basic skim. Final cost depends on pipe material, accessibility, scope and whether hacking or tiling is needed.",
+        `Visible pipe leak repair starts from ${startingPrice("plumbing-pipe-leak-visible")} per job, drain and toilet unblocking from ${startingPrice("plumbing-drain-unblock")} per job, tap replacement from ${startingPrice("plumbing-tap-replacement")} per unit, and concealed in-wall leak repair from ${startingPrice("plumbing-hidden-leak")} per job. Scope, materials, labour and charges are confirmed in the written quotation.`,
     },
     {
       question: "What does plumbing service include?",

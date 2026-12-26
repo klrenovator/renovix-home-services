@@ -1,0 +1,50 @@
+{
+  "note": "Historical copy only, not current prices or scope.",
+  "files": {
+    "data/service-content/general-renovation.ts": [
+      "Ceramic RM8–15, porcelain RM14–28, SPC RM5.50–11.50, vinyl RM4.70–7.00 supply & install.",
+      "Cables, sockets, DB box RM400–1500, PVC pipes, fittings, water heater points.",
+      "Flat ceiling RM3.50–6 psf, L-box RM15–25 pfr, drywall partition RM7.50–10 psf.",
+      "Interior RM1.20–4.00 psf, exterior RM1.50–6.00 psf, premium brands Nippon, Jotun, Dulux.",
+      "Bathroom RM1500–5000 all-in, cementitious RM8–14, torch-on RM10–18, PU RM12–20 psf.",
+      "Kitchen cabinets RM150–600 per foot run, countertop granite/quartz RM250–1200 psf — coordinated.",
+      "Light refresh RM20–60 psf vs mid-range RM70–150 vs major overhaul RM160–300+ psf.",
+      "Condo RM20–40 light, RM50–150 full; terrace RM20–30 light, RM30–120 full; semi-D RM20–25 light, RM25–100 full.",
+      "Hacking wall/floor tiles RM2000–3000 per area, hacking & rebuilding walls RM50–80 psf, extension RM150–300 psf.",
+      "Flooring RM8–50 psf, countertop RM250–1200 psf, cabinets RM150–600 per foot run — premium vs budget.",
+      "Lighting point RM65–90, power point RM100–150, water heater/aircond RM200–280, new piping RM350–550 per point.",
+      "Kitchen cabinets and wardrobes unless specified (RM150–600 per foot run)",
+      "Light refresh costs RM20–RM60 per sqft, mid-range renovation RM70–RM150 psf, major overhaul RM160–RM300+ psf in KL & Selangor in 2026. For 800 sqft apartment mid-range RM56k–RM120k, 1000–1200 sqft 3-bedroom RM70k–RM180k, 2-storey terrace 1600–2000 sqft full interior RM60k–RM250k. Kitchen cabinets RM150–600 per foot run, bathroom full RM8k–25k per bathroom. Final price depends on scope, property type, material grade and hacking needs."
+    ],
+    "data/service-content/translations/ms/general-renovation.ts": [
+      "Seramik RM8–15, porselin RM14–28, SPC RM5.50–11.50, vinyl RM4.70–7.00 bekal dan pasang.",
+      "Kabel, soket, kotak DB RM400–1500, paip PVC, penyambung dan titik pemanas air.",
+      "Siling rata RM3.50–6 sekaki persegi, L-box RM15–25 sekaki panjang, partition drywall RM7.50–10 sekaki persegi.",
+      "Dalaman RM1.20–4.00 sekaki persegi, luaran RM1.50–6.00 sekaki persegi, jenama premium Nippon, Jotun, Dulux.",
+      "Bilik air RM1500–5000 pakej penuh, cementitious RM8–14, torch-on RM10–18, PU RM12–20 sekaki persegi.",
+      "Kabinet dapur RM150–600 sekaki panjang, countertop granit atau kuarza RM250–1200 sekaki persegi — diselaraskan.",
+      "Pengubahsuaian ringan RM20–60 sekaki persegi berbanding pertengahan RM70–150 dan renovasi besar RM160–300+ sekaki persegi.",
+      "Kondominium RM20–40 ringan, RM50–150 penuh; teres RM20–30 ringan, RM30–120 penuh; semi-D RM20–25 ringan, RM25–100 penuh.",
+      "Hacking jubin dinding atau lantai RM2000–3000 setiap kawasan, hacking dan bina semula dinding RM50–80 sekaki persegi, sambungan rumah RM150–300 sekaki persegi.",
+      "Lantai RM8–50 sekaki persegi, countertop RM250–1200 sekaki persegi, kabinet RM150–600 sekaki panjang — premium berbanding bajet.",
+      "Titik lampu RM65–90, titik kuasa RM100–150, pemanas air atau penyaman udara RM200–280, paip baharu RM350–550 setiap titik.",
+      "Kabinet dapur dan almari kecuali dinyatakan (RM150–600 sekaki panjang)",
+      "Pengubahsuaian ringan berharga RM20–RM60 sekaki persegi, renovasi pertengahan RM70–RM150 sekaki persegi dan renovasi besar RM160–RM300+ sekaki persegi di KL & Selangor pada 2026. Untuk pangsapuri 800 kaki persegi pertengahan RM56k–RM120k, 1000–1200 kaki persegi tiga bilik RM70k–RM180k, teres dua tingkat 1600–2000 kaki persegi dalaman penuh RM60k–RM250k. Kabinet dapur RM150–600 sekaki panjang, bilik air penuh RM8k–25k setiap bilik air. Harga akhir bergantung pada skop, jenis hartanah, gred bahan dan keperluan hacking."
+    ],
+    "data/service-content/translations/zh/general-renovation.ts": [
+      "供应连安装：陶瓷 RM8–15、瓷质 RM14–28、SPC RM5.50–11.50、乙烯基 RM4.70–7.00。",
+      "电线、插座、配电箱 RM400–1500、PVC 水管、配件与热水器点位。",
+      "平面天花每平方英尺 RM3.50–6，L 型灯槽每英尺 RM15–25，石膏板间隔墙每平方英尺 RM7.50–10。",
+      "室内每平方英尺 RM1.20–4.00，外墙 RM1.50–6.00，高端品牌 Nippon、Jotun、Dulux。",
+      "浴室全包 RM1500–5000，水泥基 RM8–14、热熔 RM10–18、PU RM12–20 每平方英尺。",
+      "厨柜每英尺 RM150–600，花岗岩或石英台面每平方英尺 RM250–1200 — 由我们统筹协调。",
+      "轻度翻新每平方英尺 RM20–60，中档 RM70–150，大型改造 RM160–300 以上。",
+      "公寓轻度 RM20–40、全屋 RM50–150；排屋轻度 RM20–30、全屋 RM30–120；半独立式轻度 RM20–25、全屋 RM25–100。",
+      "敲除墙地砖每区域 RM2000–3000，拆墙重建每平方英尺 RM50–80，扩建每平方英尺 RM150–300。",
+      "地板每平方英尺 RM8–50，台面每平方英尺 RM250–1200，厨柜每英尺 RM150–600 — 高端与经济款差别明显。",
+      "灯位 RM65–90，电源点位 RM100–150，热水器或冷气 RM200–280，新增水管每点 RM350–550。",
+      "除非注明，厨柜与衣柜（每英尺 RM150–600）",
+      "2026 年吉隆坡与雪兰莪的轻度翻新为每平方英尺 RM20–RM60，中档装修 RM70–RM150，大型改造 RM160–RM300 以上。800 平方英尺公寓中档装修约 RM56k–RM120k，1000–1200 平方英尺三房 RM70k–RM180k，双层排屋 1600–2000 平方英尺全屋室内 RM60k–RM250k。厨柜每英尺 RM150–600，浴室全套每间 RM8k–25k。最终价格取决于范围、房产类型、材料等级与敲除需求。"
+    ]
+  }
+}

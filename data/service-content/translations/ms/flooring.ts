@@ -1,3 +1,4 @@
+import { startingPrice } from "@/data/pricing/price-claim";
 import type { ServiceTranslation } from "../types";
 
 export const translation: ServiceTranslation = {
@@ -89,22 +90,22 @@ export const translation: ServiceTranslation = {
     {
       title: "Lantai SPC (Stone Polymer Composite)",
       description:
-        "4+1mm asas RM5.50, 5+1mm RM6.00, 6+1mm RM6.50, 7.5mm IXPE RM7.50 bekal dan pasang, 100% kalis air, teras tegar.",
+        "Lantai SPC tersedia dalam pelbagai ketebalan dan spesifikasi. Semak kesesuaian produk untuk tapak dan sahkan bekalan serta pemasangan dalam sebut harga.",
     },
     {
       title: "Vinyl LVT",
       description:
-        "3mm asas RM4.70, premium 4–5mm RM4.50–7.00 bekal dan pasang, PVC fleksibel, lebih lembut dipijak.",
+        "Lantai vinyl tersedia dalam pelbagai ketebalan dan kemasan. Sahkan produk, bekalan dan pemasangan dalam sebut harga.",
     },
     {
       title: "Lantai Laminate",
       description:
-        "RM6–12 bekal dan pasang, rupa kayu, memerlukan keadaan kering.",
+        "Lantai lamina tersedia dengan kemasan rupa kayu; sahkan produk dan keperluan tapak dalam sebut harga.",
     },
     {
       title: "Jubin Seramik & Porselin",
       description:
-        "Seramik RM8–15, porselin RM14–28 bekal dan pasang; format besar dikira mengikut kerja — pilihan jika jubin lebih sesuai.",
+        "Jubin seramik dan porselin ialah alternatif kepada lantai papan. Sahkan bekalan dan pemasangan dalam sebut harga.",
     },
     {
       title: "Underlay & Skirting",
@@ -114,7 +115,7 @@ export const translation: ServiceTranslation = {
     {
       title: "Self-Levelling & Screed",
       description:
-        "Untuk lantai asas tidak rata, menambah RM3–8 sekaki persegi — pemboleh ubah tersembunyi terbesar dalam kos lantai.",
+        "Lantai asas yang tidak rata mungkin memerlukan levelling atau screeding selepas penilaian. Sahkan skop dan kos dalam sebut harga.",
     },
   ],
   costFactorsIntro:
@@ -133,7 +134,7 @@ export const translation: ServiceTranslation = {
     {
       title: "Keadaan Lantai Asas",
       description:
-        "Lantai rata dan kukuh menambah sedikit sahaja; lantai tidak rata perlu levelling atau screeding RM3–8 sekaki persegi, hacking jubin lama RM2 sekaki persegi.",
+        "Keadaan lantai asas dan lantai sedia ada mempengaruhi penyediaan. Sahkan levelling, screeding atau pembuangan dalam sebut harga.",
     },
     {
       title: "Kerumitan Corak",
@@ -171,9 +172,9 @@ export const translation: ServiceTranslation = {
   ],
   excludes: [
     "Memindahkan perabot dan membuang lantai lama kecuali dinyatakan",
-    "Levelling dan screeding lantai asas RM3–8 sekaki persegi",
+    "Levelling dan screeding lantai asas: sahkan skop dalam sebut harga",
     "Skirting dan transition strip kecuali disenaraikan",
-    "Hacking jubin sedia ada RM2 sekaki persegi",
+    "Pembuangan jubin sedia ada: sahkan skop dalam sebut harga",
   ],
   includesTitle: "Apa yang biasanya termasuk dalam pemasangan lantai",
   excludesTitle: "Apa yang mungkin disebut harga berasingan",
@@ -181,17 +182,17 @@ export const translation: ServiceTranslation = {
     {
       question: "Berapa kos lantai SPC di Malaysia?",
       answer:
-        "Bahan lantai SPC berharga RM4.70–RM9 sekaki persegi, pemasangan RM2–RM4 sekaki persegi, bekal dan pasang dari RM5.50 sekaki persegi untuk asas (4+1mm) sehingga RM7.50 untuk 7.5mm IXPE pada 2026. Untuk rumah 1000 kaki persegi, kos tambahan SPC berbanding vinyl ialah RM500–RM1,500 tetapi jangka hayatnya 5–10 tahun lebih panjang. Vinyl LVT bermula dari RM4.70 bekal dan pasang. Harga akhir bergantung pada ketebalan, luas kawasan, keadaan lantai asas dan corak.",
+        `Pemasangan lantai SPC bermula dari ${startingPrice("flooring-spc")} setiap kaki persegi, lantai vinyl dari ${startingPrice("flooring-vinyl")} setiap kaki persegi dan lantai lamina dari ${startingPrice("flooring-laminate")} setiap kaki persegi. Sahkan bekalan bahan, penyediaan lantai asas, tenaga kerja dan caj lain dalam sebut harga bertulis.`,
     },
     {
       question: "Apa yang termasuk dalam pemasangan lantai?",
       answer:
-        "Bekal dan pasang termasuk papan SPC atau vinyl dengan lebihan 5–10%, underlay jika tidak terlekat, pemasangan click-lock dan pembersihan asas. Memindahkan perabot, hacking lantai lama RM2 sekaki persegi, levelling RM3–8 sekaki persegi dan skirting disebut harga berasingan. SPC selalunya boleh dipasang atas jubin rata sedia ada untuk elak hacking.",
+        "Sahkan lantai pilihan, bahan, underlay, pemasangan, pemindahan perabot, pembuangan, levelling dan skirting dalam sebut harga bertulis. Kesesuaian pemasangan di atas lantai sedia ada bergantung pada penilaian.",
     },
     {
       question: "Adakah lantai SPC lebih murah daripada jubin?",
       answer:
-        "Kos bahan SPC asas dan seramik biasa boleh hampir sama, tetapi pemasangan SPC jauh lebih rendah dan pantas kerana sistem click-lock berbanding kerja jubin yang intensif. Jumlah bajet projek SPC selalunya lebih berbaloi untuk rupa moden tanpa jadual yang panjang. Jubin pula RM8–15 seramik dan RM14–28 porselin bekal dan pasang.",
+        "Pilihan antara SPC dan jubin bergantung pada produk, lantai asas, reka bentuk dan keadaan tapak. Dapatkan sebut harga bagi bahan dan kerja khusus tanpa menganggap salah satunya lebih murah.",
     },
     {
       question: "Berapa lama biasanya pemasangan lantai mengambil masa?",

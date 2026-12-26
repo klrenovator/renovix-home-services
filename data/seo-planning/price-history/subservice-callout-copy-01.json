@@ -1,0 +1,24 @@
+{
+  "note": "Historical source expressions only; not current price or verified scope.",
+  "slug": "callout-inspection",
+  "fields": {
+    "en.metaDescription": "\"On-site plumbing inspection and diagnosis in Kuala Lumpur & Selangor. Find out what is actually wrong before committing to a repair. Call-out from RM120 per job, waived if you proceed.\"",
+    "en.lead": "\"When you can see the symptom but not the cause, an inspection buys you a diagnosis — and the call-out fee is waived if you go ahead with the repair.\"",
+    "en.includes": "[\n        \"Site visit and inspection of the reported issue\",\n        \"Basic diagnosis of the likely cause\",\n        \"A written quotation for the recommended repair\",\n      ]",
+    "en.excludes": "[\n        \"The repair work itself, which is quoted separately\",\n        \"Opening up walls or floors during the inspection visit\",\n        \"Formal reports for insurance or legal purposes\",\n      ]",
+    "en.faqs.0.answer": "\"The fee is waived if you go ahead with the repair we quote, so in practice you only pay it when you decide not to proceed or to use someone else. That way the inspection is not a cost on top of the job.\"",
+    "en.faqs.2.answer": "\"No. The inspection visit is non-destructive — we diagnose from what is accessible and from testing. If opening up is needed to confirm, that is quoted as part of the repair so you decide before anything is cut.\"",
+    "ms.metaDescription": "\"Pemeriksaan dan diagnosis paip di tapak dalam Kuala Lumpur & Selangor. Ketahui masalah sebenar sebelum membuat pembaikan. Panggilan dari RM120 sekerja, dikecualikan jika anda teruskan.\"",
+    "ms.lead": "\"Apabila anda nampak simptom tetapi bukan puncanya, pemeriksaan memberi anda diagnosis — dan yuran panggilan dikecualikan jika anda meneruskan pembaikan.\"",
+    "ms.includes": "[\n        \"Lawatan tapak dan pemeriksaan isu yang dilaporkan\",\n        \"Diagnosis asas punca berkemungkinan\",\n        \"Sebut harga bertulis untuk pembaikan yang disyorkan\",\n      ]",
+    "ms.excludes": "[\n        \"Kerja pembaikan itu sendiri, yang disebut harga berasingan\",\n        \"Membuka dinding atau lantai semasa lawatan pemeriksaan\",\n        \"Laporan rasmi untuk tujuan insurans atau undang-undang\",\n      ]",
+    "ms.faqs.0.answer": "\"Yuran dikecualikan jika anda meneruskan pembaikan yang kami sebut harga, jadi dalam praktiknya anda hanya membayarnya apabila anda memutuskan untuk tidak meneruskan atau menggunakan orang lain. Dengan itu pemeriksaan bukan kos tambahan atas kerja.\"",
+    "ms.faqs.2.answer": "\"Tidak. Lawatan pemeriksaan tidak memusnahkan — kami mendiagnosis daripada apa yang boleh diakses dan daripada ujian. Jika pembukaan diperlukan untuk mengesahkan, itu disebut harga sebagai sebahagian pembaikan supaya anda memutuskan sebelum apa-apa dipotong.\"",
+    "zh.metaDescription": "\"吉隆坡与雪兰莪的现场水管检查与诊断。在决定维修之前先弄清楚问题所在。上门费每次从 RM120 起，若继续施工则免收。\"",
+    "zh.lead": "\"当您看得到症状却找不到原因时，检查换来的是一个诊断——而且若您继续进行维修，上门费会免收。\"",
+    "zh.includes": "[\n        \"上门查看并检查您反映的问题\",\n        \"对可能成因做基本诊断\",\n        \"针对建议维修方案提供书面报价\",\n      ]",
+    "zh.excludes": "[\n        \"维修工程本身，另行报价\",\n        \"在检查当次打开墙体或地板\",\n        \"供保险或法律用途的正式报告\",\n      ]",
+    "zh.faqs.0.answer": "\"若您接受我们报价的维修，上门费会免收，所以实际上只有在您决定不做、或改找他人时才需支付。这样一来，检查就不会变成工程之外的额外开销。\"",
+    "zh.faqs.2.answer": "\"不会。检查当次是非破坏性的——我们从可触及的部分与测试来诊断。若需要打开才能确认，那会列入维修报价，让您在动刀之前先决定。\""
+  }
+}

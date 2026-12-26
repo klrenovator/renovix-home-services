@@ -1,0 +1,39 @@
+{
+  "note": "Historical copy only, not current prices or scope.",
+  "files": {
+    "data/service-content/painting.ts": [
+      "Painting is priced by what the surface needs before any paint goes on. Walls that are sound and only need cleaning and sanding sit at the bottom of the per-sqft range; walls that need scraping, crack filling or skim coating carry real preparation work first. Grade is the second dial — standard emulsion, washable, anti-mould or premium lines like Jotun and Dulux each cost more per coat. Full service with paint starts from RM2.50 psf interior, and a quick site assessment decides which prep and grade combination applies before a figure is quoted.",
+      "For damp areas, bathrooms and kitchens — add-on RM300–800, prevents mould growth.",
+      "New vs old walls needing crack patching, scraping old paint RM2.50 psf, mould treatment, skim coating.",
+      "Small apartment 500–800 sqft from RM1500, terrace 1000–1500 RM1500–2500, semi-D RM3000–5000; double-storey needs scaffolding.",
+      "Interior RM1.20–2.50 psf basic, RM2.50–4.00 premium 2026; exterior RM1.50 psf basic, RM5–6 psf market, RM3.00–4.50 premium.",
+      "Furniture covering, floor protection, high ceilings, grille painting RM3 psf, scraping RM2.50 psf.",
+      "Half day to 1 day per wall RM200–500",
+      "Interior painting starts from RM1.20–RM2.50 per sqft basic and RM2.50–RM4.00 per sqft full service with paint in 2026. Exterior starts from RM1.50 psf basic and RM3.00–RM4.50 premium. Small apartment 500–800 sqft from RM1,500, terrace 1000–1500 sqft RM1,500–RM2,500, semi-D RM3,000–RM5,000, full house 20x70 package RM3,500–RM7,000. Final price depends on wall condition, paint brand, colours and height.",
+      "Interior painting includes surface cleaning, light sanding, crack filling, primer and 2 coats of mid-range emulsion paint with masking and protection. Takes 2–4 days for 1000 sqft. Premium paints like Nippon, Jotun and Dulux, anti-mould treatment RM300–800 and major wall repairs are quoted separately.",
+      "You can, but our full service includes premium paints (Nippon, Jotun, Dulux) in the price from RM3.50 per sqft, so you don't need to estimate quantity. If you supply paint, labour-only work is quoted by size and wall condition, and you carry risk of over/under ordering."
+    ],
+    "data/service-content/translations/ms/painting.ts": [
+      "Untuk kawasan lembap, bilik air dan dapur — tambahan RM300–800, menghalang pertumbuhan kulat.",
+      "Dinding baharu berbanding dinding lama yang perlu tampalan retak, mengikis cat lama RM2.50 sekaki persegi, rawatan kulat dan skim coat.",
+      "Pangsapuri kecil 500–800 kaki persegi dari RM1500, teres 1000–1500 RM1500–2500, semi-D RM3000–5000; rumah dua tingkat perlukan perancah.",
+      "Dalaman RM1.20–2.50 sekaki persegi asas, RM2.50–4.00 premium 2026; luaran RM1.50 asas, RM5–6 harga pasaran, RM3.00–4.50 premium.",
+      "Menutup perabot, melindungi lantai, siling tinggi, mengecat grill RM3 sekaki persegi, mengikis cat RM2.50 sekaki persegi.",
+      "Setengah hari hingga 1 hari setiap dinding, RM200–500",
+      "Cat dalaman bermula dari RM1.20–RM2.50 sekaki persegi untuk pakej asas dan RM2.50–RM4.00 sekaki persegi untuk khidmat penuh termasuk cat pada 2026. Cat luaran bermula dari RM1.50 sekaki persegi asas dan RM3.00–RM4.50 premium. Pangsapuri kecil 500–800 kaki persegi dari RM1,500, teres 1000–1500 kaki persegi RM1,500–RM2,500, semi-D RM3,000–RM5,000, pakej rumah penuh 20x70 RM3,500–RM7,000. Harga akhir bergantung pada keadaan dinding, jenama cat, bilangan warna dan ketinggian.",
+      "Cat dalaman termasuk pembersihan permukaan, pengamplasan ringan, menutup retak, primer dan 2 lapisan cat emulsi pertengahan berserta masking dan perlindungan. Mengambil masa 2–4 hari untuk 1000 kaki persegi. Cat premium seperti Nippon, Jotun dan Dulux, rawatan anti-kulat RM300–800 dan pembaikan dinding besar disebut harga berasingan.",
+      "Boleh, tetapi khidmat penuh kami sudah termasuk cat premium (Nippon, Jotun, Dulux) dalam harga dari RM3.50 sekaki persegi, jadi anda tidak perlu menganggar kuantiti. Jika anda bekalkan cat sendiri, kerja sahaja dikira mengikut saiz dan keadaan dinding, dan risiko lebih atau kurang tempahan ditanggung anda."
+    ],
+    "data/service-content/translations/zh/painting.ts": [
+      "适用于潮湿区域、浴室与厨房 — 加项 RM300–800，抑制霉菌生长。",
+      "新墙与需要补裂缝、铲除旧漆（每平方英尺 RM2.50）、防霉处理与批灰的旧墙差别很大。",
+      "小型公寓 500–800 平方英尺 RM1500 起，排屋 1000–1500 RM1500–2500，半独立式 RM3000–5000；双层屋需要搭棚。",
+      "室内基本每平方英尺 RM1.20–2.50，2026 年高端 RM2.50–4.00；外墙基本 RM1.50，市场价 RM5–6，高端 RM3.00–4.50。",
+      "家具遮盖、地面保护、高天花、铁花上漆每平方英尺 RM3、铲漆每平方英尺 RM2.50。",
+      "每面墙半天至 1 天，RM200–500",
+      "2026 年室内油漆基本从每平方英尺 RM1.20–RM2.50 起，连漆全包 RM2.50–RM4.00。外墙基本从每平方英尺 RM1.50 起，高端 RM3.00–RM4.50。小型公寓 500–800 平方英尺 RM1,500 起，排屋 1000–1500 平方英尺 RM1,500–RM2,500，半独立式 RM3,000–RM5,000，20x70 全屋配套 RM3,500–RM7,000。最终价格取决于墙面状况、油漆品牌、颜色数量与高度。",
+      "室内油漆包含表面清洁、轻度打磨、裂缝填补、底漆与两道中档乳胶漆，并含遮蔽与保护。1000 平方英尺约需 2–4 天。Nippon、Jotun、Dulux 等高端油漆、RM300–800 的防霉处理与大面积墙面修补另行报价。",
+      "可以自备，但我们的全包服务已含高端油漆（Nippon、Jotun、Dulux），每平方英尺 RM3.50 起，您无需自行估算用量。若由您供漆，仅工钱视面积与墙面状况报价，多买或少买的风险由您承担。"
+    ]
+  }
+}

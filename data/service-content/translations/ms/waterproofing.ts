@@ -1,3 +1,4 @@
+import { startingPrice } from "@/data/pricing/price-claim";
 import type { ServiceTranslation } from "../types";
 
 export const translation: ServiceTranslation = {
@@ -107,12 +108,12 @@ export const translation: ServiceTranslation = {
     {
       title: "Grout Suntikan PU",
       description:
-        "Mengembang untuk menutup kebocoran aktif dan retak di siling atau dinding. Pasaran RM80–RM250 setiap titik, atau kadar rata setiap siling.",
+        "Suntikan PU boleh dipertimbangkan untuk kebocoran yang sesuai selepas penilaian. Sahkan kaedah, titik suntikan dan skop dalam sebut harga.",
     },
     {
       title: "Crystalline & Epoksi",
       description:
-        "Crystalline meresap ke dalam slab konkrit untuk perlindungan jangka panjang; suntikan epoksi untuk retak struktur pada RM150–400 setiap retak.",
+        "Sistem kalis air mempunyai kegunaan berbeza. Retakan yang disyaki melibatkan struktur memerlukan penilaian profesional berkelayakan yang sesuai sebelum pembaikan diputuskan.",
     },
     {
       title: "Salutan Elastomerik Silikon",
@@ -131,12 +132,12 @@ export const translation: ServiceTranslation = {
     {
       title: "Keadaan Sedia Ada",
       description:
-        "Lapisan membran lama, air bertakung dan screed retak perlu dipecah dan di-screed semula, tambahan RM2–5 sekaki persegi.",
+        "Membran lama, air bertakung atau screed rosak mungkin memerlukan penyediaan selepas penilaian. Sahkan pembuangan dan pemasangan semula dalam sebut harga.",
     },
     {
       title: "Sistem Kalis Air",
       description:
-        "Cementitious RM8–14, PU RM12–20, torch-on RM10–18, crystalline RM15–25 sekaki persegi; sistem premium polyurea disebut harga mengikut projek.",
+        "Pemilihan sistem bergantung pada substrat, pendedahan dan keadaan tapak. Sahkan bahan, penyediaan, ujian dan tenaga kerja dalam sebut harga.",
     },
     {
       title: "Penyediaan Permukaan",
@@ -185,7 +186,7 @@ export const translation: ServiceTranslation = {
     {
       question: "Berapa kos kerja kalis air di Malaysia?",
       answer:
-        "Kerja kalis air bermula dari RM8 sekaki persegi untuk cementitious dan RM8–RM15 untuk membran torch-on di KL & Selangor. Kerja kalis air penuh bilik air dengan pecah jubin, membran, ujian banjir dan jubin semula bermula dari RM1,500 hingga RM5,000. Suntikan PU untuk kebocoran siling bermula dari RM350–RM650 kadar rata setiap siling bilik air. Bumbung rata dari RM8–RM25 sekaki persegi. Harga akhir bergantung pada saiz kawasan, kerosakan sedia ada, sistem dan akses.",
+        `Kerja kalis air bilik air dengan pecah dan pasang semula jubin bermula dari ${startingPrice("waterproofing-bathroom-hack")} setiap bilik air; suntikan PU bagi kebocoran siling dari ${startingPrice("waterproofing-pu-injection")} setiap titik suntikan; kalis air bumbung rata dari ${startingPrice("waterproofing-flat-roof")} setiap kaki persegi. Sahkan pemeriksaan, skop, bahan, ujian dan pemasangan semula dalam sebut harga bertulis.`,
     },
     {
       question: "Apa yang termasuk dalam kalis air bilik air?",
@@ -200,7 +201,7 @@ export const translation: ServiceTranslation = {
     {
       question: "Sistem kalis air mana terbaik untuk bumbung rata?",
       answer:
-        "Membran bitumen torch-on SBS (2 lapis) paling tahan lasak untuk bumbung rata yang luas, jangka hayat 10–15 tahun pada RM10–18 sekaki persegi. Membran PU cecair lebih sesuai untuk bumbung dengan banyak paip dan pendakap kerana ia tanpa sambungan, pada RM12–20 sekaki persegi. Elakkan salutan sahaja untuk bumbung rata kerana ia sementara. Penyediaan yang betul dan screed pelindung menentukan jangka hayat.",
+        "Sistem kalis air bumbung yang sesuai bergantung pada substrat, saliran, perincian dan pendedahan. Bincangkan penyediaan, ujian dan perlindungan; sahkan sistem yang dicadangkan dalam sebut harga bertulis.",
     },
   ],
 };

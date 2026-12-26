@@ -1,3 +1,4 @@
+import { startingPrice } from "@/data/pricing/price-claim";
 import type { ServiceTranslation } from "../types";
 
 export const translation: ServiceTranslation = {
@@ -140,17 +141,17 @@ export const translation: ServiceTranslation = {
     {
       title: "Cornice & Cove",
       description:
-        "Cornice hiasan RM6–10 sekaki panjang, light trough L-box untuk LED ambien.",
+        "Cornice hiasan dan light trough L-box boleh dibincangkan dalam reka bentuk; sahkan skop dan bahan dalam sebut harga.",
     },
     {
       title: "Papan Kalis Lembap",
       description:
-        "Green board untuk dapur atau berhampiran bilik air, RM12–15 sekaki persegi.",
+        "Papan tahan lembap boleh dipertimbangkan untuk lokasi yang sesuai; sahkan bahan dan penggunaan dalam sebut harga.",
     },
     {
       title: "Penebat Akustik Rockwool",
       description:
-        "Untuk partition kedap bunyi RM15–20 sekaki persegi, mengurangkan bunyi dan haba.",
+        "Penebat akustik boleh membantu mengurangkan penghantaran bunyi; prestasi bergantung pada reka bentuk dan pemasangan keseluruhan.",
     },
   ],
   costFactorsIntro:
@@ -159,22 +160,22 @@ export const translation: ServiceTranslation = {
     {
       title: "Reka Bentuk Siling",
       description:
-        "Rata RM3.50–6.00 sekaki persegi, L-box RM15–25 sekaki panjang, floating atau island RM18+ sekaki persegi, cornice RM6–10 sekaki panjang.",
+        "Siling rata, L-box, reka bentuk terapung dan cornice mempunyai keperluan berbeza. Sahkan reka bentuk dan kerja dalam sebut harga.",
     },
     {
       title: "Jenis Partition",
       description:
-        "Drywall standard RM7.50–10, kalis lembap RM12–15, kedap bunyi dengan rockwool RM15–20, laminated atau kaca RM25+ sekaki persegi.",
+        "Bahan partition dan keperluan akustik mempengaruhi sebut harga. Sahkan sistem dan skop sebelum kerja.",
     },
     {
       title: "Luas & Ketinggian",
       description:
-        "Minimum 500 kaki persegi untuk kadar rata RM4.50; siling tinggi perlukan perancah dan kos kerja tambahan.",
+        "Luas, ketinggian dan akses mempengaruhi sebut harga; sahkan keperluan perancah dan tenaga kerja.",
     },
     {
       title: "Lampu & Pendawaian",
       description:
-        "Pendawaian dan pemasangan downlight RM80 setiap titik, jalur LED dan pendawaian tersembunyi — tidak termasuk dalam kadar sekaki persegi siling.",
+        "Sahkan lampu, kerja elektrik dan pendawaian tersembunyi dalam sebut harga bertulis. Kerja elektrik perlu dilakukan oleh orang yang berkelayakan.",
     },
     {
       title: "Permukaan & Akses",
@@ -184,7 +185,7 @@ export const translation: ServiceTranslation = {
     {
       title: "Baiki vs Baharu",
       description:
-        "Pembaikan siling minimum RM700 setiap trip, penggantian penuh lebih tinggi kerana kerja pengukuhan.",
+        "Pembaikan atau penggantian bergantung pada keadaan dan penilaian. Sahkan skop dan sebarang caj dalam sebut harga.",
     },
   ],
   duration: {
@@ -206,8 +207,8 @@ export const translation: ServiceTranslation = {
     "Perlindungan asas dan pembersihan",
   ],
   excludes: [
-    "Kerja mengecat (RM1.20–2.50 sekaki persegi dalaman)",
-    "Lampu dan pendawaian (downlight RM80 setiap titik)",
+    "Kerja mengecat: sahkan sama ada termasuk dalam sebut harga",
+    "Lampu dan pendawaian: sahkan sama ada termasuk dalam sebut harga",
     "Cornice melebihi standard kecuali dinyatakan",
     "Kaca dan kemasan laminated selain gipsum",
   ],
@@ -217,7 +218,7 @@ export const translation: ServiceTranslation = {
     {
       question: "Berapa kos siling plaster di Malaysia?",
       answer:
-        "Siling plaster rata berharga RM3.50–RM6.00 sekaki persegi di KL & Selangor pada 2026, dengan sesetengah kontraktor pada RM5.50–RM8.00. Light trough L-box RM15–RM25 sekaki panjang, cornice RM6–10 sekaki panjang, floating atau island dari RM18 sekaki persegi. Partition drywall dari RM7.50–RM10 sekaki persegi standard, RM12–15 kalis lembap, RM15–20 kedap bunyi dengan rockwool. Pembaikan siling minimum RM700 setiap trip. Harga akhir bergantung pada luas, ketinggian, reka bentuk dan lampu.",
+        `Siling plaster rata bermula dari ${startingPrice("ceiling-flat")} setiap kaki persegi, siling L-box dari ${startingPrice("ceiling-lbox")} setiap kaki panjang, partition drywall dari ${startingPrice("partition-drywall")} setiap kaki persegi dan pembaikan siling dari ${startingPrice("ceiling-repair")} setiap kerja. Skop, bahan, tenaga kerja, lampu dan caj lain disahkan dalam sebut harga bertulis.`,
     },
     {
       question: "Apa yang termasuk dalam pemasangan siling plaster?",

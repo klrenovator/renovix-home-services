@@ -1,0 +1,24 @@
+{
+  "note": "Historical source expressions only; not current price, verified scope or technical guidance.",
+  "slug": "bathroom-waterproofing",
+  "fields": {
+    "en.metaDescription": "\"Full bathroom waterproofing: hack out tiles, apply a membrane, flood-test, screed and relay tiles across Kuala Lumpur & Selangor. Bathroom waterproofing from RM2,200/bathroom. Free quote.\"",
+    "en.lead": "\"The only reliable way to stop a bathroom leaking to the unit below is to rebuild its waterproofing properly — tiles off, a fresh membrane, a flood test, then new tiles on top. We do all of it in one coordinated job.\"",
+    "en.includes": "[\n        \"Hacking out existing tiles and floor/wall preparation\",\n        \"Applying a cementitious waterproof membrane to wet areas\",\n        \"A flood test to confirm the membrane holds\",\n        \"Screeding and relaying new tiles\",\n      ]",
+    "en.excludes": "[\n        \"Replacing sanitary ware, plumbing or fittings\",\n        \"Renovating beyond the tiled bathroom footprint\",\n      ]",
+    "en.faqs.0.answer": "\"No — a coating on top of old tiles rarely holds and does not fix the joint. A proper job removes the tiles first.\"",
+    "en.faqs.1.answer": "\"Yes. The membrane is flooded and checked before any new tiles go down, so a leak is caught before it is hidden.\"",
+    "ms.metaDescription": "\"Kalis air bilik air penuh: pecah jubin, sapu membran, ujian banjir, screed dan pasang jubin baharu di Kuala Lumpur & Selangor. Bermula dari RM2,200/bilik air.\"",
+    "ms.lead": "\"Satu-satunya cara pasti untuk menghentikan kebocoran bilik air ke unit bawah ialah bina semula kalis airnya dengan betul — cabut jubin, membran baharu, ujian banjir, kemudian jubin baharu. Kami lakukan semua dalam satu kerja terkoordinasi.\"",
+    "ms.includes": "[\n        \"Pecah jubin sedia ada dan penyediaan lantai/dinding\",\n        \"Sapuan membran kalis air simen pada kawasan basah\",\n        \"Ujian banjir untuk mengesahkan membran\",\n        \"Screed dan pasang jubin baharu\",\n      ]",
+    "ms.excludes": "[\n        \"Penggantian sanitari, paip atau kelengkapan\",\n        \"Renovasi di luar kawasan jubin bilik air\",\n      ]",
+    "ms.faqs.0.answer": "\"Tidak — salutan di atas jubin lama jarang tahan dan tidak membetulkan sendi. Kerja betul mesti cabut jubin dahulu.\"",
+    "ms.faqs.1.answer": "\"Ya. Membran diuji sebelum jubin baharu dipasang.\"",
+    "zh.metaDescription": "\"在吉隆坡与雪兰莪进行整间浴室防水：铲除瓷砖、涂刷防水层、满水测试、找平并重铺新砖。浴室防水每间从 RM2,200 起。免费报价。\"",
+    "zh.lead": "\"要可靠阻止浴室渗漏到楼下，唯一方法是正确地重做防水层——铲除瓷砖、铺设新防水膜、做满水测试，再铺上新瓷砖。我们以一次协调工程全部完成。\"",
+    "zh.includes": "[\n        \"铲除原有瓷砖并处理地面与墙面\",\n        \"在湿区涂刷水泥基防水膜\",\n        \"满水测试确认防水层无渗漏\",\n        \"找平并重铺新瓷砖\",\n      ]",
+    "zh.excludes": "[\n        \"更换卫浴洁具、水管或配件\",\n        \"超出瓷砖浴室范围的翻新\",\n      ]",
+    "zh.faqs.0.answer": "\"不行——在旧瓷砖上涂层很难耐久，也无法解决接缝。正确的做法是先铲除瓷砖。\"",
+    "zh.faqs.1.answer": "\"包括。在铺新砖前会先注水测试防水层，确保在掩盖之前发现渗漏。\""
+  }
+}

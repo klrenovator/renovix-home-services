@@ -38,27 +38,27 @@ export const bathroomRebuildCostGuide: ArticleDefinition = {
   en: {
     title: "Renovix Home Services | Bathroom Rebuild Cost Guide",
     metaDescription:
-      "What a full bathroom rebuild costs in Kuala Lumpur and Selangor, what sits inside the price, and when a partial repair is the better decision. Catalogue rates and a free quotation.",
+      "Bathroom rebuild starting prices, cost factors and repair considerations in Kuala Lumpur and Selangor. Confirm the scope and materials in your quotation.",
     h1: "Bathroom Rebuild Cost Guide for Kuala Lumpur & Selangor",
     excerpt:
-      "What a full bathroom rebuild includes, what moves the price, and how to tell whether you need a rebuild or a targeted repair.",
+      "Explore bathroom rebuild and repair considerations, price factors and what to confirm in a quotation.",
     question: "How much does it cost to rebuild a bathroom in KL or Selangor?",
     answer:
-      "A full bathroom rebuild — hacking out the old finishes, re-waterproofing the screed, re-tiling walls and floor, then reinstalling sanitary ware — is priced per bathroom, and our starting rate for the complete scope is shown in the table below. Two thirds of the variation between quotations comes from three things: the size of the bathroom, whether the plumbing points are being moved, and the tile you choose. If the tiles are sound and only the seal has failed, a waterproofing-and-relay scope costs far less than a rebuild.",
+      "The starting price for full bathroom renovation is shown per bathroom in the table below. The actual work depends on the condition, layout and materials. Confirm tile removal, waterproofing, testing, sanitary fittings, labour and reinstatement in the written quotation. An assessment can help determine whether a targeted repair is appropriate.",
     keyPoints: [
-      "A rebuild is priced per bathroom, not per square foot, because the fixed work (hacking, waterproofing, sanitary ware) dominates a small room.",
-      "Moving the floor trap, toilet outlet or shower valve is the single most expensive change you can request.",
-      "Waterproofing is the part you cannot see and cannot skip — it is what decides whether the room lasts ten years or two.",
+      "The catalogue starting price for full bathroom renovation is per bathroom; the quoted work and inclusions depend on the project.",
+      "Moving plumbing points can affect cost and may require assessment and approvals.",
+      "Waterproofing is an important consideration in wet areas; discuss the system, testing and scope after assessment.",
       "Tile choice changes both material cost and labour: large-format and mosaic take longer to lay than standard ceramic.",
       "A leaking bathroom is not automatically a rebuild. Diagnose first; the fix is often narrower than the fear.",
     ],
     sections: [
       {
-        heading: "What a full bathroom rebuild actually includes",
+        heading: "Possible work to discuss for a bathroom rebuild",
         blocks: [
           {
             type: "paragraph",
-            text: "\"Rebuild\" means the room is taken back to structure and put together again. In a typical Klang Valley bathroom that sequence is fixed, and skipping any step is what causes the callbacks you read about.",
+            text: "The following are examples of work that may be considered, not an approved package or fixed sequence. Site conditions and the selected system determine the work. Confirm all inclusions and charges in the written quotation.",
           },
           {
             type: "steps",
@@ -66,32 +66,32 @@ export const bathroomRebuildCostGuide: ArticleDefinition = {
               {
                 title: "Protection and hacking",
                 description:
-                  "Common areas and the corridor are sheeted, then the old wall and floor tiles are hacked off along with the failed screed. Debris is bagged and removed — in a condominium this has to follow the building's loading-bay and lift-padding rules.",
+                  "Discuss protection, tile removal, waste disposal and building rules where applicable.",
               },
               {
                 title: "Plumbing first fix",
                 description:
-                  "Concealed pipework is repaired or rerouted while the walls are open. This is the only moment moving a floor trap or shower mixer is cheap, and the only moment it is honest to check the old pipes.",
+                  "Existing pipework and any layout changes should be assessed; confirm the plumbing work and materials in the quotation.",
               },
               {
                 title: "Screed and falls",
                 description:
-                  "New screed is laid to fall towards the floor trap. Getting the fall right is what stops standing water later, and it must be done before waterproofing, not after.",
+                  "Discuss the substrate, drainage and any screed or preparation required for the chosen waterproofing system.",
               },
               {
                 title: "Waterproofing and flood test",
                 description:
-                  "The membrane is applied to the floor and up the wet walls, then the room is flooded and left to stand so the seal is proven before a single tile goes down.",
+                  "Discuss the proposed waterproofing system, curing and any flood test; confirm whether these are included.",
               },
               {
                 title: "Tiling and grouting",
                 description:
-                  "Walls and floor are tiled, cut around the trap and fittings, then grouted and cleaned. Silicone goes into the movement joints — corners and the floor-to-wall junction — not grout.",
+                  "Confirm tile selection and supply, preparation, installation, grouting and any sealant in the quotation.",
               },
               {
                 title: "Sanitary ware and second fix",
                 description:
-                  "Toilet, basin, mixer, shower set and accessories are installed and tested, and the room is cleaned before handover.",
+                  "Confirm whether sanitary fittings, installation, testing and cleaning are included.",
               },
             ],
           },
@@ -102,7 +102,7 @@ export const bathroomRebuildCostGuide: ArticleDefinition = {
         blocks: [
           {
             type: "paragraph",
-            text: "These are our published starting rates for the scopes a bathroom project draws on. The full-rebuild row covers the whole sequence above; the two rows under it are what you would price separately if only part of the room is being redone.",
+            text: "These are starting prices for distinct catalogue services. They are not a combined package or a guarantee that the work above is included. Confirm each item and any overlap in the written quotation.",
           },
           {
             type: "pricing",
@@ -114,7 +114,7 @@ export const bathroomRebuildCostGuide: ArticleDefinition = {
           },
           {
             type: "paragraph",
-            text: "Fittings are quoted per item, so replacing a mixer or repairing a flush during the works is priced from these rows rather than absorbed into a vague allowance.",
+            text: "The following rows show starting prices for specific plumbing services. Confirm the exact work, fittings, materials and charges in the quotation.",
           },
           { type: "pricing", pricingIds: ["plumbing-tap-replacement", "plumbing-toilet-repair"] },
         ],
@@ -202,12 +202,12 @@ export const bathroomRebuildCostGuide: ArticleDefinition = {
       {
         question: "Is waterproofing really necessary if the bathroom never leaked before?",
         answer:
-          "Yes. Once the old tiles and screed are hacked off, the previous membrane is gone with them. Tiling straight onto new screed with no membrane leaves nothing between the water and your slab, and the failure shows up in the room below rather than in the bathroom itself.",
+          "Suitable waterproofing should be considered for wet areas after assessing the existing conditions and proposed work. Discuss the system, preparation and testing with a qualified professional.",
       },
       {
         question: "Can I keep my existing tiles and only redo the waterproofing?",
         answer:
-          "Not for a floor membrane. Waterproofing sits under the tiles, so reaching it means lifting them. What can be done without hacking is a surface repair — regrouting, recaulking, or PU injection where the leak is traced to a specific point — and that is worth checking first.",
+          "Whether existing tiles can remain depends on the leak source, substrate and proposed system. Ask for an assessment and a written scope; a surface treatment is not automatically a substitute for repairing the underlying cause.",
       },
       {
         question: "How much extra does moving the toilet position cost?",
@@ -217,7 +217,7 @@ export const bathroomRebuildCostGuide: ArticleDefinition = {
       {
         question: "Do you supply the tiles and sanitary ware, or should I buy them?",
         answer:
-          "Either works. Many owners prefer to choose and buy their own tiles, toilet and mixer, and we install them. If you would rather we source everything, tell us the finish you want and the quotation will show the materials separately from the labour.",
+          "Discuss whether you or the contractor will supply the tiles and sanitary fittings. Confirm product selection, quantities, labour and responsibility in the written quotation.",
       },
       {
         question: "Will the quotation change after hacking starts?",
@@ -231,27 +231,27 @@ export const bathroomRebuildCostGuide: ArticleDefinition = {
   ms: {
     title: "Renovix Home Services | Panduan Kos Bina Semula Bilik Air",
     metaDescription:
-      "Kos bina semula bilik air di Kuala Lumpur dan Selangor, apa yang termasuk dalam harga, dan bila pembaikan separa lebih berbaloi. Kadar rasmi kami dan sebut harga percuma.",
+      "Harga bermula bina semula bilik air, faktor kos dan pertimbangan pembaikan di Kuala Lumpur dan Selangor. Sahkan skop dan bahan dalam sebut harga.",
     h1: "Panduan Kos Bina Semula Bilik Air untuk Kuala Lumpur & Selangor",
     excerpt:
-      "Apa yang termasuk dalam kerja bina semula bilik air, apa yang menaikkan harga, dan cara menilai sama ada anda perlukan bina semula atau pembaikan khusus sahaja.",
+      "Ketahui pertimbangan bina semula atau pembaikan bilik air, faktor harga dan perkara untuk disahkan dalam sebut harga.",
     question: "Berapakah kos bina semula bilik air di KL atau Selangor?",
     answer:
-      "Bina semula bilik air sepenuhnya — memecah kemasan lama, membuat kalis air semula pada screed, memasang jubin dinding dan lantai baharu, kemudian memasang semula kelengkapan sanitari — dikira setiap bilik air, dan kadar permulaan kami untuk skop penuh ditunjukkan dalam jadual di bawah. Sebahagian besar perbezaan antara sebut harga datang daripada tiga perkara: saiz bilik air, sama ada titik paip dipindahkan, dan jenis jubin yang anda pilih. Jika jubin masih kukuh dan hanya lapisan kalis air gagal, skop kalis air dan pasang semula jauh lebih murah daripada bina semula.",
+      "Harga bermula untuk renovasi penuh bilik air ditunjukkan setiap bilik air dalam jadual di bawah. Kerja sebenar bergantung pada keadaan, susun atur dan bahan. Sahkan pembuangan jubin, kalis air, ujian, kelengkapan sanitari, tenaga kerja dan pemasangan semula dalam sebut harga bertulis. Penilaian dapat membantu menentukan sama ada pembaikan khusus sesuai.",
     keyPoints: [
-      "Bina semula dikira setiap bilik air, bukan setiap kaki persegi, kerana kerja tetap (pecah, kalis air, kelengkapan) mendominasi ruang kecil.",
-      "Memindahkan perangkap lantai, saluran tandas atau injap pancuran ialah perubahan paling mahal yang boleh anda minta.",
-      "Kalis air ialah bahagian yang tidak nampak dan tidak boleh dilangkau — ia menentukan sama ada bilik itu tahan sepuluh tahun atau dua tahun.",
+      "Harga bermula katalog bagi renovasi penuh dikira setiap bilik air; skop dan perkara yang termasuk bergantung pada projek.",
+      "Memindahkan titik paip boleh menjejaskan kos dan mungkin memerlukan penilaian dan kelulusan.",
+      "Kalis air penting untuk dipertimbangkan di kawasan basah; bincangkan sistem, ujian dan skop selepas penilaian.",
       "Pilihan jubin mengubah kos bahan dan kos buruh: jubin format besar dan mozek mengambil masa lebih lama daripada jubin seramik biasa.",
       "Bilik air bocor tidak semestinya perlu dibina semula. Buat diagnosis dahulu; penyelesaiannya selalunya lebih kecil daripada yang dibayangkan.",
     ],
     sections: [
       {
-        heading: "Apa yang sebenarnya termasuk dalam bina semula bilik air",
+        heading: "Kerja yang boleh dibincangkan untuk bina semula bilik air",
         blocks: [
           {
             type: "paragraph",
-            text: "\"Bina semula\" bermaksud bilik itu dikembalikan kepada struktur asal dan dibina semula. Dalam bilik air biasa di Lembah Klang, urutan kerjanya tetap, dan melangkau mana-mana langkah itulah punca kerja perlu diulang kemudian.",
+            text: "Berikut ialah contoh kerja yang mungkin dipertimbangkan, bukan pakej diluluskan atau urutan tetap. Keadaan tapak dan sistem pilihan menentukan kerja. Sahkan semua perkara yang termasuk dan caj dalam sebut harga bertulis.",
           },
           {
             type: "steps",
@@ -259,32 +259,32 @@ export const bathroomRebuildCostGuide: ArticleDefinition = {
               {
                 title: "Perlindungan dan pemecahan",
                 description:
-                  "Kawasan laluan dan koridor ditutup, kemudian jubin dinding dan lantai lama dipecahkan bersama screed yang rosak. Sisa dibungkus dan dibuang — di kondominium, ini perlu mengikut peraturan lif dan ruang punggah bangunan.",
+                  "Bincangkan perlindungan, pembuangan jubin dan sisa serta peraturan bangunan jika berkaitan.",
               },
               {
                 title: "Kerja paip peringkat pertama",
                 description:
-                  "Paip tersembunyi dibaiki atau dialih semasa dinding masih terbuka. Inilah satu-satunya masa memindahkan perangkap lantai atau pengadun pancuran menjadi murah, dan masa paling jujur untuk memeriksa paip lama.",
+                  "Paip sedia ada dan perubahan susun atur perlu dinilai; sahkan kerja paip dan bahan dalam sebut harga.",
               },
               {
                 title: "Screed dan kecerunan",
                 description:
-                  "Screed baharu dibina supaya air mengalir ke arah perangkap lantai. Kecerunan yang betul menghalang air bertakung, dan ia mesti disiapkan sebelum kerja kalis air, bukan selepasnya.",
+                  "Bincangkan substrat, saliran dan screed atau penyediaan yang diperlukan untuk sistem kalis air pilihan.",
               },
               {
                 title: "Kalis air dan ujian air bertakung",
                 description:
-                  "Membran disapu pada lantai dan naik ke dinding basah, kemudian bilik dibanjiri dan dibiarkan supaya kekalisan terbukti sebelum sekeping jubin dipasang.",
+                  "Bincangkan sistem kalis air, masa pengeringan dan ujian banjir; sahkan sama ada ia termasuk.",
               },
               {
                 title: "Pemasangan jubin dan grout",
                 description:
-                  "Dinding dan lantai dijubin, dipotong mengelilingi perangkap dan kelengkapan, kemudian digrout dan dibersihkan. Silikon dimasukkan pada sambungan pergerakan — sudut dan pertemuan lantai dengan dinding — bukan grout.",
+                  "Sahkan pilihan dan bekalan jubin, penyediaan, pemasangan, grout dan sealant dalam sebut harga.",
               },
               {
                 title: "Kelengkapan sanitari dan pemasangan akhir",
                 description:
-                  "Tandas, besen, pengadun, set pancuran dan aksesori dipasang serta diuji, dan bilik dibersihkan sebelum diserahkan.",
+                  "Sahkan sama ada kelengkapan sanitari, pemasangan, ujian dan pembersihan termasuk.",
               },
             ],
           },
@@ -295,7 +295,7 @@ export const bathroomRebuildCostGuide: ArticleDefinition = {
         blocks: [
           {
             type: "paragraph",
-            text: "Ini kadar permulaan rasmi kami bagi skop yang terlibat dalam projek bilik air. Baris bina semula penuh merangkumi keseluruhan urutan di atas; dua baris di bawahnya ialah harga berasingan jika hanya sebahagian bilik dikerjakan semula.",
+            text: "Ini harga bermula bagi servis katalog yang berbeza, bukan pakej gabungan atau jaminan kerja di atas termasuk. Sahkan setiap item dan pertindihan dalam sebut harga bertulis.",
           },
           {
             type: "pricing",
@@ -307,7 +307,7 @@ export const bathroomRebuildCostGuide: ArticleDefinition = {
           },
           {
             type: "paragraph",
-            text: "Kelengkapan dikira setiap unit, jadi menggantikan pengadun atau membaiki sistem pam tandas semasa kerja dijalankan dihargakan daripada baris ini, bukan diserap ke dalam peruntukan yang kabur.",
+            text: "Baris berikut menunjukkan harga bermula untuk servis paip tertentu. Sahkan kerja, kelengkapan, bahan dan caj dalam sebut harga.",
           },
           { type: "pricing", pricingIds: ["plumbing-tap-replacement", "plumbing-toilet-repair"] },
         ],
@@ -395,12 +395,12 @@ export const bathroomRebuildCostGuide: ArticleDefinition = {
       {
         question: "Perlukah kalis air jika bilik air tidak pernah bocor sebelum ini?",
         answer:
-          "Perlu. Sebaik sahaja jubin dan screed lama dipecahkan, membran lama turut hilang bersamanya. Memasang jubin terus di atas screed baharu tanpa membran bermakna tiada apa-apa yang memisahkan air daripada lantai konkrit, dan kegagalannya akan kelihatan di bilik bawah, bukan di bilik air itu sendiri.",
+          "Kalis air yang sesuai perlu dipertimbangkan untuk kawasan basah selepas menilai keadaan sedia ada dan kerja yang dicadangkan. Bincangkan sistem, penyediaan dan ujian dengan profesional berkelayakan.",
       },
       {
         question: "Bolehkah saya kekalkan jubin sedia ada dan buat kalis air sahaja?",
         answer:
-          "Tidak untuk membran lantai. Kalis air berada di bawah jubin, jadi untuk sampai kepadanya jubin perlu diangkat. Yang boleh dilakukan tanpa memecah ialah pembaikan permukaan — grout semula, silikon semula, atau suntikan PU jika kebocoran dikesan pada satu titik tertentu — dan itu berbaloi diperiksa dahulu.",
+          "Sama ada jubin sedia ada boleh dikekalkan bergantung pada punca kebocoran, substrat dan sistem. Minta penilaian dan skop bertulis; rawatan permukaan tidak semestinya menggantikan pembaikan punca.",
       },
       {
         question: "Berapa kos tambahan untuk memindahkan kedudukan tandas?",
@@ -410,7 +410,7 @@ export const bathroomRebuildCostGuide: ArticleDefinition = {
       {
         question: "Adakah anda membekalkan jubin dan kelengkapan sanitari, atau saya perlu beli sendiri?",
         answer:
-          "Kedua-duanya boleh. Ramai pemilik lebih suka memilih dan membeli jubin, tandas dan pengadun sendiri, dan kami memasangnya. Jika anda mahu kami menguruskan semuanya, beritahu kemasan yang anda inginkan dan sebut harga akan menunjukkan bahan secara berasingan daripada kos buruh.",
+          "Bincangkan sama ada anda atau kontraktor membekalkan jubin dan kelengkapan sanitari. Sahkan pilihan produk, kuantiti, tenaga kerja dan tanggungjawab dalam sebut harga bertulis.",
       },
       {
         question: "Adakah sebut harga akan berubah selepas kerja memecah bermula?",
@@ -424,27 +424,27 @@ export const bathroomRebuildCostGuide: ArticleDefinition = {
   zh: {
     title: "Renovix Home Services | 浴室翻新重建费用指南（吉隆坡与雪兰莪）",
     metaDescription:
-      "在吉隆坡与雪兰莪重建浴室的费用、价格包含哪些工序，以及什么情况下局部维修更划算。附我们的公开起价与免费报价。",
+      "吉隆坡与雪兰莪浴室重建起价、费用因素及维修考虑。请在报价中确认工程范围与材料。",
     h1: "吉隆坡与雪兰莪浴室重建费用指南",
     excerpt:
-      "浴室完整重建包含哪些工序、什么因素影响价格，以及如何判断您需要的是重建还是针对性维修。",
+      "了解浴室重建与维修的考虑因素、价格影响及报价中需要确认的事项。",
     question: "在吉隆坡或雪兰莪重建一间浴室要多少钱？",
     answer:
-      "完整的浴室重建 —— 打掉旧饰面、重做防水层、重新铺贴墙地砖，再安装卫浴设备 —— 按每间浴室计价，我们的完整工序起价列于下表。报价之间的差异，多数来自三点：浴室面积、是否移动给排水点位，以及您选择的瓷砖。如果瓷砖仍然牢固，只是防水层失效，那么防水加重铺的工序会比整间重建便宜许多。",
+      "下表列出整间浴室翻新的每间起价。实际施工取决于状况、布局及材料。请在书面报价中确认拆砖、防水、测试、卫浴配件、人工及复原。评估后可判断是否适合局部维修。",
     keyPoints: [
-      "重建按每间浴室计价，而非按平方尺，因为打拆、防水与卫浴安装这些固定工序在小空间里占比最大。",
-      "移动地漏、马桶排污口或花洒阀门，是您能提出的最昂贵的改动。",
-      "防水是看不见却不能省的一步 —— 它决定这间浴室能撑十年还是两年。",
+      "目录中整间浴室翻新按每间列出起价；报价范围及包含项目取决于具体工程。",
+      "移动水管点位可能影响费用，也可能需要评估及批准。",
+      "湿区需要考虑合适的防水；请在评估后讨论系统、测试及范围。",
       "瓷砖选择同时影响材料与人工：大板砖和马赛克的铺贴时间都比普通瓷砖长。",
       "浴室漏水不等于必须重建。先做诊断，实际需要处理的范围往往比想象中小。",
     ],
     sections: [
       {
-        heading: "浴室完整重建到底包含什么",
+        heading: "浴室重建可讨论的工程",
         blocks: [
           {
             type: "paragraph",
-            text: "「重建」意味着把整个空间拆回结构层再重新做起。在巴生谷一般住宅浴室里，这个施工顺序是固定的，省略任何一步，都是日后返工的主要原因。",
+            text: "以下是可考虑的工程示例，并非已确认的配套或固定施工顺序。实际工作取决于现场状况和所选系统。请在书面报价中确认所有包含项目及费用。",
           },
           {
             type: "steps",
@@ -452,32 +452,32 @@ export const bathroomRebuildCostGuide: ArticleDefinition = {
               {
                 title: "保护与打拆",
                 description:
-                  "先对公共区域与走廊做保护，再打掉旧墙砖、地砖与失效的水泥砂浆层。废料需装袋清运 —— 在公寓还必须遵守大楼的电梯保护与卸货区规定。",
+                  "讨论保护、拆砖、清运及适用的大楼规定。",
               },
               {
                 title: "水路一次施工",
                 description:
-                  "趁墙体开放时修复或改道暗管。这是移动地漏或花洒混水阀成本最低的时机，也是检查旧管道最实在的时机。",
+                  "应评估现有水管及任何布局改动；请在报价中确认水管工程和材料。",
               },
               {
                 title: "找平与坡度",
                 description:
-                  "重新做水泥砂浆层，并做出朝地漏的排水坡度。坡度做对，日后才不会积水；这一步必须在防水之前完成，而不是之后。",
+                  "讨论基层、排水以及所选防水系统所需的找平或准备工作。",
               },
               {
                 title: "防水与闭水试验",
                 description:
-                  "防水层涂布于地面并上返至湿区墙面，然后蓄水静置做闭水试验，确认不渗漏后才铺第一块砖。",
+                  "讨论建议的防水系统、固化及满水测试，并确认是否包含。",
               },
               {
                 title: "铺砖与填缝",
                 description:
-                  "墙面与地面铺砖，绕开地漏与管件切割，再填缝清洁。变形缝 —— 阴角与墙地交接处 —— 使用玻璃胶，而不是填缝剂。",
+                  "请在报价中确认瓷砖选择与供应、准备、铺贴、填缝及密封胶。",
               },
               {
                 title: "卫浴安装与收尾",
                 description:
-                  "安装并测试马桶、面盆、混水龙头、花洒组与配件，清洁后交付。",
+                  "确认是否包含卫浴配件、安装、测试和清洁。",
               },
             ],
           },
@@ -488,7 +488,7 @@ export const bathroomRebuildCostGuide: ArticleDefinition = {
         blocks: [
           {
             type: "paragraph",
-            text: "以下是浴室工程所涉及各项工序的公开起价。完整重建那一行涵盖上述全部流程；下面两行则是只翻新部分工序时会单独计价的项目。",
+            text: "以下是不同目录服务的起价，并非组合配套，也不保证包含以上工作。请在书面报价中确认每一项及可能的重叠。",
           },
           {
             type: "pricing",
@@ -500,7 +500,7 @@ export const bathroomRebuildCostGuide: ArticleDefinition = {
           },
           {
             type: "paragraph",
-            text: "洁具按件计价，因此施工期间更换混水龙头或维修马桶水箱，都按下列行项计价，而不会含糊地并入一个笼统的预算项。",
+            text: "以下行项目显示特定水管服务的起价。请在报价中确认具体工作、配件、材料及费用。",
           },
           { type: "pricing", pricingIds: ["plumbing-tap-replacement", "plumbing-toilet-repair"] },
         ],
@@ -588,12 +588,12 @@ export const bathroomRebuildCostGuide: ArticleDefinition = {
       {
         question: "如果浴室以前从没漏过水，还需要做防水吗？",
         answer:
-          "需要。旧瓷砖与砂浆层一旦打掉，原本的防水层也随之消失。直接在新砂浆层上铺砖而不做防水，等于水与楼板之间没有任何阻隔，问题会出现在楼下房间，而不是浴室本身。",
+          "应在评估现有状况及建议工程后考虑适合湿区的防水系统。请与合资格专业人员讨论系统、准备和测试。",
       },
       {
         question: "可以保留现有瓷砖，只重做防水吗？",
         answer:
-          "地面防水不行。防水层位于瓷砖之下，要处理它就必须掀砖。不打拆能做的是表面处理 —— 重新填缝、重新打胶，或在漏点明确时做 PU 灌注 —— 这些确实值得先评估。",
+          "能否保留现有瓷砖取决于渗漏来源、基面和建议系统。请要求评估及书面范围；表面处理不能自动替代对根本原因的修复。",
       },
       {
         question: "移动马桶位置要额外多少钱？",
@@ -603,7 +603,7 @@ export const bathroomRebuildCostGuide: ArticleDefinition = {
       {
         question: "瓷砖与洁具由你们供应，还是我自己买？",
         answer:
-          "都可以。许多屋主偏好自己挑选与购买瓷砖、马桶与龙头，由我们安装。若希望我们统一采购，请告知想要的饰面风格，报价单会将材料与人工分开列示。",
+          "请讨论由您或承包商供应瓷砖及卫浴配件，并在书面报价中确认产品、数量、人工与责任。",
       },
       {
         question: "打拆开始后报价会变吗？",

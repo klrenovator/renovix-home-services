@@ -7,6 +7,7 @@ import {
   webPageNode,
 } from "@/components/seo/schema";
 import { getDictionary } from "@/i18n";
+import { getPricingUnitsLabel } from "@/data/pricing";
 import { absoluteUrl } from "@/i18n/seo";
 import type { ResolvedSubService } from "@/data/sub-services";
 
@@ -60,11 +61,11 @@ export function SubServiceJsonLd({
           },
           priceSpecification: {
             "@type": "PriceSpecification",
-            price: pricing.startingPrice,
+            minPrice: pricing.startingPrice,
+            unitText: getPricingUnitsLabel(pricing.unit, lang),
             priceCurrency: pricing.currency,
             ...(pricing.priceRange
               ? {
-                  minPrice: pricing.priceRange.min,
                   maxPrice: pricing.priceRange.max,
                 }
               : {}),

@@ -1,3 +1,4 @@
+import { startingPrice } from "@/data/pricing/price-claim";
 import type { ServiceTranslation } from "../types";
 
 export const translation: ServiceTranslation = {
@@ -131,7 +132,7 @@ export const translation: ServiceTranslation = {
     {
       title: "Anti-Kulat & Anti-Fungal",
       description:
-        "Untuk kawasan lembap, bilik air dan dapur — tambahan RM300–800, menghalang pertumbuhan kulat.",
+        "Untuk kawasan lembap, bincangkan cat yang sesuai dan tangani punca kelembapan. Sahkan penyediaan atau rawatan kulat dalam sebut harga; cat sahaja tidak menyelesaikan masalah kelembapan.",
     },
     {
       title: "Putty & Skim Coat",
@@ -150,7 +151,7 @@ export const translation: ServiceTranslation = {
     {
       title: "Keadaan Dinding",
       description:
-        "Dinding baharu berbanding dinding lama yang perlu tampalan retak, mengikis cat lama RM2.50 sekaki persegi, rawatan kulat dan skim coat.",
+        "Dinding baharu dan lama mungkin memerlukan penyediaan berbeza, termasuk mengikis, menampal retak atau rawatan. Sahkan kerja selepas penilaian dalam sebut harga.",
     },
     {
       title: "Jenama & Jenis Cat",
@@ -160,7 +161,7 @@ export const translation: ServiceTranslation = {
     {
       title: "Saiz & Ketinggian",
       description:
-        "Pangsapuri kecil 500–800 kaki persegi dari RM1500, teres 1000–1500 RM1500–2500, semi-D RM3000–5000; rumah dua tingkat perlukan perancah.",
+        "Saiz hartanah, keadaan dinding, akses dan ketinggian mempengaruhi sebut harga. Sahkan kawasan ukuran dan perancah sebelum kerja.",
     },
     {
       title: "Bilangan Warna & Lapisan",
@@ -170,12 +171,12 @@ export const translation: ServiceTranslation = {
     {
       title: "Dalaman vs Luaran",
       description:
-        "Dalaman RM1.20–2.50 sekaki persegi asas, RM2.50–4.00 premium 2026; luaran RM1.50 asas, RM5–6 harga pasaran, RM3.00–4.50 premium.",
+        "Permukaan dalaman dan luaran memerlukan penyediaan dan produk berbeza. Sahkan pilihan cat, tenaga kerja dan skop dalam sebut harga.",
     },
     {
       title: "Akses & Perlindungan",
       description:
-        "Menutup perabot, melindungi lantai, siling tinggi, mengecat grill RM3 sekaki persegi, mengikis cat RM2.50 sekaki persegi.",
+        "Perlindungan perabot dan lantai, ketinggian, cat grill serta penyediaan permukaan boleh mempengaruhi sebut harga. Sahkan setiap item sebelum kerja.",
     },
   ],
   duration: {
@@ -184,7 +185,7 @@ export const translation: ServiceTranslation = {
       { label: "Pangsapuri Kecil (500–800 kaki persegi)", value: "2–3 hari dalaman" },
       { label: "Rumah Teres (1000–1500 kaki persegi)", value: "3–5 hari dalaman, 4–7 hari rumah penuh" },
       { label: "Semi-D / Banglo (2000+ kaki persegi)", value: "5–8 hari dalaman, 7–12 hari rumah penuh" },
-      { label: "Satu Bilik / Touch-up", value: "Setengah hari hingga 1 hari setiap dinding, RM200–500" },
+      { label: "Satu Bilik / Touch-up", value: "Tempoh dinding ciri bergantung pada reka bentuk dan penyediaan; sahkan jadual dan sebut harga." },
       { label: "Luaran Sahaja", value: "3–6 hari untuk rumah teres, bergantung cuaca" },
       { label: "Baiki Dinding + Cat", value: "Tambahan 1–3 hari untuk retak, kulat, skim dan pengeringan" },
     ],
@@ -209,12 +210,12 @@ export const translation: ServiceTranslation = {
     {
       question: "Berapa kos mengecat rumah di Malaysia?",
       answer:
-        "Cat dalaman bermula dari RM1.20–RM2.50 sekaki persegi untuk pakej asas dan RM2.50–RM4.00 sekaki persegi untuk khidmat penuh termasuk cat pada 2026. Cat luaran bermula dari RM1.50 sekaki persegi asas dan RM3.00–RM4.50 premium. Pangsapuri kecil 500–800 kaki persegi dari RM1,500, teres 1000–1500 kaki persegi RM1,500–RM2,500, semi-D RM3,000–RM5,000, pakej rumah penuh 20x70 RM3,500–RM7,000. Harga akhir bergantung pada keadaan dinding, jenama cat, bilangan warna dan ketinggian.",
+        `Cat dinding dalaman bermula dari ${startingPrice("painting-interior")} setiap kaki persegi, cat dinding luaran dari ${startingPrice("painting-exterior")} setiap kaki persegi, cat seluruh rumah dari ${startingPrice("painting-full-house")} setiap kerja dan pembaikan serta cat sentuhan dinding dari ${startingPrice("painting-touchup-repair")} setiap kerja. Sahkan keluasan, penyediaan, cat, tenaga kerja dan caj tambahan dalam sebut harga bertulis.`,
     },
     {
       question: "Apa yang termasuk dalam kerja cat dalaman?",
       answer:
-        "Cat dalaman termasuk pembersihan permukaan, pengamplasan ringan, menutup retak, primer dan 2 lapisan cat emulsi pertengahan berserta masking dan perlindungan. Mengambil masa 2–4 hari untuk 1000 kaki persegi. Cat premium seperti Nippon, Jotun dan Dulux, rawatan anti-kulat RM300–800 dan pembaikan dinding besar disebut harga berasingan.",
+        "Penyediaan, primer, bilangan lapisan, pilihan cat dan perlindungan bergantung pada kerja. Sahkan perkara ini serta pembaikan atau rawatan dinding dalam sebut harga bertulis.",
     },
     {
       question: "Berapa lama biasanya kerja mengecat mengambil masa?",
@@ -224,7 +225,7 @@ export const translation: ServiceTranslation = {
     {
       question: "Perlukah saya beli cat sendiri?",
       answer:
-        "Boleh, tetapi khidmat penuh kami sudah termasuk cat premium (Nippon, Jotun, Dulux) dalam harga dari RM3.50 sekaki persegi, jadi anda tidak perlu menganggar kuantiti. Jika anda bekalkan cat sendiri, kerja sahaja dikira mengikut saiz dan keadaan dinding, dan risiko lebih atau kurang tempahan ditanggung anda.",
+        "Anda boleh berbincang untuk membekalkan cat sendiri. Sahkan kesesuaian, kuantiti, tenaga kerja dan tanggungjawab bahan dalam sebut harga bertulis.",
     },
   ],
 };

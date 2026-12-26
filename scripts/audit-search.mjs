@@ -227,7 +227,7 @@ if (!existsSync(buildPath)) {
     "getResolvedProject",
     "getPublishedProjects",
     "getHeadlinePricingEntry",
-    "getPricingById",
+    "getLocalizedPricingById",
   ];
   let buildFailures = 0;
   for (const r of required) {

@@ -1,3 +1,4 @@
+import { startingPrice } from "@/data/pricing/price-claim";
 import type { ServiceDetail } from "./types";
 
 export const flooring: ServiceDetail = {
@@ -222,7 +223,7 @@ export const flooring: ServiceDetail = {
   faqs: [
     {
       question: "How much does SPC flooring cost in Malaysia?",
-      answer: "A flooring quote has three layers — material, installation and the subfloor — and the third is where estimates become final numbers. The entry rate of RM5.50 psf supply & install assumes a base that is already level and dry; where the slab needs leveling, screeding or moisture correction first, that preparation is priced before any plank goes down. Across a whole home, SPC over vinyl runs RM500–RM1,500 more but carries a much longer life; in one small room, cutting and wastage do the pricing, so per-sqft comparisons flatter large jobs and understate tiny ones.",
+      answer: "Flooring quotations depend on the material, installation and subfloor condition. Levelling, moisture treatment or removal of existing flooring may be needed; confirm the assessment, materials and work in the written quotation.",
     },
 
     {
@@ -261,19 +262,19 @@ export const flooring: ServiceDetail = {
   materials: [
     {
       title: "SPC Flooring (Stone Polymer Composite)",
-      description: "4+1mm entry RM5.50, 5+1mm RM6.00, 6+1mm RM6.50, 7.5mm IXPE RM7.50 supply & install, 100% waterproof, rigid core.",
+      description: "SPC flooring comes in different thicknesses and specifications. Check the selected product and its suitability for the site; confirm supply and installation in the quotation.",
     },
     {
       title: "Vinyl LVT",
-      description: "3mm entry RM4.70, premium 4–5mm RM4.50–7.00 supply & install, flexible PVC, softer underfoot.",
+      description: "Vinyl flooring is available in various thicknesses and finishes. Confirm the selected product, supply and installation in the quotation.",
     },
     {
       title: "Laminate Flooring",
-      description: "RM6–12 supply & install, wood-look, needs dry conditions.",
+      description: "Laminate flooring is available in wood-look finishes; confirm the product and site requirements in the quotation.",
     },
     {
       title: "Ceramic & Porcelain Tiles",
-      description: "Ceramic RM8–15, porcelain RM14–28 supply & install; large-format quoted per job — alternative where tiles preferred.",
+      description: "Ceramic and porcelain tiles are alternatives to plank flooring. Confirm tile supply and installation in the quotation.",
     },
     {
       title: "Underlay & Skirting",
@@ -281,7 +282,7 @@ export const flooring: ServiceDetail = {
     },
     {
       title: "Self-Levelling & Screed",
-      description: "For uneven subfloor, adds RM3–8 psf — biggest hidden variable in flooring cost.",
+      description: "An uneven subfloor may require levelling or screeding after assessment. Confirm the scope and cost in the quotation.",
     },
   ],
   costFactorsIntro: "Flooring quotes vary because subfloor condition and material thickness change labour and prep.",
@@ -296,7 +297,7 @@ export const flooring: ServiceDetail = {
     },
     {
       title: "Subfloor Condition",
-      description: "Flat sound subfloor adds little; uneven needs levelling/screeding RM3–8 psf, old tile hacking RM2 psf.",
+      description: "Subfloor condition and existing flooring affect preparation. Confirm any levelling, screeding or removal in the quotation.",
     },
     {
       title: "Pattern Complexity",
@@ -331,24 +332,24 @@ export const flooring: ServiceDetail = {
   ],
   excludes: [
     "Furniture moving and old flooring removal unless specified",
-    "Subfloor levelling and screeding RM3–8 psf",
+    "Subfloor levelling and screeding: confirm scope in quotation",
     "Skirting, transition strips unless listed",
-    "Hacking existing tiles RM2 psf",
+    "Existing tile removal: confirm scope in quotation",
   ],
   includesTitle: "What flooring installation usually includes",
   excludesTitle: "What may be quoted separately",
   answerFirst: [
     {
       question: "What does flooring typically cost in KL & Selangor?",
-      answer: "SPC flooring material costs RM4.70–RM9 per sqft, installation RM2–RM4 psf, supply & install from RM5.50 psf entry (4+1mm) to RM7.50 for 7.5mm IXPE in 2026. For 1000 sqft home, extra cost of SPC over vinyl is RM500–RM1,500 but lasts 5–10 years longer. Vinyl LVT starts from RM4.70 supply & install. Final price depends on thickness, area, subfloor condition and pattern.",
+      answer: `SPC flooring installation starts from ${startingPrice("flooring-spc")} per sqft, vinyl flooring from ${startingPrice("flooring-vinyl")} per sqft and laminate flooring from ${startingPrice("flooring-laminate")} per sqft. Confirm material supply, subfloor preparation, labour and other charges in the written quotation.`,
     },
     {
       question: "What does flooring installation include?",
-      answer: "Supply and install includes SPC/vinyl planks with 5–10% wastage allowance, underlay if not pre-attached, click-lock installation and basic cleaning. Furniture moving, old floor hacking RM2 psf, levelling RM3–8 psf and skirting are quoted separately. SPC can often be laid over existing flat tiles to avoid hacking.",
+      answer: "Confirm the selected flooring, materials, underlay, installation, furniture moving, removal, levelling and skirting in the written quotation. Suitability for installation over existing flooring depends on an assessment.",
     },
     {
       question: "Is SPC flooring cheaper than tiles?",
-      answer: "Material cost of entry-level SPC and basic ceramic can be similar, but SPC installation is significantly lower and faster due to click-lock vs labour-intensive tiling. Total project budget for SPC is often more cost-effective for modern look without extended timeline. Tiles cost RM8–15 ceramic and RM14–28 porcelain supply & install.",
+      answer: "The choice between SPC and tiles depends on the product, subfloor, design and site conditions. Request quotations for the specific materials and work rather than assuming one will cost less.",
     },
     {
       question: "How long does flooring installation take?",

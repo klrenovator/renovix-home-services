@@ -1,3 +1,4 @@
+import { startingPrice } from "@/data/pricing/price-claim";
 import type { ServiceTranslation } from "../types";
 
 export const translation: ServiceTranslation = {
@@ -101,17 +102,17 @@ export const translation: ServiceTranslation = {
     {
       title: "低碳钢",
       description:
-        "窗花与大门最常用，性价比高，窗花每平方英尺 RM12–18、大门 RM18–30，需上漆防锈。",
+        "低碳钢可用于部分窗花和大门；请在报价中确认等级、表面处理及防腐措施。",
     },
     {
       title: "锻铁",
       description:
-        "装饰花纹，每平方英尺 RM13–20，重量较大，适合有地房产的古典风格。",
+        "装饰金属设计的重量和细节各不相同。请在报价中确认材料、设计及表面处理。",
     },
     {
       title: "不锈钢",
       description:
-        "抗腐蚀，窗花每平方英尺 RM30 起、按设计报价，大门 RM40–65，无需上漆，外观现代。",
+        "不同不锈钢等级和表面处理的耐腐蚀性及保养要求不同。请在报价中确认材料和表面处理。",
     },
     {
       title: "铝材与玻璃",
@@ -160,7 +161,7 @@ export const translation: ServiceTranslation = {
     {
       title: "维修 vs 新做",
       description:
-        "焊接维修每次 RM150–800，新制作每平方英尺 RM12–65，另需 7–14 天制作周期。",
+        "维修还是重新制作取决于状况和评估。请在报价中确认范围、费用和工期。",
     },
   ],
   duration: {
@@ -194,7 +195,7 @@ export const translation: ServiceTranslation = {
     {
       question: "马来西亚窗花与大门多少钱？",
       answer:
-        "2026 年吉隆坡与雪兰莪的低碳钢窗花从每平方英尺 RM12–RM18 起，锻铁 RM13–RM20，不锈钢每平方英尺 RM30 起、按设计报价。大门低碳钢从每平方英尺 RM18–RM30 起，不锈钢 RM40–RM65。全屋窗花配套视门窗数量按实地尺寸报价。焊接维修每次 RM150 起。最终价格取决于材料、花纹设计、尺寸与表面处理。",
+        `窗花制作每平方英尺从 ${startingPrice("welding-grille-window")} 起，大门制作每平方英尺从 ${startingPrice("welding-gate")} 起，焊接维修每项从 ${startingPrice("welding-repair")} 起。尺寸、材料、表面处理、人工及额外工作请在书面报价中确认。`,
     },
     {
       question: "窗花安装包含什么？",
@@ -204,7 +205,7 @@ export const translation: ServiceTranslation = {
     {
       question: "现有的大门或窗花可以维修吗？",
       answer:
-        "可以。焊接维修从 RM150 起，涵盖大门、窗花、扶手、围栏与遮雨棚结构的现场维修 — 包括断裂铰链、墙身支架与锈蚀部位。我们会检查、焊接、加固并补漆。若大门严重锈蚀或变形，则建议更换。",
+        "现场评估可确定大门、窗花或其他金属构件能否维修。请在书面报价中确认维修方法、表面处理及更换工作。",
     },
     {
       question: "大门制作需要多久？",

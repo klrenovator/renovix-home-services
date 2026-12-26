@@ -11,25 +11,17 @@ export const waterproofingSubServices: SubServiceDefinition[] = [
       name: "Bathroom Waterproofing with Tile Hack & Relay",
       h1: "Bathroom Waterproofing in Kuala Lumpur & Selangor",
       metaDescription:
-        "Full bathroom waterproofing: hack out tiles, apply a membrane, flood-test, screed and relay tiles across Kuala Lumpur & Selangor. Bathroom waterproofing from RM2,200/bathroom. Free quote.",
+        "Bathroom waterproofing with tile hacking and relay from RM2,200 per bathroom. Confirm inspection, materials, testing and scope in the quotation.",
       title: "Renovix Home Services | Bathroom Waterproofing in KL & Selangor",
       lead:
-        "The only reliable way to stop a bathroom leaking to the unit below is to rebuild its waterproofing properly — tiles off, a fresh membrane, a flood test, then new tiles on top. We do all of it in one coordinated job.",
+        "Bathroom leaks need assessment to identify the source and decide on a suitable repair. Discuss whether tile removal, waterproofing, testing and reinstatement are needed, and confirm the work in your written quotation.",
       suitableFor: [
         "A bathroom leaking into the ceiling or room below.",
         "Damp walls or grout lines that keep staining despite cleaning.",
         "Rebuilding a bathroom where the old waterproofing has failed.",
       ],
-      includes: [
-        "Hacking out existing tiles and floor/wall preparation",
-        "Applying a cementitious waterproof membrane to wet areas",
-        "A flood test to confirm the membrane holds",
-        "Screeding and relaying new tiles",
-      ],
-      excludes: [
-        "Replacing sanitary ware, plumbing or fittings",
-        "Renovating beyond the tiled bathroom footprint",
-      ],
+      includes: ["Confirm whether existing tiles will be removed and surfaces prepared","Confirm the waterproofing system and wet areas","Confirm whether flood testing is included","Confirm screeding, tile supply and reinstatement"],
+      excludes: ["Confirm whether sanitary ware, plumbing and fittings are part of the work","Confirm whether work outside the tiled bathroom is covered"],
       costFactors: [
         {
           title: "Bathroom size",
@@ -66,8 +58,8 @@ export const waterproofingSubServices: SubServiceDefinition[] = [
         { title: "Screed and tile", description: "The floor is screeded and new tiles are laid for a clean finish." },
       ],
       faqs: [
-        { question: "Can I waterproof over the existing tiles?", answer: "No — a coating on top of old tiles rarely holds and does not fix the joint. A proper job removes the tiles first." },
-        { question: "Do you include the flood test?", answer: "Yes. The membrane is flooded and checked before any new tiles go down, so a leak is caught before it is hidden." },
+        { question: "Can I waterproof over the existing tiles?", answer: "The appropriate method depends on the source of the leak and the condition of the existing tiles and substrate. Ask for an assessment and confirm the proposed method in the quotation." },
+        { question: "Do you include the flood test?", answer: "Flood testing should be discussed for the proposed system. Confirm whether it is included, how it will be done and any associated charges in the written quotation." },
         { question: "How long does a full bathroom waterproofing take?", answer: "Count on roughly 5–8 working days including membrane and grout curing." },
       ],
     },
@@ -75,33 +67,25 @@ export const waterproofingSubServices: SubServiceDefinition[] = [
       name: "Kalis Air Bilik Air (Pecah & Pasang Jubin)",
       h1: "Kalis Air Bilik Air di Kuala Lumpur & Selangor",
       metaDescription:
-        "Kalis air bilik air penuh: pecah jubin, sapu membran, ujian banjir, screed dan pasang jubin baharu di Kuala Lumpur & Selangor. Bermula dari RM2,200/bilik air.",
+        "Kalis air bilik air dengan pecah dan pasang semula jubin dari RM2,200 setiap bilik air. Sahkan pemeriksaan, bahan, ujian dan skop dalam sebut harga.",
       title: "Renovix Home Services | Kalis Air Bilik Air di KL & Selangor",
       lead:
-        "Satu-satunya cara pasti untuk menghentikan kebocoran bilik air ke unit bawah ialah bina semula kalis airnya dengan betul — cabut jubin, membran baharu, ujian banjir, kemudian jubin baharu. Kami lakukan semua dalam satu kerja terkoordinasi.",
+        "Kebocoran bilik air perlu dinilai untuk mengenal pasti punca dan pembaikan yang sesuai. Bincangkan keperluan membuang jubin, kalis air, ujian dan pemasangan semula, dan sahkan kerja dalam sebut harga bertulis.",
       suitableFor: [
         "Bilik air bocor ke siling atau ruang bawah.",
         "Dinding lembap atau grout yang sentiasa bernoda.",
         "Membina semula bilik air yang kalis airnya gagal.",
       ],
-      includes: [
-        "Pecah jubin sedia ada dan penyediaan lantai/dinding",
-        "Sapuan membran kalis air simen pada kawasan basah",
-        "Ujian banjir untuk mengesahkan membran",
-        "Screed dan pasang jubin baharu",
-      ],
-      excludes: [
-        "Penggantian sanitari, paip atau kelengkapan",
-        "Renovasi di luar kawasan jubin bilik air",
-      ],
+      includes: ["Sahkan sama ada jubin sedia ada dibuang dan permukaan disediakan","Sahkan sistem kalis air dan kawasan basah","Sahkan sama ada ujian banjir termasuk","Sahkan screed, bekalan jubin dan pemasangan semula"],
+      excludes: ["Sahkan sama ada sanitari, paip dan kelengkapan termasuk dalam kerja","Sahkan sama ada kerja di luar kawasan jubin bilik air diliputi"],
       costFactors: [
         { title: "Saiz bilik air", description: "Harga per bilik air — tandas kecil lebih murah berbanding bilik air utama besar." },
         { title: "Keadaan dan penyingkiran jubin", description: "Pecah jubin lebih berat apabila pelekat sukar." },
         { title: "Kawasan basah", description: "Bilangan dinding yang perlu membran mengubah skop." },
       ],
       faqs: [
-        { question: "Boleh kalis air di atas jubin sedia ada?", answer: "Tidak — salutan di atas jubin lama jarang tahan dan tidak membetulkan sendi. Kerja betul mesti cabut jubin dahulu." },
-        { question: "Adakah ujian banjir disertakan?", answer: "Ya. Membran diuji sebelum jubin baharu dipasang." },
+        { question: "Boleh kalis air di atas jubin sedia ada?", answer: "Kaedah sesuai bergantung pada punca kebocoran dan keadaan jubin serta substrat. Minta penilaian dan sahkan kaedah yang dicadangkan dalam sebut harga." },
+        { question: "Adakah ujian banjir disertakan?", answer: "Bincangkan ujian banjir untuk sistem yang dicadangkan. Sahkan sama ada ia termasuk, cara ujian dan sebarang caj dalam sebut harga bertulis." },
         { question: "Berapa lama kalis air bilik air penuh?", answer: "Kira-kira 5–8 hari bekerja termasuk masa membran dan grout kering." },
       ],
     },
@@ -109,33 +93,25 @@ export const waterproofingSubServices: SubServiceDefinition[] = [
       name: "浴室防水（铲砖重铺）",
       h1: "吉隆坡与雪兰莪浴室防水",
       metaDescription:
-        "在吉隆坡与雪兰莪进行整间浴室防水：铲除瓷砖、涂刷防水层、满水测试、找平并重铺新砖。浴室防水每间从 RM2,200 起。免费报价。",
+        "浴室防水连拆砖重铺，每间从 RM2,200 起。请在报价中确认检查、材料、测试及施工范围。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪浴室防水",
       lead:
-        "要可靠阻止浴室渗漏到楼下，唯一方法是正确地重做防水层——铲除瓷砖、铺设新防水膜、做满水测试，再铺上新瓷砖。我们以一次协调工程全部完成。",
+        "浴室渗漏需要评估，以确定来源和合适的维修方法。请讨论是否需要拆砖、防水、测试和复原，并在书面报价中确认工作范围。",
       suitableFor: [
         "浴室渗漏到下方天花板或房间。",
         "墙面潮湿或填缝反复发黑，清洗仍无效。",
         "旧防水层已失效、需整体重做的浴室。",
       ],
-      includes: [
-        "铲除原有瓷砖并处理地面与墙面",
-        "在湿区涂刷水泥基防水膜",
-        "满水测试确认防水层无渗漏",
-        "找平并重铺新瓷砖",
-      ],
-      excludes: [
-        "更换卫浴洁具、水管或配件",
-        "超出瓷砖浴室范围的翻新",
-      ],
+      includes: ["确认是否拆除原有瓷砖及处理表面","确认防水系统和湿区范围","确认是否包含满水测试","确认找平、瓷砖供应及复原"],
+      excludes: ["确认卫浴洁具、水管和配件是否属于工程范围","确认是否涵盖浴室瓷砖范围以外的工作"],
       costFactors: [
         { title: "浴室大小", description: "按每间浴室计费——小型卫生间远低于大型主卫。" },
         { title: "瓷砖状况与铲除", description: "旧瓷砖胶黏牢固时，铲除更费力。" },
         { title: "湿区范围", description: "需防水上墙的墙面数量会影响工程。" },
       ],
       faqs: [
-        { question: "可以在原有瓷砖上做防水吗？", answer: "不行——在旧瓷砖上涂层很难耐久，也无法解决接缝。正确的做法是先铲除瓷砖。" },
-        { question: "包括满水测试吗？", answer: "包括。在铺新砖前会先注水测试防水层，确保在掩盖之前发现渗漏。" },
+        { question: "可以在原有瓷砖上做防水吗？", answer: "合适的方法取决于渗漏来源、现有瓷砖和基面的状况。请要求评估并在报价中确认建议的方法。" },
+        { question: "包括满水测试吗？", answer: "应针对建议的系统讨论满水测试。请在书面报价中确认是否包含测试、测试方法及相关费用。" },
         { question: "整间浴室防水需多久？", answer: "约 5–8 个工作日，包括防水层与填缝的固化时间。" },
       ],
     },

@@ -1,0 +1,53 @@
+{
+  "note": "Historical copy only, not current prices or scope.",
+  "files": {
+    "data/service-content/handyman.ts": [
+      "Hinges, locks, handles, strike plates — door hinge RM80–180, lock change RM120–280.",
+      "Wall plugs, screws, brackets for TV, shelf, curtain rail — TV mount RM150–300 with bracket.",
+      "Tile grout and silicone sealant for bathroom and kitchen — regrout RM250–550, silicone RM80–180.",
+      "Wardrobe, bed, shelf assembly RM120–250 standard, IKEA kitchen units per unit count.",
+      "Sealant, filler, touch-up paint for small repairs — single-wall painting RM200–500.",
+      "Simple picture hanging from RM60 vs TV mounting RM150–300 vs wardrobe assembly RM120–250.",
+      "General handyman RM60–100/hour, specialist (electrical, plumbing) higher if needed.",
+      "Minimum 1 hour, small jobs fixed from photos on WhatsApp, call-out RM80 KL central waived if proceed, RM150 outlying.",
+      "Multiple small tasks combined can be hourly RM60–100, more efficient than per job.",
+      "15–30 minutes per piece, from RM60 for heavy pieces",
+      "1–3 hours standard, RM120–250",
+      "Half day hourly RM60–100",
+      "Handyman services in Malaysia typically charge RM60–RM200 per hour depending on complexity, with common rate RM60–RM100 per hour in KL & Selangor, minimum 1 hour. Fixed jobs: door hinge RM80–180, lock change RM120–280, picture hanging from RM60 per heavy piece, TV wall mount RM150–300 with bracket, wardrobe assembly RM120–250, regrout bathroom wall RM250–550, silicone redo RM80–180. Call-out RM80 KL central waived if you proceed, RM150 outlying. Final price depends on task, materials and access.",
+      "Yes, TV wall mount with bracket RM150–300, shelf installation and curtain rail similar, picture hanging from RM60 per heavy piece. We check wall type (concrete vs drywall), weight, height and include level check and testing. Takes 30 minutes to 2 hours per item. Bracket and shelf excluded if client supply, installation only."
+    ],
+    "data/service-content/translations/ms/handyman.ts": [
+      "Engsel, kunci, tombol dan strike plate — engsel pintu RM80–180, tukar kunci RM120–280.",
+      "Wall plug, skru dan bracket untuk TV, rak dan rel langsir — pemasangan TV RM150–300 termasuk bracket.",
+      "Grout jubin dan silikon untuk bilik air dan dapur — grouting semula RM250–550, silikon RM80–180.",
+      "Almari, katil dan rak RM120–250 standard, unit dapur IKEA mengikut bilangan unit.",
+      "Sealant, filler dan cat touch-up untuk pembaikan kecil — mengecat satu dinding RM200–500.",
+      "Gantung gambar ringkas dari RM60 berbanding pemasangan TV RM150–300 dan pemasangan almari RM120–250.",
+      "Handyman am RM60–100 sejam, pakar elektrik atau paip lebih tinggi jika diperlukan.",
+      "Minimum 1 jam, kerja kecil boleh disebut harga tetap daripada gambar di WhatsApp, panggilan RM80 di tengah KL (diketepikan jika teruskan), RM150 di kawasan luar.",
+      "Beberapa kerja kecil digabungkan boleh dikira sejam RM60–100, lebih menjimatkan berbanding kadar setiap kerja.",
+      "15–30 minit setiap keping, dari RM60 untuk yang berat",
+      "1–3 jam standard, RM120–250",
+      "Setengah hari kadar sejam RM60–100",
+      "Khidmat handyman di Malaysia biasanya dikenakan RM60–RM200 sejam bergantung kerumitan, dengan kadar biasa RM60–RM100 sejam di KL & Selangor, minimum 1 jam. Kerja kadar tetap: engsel pintu RM80–180, tukar kunci RM120–280, gantung gambar dari RM60 setiap keping berat, pemasangan TV RM150–300 termasuk bracket, pemasangan almari RM120–250, grouting semula dinding bilik air RM250–550, silikon RM80–180. Panggilan RM80 di tengah KL diketepikan jika anda teruskan, RM150 di kawasan luar. Harga akhir bergantung pada tugas, bahan dan akses.",
+      "Boleh. Pemasangan TV dengan bracket RM150–300, pemasangan rak dan rel langsir lebih kurang sama, gantung gambar dari RM60 setiap keping berat. Kami periksa jenis dinding (konkrit atau drywall), berat, ketinggian dan buat pemeriksaan aras serta ujian. Mengambil 30 minit hingga 2 jam setiap item. Bracket dan rak tidak termasuk jika dibekalkan pelanggan."
+    ],
+    "data/service-content/translations/zh/handyman.ts": [
+      "铰链、门锁、把手与锁片 — 门铰 RM80–180，换锁 RM120–280。",
+      "墙塞、螺丝与支架，用于电视、层架与窗帘轨 — 电视挂装连支架 RM150–300。",
+      "浴室与厨房的瓷砖填缝与密封胶 — 重新填缝 RM250–550，玻璃胶 RM80–180。",
+      "衣柜、床架与层架组装标准 RM120–250，IKEA 厨柜按件数计算。",
+      "小型维修用的密封胶、填充剂与补漆 — 单面墙油漆 RM200–500。",
+      "简单挂画 RM60 起，电视挂装 RM150–300，衣柜组装 RM120–250。",
+      "一般万能工每小时 RM60–100；如需电力或水管专业人员则较高。",
+      "最少 1 小时，小型项目可凭 WhatsApp 照片固定报价；吉隆坡市中心上门费 RM80（确认施工则豁免），外围地区 RM150。",
+      "多项小任务合并可按小时 RM60–100 计算，比逐项计价更划算。",
+      "每幅 15–30 分钟，较重者 RM60 起",
+      "标准 1–3 小时，RM120–250",
+      "半天按小时 RM60–100",
+      "马来西亚万能工按复杂度收费约每小时 RM60–RM200，吉隆坡与雪兰莪常见为每小时 RM60–RM100，最少 1 小时。固定项目：门铰 RM80–180、换锁 RM120–280、挂重画每幅 RM60 起、电视挂装连支架 RM150–300、衣柜组装 RM120–250、浴室墙面重新填缝 RM250–550、玻璃胶更新 RM80–180。吉隆坡市中心上门费 RM80，确认施工即豁免，外围地区 RM150。最终价格取决于任务、材料与出入条件。",
+      "可以。电视挂装连支架 RM150–300，层架与窗帘轨相近，挂重画每幅 RM60 起。我们会确认墙体类型（混凝土或石膏板）、重量与高度，并进行水平检查与承重测试。每件约需 30 分钟至 2 小时。若支架与层架由您自备，则只收安装费。"
+    ]
+  }
+}

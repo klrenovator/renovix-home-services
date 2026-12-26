@@ -1,0 +1,32 @@
+{
+  "note": "Historical copy only, not current prices or scope.",
+  "files": {
+    "data/service-content/waterproofing.ts": [
+      "What sits under the surface drives the cost more than the area size. A coating over sound screed follows a per-sqft rate — from RM8 for cementitious systems — while a full bathroom stripped and rebuilt is quoted as a package because hacking, membrane, flood test, screed and retiling all have to be right for each other. The flood test is the line worth insisting on in any quote: when two quotations for the same bathroom differ, it is usually because they assume different substrates or different tests — not because the sqft rate changed.",
+      "For an existing seepage problem, the affected tiles usually need to be lifted to reach the failed waterproofing layer — treating the surface from above does not stop water that is already under the tiles. Non-hacking surface systems exist at RM1,500–RM3,500 per bathroom but are temporary for many cases. We assess and explain what the repair requires.",
+      "Area size, existing membrane condition (old layers need hacking at extra RM2–5 psf), system chosen, surface preparation, height and access (scaffolding), drainage and ponding issues, and whether tiling reinstatement is included. All-in bathroom jobs include hacking, membrane, flood test and retiling; roof jobs may exclude protection screed — we itemise clearly.",
+      "Expands to seal active leaks and cracks at ceiling or wall. RM80–RM250 per point market, or flat rate per ceiling.",
+      "Crystalline penetrates RC slab for lifetime protection; epoxy injection for structural cracks at RM150–400 per crack.",
+      "Old membrane layers, ponding, cracked screed need hacking and re-screeding at RM2–5 extra psf.",
+      "Cementitious RM8–14, PU RM12–20, torch-on RM10–18, crystalline RM15–25 psf; polyurea premium systems quoted per project.",
+      "Waterproofing costs start from RM8 per sqft for cementitious and RM8–RM15 for torch-on membrane in KL & Selangor. A full bathroom re-waterproofing with tile hack, membrane, flood test and retiling starts from RM1,500 to RM5,000. PU injection for ceiling leaks starts from RM350–RM650 flat per bathroom ceiling. Flat roof from RM8–RM25 per sqft. Final price depends on area size, existing damage, system and access.",
+      "Torch-on SBS bitumen membrane (2-layer) is most durable for large flat roofs, 10–15 year lifespan at RM10–18 per sqft. PU liquid membrane is better for roofs with many pipes and brackets as it is seamless at RM12–20 per sqft. Avoid coating only on flat roof — it is temporary. Proper preparation and protection screed decide longevity."
+    ],
+    "data/service-content/translations/ms/waterproofing.ts": [
+      "Mengembang untuk menutup kebocoran aktif dan retak di siling atau dinding. Pasaran RM80–RM250 setiap titik, atau kadar rata setiap siling.",
+      "Crystalline meresap ke dalam slab konkrit untuk perlindungan jangka panjang; suntikan epoksi untuk retak struktur pada RM150–400 setiap retak.",
+      "Lapisan membran lama, air bertakung dan screed retak perlu dipecah dan di-screed semula, tambahan RM2–5 sekaki persegi.",
+      "Cementitious RM8–14, PU RM12–20, torch-on RM10–18, crystalline RM15–25 sekaki persegi; sistem premium polyurea disebut harga mengikut projek.",
+      "Kerja kalis air bermula dari RM8 sekaki persegi untuk cementitious dan RM8–RM15 untuk membran torch-on di KL & Selangor. Kerja kalis air penuh bilik air dengan pecah jubin, membran, ujian banjir dan jubin semula bermula dari RM1,500 hingga RM5,000. Suntikan PU untuk kebocoran siling bermula dari RM350–RM650 kadar rata setiap siling bilik air. Bumbung rata dari RM8–RM25 sekaki persegi. Harga akhir bergantung pada saiz kawasan, kerosakan sedia ada, sistem dan akses.",
+      "Membran bitumen torch-on SBS (2 lapis) paling tahan lasak untuk bumbung rata yang luas, jangka hayat 10–15 tahun pada RM10–18 sekaki persegi. Membran PU cecair lebih sesuai untuk bumbung dengan banyak paip dan pendakap kerana ia tanpa sambungan, pada RM12–20 sekaki persegi. Elakkan salutan sahaja untuk bumbung rata kerana ia sementara. Penyediaan yang betul dan screed pelindung menentukan jangka hayat."
+    ],
+    "data/service-content/translations/zh/waterproofing.ts": [
+      "遇水膨胀，封堵天花或墙身裂缝的活跃渗漏。市场价每点 RM80–RM250，或按每间天花统一计价。",
+      "结晶型渗入钢筋混凝土提供长效保护；环氧灌注用于结构裂缝，每道裂缝 RM150–400。",
+      "旧防水层堆叠、积水与开裂找平层需要敲除重做，额外每平方英尺 RM2–5。",
+      "水泥基 RM8–14、PU RM12–20、热熔 RM10–18、结晶 RM15–25 每平方英尺；聚脲高端系统按项目报价。",
+      "在吉隆坡与雪兰莪，水泥基防水从每平方英尺 RM8 起，热熔卷材 RM8–RM15。浴室全面重做防水（含敲砖、防水层、蓄水测试与重铺瓷砖）从 RM1,500 至 RM5,000 起。天花漏水的 PU 灌浆按每间浴室天花统一价 RM350–RM650 起。平屋顶每平方英尺 RM8–RM25。最终价格取决于面积、既有损坏、系统与出入条件。",
+      "双层 SBS 热熔沥青卷材对大面积平屋顶最耐用，寿命 10–15 年，每平方英尺 RM10–18。若屋顶有很多管道与支架，无接缝的 PU 液体防水更合适，每平方英尺 RM12–20。平屋顶不要只做涂层，那只是临时方案。正确的基面处理与保护找平层决定使用寿命。"
+    ]
+  }
+}

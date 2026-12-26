@@ -1,3 +1,4 @@
+import { startingPrice } from "@/data/pricing/price-claim";
 import type { ServiceTranslation } from "../types";
 
 export const translation: ServiceTranslation = {
@@ -181,7 +182,7 @@ export const translation: ServiceTranslation = {
     {
       question: "马来西亚水管维修费用是多少？",
       answer:
-        "在吉隆坡与雪兰莪，外露水管漏水维修从 RM150 起，疏通排水从 RM100 起，洗手盆水龙头更换从 RM160 起。墙内暗管漏水从 RM450 起，因为需要检测、开墙及基本批灰。最终费用取决于水管材质、可达性、工程范围，以及是否需要敲墙或铺砖。",
+        `外露水管漏水维修每项从 ${startingPrice("plumbing-pipe-leak-visible")} 起，疏通排水及马桶每项从 ${startingPrice("plumbing-drain-unblock")} 起，更换水龙头每个从 ${startingPrice("plumbing-tap-replacement")} 起，墙内暗管漏水维修每项从 ${startingPrice("plumbing-hidden-leak")} 起。工作范围、材料、人工与费用以书面报价确认为准。`,
     },
     {
       question: "水管服务包含哪些内容？",

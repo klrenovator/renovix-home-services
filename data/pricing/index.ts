@@ -242,7 +242,6 @@ export function getAiReadablePricing() {
   return {
     company: siteConfig.name,
     currency: PRICING_CURRENCY,
-    lastReviewed: LAST_REVIEWED,
     disclaimer: PRICING_DISCLAIMER_EN,
     market: "Kuala Lumpur, Selangor, Klang Valley, Malaysia",
     services: getAllPricing("en").map((entry) => ({
@@ -262,10 +261,8 @@ export function getAiReadablePricing() {
       includes: entry.includes,
       excludes: entry.excludes,
       factors: entry.factors,
-      materials: entry.materials,
       disclaimer: entry.disclaimer,
       duration: entry.duration,
-      lastReviewed: entry.lastReviewed,
       intentModifiers: entry.intentModifiers,
     })),
     summary: getServicePricingSummaries("en").map((s) => ({
@@ -275,7 +272,6 @@ export function getAiReadablePricing() {
       unit: s.unit,
       headline: s.headline,
       disclaimer: s.disclaimer,
-      lastReviewed: s.lastReviewed,
     })),
   };
 }
