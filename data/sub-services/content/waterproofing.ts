@@ -11,7 +11,7 @@ export const waterproofingSubServices: SubServiceDefinition[] = [
       name: "Bathroom Waterproofing with Tile Hack & Relay",
       h1: "Bathroom Waterproofing in Kuala Lumpur & Selangor",
       metaDescription:
-        "Bathroom waterproofing with tile hacking and relay from RM2,200 per bathroom. Confirm inspection, materials, testing and scope in the quotation.",
+        "Bathroom waterproofing with proposed tile removal and reinstatement starts from RM2,200 per bathroom. Confirm work, materials and testing in the written quotation.",
       title: "Renovix Home Services | Bathroom Waterproofing in KL & Selangor",
       lead:
         "Bathroom leaks need assessment to identify the source and decide on a suitable repair. Discuss whether tile removal, waterproofing, testing and reinstatement are needed, and confirm the work in your written quotation.",
@@ -22,52 +22,20 @@ export const waterproofingSubServices: SubServiceDefinition[] = [
       ],
       includes: ["Confirm whether existing tiles will be removed and surfaces prepared","Confirm the waterproofing system and wet areas","Confirm whether flood testing is included","Confirm screeding, tile supply and reinstatement"],
       excludes: ["Confirm whether sanitary ware, plumbing and fittings are part of the work","Confirm whether work outside the tiled bathroom is covered"],
-      costFactors: [
-        {
-          title: "Bathroom size",
-          description:
-            "Pricing is per bathroom — a small guest toilet costs far less than a large master bathroom.",
-        },
-        {
-          title: "Tile condition and removal",
-          description:
-            "Hacking old tiles and cleaning the base is heavier when adhesive is stubborn.",
-        },
-        {
-          title: "Extent of wet areas",
-          description:
-            "The number of walls that need the membrane up to a certain height changes the job.",
-        },
-      ],
-      materials: [
-        {
-          title: "Cementitious membrane",
-          description:
-            "A two-part cementitious coating is the standard, durable choice for bathroom floors and walls.",
-        },
-        {
-          title: "Replacement tiles",
-          description:
-            "You can supply new tiles, or we quote supply-and-lay with advice on slip resistance.",
-        },
-      ],
-      process: [
-        { title: "Hack out tiles", description: "Old tiles and adhesive are removed to expose the concrete base." },
-        { title: "Apply membrane", description: "A waterproof membrane is applied to the floor and wet walls." },
-        { title: "Flood test", description: "The area is flooded and watched to confirm no water escapes." },
-        { title: "Screed and tile", description: "The floor is screeded and new tiles are laid for a clean finish." },
-      ],
+      costFactors: [{"title":"Bathroom size and condition","description":"The starting price is per bathroom; actual scope, condition, access and dimensions affect the quotation."},{"title":"Tile condition and removal","description":"Discuss whether tiles and adhesive need removal and confirm the scope in the written quotation."},{"title":"Extent of wet areas","description":"The system and areas treated depend on assessment and the proposed design."}],
+      materials: [{"title":"Waterproofing system","description":"Product and system suitability depend on the substrate, conditions and manufacturer instructions. Confirm the selected materials in the quotation."},{"title":"Replacement tiles","description":"Discuss whether replacement tiles are needed, their suitability and who supplies them; confirm in the quotation."}],
+      process: [{"title":"Assess","description":"Assess the leak source, substrate and access before proposing a repair."},{"title":"Agree the scope","description":"Confirm removal, preparation, system, testing and reinstatement in the written quotation."},{"title":"Carry out agreed work","description":"The method and sequence depend on the assessed conditions and selected system."},{"title":"Review and handover","description":"Discuss testing, curing, follow-up and any limitations before use."}],
       faqs: [
         { question: "Can I waterproof over the existing tiles?", answer: "The appropriate method depends on the source of the leak and the condition of the existing tiles and substrate. Ask for an assessment and confirm the proposed method in the quotation." },
         { question: "Do you include the flood test?", answer: "Flood testing should be discussed for the proposed system. Confirm whether it is included, how it will be done and any associated charges in the written quotation." },
-        { question: "How long does a full bathroom waterproofing take?", answer: "Count on roughly 5–8 working days including membrane and grout curing." },
+        { question: "How long does a full bathroom waterproofing take?", answer: "Duration depends on assessment, scope, site conditions and the selected products, including curing and any testing. Ask for a written schedule before work." },
       ],
     },
     ms: {
       name: "Kalis Air Bilik Air (Pecah & Pasang Jubin)",
       h1: "Kalis Air Bilik Air di Kuala Lumpur & Selangor",
       metaDescription:
-        "Kalis air bilik air dengan pecah dan pasang semula jubin dari RM2,200 setiap bilik air. Sahkan pemeriksaan, bahan, ujian dan skop dalam sebut harga.",
+        "Kalis air bilik air dengan cadangan pecah dan pasang semula jubin bermula dari RM2,200 setiap bilik air. Sahkan kerja, bahan dan ujian dalam sebut harga bertulis.",
       title: "Renovix Home Services | Kalis Air Bilik Air di KL & Selangor",
       lead:
         "Kebocoran bilik air perlu dinilai untuk mengenal pasti punca dan pembaikan yang sesuai. Bincangkan keperluan membuang jubin, kalis air, ujian dan pemasangan semula, dan sahkan kerja dalam sebut harga bertulis.",
@@ -78,22 +46,18 @@ export const waterproofingSubServices: SubServiceDefinition[] = [
       ],
       includes: ["Sahkan sama ada jubin sedia ada dibuang dan permukaan disediakan","Sahkan sistem kalis air dan kawasan basah","Sahkan sama ada ujian banjir termasuk","Sahkan screed, bekalan jubin dan pemasangan semula"],
       excludes: ["Sahkan sama ada sanitari, paip dan kelengkapan termasuk dalam kerja","Sahkan sama ada kerja di luar kawasan jubin bilik air diliputi"],
-      costFactors: [
-        { title: "Saiz bilik air", description: "Harga per bilik air — tandas kecil lebih murah berbanding bilik air utama besar." },
-        { title: "Keadaan dan penyingkiran jubin", description: "Pecah jubin lebih berat apabila pelekat sukar." },
-        { title: "Kawasan basah", description: "Bilangan dinding yang perlu membran mengubah skop." },
-      ],
+      costFactors: [{"title":"Saiz dan keadaan bilik air","description":"Harga bermula adalah setiap bilik air; skop, keadaan, akses dan ukuran mempengaruhi sebut harga."},{"title":"Keadaan dan penyingkiran jubin","description":"Bincangkan sama ada jubin dan pelekat perlu dibuang dan sahkan skop dalam sebut harga bertulis."},{"title":"Kawasan basah","description":"Sistem dan kawasan rawatan bergantung pada penilaian dan reka bentuk yang dicadangkan."}],
       faqs: [
         { question: "Boleh kalis air di atas jubin sedia ada?", answer: "Kaedah sesuai bergantung pada punca kebocoran dan keadaan jubin serta substrat. Minta penilaian dan sahkan kaedah yang dicadangkan dalam sebut harga." },
         { question: "Adakah ujian banjir disertakan?", answer: "Bincangkan ujian banjir untuk sistem yang dicadangkan. Sahkan sama ada ia termasuk, cara ujian dan sebarang caj dalam sebut harga bertulis." },
-        { question: "Berapa lama kalis air bilik air penuh?", answer: "Kira-kira 5–8 hari bekerja termasuk masa membran dan grout kering." },
+        { question: "Berapa lama kalis air bilik air penuh?", answer: "Tempoh bergantung pada penilaian, skop, keadaan tapak dan produk yang dipilih, termasuk masa pengerasan dan sebarang ujian. Minta jadual bertulis sebelum kerja." },
       ],
     },
     zh: {
       name: "浴室防水（铲砖重铺）",
       h1: "吉隆坡与雪兰莪浴室防水",
       metaDescription:
-        "浴室防水连拆砖重铺，每间从 RM2,200 起。请在报价中确认检查、材料、测试及施工范围。",
+        "浴室防水及拟议拆砖复原每间从 RM2,200 起。请在书面报价中确认工作、材料及测试。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪浴室防水",
       lead:
         "浴室渗漏需要评估，以确定来源和合适的维修方法。请讨论是否需要拆砖、防水、测试和复原，并在书面报价中确认工作范围。",
@@ -104,15 +68,11 @@ export const waterproofingSubServices: SubServiceDefinition[] = [
       ],
       includes: ["确认是否拆除原有瓷砖及处理表面","确认防水系统和湿区范围","确认是否包含满水测试","确认找平、瓷砖供应及复原"],
       excludes: ["确认卫浴洁具、水管和配件是否属于工程范围","确认是否涵盖浴室瓷砖范围以外的工作"],
-      costFactors: [
-        { title: "浴室大小", description: "按每间浴室计费——小型卫生间远低于大型主卫。" },
-        { title: "瓷砖状况与铲除", description: "旧瓷砖胶黏牢固时，铲除更费力。" },
-        { title: "湿区范围", description: "需防水上墙的墙面数量会影响工程。" },
-      ],
+      costFactors: [{"title":"浴室尺寸与状况","description":"起价按每间浴室计算；实际范围、状况、施工通道及尺寸会影响报价。"},{"title":"瓷砖状况与拆除","description":"请讨论是否需要拆除瓷砖及胶粘剂，并在书面报价中确认范围。"},{"title":"湿区范围","description":"处理系统及区域取决于评估和拟议设计。"}],
       faqs: [
         { question: "可以在原有瓷砖上做防水吗？", answer: "合适的方法取决于渗漏来源、现有瓷砖和基面的状况。请要求评估并在报价中确认建议的方法。" },
         { question: "包括满水测试吗？", answer: "应针对建议的系统讨论满水测试。请在书面报价中确认是否包含测试、测试方法及相关费用。" },
-        { question: "整间浴室防水需多久？", answer: "约 5–8 个工作日，包括防水层与填缝的固化时间。" },
+        { question: "整间浴室防水需多久？", answer: "工期取决于评估、范围、现场状况及所选产品，包括固化和任何测试。请在施工前索取书面时间表。" },
       ],
     },
   },
@@ -125,136 +85,58 @@ export const waterproofingSubServices: SubServiceDefinition[] = [
     en: {
       name: "PU Injection Crack Sealing",
       h1: "PU Injection Crack Sealing in Kuala Lumpur & Selangor",
-      metaDescription: "Polyurethane injection to seal active leaking cracks in concrete slabs and walls across Kuala Lumpur & Selangor. Works from inside without hacking. PU injection from RM250 per injection point.",
+      metaDescription: "PU injection starts from RM250 per injection point. Confirm the leak assessment, access, proposed work and follow-up in the written quotation.",
       title: "Renovix Home Services | PU Injection Crack Sealing",
-      lead: "PU injection is the method for a leak you can point at: a crack that is actively passing water. The resin is injected under pressure, expands on contact with the water and fills the crack from inside.",
-      suitableFor: [
-        "An active leaking crack in a concrete slab, beam or wall.",
-        "A ceiling leak below a bathroom or a flat roof where the crack is identifiable.",
-        "Situations where hacking up the floor above is not practical.",
-      ],
-      includes: [
-        "Locating the crack and setting injection ports",
-        "Injecting polyurethane resin under pressure",
-        "Removing the ports and patching the injection points",
-        "Observation to confirm the leak has stopped",
-      ],
-      excludes: [
-        "Repainting or reskimming the damaged ceiling or wall",
-        "Full membrane waterproofing of the area above",
-        "Structural repair where a crack is a structural concern",
-      ],
-      costFactors: [
-        { title: "Crack length and number", description: "A single short crack is one price; several separate cracks each need their own port line." },
-        { title: "Water pressure behind it", description: "A crack under constant head takes more resin than a slow seep." },
-        { title: "Access", description: "Working overhead in a confined ceiling void is slower than an accessible wall." },
-      ],
-      materials: [
-        { title: "Polyurethane injection resin", description: "Expands on contact with water to fill the crack from within rather than bridging it on the surface." },
-        { title: "Injection ports", description: "Set at intervals along the crack so resin can be driven the full depth." },
-      ],
-      process: [
-        { title: "Identify the active crack", description: "We confirm which crack is actually passing water, not just which one is visible." },
-        { title: "Set the ports", description: "Ports are drilled and fitted at intervals along the crack." },
-        { title: "Inject", description: "Resin is injected under pressure until it travels the length of the crack." },
-        { title: "Remove and patch", description: "Ports are removed and the injection points patched flush." },
-        { title: "Observe", description: "The area is checked after the resin has cured to confirm the leak has stopped." },
-      ],
+      lead: "PU injection may be considered for a suitable leak path after assessment. The method, access and number of injection points depend on the cause and site conditions; confirm the work in the written quotation.",
+      suitableFor: ["A leak path that an appropriate professional considers suitable for injection after assessment.","Discuss structural concerns, safe access, other moisture sources and alternatives before selecting a method."],
+      includes: ["Confirm leak assessment and the proposed method","Confirm access, injection points and materials","Confirm patching, follow-up and any charges"],
+      excludes: ["Confirm whether drying, ceiling repair or painting is included","Confirm whether other waterproofing or structural work is included"],
+      costFactors: [{"title":"Injection points","description":"The starting price is per injection point. The number and position require assessment and quotation."},{"title":"Conditions and materials","description":"The proposed system, leak conditions and materials can affect the quotation."},{"title":"Access","description":"Safe access and site conditions may affect the work and charges."}],
+      materials: [{"title":"Injection system","description":"The resin and equipment depend on the site and selected system; discuss product suitability and safety with the specialist."}],
+      process: [{"title":"Assess","description":"Have the leak path, condition and any structural concerns assessed by an appropriate professional."},{"title":"Agree the work","description":"Confirm the method, access, number of injection points, materials, reinstatement and charges in writing."},{"title":"Carry out agreed work","description":"The specialist selects and applies a suitable method for the assessed conditions."},{"title":"Discuss follow-up","description":"Confirm observation, limitations and any follow-up arrangements; stopping every leak cannot be guaranteed."}],
       faqs: [
         { question: "Is PU injection a permanent fix?", answer: "PU injection may be suitable for a particular leak path, depending on the cause and site conditions. It does not waterproof the whole slab, and no permanent outcome is guaranteed. Have the source assessed and discuss suitable repair and follow-up checks with a qualified professional." },
-        { question: "Do you need to hack my floor to do it?", answer: "No, and that is the main reason people choose it. Injection is done from the leaking side, usually the ceiling below, so the finished floor above stays intact. That matters most when the leak is under a tiled bathroom floor." },
-        { question: "How is this different from applying waterproofing on top?", answer: "Injection seals one specific crack from within; a membrane protects a whole surface from above. Injection suits a defined, active leak. If the slab has widespread failure or the area is due for retiling anyway, a full membrane system is more appropriate." },
-        { question: "Will the stain on my ceiling disappear after injection?", answer: "No. Injection stops the water; it does not remove the mark it left. Once the area has dried out fully, the ceiling can be sealed with a stain-blocking primer and repainted, which is quoted separately as painting work." },
+        { question: "Do you need to hack my floor to do it?", answer: "Access depends on the leak location and proposed method. Injection may be possible from the affected side in some cases, but floor or other access cannot be ruled out before assessment. Confirm openings and reinstatement in the quotation." },
+        { question: "How is this different from applying waterproofing on top?", answer: "Injection and surface waterproofing address different conditions. The suitable method depends on the leak source, substrate and system; ask a qualified professional to assess the site before selecting a repair." },
+        { question: "Will the stain on my ceiling disappear after injection?", answer: "Injection does not remove an existing stain or guarantee that all moisture sources are resolved. Confirm follow-up inspection and any drying, ceiling repair or painting separately in the quotation." },
       ],
     },
     ms: {
       name: "Suntikan PU Menutup Retak",
       h1: "Suntikan PU Menutup Retak di Kuala Lumpur & Selangor",
-      metaDescription: "Suntikan poliuretana untuk menutup retak bocor aktif pada papak dan dinding konkrit di Kuala Lumpur & Selangor. Tanpa memecah lantai. Suntikan PU dari RM250 setiap titik suntikan.",
+      metaDescription: "Suntikan PU bermula dari RM250 setiap titik suntikan. Sahkan penilaian kebocoran, akses, kerja dan pemeriksaan susulan dalam sebut harga bertulis.",
       title: "Renovix Home Services | Suntikan PU Menutup Retak",
-      lead: "Suntikan PU ialah kaedah untuk kebocoran yang boleh ditunjuk: retak yang sedang melepaskan air. Resin disuntik bertekanan, mengembang apabila bersentuhan air dan mengisi retak dari dalam.",
-      suitableFor: [
-        "Retak bocor aktif pada papak, rasuk atau dinding konkrit.",
-        "Kebocoran siling di bawah bilik air atau bumbung rata dengan retak yang dapat dikenal pasti.",
-        "Keadaan di mana memecah lantai di atas tidak praktikal.",
-      ],
-      includes: [
-        "Mengesan retak dan memasang port suntikan",
-        "Menyuntik resin poliuretana bertekanan",
-        "Menanggalkan port dan menampal titik suntikan",
-        "Pemerhatian untuk mengesahkan kebocoran berhenti",
-      ],
-      excludes: [
-        "Mengecat atau skim semula siling atau dinding yang rosak",
-        "Kalis air membran penuh pada kawasan di atas",
-        "Pembaikan struktur apabila retak itu kebimbangan struktur",
-      ],
-      costFactors: [
-        { title: "Panjang dan bilangan retak", description: "Satu retak pendek satu harga; beberapa retak berasingan masing-masing perlukan barisan port sendiri." },
-        { title: "Tekanan air di belakangnya", description: "Retak di bawah turus air tetap memerlukan lebih resin berbanding rembesan perlahan." },
-        { title: "Akses", description: "Bekerja di atas kepala dalam rongga siling sempit lebih perlahan berbanding dinding mudah dicapai." },
-      ],
-      materials: [
-        { title: "Resin suntikan poliuretana", description: "Mengembang apabila bersentuhan air untuk mengisi retak dari dalam, bukan menampalnya di permukaan." },
-        { title: "Port suntikan", description: "Dipasang berselang di sepanjang retak supaya resin boleh ditolak ke seluruh kedalaman." },
-      ],
-      process: [
-        { title: "Kenal pasti retak aktif", description: "Kami mengesahkan retak mana yang benar-benar melepaskan air, bukan sekadar yang kelihatan." },
-        { title: "Pasang port", description: "Port digerudi dan dipasang berselang di sepanjang retak." },
-        { title: "Suntik", description: "Resin disuntik bertekanan sehingga ia bergerak sepanjang retak." },
-        { title: "Tanggal dan tampal", description: "Port ditanggalkan dan titik suntikan ditampal rata." },
-        { title: "Perhati", description: "Kawasan diperiksa selepas resin mengeras untuk mengesahkan kebocoran berhenti." },
-      ],
+      lead: "Suntikan PU boleh dipertimbangkan untuk laluan kebocoran yang sesuai selepas penilaian. Kaedah, akses dan bilangan titik bergantung pada punca serta keadaan tapak; sahkan kerja dalam sebut harga bertulis.",
+      suitableFor: ["Laluan kebocoran yang dinilai sesuai untuk suntikan oleh profesional yang sesuai.","Bincangkan kebimbangan struktur, akses selamat, punca lembapan lain dan pilihan sebelum memilih kaedah."],
+      includes: ["Sahkan penilaian kebocoran dan kaedah dicadangkan","Sahkan akses, titik suntikan dan bahan","Sahkan penampalan, susulan dan caj"],
+      excludes: ["Sahkan sama ada pengeringan, pembaikan siling atau cat termasuk","Sahkan sama ada kerja kalis air lain atau struktur termasuk"],
+      costFactors: [{"title":"Titik suntikan","description":"Harga bermula adalah setiap titik suntikan. Bilangan dan kedudukan memerlukan penilaian serta sebut harga."},{"title":"Keadaan dan bahan","description":"Sistem, keadaan kebocoran dan bahan boleh mempengaruhi sebut harga."},{"title":"Akses","description":"Akses selamat dan keadaan tapak boleh mempengaruhi kerja dan caj."}],
+      materials: [{"title":"Sistem suntikan","description":"Resin dan peralatan bergantung pada tapak dan sistem pilihan; bincangkan kesesuaian produk dan keselamatan dengan pakar."}],
+      process: [{"title":"Nilai","description":"Minta profesional yang sesuai menilai laluan kebocoran, keadaan dan kebimbangan struktur."},{"title":"Persetujui kerja","description":"Sahkan kaedah, akses, bilangan titik suntikan, bahan, pemulihan dan caj secara bertulis."},{"title":"Laksanakan kerja dipersetujui","description":"Pakar memilih dan menggunakan kaedah yang sesuai untuk keadaan yang dinilai."},{"title":"Bincangkan susulan","description":"Sahkan pemerhatian, had dan aturan susulan; menghentikan semua kebocoran tidak dapat dijamin."}],
       faqs: [
         { question: "Adakah suntikan PU pembaikan kekal?", answer: "Suntikan PU mungkin sesuai untuk laluan kebocoran tertentu, bergantung pada punca dan keadaan tapak. Ia tidak menjadikan seluruh papak kalis air, dan hasil kekal tidak boleh dijamin. Dapatkan pemeriksaan punca dan bincangkan pembaikan serta pemeriksaan susulan dengan profesional yang sesuai." },
-        { question: "Perlukah anda memecah lantai saya untuk melakukannya?", answer: "Tidak, dan itulah sebab utama orang memilihnya. Suntikan dibuat dari sisi bocor, biasanya siling di bawah, jadi lantai siap di atas kekal utuh. Itu paling penting apabila kebocoran berada di bawah lantai bilik air berjubin." },
-        { question: "Apa bezanya dengan menyapu kalis air di atas?", answer: "Suntikan menutup satu retak khusus dari dalam; membran melindungi seluruh permukaan dari atas. Suntikan sesuai untuk kebocoran aktif yang jelas. Jika papak mengalami kegagalan meluas atau kawasan itu memang akan dijubin semula, sistem membran penuh lebih sesuai." },
-        { question: "Adakah kesan pada siling saya akan hilang selepas suntikan?", answer: "Tidak. Suntikan menghentikan air; ia tidak menghilangkan kesan yang ditinggalkan. Setelah kawasan kering sepenuhnya, siling boleh disapu primer penghalang kesan dan dicat semula, yang disebut harga berasingan sebagai kerja mengecat." },
+        { question: "Perlukah anda memecah lantai saya untuk melakukannya?", answer: "Akses bergantung pada lokasi kebocoran dan kaedah. Suntikan mungkin boleh dibuat dari sisi terjejas dalam sesetengah kes, tetapi akses lantai atau bukaan lain tidak boleh diketepikan sebelum penilaian. Sahkan bukaan dan pemulihan dalam sebut harga." },
+        { question: "Apa bezanya dengan menyapu kalis air di atas?", answer: "Suntikan dan kalis air permukaan menangani keadaan berbeza. Kaedah sesuai bergantung pada punca, substrat dan sistem; minta profesional berkelayakan menilai tapak sebelum memilih pembaikan." },
+        { question: "Adakah kesan pada siling saya akan hilang selepas suntikan?", answer: "Suntikan tidak menghilangkan kesan sedia ada atau menjamin semua punca kelembapan selesai. Sahkan pemeriksaan susulan dan kerja pengeringan, pembaikan siling atau cat secara berasingan dalam sebut harga." },
       ],
     },
     zh: {
       name: "PU 灌浆裂缝封堵",
       h1: "吉隆坡与雪兰莪 PU 灌浆裂缝封堵",
-      metaDescription: "在吉隆坡与雪兰莪以聚氨酯灌浆封堵混凝土楼板与墙体的活动渗漏裂缝，从室内施作、不需打掉地砖。PU 灌浆每个注浆点从 RM250 起。",
+      metaDescription: "PU 注浆每个注浆点从 RM250 起。请在书面报价中确认渗漏评估、施工通道、建议工作及后续检查。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪 PU 灌浆封堵",
-      lead: "PU 灌浆适合那种指得出来的渗漏：一条正在过水的裂缝。树脂以压力注入，遇水膨胀，从内部把裂缝填满。",
-      suitableFor: [
-        "混凝土楼板、梁或墙体上正在渗水的裂缝。",
-        "浴室或平屋顶下方的天花渗漏，且裂缝位置可辨识。",
-        "不方便打掉上层地面的情况。",
-      ],
-      includes: [
-        "定位裂缝并设置灌浆咀",
-        "加压注入聚氨酯树脂",
-        "拆除灌浆咀并修补注浆孔",
-        "观察确认渗漏已止住",
-      ],
-      excludes: [
-        "受损天花或墙面的重新批荡与油漆",
-        "上方区域的整体防水膜施工",
-        "裂缝涉及结构安全时的结构补强",
-      ],
-      costFactors: [
-        { title: "裂缝长度与数量", description: "单一短裂缝是一个价；数条各自独立的裂缝各需自己的一排灌浆咀。" },
-        { title: "背后的水压", description: "持续水头下的裂缝比缓慢渗水耗用更多树脂。" },
-        { title: "施工条件", description: "在狭窄天花夹层内仰头作业，比可直接触及的墙面慢。" },
-      ],
-      materials: [
-        { title: "聚氨酯灌浆树脂", description: "遇水膨胀，从内部填满裂缝，而不是在表面盖过去。" },
-        { title: "灌浆咀", description: "沿裂缝间隔设置，让树脂能被推进整个深度。" },
-      ],
-      process: [
-        { title: "确认活动裂缝", description: "我们确认真正在过水的是哪一条，而不只是哪一条看得见。" },
-        { title: "设置灌浆咀", description: "沿裂缝间隔钻孔并装上灌浆咀。" },
-        { title: "灌注", description: "加压注入树脂，直到它沿裂缝走通整段。" },
-        { title: "拆除与修补", description: "取下灌浆咀，把注浆孔修补齐平。" },
-        { title: "观察", description: "树脂固化后复查该区域，确认渗漏已止。" },
-      ],
+      lead: "经评估后，PU 注浆可考虑用于合适的渗漏路径。方法、出入及注浆点数量取决于原因和现场状况；请在书面报价中确认工作范围。",
+      suitableFor: ["经适当专业人员评估后认为适合注浆的渗漏路径。","选择方法前请讨论结构疑虑、安全作业通道、其他潮湿来源及替代方案。"],
+      includes: ["确认渗漏评估及建议方法","确认施工通道、注浆点及材料","确认修补、后续检查及费用"],
+      excludes: ["确认是否包括干燥、天花维修或油漆","确认是否包括其他防水或结构工程"],
+      costFactors: [{"title":"注浆点","description":"起价按每个注浆点计算。数量及位置须经评估和报价。"},{"title":"状况与材料","description":"拟议系统、渗漏状况及材料可能影响报价。"},{"title":"施工通道","description":"安全作业通道及现场情况可能影响工作及费用。"}],
+      materials: [{"title":"注浆系统","description":"树脂和设备取决于现场及所选系统；请与专业人员讨论产品适用性及安全。"}],
+      process: [{"title":"评估","description":"请适当专业人员评估渗漏路径、状况及任何结构疑虑。"},{"title":"确认工作","description":"请书面确认方法、施工通道、注浆点数量、材料、复原及费用。"},{"title":"实施约定工作","description":"专业人员根据评估情况选择并实施合适方法。"},{"title":"讨论后续","description":"请确认观察、限制及后续安排；不能保证止住所有渗漏。"}],
       faqs: [
         { question: "PU 灌浆是永久性的吗？", answer: "PU 灌浆可能适合处理特定的漏水路径，具体取决于原因和现场状况。它不能让整块楼板防水，也不能保证永久有效。请先检查漏水源头，并与适当的专业人员讨论维修方案和后续检查。" },
-        { question: "要打掉我的地板才能做吗？", answer: "不用，这也是大家选它的主因。灌浆是从渗漏那一侧施作，通常是下方天花，所以上方已完成的地面保持完整。当渗漏位于贴砖浴室地板下方时，这一点尤其重要。" },
-        { question: "这和在上面做防水有什么不同？", answer: "灌浆是从内部封堵某一条特定裂缝；防水膜是从上方保护整个面。灌浆适合明确、正在渗漏的点。若楼板已普遍劣化，或该区域本来就要重新贴砖，整体防水系统更合适。" },
-        { question: "灌浆后天花上的水渍会不见吗？", answer: "不会。灌浆止住的是水，不会消除它留下的痕迹。等该区域彻底干透后，天花可以先上封渍底漆再重新油漆，这部分会另行以油漆工程报价。" },
+        { question: "要打掉我的地板才能做吗？", answer: "施工通道取决于渗漏位置和建议方法。某些情况可能从受影响一侧注浆，但评估前不能排除地面或其他开口。请在报价中确认开口及复原。" },
+        { question: "这和在上面做防水有什么不同？", answer: "注浆与表面防水处理不同情况。合适方法取决于渗漏来源、基面及系统；选择维修前请合资格专业人员评估现场。" },
+        { question: "灌浆后天花上的水渍会不见吗？", answer: "注浆不会消除已有水渍，也不保证所有潮湿来源均已解决。请在报价中另行确认后续检查及任何干燥、天花维修或油漆。" },
       ],
     },
   },
@@ -267,7 +149,7 @@ export const waterproofingSubServices: SubServiceDefinition[] = [
     en: {
       name: "Flat Roof Waterproofing",
       h1: "Flat Roof Waterproofing in Kuala Lumpur & Selangor",
-      metaDescription: "Membrane waterproofing for flat concrete roofs and rooftop slabs in Kuala Lumpur & Selangor, including surface preparation and coving. Flat roof waterproofing from RM9 per sqft.",
+      metaDescription: "Flat roof waterproofing from RM9 per sqft. Confirm the system, preparation, drainage work and testing in the written quotation.",
       title: "Renovix Home Services | Flat Roof Waterproofing in KL & Selangor",
       lead: "On a flat roof in the Klang Valley, the membrane is doing a hard job: standing water after a downpour, then intense UV once the sun returns. Preparation and detailing at the edges decide how long it lasts.",
       suitableFor: [
@@ -304,15 +186,15 @@ export const waterproofingSubServices: SubServiceDefinition[] = [
       ],
       faqs: [
         { question: "Why do flat roof membranes fail so often here?", answer: "Two reasons specific to our climate. Standing water after heavy rain sits on any low spot, and then UV exposure degrades the surface once the sun is back. Most failures we see are at edges and outlets rather than in the open field — which is why detailing is where the value is." },
-        { question: "Does the water need to drain away completely?", answer: "Ideally yes. A membrane will tolerate occasional ponding, but a permanent puddle shortens its life significantly. If your slab has a low spot that never dries, correcting the fall with a screed before waterproofing is worth discussing, even though it adds cost." },
-        { question: "Can you waterproof over the existing membrane?", answer: "Only if the existing layer is sound and compatible. If it is blistering, lifting or of unknown type, applying over it means the new system is only as good as the old bond underneath. In that case removal first is the honest recommendation." },
+        { question: "Does the water need to drain away completely?", answer: "Drainage and ponding should be assessed for the selected system. Discuss any drainage or slope correction, the manufacturer’s requirements and associated costs in the written quotation." },
+        { question: "Can you waterproof over the existing membrane?", answer: "Whether an existing membrane can remain depends on inspection, compatibility and the proposed system. Confirm preparation or removal in the written quotation." },
         { question: "How long before I can use the roof again?", answer: "The membrane needs to cure before it is walked on or loaded, and the time depends on the system and the weather. We will tell you the specific curing period for your job, and we would rather delay a day than have a fresh membrane damaged." },
       ],
     },
     ms: {
       name: "Kalis Air Bumbung Rata",
       h1: "Kalis Air Bumbung Rata di Kuala Lumpur & Selangor",
-      metaDescription: "Kalis air membran untuk bumbung konkrit rata dan papak atas bumbung di Kuala Lumpur & Selangor, termasuk penyediaan permukaan dan coving. Dari RM9 sekaki persegi.",
+      metaDescription: "Kalis air bumbung rata dari RM9 setiap kaki persegi. Sahkan sistem, penyediaan, kerja saliran dan ujian dalam sebut harga bertulis.",
       title: "Renovix Home Services | Kalis Air Bumbung Rata di KL & Selangor",
       lead: "Di bumbung rata Lembah Klang, membran melakukan kerja berat: air bertakung selepas hujan lebat, kemudian UV kuat sebaik matahari kembali. Penyediaan dan perincian di tepi menentukan berapa lama ia bertahan.",
       suitableFor: [
@@ -349,15 +231,15 @@ export const waterproofingSubServices: SubServiceDefinition[] = [
       ],
       faqs: [
         { question: "Kenapa membran bumbung rata kerap gagal di sini?", answer: "Dua sebab khusus iklim kita. Air bertakung selepas hujan lebat duduk pada mana-mana bahagian rendah, kemudian pendedahan UV merosakkan permukaan sebaik matahari kembali. Kebanyakan kegagalan yang kami lihat berada di tepi dan saluran keluar, bukan di tengah — sebab itulah perincian ialah tempat nilainya." },
-        { question: "Perlukah air mengalir keluar sepenuhnya?", answer: "Sebaiknya ya. Membran boleh bertolak ansur dengan takungan sekali-sekala, tetapi lopak kekal memendekkan hayatnya dengan ketara. Jika papak anda ada bahagian rendah yang tidak pernah kering, membetulkan kecerunan dengan screed sebelum kalis air berbaloi dibincangkan, walaupun ia menambah kos." },
-        { question: "Bolehkah anda kalis air atas membran sedia ada?", answer: "Hanya jika lapisan sedia ada kukuh dan serasi. Jika ia melepuh, terangkat atau tidak diketahui jenisnya, menyapu di atasnya bermakna sistem baharu hanya sebaik ikatan lama di bawahnya. Dalam kes itu, menanggalkan dahulu ialah saranan jujur." },
+        { question: "Perlukah air mengalir keluar sepenuhnya?", answer: "Saliran dan air bertakung perlu dinilai untuk sistem yang dipilih. Bincangkan pembetulan saliran atau kecerunan, keperluan pengeluar dan kos dalam sebut harga bertulis." },
+        { question: "Bolehkah anda kalis air atas membran sedia ada?", answer: "Sama ada membran sedia ada boleh dikekalkan bergantung pada pemeriksaan, keserasian dan sistem yang dicadangkan. Sahkan penyediaan atau pembuangan dalam sebut harga bertulis." },
         { question: "Berapa lama sebelum saya boleh guna bumbung semula?", answer: "Membran perlu mengeras sebelum dipijak atau dibebani, dan masanya bergantung pada sistem dan cuaca. Kami akan memberitahu tempoh pengerasan khusus untuk kerja anda, dan kami lebih rela tertangguh sehari daripada membran baharu rosak." },
       ],
     },
     zh: {
       name: "平屋顶防水",
       h1: "吉隆坡与雪兰莪平屋顶防水",
-      metaDescription: "为吉隆坡与雪兰莪的平顶混凝土屋面与天台楼板施作防水膜，含表面处理与阴角加强。平屋顶防水每平方尺从 RM9 起。",
+      metaDescription: "平屋顶防水每平方英尺从 RM9 起。请在书面报价中确认系统、基面处理、排水工程及测试。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪平屋顶防水",
       lead: "在巴生谷的平屋顶上，防水膜的工作并不轻松：暴雨后积水，太阳一出又是强烈紫外线。基层处理与边缘细部，决定了它能撑多久。",
       suitableFor: [
@@ -394,8 +276,8 @@ export const waterproofingSubServices: SubServiceDefinition[] = [
       ],
       faqs: [
         { question: "为什么这里的平屋顶防水层特别容易失效？", answer: "有两个跟我们气候直接相关的原因。大雨后积水会滞留在任何低洼处，太阳一回来紫外线又开始劣化表层。我们看到的失效多半发生在边缘与排水口，而不是中间大面——所以真正的价值在细部处理。" },
-        { question: "水一定要能完全排掉吗？", answer: "最好是。防水膜能容忍偶发积水，但长期不干的水洼会明显缩短寿命。若您的楼板有个永远不干的低洼处，在做防水前先用找平层修正坡度是值得讨论的，尽管会增加费用。" },
-        { question: "能直接盖在现有防水层上面吗？", answer: "只有在旧层完好且材料相容时才可以。若它起泡、翘边或材质不明，盖上去等于新系统的寿命取决于底下那层旧粘结。这种情况下，先铲除才是诚实的建议。" },
+        { question: "水一定要能完全排掉吗？", answer: "应根据所选系统评估排水和积水情况。请在书面报价中讨论排水或坡度调整、制造商要求及相关费用。" },
+        { question: "能直接盖在现有防水层上面吗？", answer: "能否保留现有防水层取决于检查结果、相容性和建议系统。请在书面报价中确认基面处理或拆除。" },
         { question: "多久之后可以再上屋顶使用？", answer: "防水膜需要养护到位才能踩踏或承载，时间视材料系统与天气而定。我们会告知您这次工程的具体养护期；我们宁可多等一天，也不愿新做的防水层被踩坏。" },
       ],
     },

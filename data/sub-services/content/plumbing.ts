@@ -11,10 +11,10 @@ export const plumbingSubServices: SubServiceDefinition[] = [
       name: "Visible Pipe Leak Repair",
       h1: "Visible Pipe Leak Repair in Kuala Lumpur & Selangor",
       metaDescription:
-        "Repair an accessible leaking pipe (PVC, ABS or copper) in Kuala Lumpur & Selangor, up to one metre, sealed and water-tested. Visible pipe leak repair from RM280/job. Free quote.",
+        "Accessible pipe leak repair starts from RM280 per job. Confirm assessment, pipe materials, testing and reinstatement in the written quotation.",
       title: "Renovix Home Services | Visible Pipe Leak Repair in KL & Selangor",
       lead:
-        "An accessible pipe leak — a dripping joint, a weeping pipe or a small spray under a sink — can be repaired directly at the source without hacking walls, if the damaged section is reachable.",
+        "An accessible pipe leak may be repairable without opening a wall, depending on the location and condition. Confirm the proposed work, materials and any reinstatement in the written quotation.",
       suitableFor: [
         "A visible leak on an exposed pipe run under a sink, toilet or appliance.",
         "Leaking joints or pinholes on PVC, ABS or copper pipe you can see.",
@@ -22,7 +22,7 @@ export const plumbingSubServices: SubServiceDefinition[] = [
       ],
       includes: [
         "Tracing the leak to its exact source",
-        "Repairing or replacing the affected pipe section (up to one metre)",
+        "Confirm the length and extent of pipe repair or replacement",
         "Sealing the joint and re-testing with water",
       ],
       excludes: [
@@ -59,19 +59,19 @@ export const plumbingSubServices: SubServiceDefinition[] = [
         { title: "Water test", description: "We run water through and confirm the joint holds before finishing." },
       ],
       faqs: [
-        { question: "Can every pipe leak be fixed without hacking walls?", answer: "If the leak is on an accessible section, yes. Leaks inside a wall or floor need concealed-leak repair, which involves opening the surface." },
-        { question: "Do you replace the whole pipe?", answer: "Usually only the damaged section is replaced and joined; replacing a full run is only needed if the pipe is badly corroded." },
-        { question: "How quickly can a visible leak be repaired?", answer: "A straightforward visible leak is typically repaired within a few hours in a single visit." },
+        { question: "Can every pipe leak be fixed without hacking walls?", answer: "Not always. The source, access and pipe condition require assessment; confirm whether opening walls or floors is needed and the associated work in the quotation." },
+        { question: "Do you replace the whole pipe?", answer: "Repairing a section or replacing a longer run depends on the pipe condition and findings. Confirm the proposed work and materials in the quotation." },
+        { question: "How quickly can a visible leak be repaired?", answer: "Timing depends on access, pipe condition and materials. Ask for an estimated schedule after assessment." },
       ],
     },
     ms: {
       name: "Pembaikan Paip Bocor Kelihatan",
       h1: "Pembaikan Paip Bocor Kelihatan di Kuala Lumpur & Selangor",
       metaDescription:
-        "Baiki paip bocor yang mudah diakses (PVC, ABS atau kuprum) di Kuala Lumpur & Selangor, sehingga satu meter, dimeterai dan diuji air. Bermula dari RM280/kerja.",
+        "Pembaikan paip bocor yang boleh diakses bermula dari RM280 setiap kerja. Sahkan penilaian, bahan paip, ujian dan pemulihan dalam sebut harga bertulis.",
       title: "Renovix Home Services | Pembaikan Paip Bocor di KL & Selangor",
       lead:
-        "Kebocoran paip yang kelihatan — sendi menitis, paip berair atau semburan kecil di bawah sinki — boleh dibaiki terus di punca tanpa memecah dinding, jika bahagian rosak itu mudah dicapai.",
+        "Paip bocor yang boleh diakses mungkin dapat dibaiki tanpa membuka dinding, bergantung pada lokasi dan keadaannya. Sahkan kerja, bahan dan pemulihan dalam sebut harga bertulis.",
       suitableFor: [
         "Kebocoran kelihatan pada paip terdedah di bawah sinki, tandas atau perkakas.",
         "Sendi bocor atau lubang halus pada paip PVC, ABS atau kuprum yang anda nampak.",
@@ -79,7 +79,7 @@ export const plumbingSubServices: SubServiceDefinition[] = [
       ],
       includes: [
         "Mengesan punca kebocoran dengan tepat",
-        "Membaiki atau mengganti bahagian paip terjejas (sehingga satu meter)",
+        "Sahkan panjang dan skop pembaikan atau penggantian paip",
         "Mengedar sendi dan menguji semula dengan air",
       ],
       excludes: [
@@ -92,19 +92,19 @@ export const plumbingSubServices: SubServiceDefinition[] = [
         { title: "Skop kerosakan", description: "Bahagian pendek lebih murah; paip lebih panjang atau kelengkapan karat mengambil masa." },
       ],
       faqs: [
-        { question: "Boleh semua kebocoran paip dibaiki tanpa pecah dinding?", answer: "Jika bocor pada bahagian yang boleh diakses, ya. Kebocoran dalam dinding memerlukan pembaikan tersembunyi." },
-        { question: "Adakah anda ganti keseluruhan paip?", answer: "Biasanya hanya bahagian rosak diganti; ganti keseluruhan hanya jika paip sangat berkarat." },
-        { question: "Berapa cepat kebocoran kelihatan dibaiki?", answer: "Biasanya dalam beberapa jam dalam satu lawatan." },
+        { question: "Boleh semua kebocoran paip dibaiki tanpa pecah dinding?", answer: "Tidak semestinya. Punca, akses dan keadaan paip perlu dinilai; sahkan sama ada dinding atau lantai perlu dibuka dan kerja berkaitan dalam sebut harga." },
+        { question: "Adakah anda ganti keseluruhan paip?", answer: "Pembaikan satu bahagian atau penggantian lebih panjang bergantung pada keadaan paip dan hasil penilaian. Sahkan kerja dan bahan dalam sebut harga." },
+        { question: "Berapa cepat kebocoran kelihatan dibaiki?", answer: "Tempoh bergantung pada akses, keadaan paip dan bahan. Minta anggaran jadual selepas penilaian." },
       ],
     },
     zh: {
       name: "明漏水管的维修",
       h1: "吉隆坡与雪兰莪明漏水管的维修",
       metaDescription:
-        "在吉隆坡与雪兰莪维修可接触的漏水管道（PVC、ABS 或铜管），最长一米，密封并通水测试。明漏水管维修每项从 RM280 起。免费报价。",
+        "可接触水管漏水维修每项从 RM280 起。请在书面报价中确认评估、管材、测试及复原。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪明漏水管维修",
       lead:
-        "明漏水管——水槽下渗水的接口、渗水管道或细小喷水——只要受损段可接触，便可直接在源头修复，无需凿墙。",
+        "可接触的漏水管道可能无需开墙即可维修，但取决于位置和状况。请在书面报价中确认建议施工、材料及复原。",
       suitableFor: [
         "水槽、马桶或电器下方暴露管道出现可见渗漏。",
         "可见的 PVC、ABS 或铜管接口漏水或针孔渗水。",
@@ -112,7 +112,7 @@ export const plumbingSubServices: SubServiceDefinition[] = [
       ],
       includes: [
         "精确定位漏水的源头",
-        "维修或更换受影响的管段（最长一米）",
+        "确认水管维修或更换的长度与范围",
         "密封接口并通水复测",
       ],
       excludes: [
@@ -125,9 +125,9 @@ export const plumbingSubServices: SubServiceDefinition[] = [
         { title: "损坏范围", description: "短管段花费较低；较长的管段或生锈接件需时更多。" },
       ],
       faqs: [
-        { question: "所有水管漏水都能不凿墙修复吗？", answer: "只要漏水位于可接触管段，就可以。墙内或地面下的渗漏需隐蔽漏水维修，需打开表面。" },
-        { question: "你们会更换整条管道吗？", answer: "通常只更换并接好受损段；仅在管道严重锈蚀时才需更换整段。" },
-        { question: "明漏能多快修好？", answer: "简单的明漏通常在单次上门几小时内完成。" },
+        { question: "所有水管漏水都能不凿墙修复吗？", answer: "不一定。须评估来源、出入条件及水管状况；请在报价中确认是否需要打开墙壁或地板及相关工作。" },
+        { question: "你们会更换整条管道吗？", answer: "维修部分管道还是更换较长管段取决于管道状况和评估结果。请在报价中确认施工和材料。" },
+        { question: "明漏能多快修好？", answer: "时间取决于出入条件、管道状况及材料。请在评估后询问预计时间。" },
       ],
     },
   },
@@ -243,7 +243,7 @@ export const plumbingSubServices: SubServiceDefinition[] = [
     en: {
       name: "Concealed & In-Wall Leak Repair",
       h1: "Concealed & In-Wall Leak Repair in Kuala Lumpur & Selangor",
-      metaDescription: "Hidden pipe leaks inside walls and floors traced and repaired in Kuala Lumpur & Selangor, including opening up, repair and basic skim. Concealed leak repair from RM550 per job.",
+      metaDescription: "Concealed pipe leak repair from RM550 per job. Confirm investigation, access, repair and reinstatement in the written quotation.",
       title: "Renovix Home Services | Concealed & In-Wall Leak Repair",
       lead: "A concealed leak shows itself as a damp patch, a rising water bill or a musty smell long before you ever see water — which is why finding it accurately matters more than the repair itself.",
       suitableFor: [
@@ -275,15 +275,15 @@ export const plumbingSubServices: SubServiceDefinition[] = [
       ],
       faqs: [
         { question: "How do you find a leak inside a wall without breaking it open?", answer: "We work from the evidence first — the pattern of damp, which fittings are upstream, and pressure behaviour when isolated sections are shut off. That usually narrows it to a small area. The aim is to open one small section rather than chase a leak across a wall." },
-        { question: "Will my bathroom be left with a hole in the wall?", answer: "No. Basic skim to make the opened area good is part of the job, so you get back a sound, paintable surface. What is not included is retiling or repainting the whole room, since matching existing tiles is a separate scope." },
-        { question: "Why is a concealed leak so much more than a visible one?", answer: "Because most of the work is not the repair. Tracing it accurately, opening the wall or floor, and then making the area good again are all labour that a visible leak under a sink simply does not need." },
+        { question: "Will my bathroom be left with a hole in the wall?", answer: "If access openings are needed, discuss the repair and reinstatement before work. Confirm whether skim, tile replacement or repainting is included in the written quotation." },
+        { question: "Why is a concealed leak so much more than a visible one?", answer: "The cost depends on locating the cause, access, pipe condition and any reinstatement. Compare written quotations for the actual work rather than assuming a fixed difference." },
         { question: "My water bill went up but I see no damp. Could it still be a leak?", answer: "Yes, and it is worth checking. A leak into a soil void or an external drain can run for a long time with no visible sign inside. A meter test with everything shut off will usually confirm whether water is still moving." },
       ],
     },
     ms: {
       name: "Pembaikan Kebocoran Tersembunyi & Dalam Dinding",
       h1: "Pembaikan Kebocoran Tersembunyi & Dalam Dinding di Kuala Lumpur & Selangor",
-      metaDescription: "Kebocoran paip tersembunyi dalam dinding dan lantai dijejaki dan dibaiki di Kuala Lumpur & Selangor, termasuk pembukaan, pembaikan dan skim asas. Dari RM550 sekerja.",
+      metaDescription: "Pembaikan kebocoran paip tersembunyi dari RM550 setiap kerja. Sahkan penyiasatan, akses, pembaikan dan pemulihan dalam sebut harga bertulis.",
       title: "Renovix Home Services | Pembaikan Kebocoran Tersembunyi",
       lead: "Kebocoran tersembunyi menunjukkan diri sebagai tompok lembap, bil air meningkat atau bau hapak jauh sebelum anda nampak air — sebab itulah mencarinya dengan tepat lebih penting daripada pembaikan itu sendiri.",
       suitableFor: [
@@ -315,15 +315,15 @@ export const plumbingSubServices: SubServiceDefinition[] = [
       ],
       faqs: [
         { question: "Bagaimana anda mencari kebocoran dalam dinding tanpa memecahkannya?", answer: "Kami bekerja daripada bukti dahulu — corak lembapan, kelengkapan mana di hulu, dan kelakuan tekanan apabila bahagian tertentu ditutup. Itu biasanya mempersempitkannya ke kawasan kecil. Matlamatnya membuka satu bahagian kecil, bukan mengejar kebocoran merentasi dinding." },
-        { question: "Adakah bilik air saya ditinggalkan berlubang?", answer: "Tidak. Skim asas untuk memulihkan kawasan yang dibuka termasuk dalam kerja, jadi anda mendapat permukaan kukuh yang boleh dicat. Yang tidak termasuk ialah penjubinan atau cat semula keseluruhan bilik, kerana memadankan jubin sedia ada ialah skop berasingan." },
-        { question: "Kenapa kebocoran tersembunyi jauh lebih mahal daripada yang kelihatan?", answer: "Kerana kebanyakan kerja bukan pembaikan itu. Menjejakinya dengan tepat, membuka dinding atau lantai, dan kemudian memulihkan kawasan itu semuanya kerja yang kebocoran kelihatan di bawah sinki tidak perlukan." },
+        { question: "Adakah bilik air saya ditinggalkan berlubang?", answer: "Jika bukaan diperlukan, bincangkan pembaikan dan pemulihan sebelum kerja. Sahkan sama ada skim, penggantian jubin atau cat semula termasuk dalam sebut harga bertulis." },
+        { question: "Kenapa kebocoran tersembunyi jauh lebih mahal daripada yang kelihatan?", answer: "Kos bergantung pada pencarian punca, akses, keadaan paip dan pemulihan. Bandingkan sebut harga bertulis bagi kerja sebenar tanpa menganggap perbezaan tetap." },
         { question: "Bil air saya naik tetapi saya tidak nampak lembap. Bolehkah ia masih kebocoran?", answer: "Boleh, dan berbaloi diperiksa. Kebocoran ke dalam rongga tanah atau longkang luar boleh berjalan lama tanpa tanda kelihatan di dalam. Ujian meter dengan semuanya ditutup biasanya mengesahkan sama ada air masih bergerak." },
       ],
     },
     zh: {
       name: "隐蔽与墙内渗漏维修",
       h1: "吉隆坡与雪兰莪隐蔽与墙内渗漏维修",
-      metaDescription: "在吉隆坡与雪兰莪追查并修复墙体与地板内的隐蔽水管渗漏，含开孔、维修与基本批荡修补。隐蔽渗漏维修每次从 RM550 起。",
+      metaDescription: "隐蔽水管渗漏维修每项从 RM550 起。请在书面报价中确认调查、开口、维修及复原。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪隐蔽渗漏维修",
       lead: "隐蔽渗漏往往在您看到水之前，就先以潮湿痕迹、水费上升或霉味的形式出现——正因如此，准确找到它比维修本身更重要。",
       suitableFor: [
@@ -355,8 +355,8 @@ export const plumbingSubServices: SubServiceDefinition[] = [
       ],
       faqs: [
         { question: "不砸开墙，你们怎么找到墙内的渗漏？", answer: "我们先从证据入手——潮湿的分布形态、上游有哪些配件，以及关闭个别管段时的水压反应。这通常能把范围缩到很小。目标是只开一小块，而不是沿着整面墙追。" },
-        { question: "我的浴室会被留下一个洞吗？", answer: "不会。以基本批荡修复开孔区域包含在工程内，您拿回的是可以上漆的完好表面。不含的是整间房的重新贴砖或油漆，因为要配到现有瓷砖属于另一项工程范围。" },
-        { question: "隐蔽渗漏为什么比明管渗漏贵这么多？", answer: "因为大部分工作并不是那个修补动作。精准追查、打开墙体或地板，再把区域修复回去，这些都是水槽下的明管渗漏根本不需要的人工。" },
+        { question: "我的浴室会被留下一个洞吗？", answer: "如需开口，请在施工前讨论维修和复原，并在书面报价中确认是否包含批荡、换砖或补漆。" },
+        { question: "隐蔽渗漏为什么比明管渗漏贵这么多？", answer: "费用取决于查找原因、出入条件、水管状况和复原工作。请比较实际施工的书面报价，不要预设固定差额。" },
         { question: "水费上升但我看不到潮湿，还可能是渗漏吗？", answer: "可能，而且值得查。漏进土壤空隙或外部排水的水，可以持续很久而室内毫无迹象。把所有用水关掉后做水表测试，通常就能确认水是否仍在流动。" },
       ],
     },
@@ -370,7 +370,7 @@ export const plumbingSubServices: SubServiceDefinition[] = [
     en: {
       name: "Tap & Faucet Replacement",
       h1: "Tap & Faucet Replacement in Kuala Lumpur & Selangor",
-      metaDescription: "Basin, kitchen and mixer tap replacement in Kuala Lumpur & Selangor — labour plus basic fittings, old tap removed and new one water-tested. Tap replacement from RM250 per unit.",
+      metaDescription: "Tap replacement starts from RM250 per unit. Confirm tap supply, fittings, labour, testing and any additional work in the written quotation.",
       title: "Renovix Home Services | Tap & Faucet Replacement in KL & Selangor",
       lead: "Replacing a tap is straightforward when the connections underneath are sound — most of the difficulty comes from corroded fittings and awkward access under a basin, not the tap itself.",
       suitableFor: [
@@ -405,16 +405,16 @@ export const plumbingSubServices: SubServiceDefinition[] = [
         { title: "Pressure test", description: "We restore supply and check every joint for leaks before finishing." },
       ],
       faqs: [
-        { question: "Do you supply the tap or should I buy it?", answer: "Either works. Many customers pick their own tap for the finish and style, and we fit and test it. If you would rather we source it, tell us the type and we will quote the unit separately from the labour." },
-        { question: "My tap drips even after a new washer. Does it need replacing?", answer: "Often yes. Once the seat inside the body is worn or scaled, a new washer no longer seals against it, and you end up replacing washers repeatedly. At that point a new tap usually costs less than the repeated call-outs." },
-        { question: "Can you fit a mixer tap where I currently have two separate taps?", answer: "Sometimes, but not always — it depends on the hole spacing in the basin and whether both supplies are at usable pressure. Send a photo of the basin from above and underneath and we can tell you before you buy anything." },
+        { question: "Do you supply the tap or should I buy it?", answer: "Discuss whether you or the contractor will supply the tap. Confirm compatibility, fittings, labour and charges in the written quotation." },
+        { question: "My tap drips even after a new washer. Does it need replacing?", answer: "A drip can have several causes. An assessment can determine whether repair or replacement is appropriate; confirm the work and cost before proceeding." },
+        { question: "Can you fit a mixer tap where I currently have two separate taps?", answer: "Compatibility depends on the basin, fittings and water supply. Photos can help initial discussion, but confirm suitability after assessment before purchasing." },
         { question: "How long does a tap replacement take?", answer: "A straightforward swap is usually quick. What extends it is corrosion: connectors that have seized onto the pipe have to be freed carefully rather than forced, because a snapped connector turns a simple job into a pipe repair." },
       ],
     },
     ms: {
       name: "Penggantian Paip Air & Pili",
       h1: "Penggantian Paip Air & Pili di Kuala Lumpur & Selangor",
-      metaDescription: "Penggantian pili besen, dapur dan mixer di Kuala Lumpur & Selangor — upah dan pemasangan asas, pili lama ditanggalkan dan yang baharu diuji. Dari RM250 seunit.",
+      metaDescription: "Penggantian pili bermula dari RM250 setiap unit. Sahkan bekalan pili, kelengkapan, tenaga kerja, ujian dan kerja tambahan dalam sebut harga bertulis.",
       title: "Renovix Home Services | Penggantian Paip Air & Pili",
       lead: "Menggantikan pili adalah mudah apabila sambungan di bawahnya masih kukuh — kebanyakan kesukaran datang daripada penyambung berkarat dan akses sempit di bawah besen, bukan pili itu sendiri.",
       suitableFor: [
@@ -449,16 +449,16 @@ export const plumbingSubServices: SubServiceDefinition[] = [
         { title: "Ujian tekanan", description: "Kami memulihkan bekalan dan memeriksa setiap sambungan untuk kebocoran sebelum selesai." },
       ],
       faqs: [
-        { question: "Adakah anda membekalkan pili atau perlu saya beli?", answer: "Kedua-duanya boleh. Ramai pelanggan memilih pili sendiri untuk kemasan dan gaya, dan kami pasang serta uji. Jika anda mahu kami mendapatkannya, beritahu jenisnya dan kami sebut harga unit itu berasingan daripada upah." },
-        { question: "Pili saya menitis walaupun washer baharu. Perlukah diganti?", answer: "Selalunya ya. Setelah dudukan di dalam badan pili haus atau berkerak, washer baharu tidak lagi menutup rapat, dan anda akhirnya menukar washer berulang kali. Pada tahap itu pili baharu biasanya lebih murah daripada panggilan berulang." },
-        { question: "Bolehkah anda pasang pili mixer di tempat saya ada dua pili berasingan?", answer: "Kadangkala, tetapi tidak selalu — ia bergantung pada jarak lubang pada besen dan sama ada kedua-dua bekalan pada tekanan yang boleh digunakan. Hantar foto besen dari atas dan bawah dan kami boleh beritahu sebelum anda membeli apa-apa." },
+        { question: "Adakah anda membekalkan pili atau perlu saya beli?", answer: "Bincangkan sama ada anda atau kontraktor membekalkan pili. Sahkan keserasian, kelengkapan, tenaga kerja dan caj dalam sebut harga bertulis." },
+        { question: "Pili saya menitis walaupun washer baharu. Perlukah diganti?", answer: "Pili menitis boleh mempunyai beberapa punca. Penilaian dapat menentukan sama ada pembaikan atau penggantian sesuai; sahkan kerja dan kos sebelum meneruskan." },
+        { question: "Bolehkah anda pasang pili mixer di tempat saya ada dua pili berasingan?", answer: "Keserasian bergantung pada besen, kelengkapan dan bekalan air. Foto boleh membantu perbincangan awal, tetapi sahkan kesesuaian selepas penilaian sebelum membeli." },
         { question: "Berapa lama penggantian pili mengambil masa?", answer: "Penukaran mudah biasanya cepat. Yang memanjangkannya ialah karat: penyambung yang tersekat pada paip perlu dibebaskan dengan berhati-hati dan bukan dipaksa, kerana penyambung patah menukar kerja mudah menjadi pembaikan paip." },
       ],
     },
     zh: {
       name: "水龙头更换",
       h1: "吉隆坡与雪兰莪水龙头更换",
-      metaDescription: "吉隆坡与雪兰莪的面盆、厨房与混水龙头更换——含工资与基本配件，拆除旧龙头并对新龙头做通水测试。每个从 RM250 起。",
+      metaDescription: "水龙头更换每个从 RM250 起。请在书面报价中确认龙头供应、配件、人工、测试及额外工作。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪水龙头更换",
       lead: "只要下方的接头仍然完好，换水龙头就很直接——多数麻烦来自锈死的接头与面盆下方的狭窄空间，而不是龙头本身。",
       suitableFor: [
@@ -493,9 +493,9 @@ export const plumbingSubServices: SubServiceDefinition[] = [
         { title: "加压测试", description: "恢复供水并逐一检查每个接点，确认不漏才收工。" },
       ],
       faqs: [
-        { question: "龙头是你们提供还是我自己买？", answer: "都可以。许多客户会自行挑选龙头以配合款式与表面处理，我们负责安装与测试。若希望由我们代购，请告知类型，我们会把配件与工资分开报价。" },
-        { question: "换了新垫片还是滴水，需要整个换掉吗？", answer: "通常需要。一旦龙头本体内部的阀座磨损或结垢，新垫片就压不密，您只会不断重复换垫片。到那个阶段，换一个新龙头通常比反覆叫修便宜。" },
-        { question: "我现在是两个独立龙头，能改成混水龙头吗？", answer: "有时可以，但不一定——取决于面盆的孔距，以及两路供水的水压是否都够用。请从上方与下方各拍一张面盆照片给我们，在您采购之前我们就能给答案。" },
+        { question: "龙头是你们提供还是我自己买？", answer: "请讨论由您或承包商供应龙头，并在书面报价中确认相容性、配件、人工及费用。" },
+        { question: "换了新垫片还是滴水，需要整个换掉吗？", answer: "滴水可能有多种原因。评估后才能确定适合维修还是更换；请在施工前确认工作及费用。" },
+        { question: "我现在是两个独立龙头，能改成混水龙头吗？", answer: "相容性取决于面盆、配件和供水。照片有助于初步讨论，但购买前应在评估后确认是否适合。" },
         { question: "换一个水龙头要多久？", answer: "单纯更换通常很快。会拉长时间的是锈蚀：咬死在管上的接头必须小心松脱而不能硬来，因为一旦扭断，简单的更换就变成水管维修了。" },
       ],
     },
@@ -509,9 +509,9 @@ export const plumbingSubServices: SubServiceDefinition[] = [
     en: {
       name: "Toilet Flush & Mechanism Repair",
       h1: "Toilet Flush & Mechanism Repair in Kuala Lumpur & Selangor",
-      metaDescription: "Toilet flush, fill valve, flapper and base leak repair in Kuala Lumpur & Selangor. A running cistern wastes water continuously. Toilet repair from RM350 per job.",
+      metaDescription: "Toilet repair starts from RM350 per job. Confirm diagnosis, parts, access, repair and any reinstatement in the written quotation.",
       title: "Renovix Home Services | Toilet Flush & Mechanism Repair",
-      lead: "A toilet that runs continuously is one of the few faults that costs you money every hour it is left — the cistern refills silently and the water bill shows it long before you notice the sound.",
+      lead: "A running toilet or water around its base may have several causes. Have the issue assessed and confirm the proposed work, parts and charges in the written quotation.",
       suitableFor: [
         "A cistern that keeps running or refills by itself.",
         "A weak, partial or double flush.",
@@ -541,17 +541,17 @@ export const plumbingSubServices: SubServiceDefinition[] = [
       ],
       faqs: [
         { question: "How do I know if my toilet is running silently?", answer: "Put a few drops of food colouring in the cistern and do not flush. If colour appears in the pan within ten or fifteen minutes, water is passing the flush valve. It is a genuinely useful test and costs nothing." },
-        { question: "Is a running toilet worth fixing quickly?", answer: "Financially, usually yes. A continuously refilling cistern passes a surprising volume over a month, and it is one of the more common reasons for an unexplained water bill increase. It is also one of the cheaper plumbing faults to fix." },
-        { question: "Water is seeping at the base of the toilet. Is that the same repair?", answer: "Not quite. A leak at the base usually means the pan seal or the connection to the soil pipe, rather than the flush mechanism. It is still repairable, but it involves lifting the pan, so we would want to see it before quoting." },
-        { question: "Can you repair a concealed cistern behind a wall?", answer: "Usually yes, through the access panel that concealed cisterns are required to have. If your installation has been tiled over without an access panel, that changes the job considerably and we would discuss it with you first." },
+        { question: "Is a running toilet worth fixing quickly?", answer: "A continuously running toilet can waste water. Have the cause assessed and confirm repair options and charges in the quotation." },
+        { question: "Water is seeping at the base of the toilet. Is that the same repair?", answer: "Water at the base may have several sources. An assessment is needed to identify the cause and whether the pan needs to be lifted; confirm repair and reinstatement in the quotation." },
+        { question: "Can you repair a concealed cistern behind a wall?", answer: "Access and repair options for a concealed cistern depend on its design and condition. Confirm the inspection, any opening or reinstatement, parts and costs in the quotation." },
       ],
     },
     ms: {
       name: "Pembaikan Sistem Pam Tandas",
       h1: "Pembaikan Sistem Pam Tandas di Kuala Lumpur & Selangor",
-      metaDescription: "Pembaikan pam, injap pengisi, flapper dan kebocoran dasar tandas di Kuala Lumpur & Selangor. Tangki yang mengalir berterusan membazir air. Dari RM350 sekerja.",
+      metaDescription: "Pembaikan tandas bermula dari RM350 setiap kerja. Sahkan diagnosis, alat ganti, akses, pembaikan dan pemulihan dalam sebut harga bertulis.",
       title: "Renovix Home Services | Pembaikan Sistem Pam Tandas",
-      lead: "Tandas yang mengalir berterusan antara sedikit kerosakan yang merugikan anda setiap jam ia dibiarkan — tangki mengisi semula secara senyap dan bil air menunjukkannya jauh sebelum anda perasan bunyinya.",
+      lead: "Tandas yang mengalir atau air di sekeliling dasar boleh mempunyai beberapa punca. Dapatkan penilaian dan sahkan kerja, alat ganti dan caj dalam sebut harga bertulis.",
       suitableFor: [
         "Tangki yang terus mengalir atau mengisi sendiri.",
         "Pam yang lemah, separa atau berganda.",
@@ -581,17 +581,17 @@ export const plumbingSubServices: SubServiceDefinition[] = [
       ],
       faqs: [
         { question: "Bagaimana saya tahu tandas saya mengalir secara senyap?", answer: "Titiskan beberapa titik pewarna makanan ke dalam tangki dan jangan pam. Jika warna muncul dalam mangkuk dalam sepuluh atau lima belas minit, air sedang melepasi injap pam. Ia ujian yang benar-benar berguna dan tidak berkos." },
-        { question: "Berbaloikah membaiki tandas yang mengalir dengan cepat?", answer: "Dari segi kewangan, biasanya ya. Tangki yang mengisi berterusan melepaskan isipadu yang mengejutkan dalam sebulan, dan ia antara sebab paling biasa bil air naik tanpa penjelasan. Ia juga antara kerosakan paip yang lebih murah untuk dibaiki." },
-        { question: "Air meresap di dasar tandas. Adakah itu pembaikan sama?", answer: "Tidak sama. Kebocoran di dasar biasanya bermakna kedap mangkuk atau sambungan ke paip najis, bukan mekanisme pam. Ia masih boleh dibaiki, tetapi melibatkan mengangkat mangkuk, jadi kami mahu melihatnya sebelum menyebut harga." },
-        { question: "Bolehkah anda membaiki tangki tersembunyi di belakang dinding?", answer: "Biasanya boleh, melalui panel akses yang tangki tersembunyi wajib ada. Jika pemasangan anda telah dijubin tanpa panel akses, itu mengubah kerja dengan ketara dan kami akan membincangkannya dengan anda dahulu." },
+        { question: "Berbaloikah membaiki tandas yang mengalir dengan cepat?", answer: "Tandas yang mengalir berterusan boleh membazirkan air. Dapatkan penilaian punca dan sahkan pilihan serta caj pembaikan dalam sebut harga." },
+        { question: "Air meresap di dasar tandas. Adakah itu pembaikan sama?", answer: "Air di dasar boleh berasal daripada beberapa punca. Penilaian diperlukan untuk mengenal pasti punca dan sama ada mangkuk perlu diangkat; sahkan pembaikan dan pemulihan dalam sebut harga." },
+        { question: "Bolehkah anda membaiki tangki tersembunyi di belakang dinding?", answer: "Akses dan pilihan pembaikan tangki tersembunyi bergantung pada reka bentuk dan keadaannya. Sahkan pemeriksaan, bukaan atau pemulihan, alat ganti dan kos dalam sebut harga." },
       ],
     },
     zh: {
       name: "马桶冲水与配件维修",
       h1: "吉隆坡与雪兰莪马桶冲水与配件维修",
-      metaDescription: "吉隆坡与雪兰莪的马桶冲水、进水阀、密封盖与底座渗水维修。水箱持续进水会不断浪费水。马桶维修每次从 RM350 起。",
+      metaDescription: "马桶维修每项从 RM350 起。请在书面报价中确认诊断、零件、检修通道、维修及复原。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪马桶冲水维修",
-      lead: "持续流水的马桶，是少数每拖一小时就在花您钱的故障——水箱无声地不断补水，水费单会比您听见声音更早反映出来。",
+      lead: "马桶持续流水或底部积水可能有多种原因。请安排评估，并在书面报价中确认建议工作、零件及费用。",
       suitableFor: [
         "水箱一直流水或会自己补水。",
         "冲水无力、冲不干净或会连冲两次。",
@@ -621,9 +621,9 @@ export const plumbingSubServices: SubServiceDefinition[] = [
       ],
       faqs: [
         { question: "怎么知道我的马桶在无声漏水？", answer: "在水箱里滴几滴食用色素，先别冲水。若十到十五分钟内马桶里出现颜色，就表示水正越过排水阀。这个测试很实用，而且完全不用花钱。" },
-        { question: "马桶一直流水，值得赶快修吗？", answer: "从花费上看通常值得。持续补水的水箱一个月下来流掉的水量相当可观，也是水费莫名上升最常见的原因之一。而它同时属于比较便宜的水管故障。" },
-        { question: "马桶底座渗水，是同一项维修吗？", answer: "不太一样。底座渗水通常是马桶底部密封或与排污管的接口，而不是冲水机构。一样可以修，但需要把马桶抬起来，所以我们会希望先看过再报价。" },
-        { question: "墙里的隐藏式水箱能修吗？", answer: "通常可以，透过隐藏式水箱依规定必须预留的检修口进行。若您的安装被瓷砖封死、没有留检修口，那会大幅改变施工方式，我们会先与您讨论。" },
+        { question: "马桶一直流水，值得赶快修吗？", answer: "马桶持续流水可能浪费水。请评估原因，并在报价中确认维修方案和费用。" },
+        { question: "马桶底座渗水，是同一项维修吗？", answer: "底部积水可能有多种来源。须评估后才能确定原因及是否需要抬起马桶；请在报价中确认维修和复原。" },
+        { question: "墙里的隐藏式水箱能修吗？", answer: "隐藏式水箱的检修通道和维修选择取决于设计及状况。请在报价中确认检查、开口或复原、零件及费用。" },
       ],
     },
   },
@@ -636,9 +636,9 @@ export const plumbingSubServices: SubServiceDefinition[] = [
     en: {
       name: "Drain & Toilet Unblocking",
       h1: "Drain & Toilet Unblocking in Kuala Lumpur & Selangor",
-      metaDescription: "Blocked toilets, sinks and floor traps cleared in Kuala Lumpur & Selangor using manual tools and augers. Drain unblocking from RM750 per job. Free quote.",
+      metaDescription: "Drain unblocking starts from RM750 per job. Confirm the assessment, clearing method, access and any additional charges in the written quotation.",
       title: "Renovix Home Services | Drain & Toilet Unblocking",
-      lead: "Most household blockages are within reach of an auger — what matters is clearing it without damaging the pipe, and knowing when a repeat blockage means something structural.",
+      lead: "A blocked drain may have several causes and locations. An assessment helps determine a suitable clearing method and whether further investigation is needed.",
       suitableFor: [
         "A toilet, sink or floor trap draining slowly or not at all.",
         "Gurgling sounds or smells coming back up the drain.",
@@ -667,18 +667,18 @@ export const plumbingSubServices: SubServiceDefinition[] = [
         { title: "Explain the cause", description: "Where the cause is identifiable, we tell you so it is less likely to recur." },
       ],
       faqs: [
-        { question: "Should I try chemical drain cleaner first?", answer: "We would be cautious. Caustic cleaners can work on a light grease blockage, but they do not shift hair or solid objects, and if the drain is fully blocked the chemical sits in the pipe. Repeated use also degrades older PVC joints. Mechanical clearing is more reliable and does not damage the pipe." },
-        { question: "The same drain keeps blocking. Why?", answer: "Repeat blockages in the same place usually mean something structural rather than a one-off: a pipe with a slight backfall, a partially collapsed section, or a joint with a lip that catches debris. Clearing it will work each time, but the interval tells you the underlying issue is still there." },
-        { question: "Can you clear a blockage in the main sewer?", answer: "No, and neither should anyone charge you for it. The shared and main sewer lines are the responsibility of the water authority or your building management. We clear the pipework within your property and will tell you plainly if the blockage is beyond that boundary." },
-        { question: "What causes most kitchen sink blockages?", answer: "Cooking oil and fat, almost always. It goes down warm and liquid, then cools and solidifies on the pipe wall, gradually narrowing it until food debris catches. Pouring cooled oil into a container rather than the sink is the single most effective prevention." },
+        { question: "Should I try chemical drain cleaner first?", answer: "Avoid mixing drain chemicals or adding chemicals to a blocked drain. If a product has already been used, tell the person inspecting it and follow the product safety instructions. A qualified contractor can assess a suitable clearing method; no method can be promised risk-free." },
+        { question: "The same drain keeps blocking. Why?", answer: "Repeat blockages may result from buildup, objects, pipe damage or other causes. Investigation is needed before identifying the cause and suitable repair." },
+        { question: "Can you clear a blockage in the main sewer?", answer: "Responsibility for shared or main drains varies by property and local arrangements. Ask the building management or relevant sewerage operator to confirm responsibility before authorising work." },
+        { question: "What causes most kitchen sink blockages?", answer: "Grease and food debris can contribute to kitchen drain blockages, though other causes are possible. Let cooking oil cool and dispose of it in a suitable container rather than pouring it down the sink." },
       ],
     },
     ms: {
       name: "Membuka Longkang & Tandas Tersumbat",
       h1: "Membuka Longkang & Tandas Tersumbat di Kuala Lumpur & Selangor",
-      metaDescription: "Tandas, sinki dan perangkap lantai tersumbat dibersihkan di Kuala Lumpur & Selangor menggunakan alat manual dan auger. Dari RM750 sekerja. Sebut harga percuma.",
+      metaDescription: "Pembersihan saluran tersumbat bermula dari RM750 setiap kerja. Sahkan penilaian, kaedah, akses dan caj tambahan dalam sebut harga bertulis.",
       title: "Renovix Home Services | Membuka Longkang Tersumbat",
-      lead: "Kebanyakan sumbatan rumah berada dalam capaian auger — yang penting ialah membersihkannya tanpa merosakkan paip, dan tahu bila sumbatan berulang bermakna sesuatu yang berstruktur.",
+      lead: "Saluran tersumbat boleh mempunyai beberapa punca dan lokasi. Penilaian membantu menentukan kaedah yang sesuai dan sama ada siasatan lanjut diperlukan.",
       suitableFor: [
         "Tandas, sinki atau perangkap lantai mengalir perlahan atau langsung tidak.",
         "Bunyi berdeguk atau bau naik semula dari longkang.",
@@ -707,18 +707,18 @@ export const plumbingSubServices: SubServiceDefinition[] = [
         { title: "Terangkan puncanya", description: "Jika punca dapat dikenal pasti, kami memberitahu anda supaya ia kurang berkemungkinan berulang." },
       ],
       faqs: [
-        { question: "Perlukah saya cuba pencuci longkang kimia dahulu?", answer: "Kami akan berhati-hati. Pencuci kaustik boleh berkesan pada sumbatan minyak ringan, tetapi ia tidak mengalihkan rambut atau objek pepejal, dan jika longkang tersumbat sepenuhnya, bahan kimia itu hanya duduk dalam paip. Penggunaan berulang juga merosakkan sambungan PVC lama. Pembersihan mekanikal lebih boleh diharap dan tidak merosakkan paip." },
-        { question: "Longkang sama asyik tersumbat. Kenapa?", answer: "Sumbatan berulang di tempat sama biasanya bermakna sesuatu yang berstruktur dan bukan kejadian sekali: paip dengan kecerunan songsang sedikit, bahagian yang runtuh separa, atau sambungan berbibir yang menyangkut serpihan. Membersihkannya berkesan setiap kali, tetapi jarak masanya memberitahu anda isu asas masih ada." },
-        { question: "Bolehkah anda membersihkan sumbatan dalam pembetung utama?", answer: "Tidak, dan tiada siapa patut mengenakan bayaran untuk itu. Talian pembetung bersama dan utama ialah tanggungjawab pihak berkuasa air atau pengurusan bangunan anda. Kami membersihkan paip dalam kawasan hartanah anda dan akan memberitahu dengan jelas jika sumbatan berada di luar sempadan itu." },
-        { question: "Apa punca kebanyakan sumbatan sinki dapur?", answer: "Minyak dan lemak masakan, hampir selalu. Ia turun panas dan cair, kemudian menyejuk dan membeku pada dinding paip, beransur menyempitkannya sehingga sisa makanan tersangkut. Menuang minyak sejuk ke dalam bekas dan bukan ke sinki ialah pencegahan paling berkesan." },
+        { question: "Perlukah saya cuba pencuci longkang kimia dahulu?", answer: "Elakkan mencampurkan bahan kimia saluran atau menambah bahan kimia ke saluran tersumbat. Jika produk telah digunakan, maklumkan orang yang memeriksanya dan ikut arahan keselamatan produk. Kontraktor berkelayakan boleh menilai kaedah yang sesuai; tiada kaedah boleh dijamin tanpa risiko." },
+        { question: "Longkang sama asyik tersumbat. Kenapa?", answer: "Sumbatan berulang boleh berpunca daripada pengumpulan sisa, objek, kerosakan paip atau sebab lain. Siasatan diperlukan sebelum menentukan punca dan pembaikan yang sesuai." },
+        { question: "Bolehkah anda membersihkan sumbatan dalam pembetung utama?", answer: "Tanggungjawab bagi saluran bersama atau utama berbeza mengikut hartanah dan aturan setempat. Tanya pengurusan bangunan atau operator pembetungan berkaitan sebelum memberi kebenaran untuk kerja." },
+        { question: "Apa punca kebanyakan sumbatan sinki dapur?", answer: "Minyak dan sisa makanan boleh menyebabkan sumbatan sinki dapur, walaupun punca lain juga mungkin. Biarkan minyak masak sejuk dan buang dalam bekas yang sesuai, bukan ke dalam sinki." },
       ],
     },
     zh: {
       name: "通渠与马桶疏通",
       h1: "吉隆坡与雪兰莪通渠与马桶疏通",
-      metaDescription: "在吉隆坡与雪兰莪以手工工具与通渠弹簧疏通阻塞的马桶、水槽与地漏。通渠每次从 RM750 起。免费报价。",
+      metaDescription: "疏通排水管每项从 RM750 起。请在书面报价中确认评估、疏通方法、施工通道及额外费用。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪通渠与马桶疏通",
-      lead: "多数家庭阻塞都在通渠弹簧可及的范围内——关键在于疏通时不伤到管道，以及看得出反覆阻塞何时代表结构性问题。",
+      lead: "排水堵塞可能有不同原因及位置。评估有助于确定合适的疏通方法，以及是否需要进一步检查。",
       suitableFor: [
         "马桶、水槽或地漏排水缓慢或完全不通。",
         "排水口传出咕噜声或异味倒灌。",
@@ -747,10 +747,10 @@ export const plumbingSubServices: SubServiceDefinition[] = [
         { title: "说明成因", description: "若成因可判断，我们会告诉您，降低再次发生的机会。" },
       ],
       faqs: [
-        { question: "要不要先试试通渠水？", answer: "我们会比较保留。强碱清洁剂对轻微油脂阻塞或许有效，但对毛发或固体异物没有作用；若管道已完全堵死，药剂只会滞留在管内。反覆使用也会让老旧 PVC 接头劣化。机械疏通更可靠，也不会伤到管道。" },
-        { question: "同一个排水口一直堵，为什么？", answer: "同一位置反覆阻塞，通常代表结构性问题而非偶发：管道有轻微倒坡、某段部分塌陷，或接头有段差会勾住杂物。每次疏通都会通，但复发的间隔正说明根本问题还在。" },
-        { question: "你们能疏通主排污管吗？", answer: "不能，也不该有人为此向您收费。共用与主排污管属于自来水单位或大楼管理层的责任。我们负责您产权范围内的管道，若阻塞在那个界线之外，我们会明白告知。" },
-        { question: "厨房水槽阻塞多半是什么造成的？", answer: "几乎都是食用油与油脂。它倒下去时是温热的液体，冷却后凝固在管壁上，管径逐渐变窄，直到食物残渣被卡住。把放凉的油倒进容器而不是水槽，是最有效的预防方法。" },
+        { question: "要不要先试试通渠水？", answer: "不要混合通渠化学品，也不要向堵塞的排水管继续加入化学品。如果已使用产品，请告知检查人员并遵循产品安全说明。合资格承包商可评估适当方法；任何方法都不能保证零风险。" },
+        { question: "同一个排水口一直堵，为什么？", answer: "反复堵塞可能由积聚物、异物、管道损坏或其他原因造成。确定原因及合适维修前需要检查。" },
+        { question: "你们能疏通主排污管吗？", answer: "共用或主排水管的责任因房产及当地安排而异。授权施工前，请向大楼管理方或相关排污运营方确认责任。" },
+        { question: "厨房水槽阻塞多半是什么造成的？", answer: "油脂和食物残渣可能导致厨房排水堵塞，但也可能有其他原因。食用油冷却后应装入合适容器处理，不要倒入水槽。" },
       ],
     },
   },
@@ -763,9 +763,9 @@ export const plumbingSubServices: SubServiceDefinition[] = [
     en: {
       name: "Water Heater Installation",
       h1: "Water Heater Installation in Kuala Lumpur & Selangor",
-      metaDescription: "Instant and storage water heater installation in Kuala Lumpur & Selangor — plumbing connection plus coordination for the electrical point. Water heater installation from RM220 per unit.",
+      metaDescription: "Water heater installation starts from RM220 per unit. Confirm plumbing, qualified electrical work, protection, materials and charges in the written quotation.",
       title: "Renovix Home Services | Water Heater Installation",
-      lead: "A water heater installation is two trades meeting at one point on the wall: the plumbing connection and a properly rated electrical supply, which for a heater must include RCD protection.",
+      lead: "Water heater installation involves plumbing and electrical safety in a wet area. A qualified person should assess the supply, protective devices and mounting against the equipment instructions and applicable requirements before work.",
       suitableFor: [
         "Replacing an old or failed instant or storage heater.",
         "Fitting a heater in a bathroom that has never had one.",
@@ -788,7 +788,7 @@ export const plumbingSubServices: SubServiceDefinition[] = [
         { title: "Wall type and mounting", description: "A solid wall takes a straightforward fixing; a hollow or tiled wall needs more care and appropriate anchors." },
       ],
       materials: [
-        { title: "Mounting hardware and fittings", description: "We supply appropriate wall fixings and the plumbing connectors for the installation." },
+        { title: "Mounting hardware and fittings", description: "Confirm mounting hardware and plumbing connectors, including who supplies them, in the written quotation." },
         { title: "Your own heater unit", description: "You are welcome to supply the heater you have chosen; we install and test it." },
       ],
       process: [
@@ -798,18 +798,18 @@ export const plumbingSubServices: SubServiceDefinition[] = [
         { title: "Test", description: "We run the heater, check for leaks and confirm it operates correctly." },
       ],
       faqs: [
-        { question: "Do I need an electrician as well as a plumber?", answer: "Both trades are involved, and we coordinate them so you are not managing two contractors. A water heater must be supplied from a properly rated, RCD-protected point — that is a genuine safety requirement in a wet room, not an upsell." },
-        { question: "Can I reuse the existing electrical point from my old heater?", answer: "Often yes, if it is correctly rated for the new unit and has RCD protection. We check this before connecting rather than assuming. If the old point is not adequately protected, we will tell you, because a heater on an unprotected circuit in a bathroom is not something we would leave in place." },
-        { question: "Instant or storage — which should I choose?", answer: "It depends on how you use hot water. An instant heater is compact and heats on demand, which suits a single shower. A storage unit holds heated water so it copes better with several outlets or back-to-back showers, but it takes more space and weight on the wall." },
-        { question: "Can you install a heater where there has never been one?", answer: "Usually, but it needs checking first. It requires a water supply route to the position and an adequately protected electrical point, and if a new circuit has to come from the DB, that is quoted as electrical work on top of the installation." },
+        { question: "Do I need an electrician as well as a plumber?", answer: "A qualified person must assess and perform the required electrical work. Discuss plumbing and electrical coordination and confirm who supplies each service and any charges in the written quotation." },
+        { question: "Can I reuse the existing electrical point from my old heater?", answer: "Do not assume an existing point is suitable. A qualified person should assess the circuit, protection, earthing and compatibility with the new heater before any connection." },
+        { question: "Instant or storage — which should I choose?", answer: "Selection depends on water demand, available space, suitable support and the electrical and plumbing requirements. Discuss the equipment with a qualified installer before purchase." },
+        { question: "Can you install a heater where there has never been one?", answer: "A new location requires assessment of the water supply, electrical circuit, protective devices, mounting and access. Confirm feasibility and the complete scope and charges in the written quotation." },
       ],
     },
     ms: {
       name: "Pemasangan Pemanas Air",
       h1: "Pemasangan Pemanas Air di Kuala Lumpur & Selangor",
-      metaDescription: "Pemasangan pemanas air segera dan simpanan di Kuala Lumpur & Selangor — sambungan paip serta penyelarasan titik elektrik. Pemasangan pemanas air dari RM220 seunit.",
+      metaDescription: "Pemasangan pemanas air bermula dari RM220 setiap unit. Sahkan kerja paip, kerja elektrik berkelayakan, perlindungan, bahan dan caj dalam sebut harga bertulis.",
       title: "Renovix Home Services | Pemasangan Pemanas Air di KL & Selangor",
-      lead: "Pemasangan pemanas air ialah dua bidang bertemu pada satu titik di dinding: sambungan paip dan bekalan elektrik berkadaran betul, yang bagi pemanas mesti termasuk perlindungan RCD.",
+      lead: "Pemasangan pemanas air melibatkan keselamatan paip dan elektrik di kawasan basah. Orang berkelayakan perlu menilai bekalan, alat perlindungan dan pengikat mengikut arahan peralatan serta keperluan yang berkenaan sebelum kerja.",
       suitableFor: [
         "Menggantikan pemanas segera atau simpanan yang lama atau rosak.",
         "Memasang pemanas di bilik air yang belum pernah ada.",
@@ -832,7 +832,7 @@ export const plumbingSubServices: SubServiceDefinition[] = [
         { title: "Jenis dinding dan pemasangan", description: "Dinding padat mudah dipasang; dinding berongga atau berjubin perlukan lebih kehati-hatian dan angkur sesuai." },
       ],
       materials: [
-        { title: "Kelengkapan pemasangan dan penyambung", description: "Kami membekalkan pengikat dinding sesuai dan penyambung paip untuk pemasangan." },
+        { title: "Kelengkapan pemasangan dan penyambung", description: "Sahkan pengikat dan penyambung paip, termasuk siapa yang membekalkannya, dalam sebut harga bertulis." },
         { title: "Unit pemanas anda sendiri", description: "Anda dialu-alukan membekalkan pemanas pilihan anda; kami pasang dan uji." },
       ],
       process: [
@@ -842,18 +842,18 @@ export const plumbingSubServices: SubServiceDefinition[] = [
         { title: "Uji", description: "Kami menjalankan pemanas, memeriksa kebocoran dan mengesahkan ia beroperasi dengan betul." },
       ],
       faqs: [
-        { question: "Perlukah juruelektrik selain tukang paip?", answer: "Kedua-dua bidang terlibat, dan kami menyelaraskannya supaya anda tidak menguruskan dua kontraktor. Pemanas air mesti dibekalkan daripada titik berkadaran betul dan dilindungi RCD — itu keperluan keselamatan sebenar di bilik basah, bukan jualan tambahan." },
-        { question: "Bolehkah saya guna semula titik elektrik pemanas lama?", answer: "Selalunya boleh, jika ia berkadaran betul untuk unit baharu dan mempunyai perlindungan RCD. Kami menyemak ini sebelum menyambung dan bukan mengandaikan. Jika titik lama tidak dilindungi dengan mencukupi, kami akan memberitahu anda, kerana pemanas pada litar tanpa perlindungan di bilik air bukan sesuatu yang kami akan biarkan." },
-        { question: "Segera atau simpanan — mana patut saya pilih?", answer: "Ia bergantung pada cara anda menggunakan air panas. Pemanas segera padat dan memanaskan atas permintaan, sesuai untuk satu pancuran. Unit simpanan menyimpan air panas jadi ia lebih mampu menampung beberapa saluran atau mandi berturut-turut, tetapi ia mengambil lebih ruang dan berat pada dinding." },
-        { question: "Bolehkah anda memasang pemanas di tempat yang tidak pernah ada?", answer: "Biasanya boleh, tetapi perlu disemak dahulu. Ia memerlukan laluan bekalan air ke kedudukan itu dan titik elektrik yang dilindungi dengan mencukupi, dan jika litar baharu perlu datang dari DB, itu disebut harga sebagai kerja elektrik selain pemasangan." },
+        { question: "Perlukah juruelektrik selain tukang paip?", answer: "Orang berkelayakan mesti menilai dan menjalankan kerja elektrik yang diperlukan. Bincangkan penyelarasan paip dan elektrik serta sahkan penyedia setiap servis dan caj dalam sebut harga bertulis." },
+        { question: "Bolehkah saya guna semula titik elektrik pemanas lama?", answer: "Jangan menganggap titik sedia ada sesuai. Orang berkelayakan perlu menilai litar, perlindungan, pembumian dan keserasian dengan pemanas baharu sebelum sambungan." },
+        { question: "Segera atau simpanan — mana patut saya pilih?", answer: "Pilihan bergantung pada penggunaan air, ruang, sokongan yang sesuai serta keperluan elektrik dan paip. Bincangkan peralatan dengan pemasang berkelayakan sebelum membeli." },
+        { question: "Bolehkah anda memasang pemanas di tempat yang tidak pernah ada?", answer: "Lokasi baharu memerlukan penilaian bekalan air, litar elektrik, alat perlindungan, pengikat dan akses. Sahkan kesesuaian serta keseluruhan skop dan caj dalam sebut harga bertulis." },
       ],
     },
     zh: {
       name: "热水器安装",
       h1: "吉隆坡与雪兰莪热水器安装",
-      metaDescription: "吉隆坡与雪兰莪的即热式与储水式热水器安装——含水路连接与电源点位协调。热水器安装每台从 RM220 起。",
+      metaDescription: "热水器安装每台从 RM220 起。请在书面报价中确认水管、合资格电气工作、保护装置、材料及费用。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪热水器安装",
-      lead: "热水器安装是两个工种在墙上同一点交会：水路连接，以及规格正确的电源——对热水器而言，必须含漏电保护。",
+      lead: "热水器安装涉及湿区的水管和电气安全。施工前应由合资格人员依据设备说明及适用要求，评估供电、保护装置及固定方式。",
       suitableFor: [
         "更换老旧或已损坏的即热式、储水式热水器。",
         "在从未装过热水器的浴室新装。",
@@ -876,7 +876,7 @@ export const plumbingSubServices: SubServiceDefinition[] = [
         { title: "墙体与固定方式", description: "实心墙固定直接；中空或贴砖墙面需更谨慎并使用适当锚栓。" },
       ],
       materials: [
-        { title: "固定五金与接头", description: "我们提供适当的墙面固定件与安装所需的水路接头。" },
+        { title: "固定五金与接头", description: "请在书面报价中确认固定件和水管接头，以及由谁供应。" },
         { title: "您自备的热水器", description: "欢迎您提供自己挑选的机型；我们负责安装与测试。" },
       ],
       process: [
@@ -886,10 +886,10 @@ export const plumbingSubServices: SubServiceDefinition[] = [
         { title: "测试", description: "实际运行热水器，检查渗漏并确认运作正常。" },
       ],
       faqs: [
-        { question: "除了水管师傅，还需要电工吗？", answer: "两个工种都会涉及，我们会代为协调，您不必同时对接两家承包商。热水器必须由规格正确、具漏电保护的点位供电——这是湿区里实实在在的安全要求，不是推销加项。" },
-        { question: "能沿用旧热水器的电源点位吗？", answer: "通常可以，前提是规格符合新机且具备漏电保护。我们会在接线前先确认，而不是想当然。若旧点位保护不足，我们会告知您，因为浴室里接在无保护回路上的热水器，我们不会就这样留着。" },
-        { question: "即热式还是储水式，该选哪一种？", answer: "取决于您怎么用热水。即热式体积小、即开即热，适合单一淋浴。储水式先把水加热储存，比较应付得了多个出水口或接连洗澡，但占空间、墙面承重也更大。" },
-        { question: "从来没装过热水器的位置能装吗？", answer: "通常可以，但要先勘查。它需要一条通往该位置的供水路径，以及保护充足的电源点位；若必须从配电箱拉新回路，那会在安装之外另计为电气工程。" },
+        { question: "除了水管师傅，还需要电工吗？", answer: "所需电气工作须由合资格人员评估及执行。请讨论水管与电气协调，并在书面报价中确认各项服务由谁提供及相关费用。" },
+        { question: "能沿用旧热水器的电源点位吗？", answer: "不要假定现有电源点适合新机。连接前应由合资格人员评估回路、保护、接地及与新热水器的相容性。" },
+        { question: "即热式还是储水式，该选哪一种？", answer: "选择取决于用水需求、空间、合适的支撑以及电气和水管要求。购买前请与合资格安装人员讨论设备。" },
+        { question: "从来没装过热水器的位置能装吗？", answer: "新位置需要评估供水、电气回路、保护装置、固定及出入条件。请在书面报价中确认可行性、完整范围及费用。" },
       ],
     },
   },

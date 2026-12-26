@@ -1,0 +1,49 @@
+{
+  "note": "Historical source expressions only; not current pricing, verified scope or technical advice.",
+  "fields": {
+    "flat-plaster-ceiling": {
+      "en.metaDescription": "\"Flat plaster ceiling installation in Kuala Lumpur & Selangor with metal framing, jointing and skim ready for painting. Flat plaster ceiling from RM5 per sqft.\"",
+      "en.lead": "\"A flat plaster ceiling hides services, evens out an uneven soffit and gives a clean surface for lighting. Everything depends on the framing above it — a ceiling that sags later is a framing problem, not a board problem.\"",
+      "ms.metaDescription": "\"Pemasangan siling plaster rata di Kuala Lumpur & Selangor dengan rangka logam, sambungan dan skim sedia untuk dicat. Dari RM5 sekaki persegi.\"",
+      "ms.lead": "\"Siling plaster rata menyembunyikan perkhidmatan, meratakan soffit tidak rata dan memberi permukaan bersih untuk lampu. Semuanya bergantung pada rangka di atasnya — siling yang melendut kemudian ialah masalah rangka, bukan masalah papan.\"",
+      "zh.metaDescription": "\"吉隆坡与雪兰莪的平面石膏天花施工，含金属龙骨、接缝处理与批荡，交付可直接上漆的面层。每平方尺从 RM5 起。\"",
+      "zh.lead": "\"平面石膏天花能藏起管线、把不平的楼底找平，并给灯具一个干净的安装面。一切取决于上方的龙骨——日后下垂，是龙骨的问题，不是板材的问题。\""
+    },
+    "l-box-ceiling": {
+      "en.metaDescription": "\"L-box cove ceiling fabrication in Kuala Lumpur & Selangor with framing, boarding and skim, ready for concealed lighting. L-box ceiling from RM17 per foot run.\"",
+      "en.lead": "\"An L-box runs around the perimeter of a room to house concealed lighting and give the ceiling a defined edge. It is priced by foot run because the length of the perimeter, not the room area, is what drives the work.\"",
+      "ms.metaDescription": "\"Fabrikasi siling L-box di Kuala Lumpur & Selangor dengan rangka, papan dan skim, sedia untuk lampu tersembunyi. Dari RM17 sekaki larian.\"",
+      "ms.lead": "\"L-box berjalan sekeliling perimeter bilik untuk menempatkan lampu tersembunyi dan memberi siling tepi yang jelas. Ia disebut harga sekaki larian kerana panjang perimeter, bukan luas bilik, yang memacu kerja.\"",
+      "zh.metaDescription": "\"吉隆坡与雪兰莪的 L 型灯槽天花制作，含龙骨、封板与批荡，可配隐藏式灯带。L 型灯槽每延尺从 RM17 起。\"",
+      "zh.lead": "\"L 型灯槽沿房间周边走一圈，用来藏灯带，并给天花一个清晰的边界。它按延尺计价，因为决定工作量的是周长，而不是房间面积。\""
+    },
+    "drywall-partition": {
+      "en.metaDescription": "\"Drywall partition walls in Kuala Lumpur & Selangor with metal stud framing, boarding both sides, jointing and skim. Drywall partition from RM8 per sqft.\"",
+      "en.lead": "\"A drywall partition divides a space quickly, without the weight and mess of brickwork. What you should decide up front is how much sound you need it to stop, because insulation and board choice have to go in before it is closed up.\"",
+      "ms.metaDescription": "\"Dinding partition drywall di Kuala Lumpur & Selangor dengan rangka stud logam, papan dua belah, sambungan dan skim. Dari RM8 sekaki persegi.\"",
+      "ms.lead": "\"Partition drywall membahagikan ruang dengan cepat, tanpa berat dan kekotoran kerja bata. Yang patut anda tentukan awal ialah berapa banyak bunyi anda perlukan ia halang, kerana penebat dan pilihan papan mesti masuk sebelum ia ditutup.\"",
+      "zh.metaDescription": "\"吉隆坡与雪兰莪的石膏板隔墙施工，含轻钢龙骨、双面封板、接缝处理与批荡。隔墙每平方尺从 RM8 起。\"",
+      "zh.lead": "\"石膏板隔墙能快速分隔空间，没有砌砖的重量与脏乱。真正需要您先决定的是它要挡多少声音，因为隔音棉与板材规格必须在封板前就到位。\""
+    },
+    "ceiling-repair": {
+      "en.metaDescription": "\"Repair of cracked, sagging and water-damaged plaster ceilings in Kuala Lumpur & Selangor, including board replacement and skim. Ceiling repair from RM800 per job.\"",
+      "en.lead": "\"A damaged ceiling is usually telling you something. Cracks at the joints are one thing; a sagging or stained ceiling means water or a framing failure, and repairing the surface without addressing that is money spent twice.\"",
+      "en.faqs.0.answer": "\"Not honestly, no — not until the source is fixed and the board has dried out. Water stains bleed back through ordinary paint. Once the leak is resolved and the area is dry, badly affected board is better replaced, and sound board can be sealed with a stain-blocking primer before repainting.\"",
+      "en.faqs.1.answer": "\"Either water has soaked the board and it has lost its rigidity, or the fixings and framing have failed — sometimes because the original centres were too wide or the fixings were into something that could not hold. A sag is worth attending to promptly, because the load only goes one way.\"",
+      "en.faqs.2.answer": "\"In most cases yes, and it is much cheaper than a full replacement. The visible result depends on the finish: a skimmed and repainted ceiling blends well, whereas a patch left unpainted on an aged ceiling will show. We will tell you what to expect before starting.\"",
+      "en.faqs.3.answer": "\"Not as part of the ceiling repair, but we can address it — plumbing and waterproofing are separate scopes and are quoted as such. What we will not do is close up a ceiling while water is still coming through, because it will simply fail again.\"",
+      "ms.metaDescription": "\"Pembaikan siling plaster retak, melendut dan rosak air di Kuala Lumpur & Selangor, termasuk penggantian papan dan skim. Dari RM800 sekerja.\"",
+      "ms.lead": "\"Siling yang rosak biasanya memberitahu anda sesuatu. Retak pada sambungan satu hal; siling melendut atau bernoda bermakna air atau kegagalan rangka, dan membaiki permukaan tanpa menanganinya ialah wang dibelanja dua kali.\"",
+      "ms.faqs.0.answer": "\"Secara jujur tidak — tidak sehingga puncanya dibaiki dan papan kering. Noda air meresap semula menembusi cat biasa. Setelah kebocoran diselesaikan dan kawasan kering, papan yang teruk terjejas lebih baik diganti, dan papan kukuh boleh dikedap dengan primer penghalang noda sebelum dicat semula.\"",
+      "ms.faqs.1.answer": "\"Sama ada air telah membasahi papan dan ia kehilangan ketegaran, atau pengikat dan rangka telah gagal — kadangkala kerana jarak asal terlalu lebar atau pengikat masuk ke sesuatu yang tidak mampu menahan. Lendutan berbaloi diberi perhatian segera, kerana beban hanya bergerak satu arah.\"",
+      "ms.faqs.2.answer": "\"Dalam kebanyakan kes boleh, dan ia jauh lebih murah berbanding penggantian penuh. Hasil kelihatan bergantung pada kemasan: siling yang diskim dan dicat semula menyatu dengan baik, manakala tampalan tanpa dicat pada siling lama akan kelihatan. Kami akan beritahu apa yang dijangka sebelum mula.\"",
+      "ms.faqs.3.answer": "\"Bukan sebahagian pembaikan siling, tetapi kami boleh menanganinya — kerja paip dan kalis air ialah skop berasingan dan disebut harga sedemikian. Apa yang kami tidak akan lakukan ialah menutup siling sementara air masih menembusi, kerana ia hanya akan gagal semula.\"",
+      "zh.metaDescription": "\"在吉隆坡与雪兰莪修复开裂、下垂与受水损的石膏天花，含换板与批荡。天花修复每次从 RM800 起。\"",
+      "zh.lead": "\"受损的天花通常在告诉您一些事。接缝开裂是一回事；下垂或出现水渍则意味着渗水或龙骨失效，只修表面而不处理成因，等于把钱花两遍。\"",
+      "zh.faqs.0.answer": "\"老实说不行——至少要等水源修好、板材干透。水渍会透过普通漆膜再次泛出来。等渗漏解决、区域干燥后，受损严重的板材最好更换，状况尚可的可先上封渍底漆再重新粉刷。\"",
+      "zh.faqs.1.answer": "\"要么是水把板材泡软、失去刚性；要么是固定件与龙骨失效——有时是原本间距过大，或固定打进了根本吃不住力的地方。下垂值得尽快处理，因为荷载只会往一个方向发展。\"",
+      "zh.faqs.2.answer": "\"多数情况可以，而且比整体更换便宜得多。观感取决于收尾：批荡后重新粉刷能融合得很好；若在老旧天花上留一块没上漆的补丁，就会看得出来。开工前我们会先说明可以预期的效果。\"",
+      "zh.faqs.3.answer": "\"不包含在天花修复里，但我们可以处理——水管与防水属于各自独立的工程范围，会分开报价。我们不会做的是：在水还在渗的时候把天花封起来，因为那必定会再坏一次。\""
+    }
+  }
+}

@@ -10,9 +10,9 @@ export const ceilingPartitionSubServices: SubServiceDefinition[] = [
     en: {
       name: "Flat Plaster Ceiling",
       h1: "Flat Plaster Ceiling Installation in Kuala Lumpur & Selangor",
-      metaDescription: "Flat plaster ceiling installation in Kuala Lumpur & Selangor with metal framing, jointing and skim ready for painting. Flat plaster ceiling from RM5 per sqft.",
+      metaDescription: "Flat plaster ceilings start from RM5 per sqft. Confirm framing, boards, finishes, electrical work and charges in the written quotation.",
       title: "Renovix Home Services | Flat Plaster Ceiling in KL & Selangor",
-      lead: "A flat plaster ceiling hides services, evens out an uneven soffit and gives a clean surface for lighting. Everything depends on the framing above it — a ceiling that sags later is a framing problem, not a board problem.",
+      lead: "Assess the ceiling and support before selecting a system. Confirm framing, boards, finishes, access and any electrical work in the written quotation.",
       suitableFor: [
         "Concealing pipework, conduit or ducting below a slab.",
         "Levelling out an uneven or unattractive concrete soffit.",
@@ -59,9 +59,9 @@ export const ceilingPartitionSubServices: SubServiceDefinition[] = [
     ms: {
       name: "Siling Plaster Rata",
       h1: "Pemasangan Siling Plaster Rata di Kuala Lumpur & Selangor",
-      metaDescription: "Pemasangan siling plaster rata di Kuala Lumpur & Selangor dengan rangka logam, sambungan dan skim sedia untuk dicat. Dari RM5 sekaki persegi.",
+      metaDescription: "Siling plaster rata bermula dari RM5 setiap kaki persegi. Sahkan rangka, papan, kemasan, kerja elektrik dan caj dalam sebut harga bertulis.",
       title: "Renovix Home Services | Siling Plaster Rata di KL & Selangor",
-      lead: "Siling plaster rata menyembunyikan perkhidmatan, meratakan soffit tidak rata dan memberi permukaan bersih untuk lampu. Semuanya bergantung pada rangka di atasnya — siling yang melendut kemudian ialah masalah rangka, bukan masalah papan.",
+      lead: "Nilai siling dan sokongan sebelum memilih sistem. Sahkan rangka, papan, kemasan, akses dan kerja elektrik dalam sebut harga bertulis.",
       suitableFor: [
         "Menyembunyikan paip, konduit atau ducting di bawah papak.",
         "Meratakan soffit konkrit yang tidak rata atau tidak menarik.",
@@ -108,9 +108,9 @@ export const ceilingPartitionSubServices: SubServiceDefinition[] = [
     zh: {
       name: "平面石膏天花",
       h1: "吉隆坡与雪兰莪平面石膏天花施工",
-      metaDescription: "吉隆坡与雪兰莪的平面石膏天花施工，含金属龙骨、接缝处理与批荡，交付可直接上漆的面层。每平方尺从 RM5 起。",
+      metaDescription: "平面石膏天花每平方英尺从 RM5 起。请在书面报价中确认龙骨、板材、饰面、电气工程及费用。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪平面石膏天花",
-      lead: "平面石膏天花能藏起管线、把不平的楼底找平，并给灯具一个干净的安装面。一切取决于上方的龙骨——日后下垂，是龙骨的问题，不是板材的问题。",
+      lead: "选择系统前请评估天花和支撑结构，并在书面报价中确认龙骨、板材、饰面、作业通道及电气工程。",
       suitableFor: [
         "需要遮蔽楼板下方的水管、线管或风管。",
         "把凹凸不平或不美观的混凝土楼底找平。",
@@ -164,9 +164,9 @@ export const ceilingPartitionSubServices: SubServiceDefinition[] = [
     en: {
       name: "L-Box Cove Ceiling",
       h1: "L-Box Cove Ceiling in Kuala Lumpur & Selangor",
-      metaDescription: "L-box cove ceiling fabrication in Kuala Lumpur & Selangor with framing, boarding and skim, ready for concealed lighting. L-box ceiling from RM17 per foot run.",
+      metaDescription: "L-box ceilings start from RM17 per foot run. Confirm dimensions, framing, finish, lighting work and charges in the written quotation.",
       title: "Renovix Home Services | L-Box Cove Ceiling in KL & Selangor",
-      lead: "An L-box runs around the perimeter of a room to house concealed lighting and give the ceiling a defined edge. It is priced by foot run because the length of the perimeter, not the room area, is what drives the work.",
+      lead: "An L-box may accommodate lighting, subject to design and site conditions. Confirm dimensions, materials, finishes and any electrical work in the written quotation.",
       suitableFor: [
         "Living and dining rooms where concealed cove lighting is wanted.",
         "Bedrooms where a defined ceiling edge suits the design.",
@@ -208,9 +208,9 @@ export const ceilingPartitionSubServices: SubServiceDefinition[] = [
     ms: {
       name: "Siling L-Box",
       h1: "Siling L-Box di Kuala Lumpur & Selangor",
-      metaDescription: "Fabrikasi siling L-box di Kuala Lumpur & Selangor dengan rangka, papan dan skim, sedia untuk lampu tersembunyi. Dari RM17 sekaki larian.",
+      metaDescription: "Siling L-box bermula dari RM17 setiap kaki larian. Sahkan ukuran, rangka, kemasan, kerja lampu dan caj dalam sebut harga bertulis.",
       title: "Renovix Home Services | Siling L-Box di KL & Selangor",
-      lead: "L-box berjalan sekeliling perimeter bilik untuk menempatkan lampu tersembunyi dan memberi siling tepi yang jelas. Ia disebut harga sekaki larian kerana panjang perimeter, bukan luas bilik, yang memacu kerja.",
+      lead: "L-box mungkin menempatkan lampu, bergantung pada reka bentuk dan keadaan tapak. Sahkan ukuran, bahan, kemasan dan kerja elektrik dalam sebut harga bertulis.",
       suitableFor: [
         "Ruang tamu dan makan yang mahukan lampu cove tersembunyi.",
         "Bilik tidur di mana tepi siling yang jelas sesuai dengan reka bentuk.",
@@ -252,9 +252,9 @@ export const ceilingPartitionSubServices: SubServiceDefinition[] = [
     zh: {
       name: "L 型灯槽天花",
       h1: "吉隆坡与雪兰莪 L 型灯槽天花",
-      metaDescription: "吉隆坡与雪兰莪的 L 型灯槽天花制作，含龙骨、封板与批荡，可配隐藏式灯带。L 型灯槽每延尺从 RM17 起。",
+      metaDescription: "L 型灯槽天花每延尺从 RM17 起。请在书面报价中确认尺寸、龙骨、饰面、灯光工程及费用。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪 L 型灯槽天花",
-      lead: "L 型灯槽沿房间周边走一圈，用来藏灯带，并给天花一个清晰的边界。它按延尺计价，因为决定工作量的是周长，而不是房间面积。",
+      lead: "灯槽可能用于安装灯光，须视设计和现场条件而定。请在书面报价中确认尺寸、材料、饰面及电气工程。",
       suitableFor: [
         "希望做隐藏式灯带的客厅与餐厅。",
         "以清晰天花边界配合整体设计的卧室。",
@@ -303,9 +303,9 @@ export const ceilingPartitionSubServices: SubServiceDefinition[] = [
     en: {
       name: "Drywall Partition",
       h1: "Drywall Partition Installation in Kuala Lumpur & Selangor",
-      metaDescription: "Drywall partition walls in Kuala Lumpur & Selangor with metal stud framing, boarding both sides, jointing and skim. Drywall partition from RM8 per sqft.",
+      metaDescription: "Drywall partitions start from RM8 per sqft. Confirm framing, boards, insulation, finish and charges in the written quotation.",
       title: "Renovix Home Services | Drywall Partition in KL & Selangor",
-      lead: "A drywall partition divides a space quickly, without the weight and mess of brickwork. What you should decide up front is how much sound you need it to stop, because insulation and board choice have to go in before it is closed up.",
+      lead: "Partition suitability depends on the space and intended use. Discuss sound, moisture, fire safety and load requirements with an appropriate professional; confirm the system and work in writing.",
       suitableFor: [
         "Dividing a large room into two usable spaces.",
         "Creating a study, store or additional bedroom within an existing layout.",
@@ -352,9 +352,9 @@ export const ceilingPartitionSubServices: SubServiceDefinition[] = [
     ms: {
       name: "Partition Drywall",
       h1: "Pemasangan Partition Drywall di Kuala Lumpur & Selangor",
-      metaDescription: "Dinding partition drywall di Kuala Lumpur & Selangor dengan rangka stud logam, papan dua belah, sambungan dan skim. Dari RM8 sekaki persegi.",
+      metaDescription: "Partition drywall bermula dari RM8 setiap kaki persegi. Sahkan rangka, papan, penebat, kemasan dan caj dalam sebut harga bertulis.",
       title: "Renovix Home Services | Partition Drywall di KL & Selangor",
-      lead: "Partition drywall membahagikan ruang dengan cepat, tanpa berat dan kekotoran kerja bata. Yang patut anda tentukan awal ialah berapa banyak bunyi anda perlukan ia halang, kerana penebat dan pilihan papan mesti masuk sebelum ia ditutup.",
+      lead: "Kesesuaian partition bergantung pada ruang dan penggunaan. Bincangkan keperluan bunyi, kelembapan, keselamatan kebakaran dan beban dengan profesional yang sesuai; sahkan sistem dan kerja secara bertulis.",
       suitableFor: [
         "Membahagikan bilik besar kepada dua ruang berguna.",
         "Mewujudkan bilik belajar, stor atau bilik tidur tambahan dalam susun atur sedia ada.",
@@ -401,9 +401,9 @@ export const ceilingPartitionSubServices: SubServiceDefinition[] = [
     zh: {
       name: "轻钢龙骨隔墙",
       h1: "吉隆坡与雪兰莪轻钢龙骨隔墙施工",
-      metaDescription: "吉隆坡与雪兰莪的石膏板隔墙施工，含轻钢龙骨、双面封板、接缝处理与批荡。隔墙每平方尺从 RM8 起。",
+      metaDescription: "石膏板隔墙每平方英尺从 RM8 起。请在书面报价中确认龙骨、板材、隔层、饰面及费用。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪石膏板隔墙",
-      lead: "石膏板隔墙能快速分隔空间，没有砌砖的重量与脏乱。真正需要您先决定的是它要挡多少声音，因为隔音棉与板材规格必须在封板前就到位。",
+      lead: "隔墙是否适合取决于空间和用途。请与适当的专业人员讨论隔音、潮湿、消防安全及承重要求，并书面确认系统和工程。",
       suitableFor: [
         "把一个大房间分成两个可用空间。",
         "在现有格局内隔出书房、储物间或多一间卧室。",
@@ -457,9 +457,9 @@ export const ceilingPartitionSubServices: SubServiceDefinition[] = [
     en: {
       name: "Ceiling Repair",
       h1: "Ceiling Repair in Kuala Lumpur & Selangor",
-      metaDescription: "Repair of cracked, sagging and water-damaged plaster ceilings in Kuala Lumpur & Selangor, including board replacement and skim. Ceiling repair from RM800 per job.",
+      metaDescription: "Ceiling repair starts from RM800 per job. Confirm assessment, repairs, materials, access and charges in the written quotation.",
       title: "Renovix Home Services | Ceiling Repair in KL & Selangor",
-      lead: "A damaged ceiling is usually telling you something. Cracks at the joints are one thing; a sagging or stained ceiling means water or a framing failure, and repairing the surface without addressing that is money spent twice.",
+      lead: "Stains, cracks and sagging can have different causes. Keep clear of a sagging or unstable ceiling and arrange prompt professional assessment; confirm repairs and related work in the written quotation.",
       suitableFor: [
         "Cracks along ceiling joints or at the wall junction.",
         "A section that has sagged or been damaged by a leak now fixed.",
@@ -492,18 +492,18 @@ export const ceilingPartitionSubServices: SubServiceDefinition[] = [
         { title: "Hand over", description: "The surface is left ready for painting." },
       ],
       faqs: [
-        { question: "My ceiling is stained. Can you just paint over it?", answer: "Not honestly, no — not until the source is fixed and the board has dried out. Water stains bleed back through ordinary paint. Once the leak is resolved and the area is dry, badly affected board is better replaced, and sound board can be sealed with a stain-blocking primer before repainting." },
-        { question: "What causes a ceiling to sag?", answer: "Either water has soaked the board and it has lost its rigidity, or the fixings and framing have failed — sometimes because the original centres were too wide or the fixings were into something that could not hold. A sag is worth attending to promptly, because the load only goes one way." },
-        { question: "Can you repair just the damaged section?", answer: "In most cases yes, and it is much cheaper than a full replacement. The visible result depends on the finish: a skimmed and repainted ceiling blends well, whereas a patch left unpainted on an aged ceiling will show. We will tell you what to expect before starting." },
-        { question: "Do you fix the leak as well?", answer: "Not as part of the ceiling repair, but we can address it — plumbing and waterproofing are separate scopes and are quoted as such. What we will not do is close up a ceiling while water is still coming through, because it will simply fail again." },
+        { question: "My ceiling is stained. Can you just paint over it?", answer: "Assess and address the source of moisture before choosing reinstatement. The repair and finish depend on the ceiling condition; confirm the scope in the written quotation." },
+        { question: "What causes a ceiling to sag?", answer: "Sagging can have several causes, including moisture or failed fixings. Keep people away from the area and arrange prompt assessment by an appropriate professional; do not attempt to inspect or repair an unstable ceiling yourself." },
+        { question: "Can you repair just the damaged section?", answer: "A local repair may be possible depending on the condition and extent of damage. Confirm the proposed repair, finish and price in the written quotation." },
+        { question: "Do you fix the leak as well?", answer: "Leak repair may require separate plumbing or waterproofing work. Discuss availability and confirm the scope, responsibilities and charges in the written quotation." },
       ],
     },
     ms: {
       name: "Pembaikan Siling",
       h1: "Pembaikan Siling di Kuala Lumpur & Selangor",
-      metaDescription: "Pembaikan siling plaster retak, melendut dan rosak air di Kuala Lumpur & Selangor, termasuk penggantian papan dan skim. Dari RM800 sekerja.",
+      metaDescription: "Pembaikan siling bermula dari RM800 setiap kerja. Sahkan penilaian, pembaikan, bahan, akses dan caj dalam sebut harga bertulis.",
       title: "Renovix Home Services | Pembaikan Siling di KL & Selangor",
-      lead: "Siling yang rosak biasanya memberitahu anda sesuatu. Retak pada sambungan satu hal; siling melendut atau bernoda bermakna air atau kegagalan rangka, dan membaiki permukaan tanpa menanganinya ialah wang dibelanja dua kali.",
+      lead: "Noda, retak dan lendutan boleh mempunyai punca berbeza. Jauhi siling yang melendut atau tidak stabil dan aturkan penilaian profesional segera; sahkan pembaikan dan kerja berkaitan dalam sebut harga bertulis.",
       suitableFor: [
         "Retak sepanjang sambungan siling atau pada simpang dinding.",
         "Bahagian yang melendut atau rosak akibat kebocoran yang kini dibaiki.",
@@ -536,18 +536,18 @@ export const ceilingPartitionSubServices: SubServiceDefinition[] = [
         { title: "Serahkan", description: "Permukaan ditinggalkan sedia untuk dicat." },
       ],
       faqs: [
-        { question: "Siling saya bernoda. Bolehkah anda cat sahaja atasnya?", answer: "Secara jujur tidak — tidak sehingga puncanya dibaiki dan papan kering. Noda air meresap semula menembusi cat biasa. Setelah kebocoran diselesaikan dan kawasan kering, papan yang teruk terjejas lebih baik diganti, dan papan kukuh boleh dikedap dengan primer penghalang noda sebelum dicat semula." },
-        { question: "Apa menyebabkan siling melendut?", answer: "Sama ada air telah membasahi papan dan ia kehilangan ketegaran, atau pengikat dan rangka telah gagal — kadangkala kerana jarak asal terlalu lebar atau pengikat masuk ke sesuatu yang tidak mampu menahan. Lendutan berbaloi diberi perhatian segera, kerana beban hanya bergerak satu arah." },
-        { question: "Bolehkah anda membaiki bahagian rosak sahaja?", answer: "Dalam kebanyakan kes boleh, dan ia jauh lebih murah berbanding penggantian penuh. Hasil kelihatan bergantung pada kemasan: siling yang diskim dan dicat semula menyatu dengan baik, manakala tampalan tanpa dicat pada siling lama akan kelihatan. Kami akan beritahu apa yang dijangka sebelum mula." },
-        { question: "Adakah anda membaiki kebocoran juga?", answer: "Bukan sebahagian pembaikan siling, tetapi kami boleh menanganinya — kerja paip dan kalis air ialah skop berasingan dan disebut harga sedemikian. Apa yang kami tidak akan lakukan ialah menutup siling sementara air masih menembusi, kerana ia hanya akan gagal semula." },
+        { question: "Siling saya bernoda. Bolehkah anda cat sahaja atasnya?", answer: "Nilai dan tangani punca kelembapan sebelum memilih pemulihan. Pembaikan dan kemasan bergantung pada keadaan siling; sahkan skop dalam sebut harga bertulis." },
+        { question: "Apa menyebabkan siling melendut?", answer: "Lendutan boleh berpunca daripada kelembapan, pengikat gagal atau sebab lain. Jauhkan orang dari kawasan itu dan aturkan penilaian segera oleh profesional yang sesuai; jangan periksa atau baiki siling tidak stabil sendiri." },
+        { question: "Bolehkah anda membaiki bahagian rosak sahaja?", answer: "Pembaikan setempat mungkin boleh dilakukan bergantung pada keadaan dan tahap kerosakan. Sahkan pembaikan, kemasan dan harga dalam sebut harga bertulis." },
+        { question: "Adakah anda membaiki kebocoran juga?", answer: "Pembaikan kebocoran mungkin memerlukan kerja paip atau kalis air berasingan. Bincangkan ketersediaan dan sahkan skop, tanggungjawab dan caj dalam sebut harga bertulis." },
       ],
     },
     zh: {
       name: "天花修复",
       h1: "吉隆坡与雪兰莪天花修复",
-      metaDescription: "在吉隆坡与雪兰莪修复开裂、下垂与受水损的石膏天花，含换板与批荡。天花修复每次从 RM800 起。",
+      metaDescription: "天花修复每项从 RM800 起。请在书面报价中确认评估、维修、材料、作业通道及费用。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪天花修复",
-      lead: "受损的天花通常在告诉您一些事。接缝开裂是一回事；下垂或出现水渍则意味着渗水或龙骨失效，只修表面而不处理成因，等于把钱花两遍。",
+      lead: "水渍、裂缝和下垂可能有不同原因。请远离下垂或不稳定的天花并尽快安排专业评估；在书面报价中确认维修及相关工程。",
       suitableFor: [
         "沿天花接缝或墙体交接处的裂缝。",
         "已止漏、但留下下垂或损伤的局部区域。",
@@ -580,10 +580,10 @@ export const ceilingPartitionSubServices: SubServiceDefinition[] = [
         { title: "交付", description: "表面留待油漆工序。" },
       ],
       faqs: [
-        { question: "天花有水渍，直接刷漆盖掉行吗？", answer: "老实说不行——至少要等水源修好、板材干透。水渍会透过普通漆膜再次泛出来。等渗漏解决、区域干燥后，受损严重的板材最好更换，状况尚可的可先上封渍底漆再重新粉刷。" },
-        { question: "天花为什么会下垂？", answer: "要么是水把板材泡软、失去刚性；要么是固定件与龙骨失效——有时是原本间距过大，或固定打进了根本吃不住力的地方。下垂值得尽快处理，因为荷载只会往一个方向发展。" },
-        { question: "能只修受损的那一块吗？", answer: "多数情况可以，而且比整体更换便宜得多。观感取决于收尾：批荡后重新粉刷能融合得很好；若在老旧天花上留一块没上漆的补丁，就会看得出来。开工前我们会先说明可以预期的效果。" },
-        { question: "渗漏你们也一起修吗？", answer: "不包含在天花修复里，但我们可以处理——水管与防水属于各自独立的工程范围，会分开报价。我们不会做的是：在水还在渗的时候把天花封起来，因为那必定会再坏一次。" },
+        { question: "天花有水渍，直接刷漆盖掉行吗？", answer: "选择复原方法前，应评估并处理潮湿来源。维修及饰面取决于天花状况；请在书面报价中确认范围。" },
+        { question: "天花为什么会下垂？", answer: "下垂可能由潮湿、固定件失效或其他原因引起。请让人员远离该区域，尽快安排适当专业人员评估；不要自行检查或修理不稳定的天花。" },
+        { question: "能只修受损的那一块吗？", answer: "是否可以局部维修取决于状况和损坏范围。请在书面报价中确认建议的维修、饰面和价格。" },
+        { question: "渗漏你们也一起修吗？", answer: "漏水维修可能需要单独的水管或防水工程。请讨论是否可安排，并在书面报价中确认范围、责任和费用。" },
       ],
     },
   },
