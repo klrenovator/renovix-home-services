@@ -268,3 +268,45 @@ test('bathroom waterproofing duration depends on site and system rather than a f
     assert.doesNotMatch(answer, /5[–-]8/);
   }
 });
+
+
+test('fan scope and process require assessment without promising a wobble-free result', () => {
+  const { prop, result } = subservice('data/sub-services/content/electrical.ts', 'fan-installation');
+  for (const [lang, term] of Object.entries({ en: 'qualified', ms: 'berkelayakan', zh: '合资格' })) {
+    const copy = prop(result, lang).initializer;
+    const process = prop(copy, 'process').initializer.getText();
+    const scope = prop(copy, 'includes').initializer.getText();
+    assert.ok(process.includes(term), lang);
+    assert.doesNotMatch(scope, /without wobble|tanpa goyang|不摇晃/i, lang);
+  }
+});
+
+test('socket cost factors do not promise bundled points are cheaper', () => {
+  const { prop, result } = subservice('data/sub-services/content/electrical.ts', 'socket-installation');
+  for (const lang of ['en', 'ms', 'zh']) {
+    const factors = prop(prop(result, lang).initializer, 'costFactors').initializer.getText();
+    assert.doesNotMatch(factors, /more economical per point|lebih jimat per titik|每个点更便宜/i, lang);
+  }
+});
+
+test('rewiring and heater process requires qualified personnel across languages', () => {
+  for (const [file, slug] of [['electrical', 'full-house-wiring'], ['plumbing', 'water-heater-installation']]) {
+    const { prop, result } = subservice(`data/sub-services/content/${file}.ts`, slug);
+    for (const [lang, term] of Object.entries({ en: 'qualified', ms: 'berkelayakan', zh: '合资格' })) {
+      const copy = prop(result, lang).initializer;
+      assert.ok(prop(copy, 'process').initializer.getText().includes(term), `${slug} ${lang}`);
+      assert.ok(prop(copy, 'includes').initializer.elements.length > 0, `${slug} ${lang}`);
+    }
+  }
+});
+
+test('lighting and board process requires qualified assessment and scope confirmation', () => {
+  for (const slug of ['lighting-point', 'db-box']) {
+    const { prop, result } = subservice('data/sub-services/content/electrical.ts', slug);
+    for (const [lang, terms] of Object.entries({ en: ['qualified', 'quotation'], ms: ['berkelayakan', 'sebut harga'], zh: ['合资格', '报价'] })) {
+      const copy = prop(result, lang).initializer;
+      const process = prop(copy, 'process').initializer.getText();
+      for (const term of terms) assert.ok(process.includes(term), `${slug} ${lang}: ${term}`);
+    }
+  }
+});

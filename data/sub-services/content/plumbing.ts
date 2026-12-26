@@ -766,17 +766,8 @@ export const plumbingSubServices: SubServiceDefinition[] = [
       metaDescription: "Water heater installation starts from RM220 per unit. Confirm plumbing, qualified electrical work, protection, materials and charges in the written quotation.",
       title: "Renovix Home Services | Water Heater Installation",
       lead: "Water heater installation involves plumbing and electrical safety in a wet area. A qualified person should assess the supply, protective devices and mounting against the equipment instructions and applicable requirements before work.",
-      suitableFor: [
-        "Replacing an old or failed instant or storage heater.",
-        "Fitting a heater in a bathroom that has never had one.",
-        "Upgrading from instant to storage for better flow at multiple outlets.",
-      ],
-      includes: [
-        "Mounting the heater unit securely to the wall",
-        "Connecting the inlet and outlet plumbing",
-        "Coordinating the electrical connection to a suitably protected point",
-        "Testing for leaks and confirming operation",
-      ],
+      suitableFor: ["Replacing or installing a heater, subject to assessment of water supply, electrical protection, mounting and access.","Discuss heater type, site conditions and suitability with an appropriately qualified installer before purchase."],
+      includes: ["Confirm qualified electrical assessment and plumbing coordination","Confirm mounting, equipment, materials and testing","Confirm reinstatement and charges in the written quotation"],
       excludes: [
         "Supply of the heater unit unless agreed",
         "Running a new dedicated circuit from the DB, which is quoted as electrical work",
@@ -791,12 +782,7 @@ export const plumbingSubServices: SubServiceDefinition[] = [
         { title: "Mounting hardware and fittings", description: "Confirm mounting hardware and plumbing connectors, including who supplies them, in the written quotation." },
         { title: "Your own heater unit", description: "You are welcome to supply the heater you have chosen; we install and test it." },
       ],
-      process: [
-        { title: "Check the position and supplies", description: "We confirm the mounting point, the water supply and whether the electrical point is suitably rated and protected." },
-        { title: "Mount the unit", description: "The heater is fixed securely with anchors appropriate to the wall." },
-        { title: "Connect and seal", description: "Inlet and outlet are connected and sealed, and the electrical connection is made to a protected point." },
-        { title: "Test", description: "We run the heater, check for leaks and confirm it operates correctly." },
-      ],
+      process: [{"title":"Assess","description":"Appropriately qualified personnel assess the water and electrical supplies, protection and mounting against applicable requirements and equipment instructions."},{"title":"Agree the scope","description":"Confirm the heater, plumbing and electrical work, materials, testing and charges in the written quotation."},{"title":"Install and check","description":"Appropriately qualified personnel carry out the agreed work and required checks; discuss handover and any remaining concerns."}],
       faqs: [
         { question: "Do I need an electrician as well as a plumber?", answer: "A qualified person must assess and perform the required electrical work. Discuss plumbing and electrical coordination and confirm who supplies each service and any charges in the written quotation." },
         { question: "Can I reuse the existing electrical point from my old heater?", answer: "Do not assume an existing point is suitable. A qualified person should assess the circuit, protection, earthing and compatibility with the new heater before any connection." },
@@ -810,17 +796,8 @@ export const plumbingSubServices: SubServiceDefinition[] = [
       metaDescription: "Pemasangan pemanas air bermula dari RM220 setiap unit. Sahkan kerja paip, kerja elektrik berkelayakan, perlindungan, bahan dan caj dalam sebut harga bertulis.",
       title: "Renovix Home Services | Pemasangan Pemanas Air di KL & Selangor",
       lead: "Pemasangan pemanas air melibatkan keselamatan paip dan elektrik di kawasan basah. Orang berkelayakan perlu menilai bekalan, alat perlindungan dan pengikat mengikut arahan peralatan serta keperluan yang berkenaan sebelum kerja.",
-      suitableFor: [
-        "Menggantikan pemanas segera atau simpanan yang lama atau rosak.",
-        "Memasang pemanas di bilik air yang belum pernah ada.",
-        "Menaik taraf daripada segera kepada simpanan untuk aliran lebih baik di beberapa saluran.",
-      ],
-      includes: [
-        "Memasang unit pemanas dengan kukuh pada dinding",
-        "Menyambung paip masuk dan keluar",
-        "Menyelaraskan sambungan elektrik ke titik yang dilindungi dengan sesuai",
-        "Menguji kebocoran dan mengesahkan operasi",
-      ],
+      suitableFor: ["Mengganti atau memasang pemanas tertakluk pada penilaian bekalan air, perlindungan elektrik, pengikat dan akses.","Bincangkan jenis pemanas, keadaan tapak dan kesesuaian dengan pemasang berkelayakan yang sesuai sebelum membeli."],
+      includes: ["Sahkan penilaian elektrik berkelayakan dan penyelarasan paip","Sahkan pengikat, peralatan, bahan dan ujian","Sahkan pemulihan dan caj dalam sebut harga bertulis"],
       excludes: [
         "Bekalan unit pemanas melainkan dipersetujui",
         "Menarik litar khusus baharu dari DB, yang disebut harga sebagai kerja elektrik",
@@ -835,12 +812,7 @@ export const plumbingSubServices: SubServiceDefinition[] = [
         { title: "Kelengkapan pemasangan dan penyambung", description: "Sahkan pengikat dan penyambung paip, termasuk siapa yang membekalkannya, dalam sebut harga bertulis." },
         { title: "Unit pemanas anda sendiri", description: "Anda dialu-alukan membekalkan pemanas pilihan anda; kami pasang dan uji." },
       ],
-      process: [
-        { title: "Semak kedudukan dan bekalan", description: "Kami mengesahkan titik pemasangan, bekalan air dan sama ada titik elektrik berkadaran serta dilindungi dengan sesuai." },
-        { title: "Pasang unit", description: "Pemanas dipasang kukuh dengan angkur sesuai dengan dinding." },
-        { title: "Sambung dan kedap", description: "Saluran masuk dan keluar disambung dan dikedap, dan sambungan elektrik dibuat ke titik yang dilindungi." },
-        { title: "Uji", description: "Kami menjalankan pemanas, memeriksa kebocoran dan mengesahkan ia beroperasi dengan betul." },
-      ],
+      process: [{"title":"Nilai","description":"Orang berkelayakan yang sesuai menilai bekalan air dan elektrik, perlindungan dan pengikat mengikut keperluan serta arahan peralatan."},{"title":"Persetujui skop","description":"Sahkan pemanas, kerja paip dan elektrik, bahan, ujian dan caj dalam sebut harga bertulis."},{"title":"Pasang dan semak","description":"Orang berkelayakan yang sesuai melakukan kerja dan semakan yang diperlukan; bincangkan penyerahan dan isu yang masih ada."}],
       faqs: [
         { question: "Perlukah juruelektrik selain tukang paip?", answer: "Orang berkelayakan mesti menilai dan menjalankan kerja elektrik yang diperlukan. Bincangkan penyelarasan paip dan elektrik serta sahkan penyedia setiap servis dan caj dalam sebut harga bertulis." },
         { question: "Bolehkah saya guna semula titik elektrik pemanas lama?", answer: "Jangan menganggap titik sedia ada sesuai. Orang berkelayakan perlu menilai litar, perlindungan, pembumian dan keserasian dengan pemanas baharu sebelum sambungan." },
@@ -854,17 +826,8 @@ export const plumbingSubServices: SubServiceDefinition[] = [
       metaDescription: "热水器安装每台从 RM220 起。请在书面报价中确认水管、合资格电气工作、保护装置、材料及费用。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪热水器安装",
       lead: "热水器安装涉及湿区的水管和电气安全。施工前应由合资格人员依据设备说明及适用要求，评估供电、保护装置及固定方式。",
-      suitableFor: [
-        "更换老旧或已损坏的即热式、储水式热水器。",
-        "在从未装过热水器的浴室新装。",
-        "从即热式升级为储水式，让多个出水口的水量更稳。",
-      ],
-      includes: [
-        "将热水器牢固安装于墙面",
-        "连接进水与出水管路",
-        "协调接至具适当保护的电源点位",
-        "检查渗漏并确认正常运作",
-      ],
+      suitableFor: ["更换或安装热水器，须先评估供水、电气保护、固定方式及作业通道。","购买前请与适当合资格安装人员讨论热水器类型、现场状况及适用性。"],
+      includes: ["确认合资格电气评估及水管协调","确认固定方式、设备、材料及测试","在书面报价中确认复原及费用"],
       excludes: [
         "热水器本体的供应，另行约定除外",
         "从配电箱拉设新的专用回路，属电气工程另行报价",
@@ -879,12 +842,7 @@ export const plumbingSubServices: SubServiceDefinition[] = [
         { title: "固定五金与接头", description: "请在书面报价中确认固定件和水管接头，以及由谁供应。" },
         { title: "您自备的热水器", description: "欢迎您提供自己挑选的机型；我们负责安装与测试。" },
       ],
-      process: [
-        { title: "确认位置与供应条件", description: "我们确认安装点、供水，以及电源点位的规格与保护是否合适。" },
-        { title: "固定机体", description: "以适合该墙体的锚栓将热水器牢固固定。" },
-        { title: "连接与密封", description: "接好并密封进出水口，电源接至具保护的点位。" },
-        { title: "测试", description: "实际运行热水器，检查渗漏并确认运作正常。" },
-      ],
+      process: [{"title":"评估","description":"适当的合资格人员按照适用要求及设备说明评估水电供应、保护装置及固定方式。"},{"title":"确认范围","description":"请在书面报价中确认热水器、水电工程、材料、测试及费用。"},{"title":"安装及检查","description":"适当的合资格人员进行约定工作及所需检查；请讨论交付及任何尚存问题。"}],
       faqs: [
         { question: "除了水管师傅，还需要电工吗？", answer: "所需电气工作须由合资格人员评估及执行。请讨论水管与电气协调，并在书面报价中确认各项服务由谁提供及相关费用。" },
         { question: "能沿用旧热水器的电源点位吗？", answer: "不要假定现有电源点适合新机。连接前应由合资格人员评估回路、保护、接地及与新热水器的相容性。" },
