@@ -11,7 +11,7 @@ export const tilingSubServices: SubServiceDefinition[] = [
       name: "Floor Tile Installation",
       h1: "Floor Tile Installation in Kuala Lumpur & Selangor",
       metaDescription:
-        "Supply and lay ceramic floor tiles on a prepared, level surface in Kuala Lumpur & Selangor, including adhesive and grouting. Floor tile installation from RM8/sqft. Free quote.",
+        "Supply and lay ceramic floor tiles on a prepared, level surface in Kuala Lumpur & Selangor, including adhesive and grouting. Floor tile installation from RM12/sqft. Free quote.",
       title: "Renovix Home Services | Floor Tile Installation in KL & Selangor",
       lead:
         "A floor only looks right and lasts when the base under it is flat and stable. We prepare the surface, lay your tiles square and true, then grout to a clean finish.",
@@ -75,7 +75,7 @@ export const tilingSubServices: SubServiceDefinition[] = [
       name: "Pemasangan Jubin Lantai",
       h1: "Pemasangan Jubin Lantai di Kuala Lumpur & Selangor",
       metaDescription:
-        "Bekal dan pasang jubin lantai seramik pada permukaan rata di Kuala Lumpur & Selangor, termasuk pelekat dan grout. Bermula dari RM8/kaki persegi.",
+        "Bekal dan pasang jubin lantai seramik pada permukaan rata di Kuala Lumpur & Selangor, termasuk pelekat dan grout. Bermula dari RM12/kaki persegi.",
       title: "Renovix Home Services | Pemasangan Jubin Lantai di KL & Selangor",
       lead:
         "Lantai hanya kelihatan elok dan tahan lama apabila tapaknya rata dan stabil. Kami sediakan permukaan, pasang jubin anda dengan kemas, kemudian grout hingga bersih.",
@@ -109,7 +109,7 @@ export const tilingSubServices: SubServiceDefinition[] = [
       name: "地砖铺贴",
       h1: "吉隆坡与雪兰莪地砖铺贴",
       metaDescription:
-        "在吉隆坡与雪兰莪，于整平准备好的地面供应并铺贴瓷砖地板，包括胶粘剂与填缝。地砖铺贴每平方英尺从 RM8 起。免费报价。",
+        "在吉隆坡与雪兰莪，于整平准备好的地面供应并铺贴瓷砖地板，包括胶粘剂与填缝。地砖铺贴每平方英尺从 RM12 起。免费报价。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪地砖铺贴",
       lead:
         "地面只有在底层平整稳定的前提下，铺出来的效果才好、才耐用。我们处理好基面、把地砖铺得方正到位，再填缝成干净收口。",
@@ -585,7 +585,7 @@ export const tilingSubServices: SubServiceDefinition[] = [
     en: {
       name: "Tile Hacking & Removal",
       h1: "Tile Hacking & Removal in Kuala Lumpur & Selangor",
-      metaDescription: "Existing floor and wall tile hacking and debris removal in Kuala Lumpur & Selangor, leaving a substrate ready for retiling. Tile hacking from RM2 per sqft plus disposal.",
+      metaDescription: "Existing floor and wall tile hacking and debris removal in Kuala Lumpur & Selangor, leaving a substrate ready for retiling. Tile hacking from RM5 per sqft plus disposal.",
       title: "Renovix Home Services | Tile Hacking & Removal in KL & Selangor",
       lead: "Hacking is the least glamorous part of a retiling job and the part most often underestimated — it is dusty, noisy, generates real weight in debris, and how it is done decides how much preparation the new floor needs.",
       suitableFor: [
@@ -626,7 +626,7 @@ export const tilingSubServices: SubServiceDefinition[] = [
     ms: {
       name: "Memecah & Membuang Jubin",
       h1: "Memecah & Membuang Jubin di Kuala Lumpur & Selangor",
-      metaDescription: "Memecah jubin lantai dan dinding sedia ada serta membuang sisa di Kuala Lumpur & Selangor, meninggalkan substrat sedia untuk dijubin semula. Dari RM2 sekaki persegi.",
+      metaDescription: "Memecah jubin lantai dan dinding sedia ada serta membuang sisa di Kuala Lumpur & Selangor, meninggalkan substrat sedia untuk dijubin semula. Dari RM5 sekaki persegi.",
       title: "Renovix Home Services | Memecah & Membuang Jubin di KL & Selangor",
       lead: "Memecah ialah bahagian paling tidak menarik dalam kerja menjubin semula dan yang paling kerap dipandang ringan — ia berhabuk, bising, menghasilkan sisa yang benar-benar berat, dan cara ia dilakukan menentukan berapa banyak penyediaan lantai baharu perlukan.",
       suitableFor: [
@@ -667,7 +667,7 @@ export const tilingSubServices: SubServiceDefinition[] = [
     zh: {
       name: "瓷砖敲除与清运",
       h1: "吉隆坡与雪兰莪瓷砖敲除与清运",
-      metaDescription: "在吉隆坡与雪兰莪敲除既有地砖墙砖并清运废料，交出可供重新铺贴的基层。瓷砖敲除每平方尺从 RM2 起，另计处置费。",
+      metaDescription: "在吉隆坡与雪兰莪敲除既有地砖墙砖并清运废料，交出可供重新铺贴的基层。瓷砖敲除每平方尺从 RM5 起，另计处置费。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪瓷砖敲除与清运",
       lead: "敲除是重铺工程里最不起眼、也最常被低估的一环——它多尘、吵，废料重量相当可观，而敲除的方式直接决定新地面需要多少基层处理。",
       suitableFor: [

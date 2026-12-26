@@ -3,6 +3,7 @@ export type PricingUnit =
   | "per_pfr"
   | "per_job"
   | "per_point"
+  | "per_injection"
   | "per_unit"
   | "per_hour"
   | "per_bathroom"

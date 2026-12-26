@@ -291,7 +291,7 @@ export const generalRenovationSubServices: SubServiceDefinition[] = [
     en: {
       name: "Kitchen Renovation",
       h1: "Kitchen Renovation in Kuala Lumpur & Selangor",
-      metaDescription: "Full kitchen renovation in Kuala Lumpur & Selangor covering demolition, plumbing, electrical, tiling, cabinetry coordination and finishes. Kitchen renovation from RM8,000 per job.",
+      metaDescription: "Full kitchen renovation in Kuala Lumpur & Selangor covering demolition, plumbing, electrical, tiling, cabinetry coordination and finishes. Kitchen renovation from RM9,000 per job.",
       title: "Renovix Home Services | Kitchen Renovation in KL & Selangor",
       lead: "A kitchen is the most trade-dense room in a house: plumbing, electrical, tiling, cabinetry and finishing all meeting in a small space, in an order where getting one stage wrong holds up everything after it.",
       suitableFor: [
@@ -336,7 +336,7 @@ export const generalRenovationSubServices: SubServiceDefinition[] = [
     ms: {
       name: "Pengubahsuaian Dapur",
       h1: "Pengubahsuaian Dapur di Kuala Lumpur & Selangor",
-      metaDescription: "Pengubahsuaian dapur penuh di Kuala Lumpur & Selangor merangkumi perobohan, paip, elektrik, jubin, penyelarasan kabinet dan kemasan. Dari RM8,000 sekerja.",
+      metaDescription: "Pengubahsuaian dapur penuh di Kuala Lumpur & Selangor merangkumi perobohan, paip, elektrik, jubin, penyelarasan kabinet dan kemasan. Dari RM9,000 sekerja.",
       title: "Renovix Home Services | Pengubahsuaian Dapur di KL & Selangor",
       lead: "Dapur ialah bilik paling padat bidang dalam rumah: paip, elektrik, jubin, kabinet dan kemasan semuanya bertemu dalam ruang kecil, dalam urutan di mana satu peringkat salah menahan semua selepasnya.",
       suitableFor: [
@@ -381,7 +381,7 @@ export const generalRenovationSubServices: SubServiceDefinition[] = [
     zh: {
       name: "厨房翻新",
       h1: "吉隆坡与雪兰莪厨房翻新",
-      metaDescription: "吉隆坡与雪兰莪的整体厨房翻新，涵盖拆除、水路、电气、贴砖、橱柜安装协调与收尾。厨房翻新每项从 RM8,000 起。",
+      metaDescription: "吉隆坡与雪兰莪的整体厨房翻新，涵盖拆除、水路、电气、贴砖、橱柜安装协调与收尾。厨房翻新每项从 RM9,000 起。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪厨房翻新",
       lead: "厨房是全屋工种最密集的空间：水、电、瓷砖、橱柜与收尾都挤在一个小房间里，而且顺序环环相扣——某一环出错，后面全部要等。",
       suitableFor: [
@@ -433,7 +433,7 @@ export const generalRenovationSubServices: SubServiceDefinition[] = [
     en: {
       name: "Full Bathroom Renovation",
       h1: "Full Bathroom Renovation in Kuala Lumpur & Selangor",
-      metaDescription: "Complete bathroom renovation in Kuala Lumpur & Selangor — strip-out, plumbing, waterproofing, tiling and fitting out. Bathroom renovation from RM8,000 per bathroom.",
+      metaDescription: "Complete bathroom renovation in Kuala Lumpur & Selangor — strip-out, plumbing, waterproofing, tiling and fitting out. Bathroom renovation from RM9,000 per bathroom.",
       title: "Renovix Home Services | Full Bathroom Renovation in KL & Selangor",
       lead: "In a bathroom, the work you will never see again matters most. Waterproofing goes in before the tiles and cannot be inspected afterwards — which is exactly why it is the stage worth being particular about.",
       suitableFor: [
@@ -480,7 +480,7 @@ export const generalRenovationSubServices: SubServiceDefinition[] = [
     ms: {
       name: "Pengubahsuaian Bilik Air Penuh",
       h1: "Pengubahsuaian Bilik Air Penuh di Kuala Lumpur & Selangor",
-      metaDescription: "Pengubahsuaian bilik air lengkap di Kuala Lumpur & Selangor — penanggalan, paip, kalis air, jubin dan pemasangan. Dari RM8,000 sebilik air.",
+      metaDescription: "Pengubahsuaian bilik air lengkap di Kuala Lumpur & Selangor — penanggalan, paip, kalis air, jubin dan pemasangan. Dari RM9,000 sebilik air.",
       title: "Renovix Home Services | Pengubahsuaian Bilik Air Penuh",
       lead: "Dalam bilik air, kerja yang anda tidak akan lihat lagi paling penting. Kalis air dipasang sebelum jubin dan tidak boleh diperiksa selepasnya — itulah sebabnya ia peringkat yang berbaloi diteliti.",
       suitableFor: [
@@ -527,7 +527,7 @@ export const generalRenovationSubServices: SubServiceDefinition[] = [
     zh: {
       name: "卫浴整体翻新",
       h1: "吉隆坡与雪兰莪卫浴整体翻新",
-      metaDescription: "吉隆坡与雪兰莪的整体卫浴翻新——拆除、水路、防水、贴砖与洁具安装。卫浴翻新每间从 RM8,000 起。",
+      metaDescription: "吉隆坡与雪兰莪的整体卫浴翻新——拆除、水路、防水、贴砖与洁具安装。卫浴翻新每间从 RM9,000 起。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪卫浴整体翻新",
       lead: "在浴室里，最重要的恰恰是您以后再也看不到的那部分。防水做在瓷砖底下，完工后无法检查——这正是它值得被特别较真的原因。",
       suitableFor: [
@@ -581,7 +581,7 @@ export const generalRenovationSubServices: SubServiceDefinition[] = [
     en: {
       name: "House Extension",
       h1: "House Extension in Kuala Lumpur & Selangor",
-      metaDescription: "Ground floor and rear house extensions in Kuala Lumpur & Selangor — structure, roofing, finishes and coordination. House extension from RM150 per sqft, quoted after survey.",
+      metaDescription: "Ground floor and rear house extensions in Kuala Lumpur & Selangor — structure, roofing, finishes and coordination. House extension from RM180 per sqft, quoted after survey.",
       title: "Renovix Home Services | House Extension in KL & Selangor",
       lead: "An extension is the one job where the approvals matter as much as the building work. Local authority requirements vary across the Klang Valley, and an unapproved extension causes problems long after the builders leave.",
       suitableFor: [
@@ -627,7 +627,7 @@ export const generalRenovationSubServices: SubServiceDefinition[] = [
     ms: {
       name: "Pelanjutan Rumah",
       h1: "Pelanjutan Rumah di Kuala Lumpur & Selangor",
-      metaDescription: "Pelanjutan rumah aras bawah dan belakang di Kuala Lumpur & Selangor — struktur, bumbung, kemasan dan penyelarasan. Dari RM150 sekaki persegi, selepas tinjauan.",
+      metaDescription: "Pelanjutan rumah aras bawah dan belakang di Kuala Lumpur & Selangor — struktur, bumbung, kemasan dan penyelarasan. Dari RM180 sekaki persegi, selepas tinjauan.",
       title: "Renovix Home Services | Pelanjutan Rumah di KL & Selangor",
       lead: "Pelanjutan ialah satu-satunya kerja di mana kelulusan sama penting dengan kerja pembinaan. Keperluan pihak berkuasa tempatan berbeza merentasi Lembah Klang, dan pelanjutan tanpa kelulusan menyebabkan masalah lama selepas pembina beredar.",
       suitableFor: [
@@ -673,7 +673,7 @@ export const generalRenovationSubServices: SubServiceDefinition[] = [
     zh: {
       name: "房屋加建",
       h1: "吉隆坡与雪兰莪房屋加建",
-      metaDescription: "吉隆坡与雪兰莪的地面层与后方加建——结构、屋面、饰面与整体协调。房屋加建每平方尺从 RM150 起，勘查后报价。",
+      metaDescription: "吉隆坡与雪兰莪的地面层与后方加建——结构、屋面、饰面与整体协调。房屋加建每平方尺从 RM180 起，勘查后报价。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪房屋加建",
       lead: "加建是唯一一种审批与施工同等重要的工程。巴生谷各地方政府的要求并不一致，而未经批准的加建，会在施工队离开很久之后仍带来麻烦。",
       suitableFor: [

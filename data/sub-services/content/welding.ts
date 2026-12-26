@@ -305,7 +305,7 @@ export const weldingSubServices: SubServiceDefinition[] = [
     en: {
       name: "On-Site Welding Repair",
       h1: "On-Site Welding Repair in Kuala Lumpur & Selangor",
-      metaDescription: "On-site welding repair for gates, grilles, railings and metal frames in Kuala Lumpur & Selangor, including rust treatment and touch-up. Welding repair from RM150 per job.",
+      metaDescription: "On-site welding repair for gates, grilles, railings and metal frames in Kuala Lumpur & Selangor, including rust treatment and touch-up. Welding repair from RM350 per job.",
       title: "Renovix Home Services | On-Site Welding Repair in KL & Selangor",
       lead: "Most metalwork failures happen at a joint, not in the middle of a section. Re-welding a broken joint is quick; the part that determines whether it holds is treating the rust and restoring the coating afterwards.",
       suitableFor: [
@@ -347,7 +347,7 @@ export const weldingSubServices: SubServiceDefinition[] = [
     ms: {
       name: "Pembaikan Kimpalan di Tapak",
       h1: "Pembaikan Kimpalan di Tapak di Kuala Lumpur & Selangor",
-      metaDescription: "Pembaikan kimpalan di tapak untuk pagar, griil, pemegang tangan dan rangka logam di Kuala Lumpur & Selangor, termasuk rawatan karat. Dari RM150 sekerja.",
+      metaDescription: "Pembaikan kimpalan di tapak untuk pagar, griil, pemegang tangan dan rangka logam di Kuala Lumpur & Selangor, termasuk rawatan karat. Dari RM350 sekerja.",
       title: "Renovix Home Services | Pembaikan Kimpalan di Tapak",
       lead: "Kebanyakan kegagalan kerja logam berlaku pada sambungan, bukan di tengah keratan. Mengimpal semula sambungan patah itu cepat; bahagian yang menentukan sama ada ia bertahan ialah merawat karat dan memulihkan salutan selepasnya.",
       suitableFor: [
@@ -389,7 +389,7 @@ export const weldingSubServices: SubServiceDefinition[] = [
     zh: {
       name: "现场焊接维修",
       h1: "吉隆坡与雪兰莪现场焊接维修",
-      metaDescription: "在吉隆坡与雪兰莪为大门、防盗网、栏杆与金属框架提供现场焊接维修，含除锈处理与补漆。焊接维修每次从 RM150 起。",
+      metaDescription: "在吉隆坡与雪兰莪为大门、防盗网、栏杆与金属框架提供现场焊接维修，含除锈处理与补漆。焊接维修每次从 RM350 起。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪现场焊接维修",
       lead: "金属件的失效多半发生在接点，而不是型材中段。把断掉的焊点补回去很快；真正决定它撑不撑得住的，是事后的除锈与涂层恢复。",
       suitableFor: [
@@ -589,7 +589,7 @@ export const weldingSubServices: SubServiceDefinition[] = [
     en: {
       name: "Awning & Metal Structure",
       h1: "Awning & Metal Structure Fabrication in Kuala Lumpur & Selangor",
-      metaDescription: "Car porch awnings, canopies and metal support structures fabricated in Kuala Lumpur & Selangor with polycarbonate or metal roofing. Awning structure from RM18 per sqft.",
+      metaDescription: "Car porch awnings, canopies and metal support structures fabricated in Kuala Lumpur & Selangor with polycarbonate or metal roofing. Awning structure from RM20 per sqft.",
       title: "Renovix Home Services | Awning & Metal Structure in KL & Selangor",
       lead: "An awning has to shed heavy tropical rain and survive years of sun on the same sheet. The frame is the easy part; the fall, the fixings into the wall and how the sheeting is detailed decide whether it leaks or rattles.",
       suitableFor: [
@@ -639,7 +639,7 @@ export const weldingSubServices: SubServiceDefinition[] = [
     ms: {
       name: "Awning & Struktur Logam",
       h1: "Fabrikasi Awning & Struktur Logam di Kuala Lumpur & Selangor",
-      metaDescription: "Awning porch kereta, kanopi dan struktur sokongan logam dibuat di Kuala Lumpur & Selangor dengan bumbung polikarbonat atau logam. Dari RM18 sekaki persegi.",
+      metaDescription: "Awning porch kereta, kanopi dan struktur sokongan logam dibuat di Kuala Lumpur & Selangor dengan bumbung polikarbonat atau logam. Dari RM20 sekaki persegi.",
       title: "Renovix Home Services | Awning & Struktur Logam di KL & Selangor",
       lead: "Awning perlu menyingkirkan hujan tropika lebat dan bertahan bertahun-tahun matahari pada kepingan yang sama. Rangka itu bahagian mudah; kecerunan, pengikat ke dinding dan cara kepingan diperinci menentukan sama ada ia bocor atau bergegar.",
       suitableFor: [
@@ -689,7 +689,7 @@ export const weldingSubServices: SubServiceDefinition[] = [
     zh: {
       name: "雨棚与金属结构",
       h1: "吉隆坡与雪兰莪雨棚与金属结构制作",
-      metaDescription: "在吉隆坡与雪兰莪制作车棚雨篷、遮阳棚与金属支撑结构，可选阳光板或金属屋面板。雨棚每平方尺从 RM18 起。",
+      metaDescription: "在吉隆坡与雪兰莪制作车棚雨篷、遮阳棚与金属支撑结构，可选阳光板或金属屋面板。雨棚每平方尺从 RM20 起。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪雨棚与金属结构",
       lead: "雨棚要排掉热带暴雨，还要让同一张板撑过好几年的曝晒。骨架反而是简单的部分；排水坡度、墙面固定方式以及板材收口细节，才决定它会不会漏、会不会响。",
       suitableFor: [

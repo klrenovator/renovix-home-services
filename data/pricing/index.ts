@@ -26,26 +26,23 @@ export function getPricingDisclaimer(lang: string = "en"): string {
  * can only ever change wording — never a price.
  */
 function localizePricing(entry: PricingEntry, lang: string): PricingEntry {
-  if (lang === "en") {
-    return entry;
-  }
-
-  const translation = getPricingTranslation(entry.id, lang);
-  const disclaimer = getPricingDisclaimer(lang);
-
-  if (!translation) {
-    return { ...entry, disclaimer };
-  }
-
+  const translation = lang === "en" ? undefined : getPricingTranslation(entry.id, lang);
+  // The owner confirmed starting prices, but not existing scope or inclusions.
+  // Preserve the historical source while preventing unconfirmed commitments.
+  const scope = lang === "ms"
+    ? "Skop, bahan, tenaga kerja dan caj disahkan dalam sebut harga."
+    : lang === "zh"
+      ? "工作范围、材料、人工和费用以报价确认为准。"
+      : "Scope, materials, labour and charges are confirmed in the quotation.";
   return {
     ...entry,
-    subService: translation.subService ?? entry.subService,
-    scope: translation.scope ?? entry.scope,
-    includes: translation.includes ?? entry.includes,
-    excludes: translation.excludes ?? entry.excludes,
-    factors: translation.factors ?? entry.factors,
-    duration: translation.duration ?? entry.duration,
-    disclaimer: translation.disclaimer ?? disclaimer,
+    subService: translation?.subService ?? entry.subService,
+    scope,
+    includes: undefined,
+    excludes: undefined,
+    duration: undefined,
+    factors: [],
+    disclaimer: getPricingDisclaimer(lang),
   };
 }
 
@@ -63,7 +60,8 @@ export function getPricingForService(
 }
 
 export function getPricingById(id: string): PricingEntry | undefined {
-  return pricingEntries.find((entry) => entry.id === id);
+  const entry = pricingEntries.find((entry) => entry.id === id);
+  return entry ? localizePricing(entry, "en") : undefined;
 }
 
 /**
@@ -86,7 +84,8 @@ export function getLocalizedPricingById(
 }
 
 export function getPricingBySubService(subServiceSlug: string): PricingEntry | undefined {
-  return pricingEntries.find((entry) => entry.subServiceSlug === subServiceSlug);
+  const entry = pricingEntries.find((entry) => entry.subServiceSlug === subServiceSlug);
+  return entry ? localizePricing(entry, "en") : undefined;
 }
 
 /** Keep decimal catalogue values readable without turning RM1.20 into RM1.2. */
@@ -164,7 +163,7 @@ export function getServicePricingSummaries(lang: string = "en"): ServicePricingS
       },
       waterproofing: {
         headline: "Waterproofing pricing in KL & Selangor",
-        intro: "Waterproofing price depends on area, system (cementitious, PU, torch-on), existing tile condition and access. Bathroom all-in jobs include hacking, membrane, flood test and retiling.",
+        intro: "Waterproofing price depends on area, system (cementitious, PU, torch-on), existing tile condition and access. Confirm whether tile removal, membrane, testing and reinstatement are included in the written quotation.",
         factorsIntro: "What affects waterproofing cost",
       },
       tiling: {
@@ -179,7 +178,7 @@ export function getServicePricingSummaries(lang: string = "en"): ServicePricingS
       },
       electrical: {
         headline: "Electrical wiring and installation pricing",
-        intro: "Electrical pricing is per point for sockets and lights, per unit for fans and DB boxes, and per project for full house wiring. Concealed wiring costs 30–50% more than exposed casing.",
+        intro: "Electrical pricing is per point for sockets and lights, per unit for fans and DB boxes, and per project for full house wiring. The work and any materials should be confirmed in the written quotation.",
         factorsIntro: "What affects electrical cost",
       },
       flooring: {
@@ -204,7 +203,7 @@ export function getServicePricingSummaries(lang: string = "en"): ServicePricingS
       },
       handyman: {
         headline: "Handyman service pricing",
-        intro: "Handyman pricing is hourly for general tasks, or fixed per job for door, mounting, grout and minor repairs. Call-out fee is waived if you proceed.",
+        intro: "Handyman starting prices may be hourly or per job. Confirm the work and any call-out charges in the written quotation.",
         factorsIntro: "What affects handyman cost",
       },
     };
@@ -246,7 +245,7 @@ export function getAiReadablePricing() {
     lastReviewed: LAST_REVIEWED,
     disclaimer: PRICING_DISCLAIMER_EN,
     market: "Kuala Lumpur, Selangor, Klang Valley, Malaysia",
-    services: pricingEntries.map((entry) => ({
+    services: getAllPricing("en").map((entry) => ({
       id: entry.id,
       service: entry.serviceSlug,
       serviceName: entry.serviceName,
@@ -289,6 +288,7 @@ export function getPricingUnitsLabel(unit: string, lang: string = "en"): string 
       per_pfr: "per foot run",
       per_job: "per job",
       per_point: "per point",
+      per_injection: "per injection point",
       per_unit: "per unit",
       per_hour: "per hour",
       per_bathroom: "per bathroom",
@@ -301,6 +301,7 @@ export function getPricingUnitsLabel(unit: string, lang: string = "en"): string 
       per_pfr: "per kaki panjang",
       per_job: "per kerja",
       per_point: "per titik",
+      per_injection: "per titik suntikan",
       per_unit: "per unit",
       per_hour: "per jam",
       per_bathroom: "per bilik air",
@@ -313,6 +314,7 @@ export function getPricingUnitsLabel(unit: string, lang: string = "en"): string 
       per_pfr: "每英尺",
       per_job: "每项工程",
       per_point: "每点位",
+      per_injection: "每个注浆点",
       per_unit: "每单位",
       per_hour: "每小时",
       per_bathroom: "每间浴室",

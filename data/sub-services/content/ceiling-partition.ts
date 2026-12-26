@@ -10,7 +10,7 @@ export const ceilingPartitionSubServices: SubServiceDefinition[] = [
     en: {
       name: "Flat Plaster Ceiling",
       h1: "Flat Plaster Ceiling Installation in Kuala Lumpur & Selangor",
-      metaDescription: "Flat plaster ceiling installation in Kuala Lumpur & Selangor with metal framing, jointing and skim ready for painting. Flat plaster ceiling from RM3.50 per sqft.",
+      metaDescription: "Flat plaster ceiling installation in Kuala Lumpur & Selangor with metal framing, jointing and skim ready for painting. Flat plaster ceiling from RM5 per sqft.",
       title: "Renovix Home Services | Flat Plaster Ceiling in KL & Selangor",
       lead: "A flat plaster ceiling hides services, evens out an uneven soffit and gives a clean surface for lighting. Everything depends on the framing above it — a ceiling that sags later is a framing problem, not a board problem.",
       suitableFor: [
@@ -59,7 +59,7 @@ export const ceilingPartitionSubServices: SubServiceDefinition[] = [
     ms: {
       name: "Siling Plaster Rata",
       h1: "Pemasangan Siling Plaster Rata di Kuala Lumpur & Selangor",
-      metaDescription: "Pemasangan siling plaster rata di Kuala Lumpur & Selangor dengan rangka logam, sambungan dan skim sedia untuk dicat. Dari RM3.50 sekaki persegi.",
+      metaDescription: "Pemasangan siling plaster rata di Kuala Lumpur & Selangor dengan rangka logam, sambungan dan skim sedia untuk dicat. Dari RM5 sekaki persegi.",
       title: "Renovix Home Services | Siling Plaster Rata di KL & Selangor",
       lead: "Siling plaster rata menyembunyikan perkhidmatan, meratakan soffit tidak rata dan memberi permukaan bersih untuk lampu. Semuanya bergantung pada rangka di atasnya — siling yang melendut kemudian ialah masalah rangka, bukan masalah papan.",
       suitableFor: [
@@ -108,7 +108,7 @@ export const ceilingPartitionSubServices: SubServiceDefinition[] = [
     zh: {
       name: "平面石膏天花",
       h1: "吉隆坡与雪兰莪平面石膏天花施工",
-      metaDescription: "吉隆坡与雪兰莪的平面石膏天花施工，含金属龙骨、接缝处理与批荡，交付可直接上漆的面层。每平方尺从 RM3.50 起。",
+      metaDescription: "吉隆坡与雪兰莪的平面石膏天花施工，含金属龙骨、接缝处理与批荡，交付可直接上漆的面层。每平方尺从 RM5 起。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪平面石膏天花",
       lead: "平面石膏天花能藏起管线、把不平的楼底找平，并给灯具一个干净的安装面。一切取决于上方的龙骨——日后下垂，是龙骨的问题，不是板材的问题。",
       suitableFor: [
@@ -164,7 +164,7 @@ export const ceilingPartitionSubServices: SubServiceDefinition[] = [
     en: {
       name: "L-Box Cove Ceiling",
       h1: "L-Box Cove Ceiling in Kuala Lumpur & Selangor",
-      metaDescription: "L-box cove ceiling fabrication in Kuala Lumpur & Selangor with framing, boarding and skim, ready for concealed lighting. L-box ceiling from RM15 per foot run.",
+      metaDescription: "L-box cove ceiling fabrication in Kuala Lumpur & Selangor with framing, boarding and skim, ready for concealed lighting. L-box ceiling from RM17 per foot run.",
       title: "Renovix Home Services | L-Box Cove Ceiling in KL & Selangor",
       lead: "An L-box runs around the perimeter of a room to house concealed lighting and give the ceiling a defined edge. It is priced by foot run because the length of the perimeter, not the room area, is what drives the work.",
       suitableFor: [
@@ -208,7 +208,7 @@ export const ceilingPartitionSubServices: SubServiceDefinition[] = [
     ms: {
       name: "Siling L-Box",
       h1: "Siling L-Box di Kuala Lumpur & Selangor",
-      metaDescription: "Fabrikasi siling L-box di Kuala Lumpur & Selangor dengan rangka, papan dan skim, sedia untuk lampu tersembunyi. Dari RM15 sekaki larian.",
+      metaDescription: "Fabrikasi siling L-box di Kuala Lumpur & Selangor dengan rangka, papan dan skim, sedia untuk lampu tersembunyi. Dari RM17 sekaki larian.",
       title: "Renovix Home Services | Siling L-Box di KL & Selangor",
       lead: "L-box berjalan sekeliling perimeter bilik untuk menempatkan lampu tersembunyi dan memberi siling tepi yang jelas. Ia disebut harga sekaki larian kerana panjang perimeter, bukan luas bilik, yang memacu kerja.",
       suitableFor: [
@@ -252,7 +252,7 @@ export const ceilingPartitionSubServices: SubServiceDefinition[] = [
     zh: {
       name: "L 型灯槽天花",
       h1: "吉隆坡与雪兰莪 L 型灯槽天花",
-      metaDescription: "吉隆坡与雪兰莪的 L 型灯槽天花制作，含龙骨、封板与批荡，可配隐藏式灯带。L 型灯槽每延尺从 RM15 起。",
+      metaDescription: "吉隆坡与雪兰莪的 L 型灯槽天花制作，含龙骨、封板与批荡，可配隐藏式灯带。L 型灯槽每延尺从 RM17 起。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪 L 型灯槽天花",
       lead: "L 型灯槽沿房间周边走一圈，用来藏灯带，并给天花一个清晰的边界。它按延尺计价，因为决定工作量的是周长，而不是房间面积。",
       suitableFor: [
@@ -303,7 +303,7 @@ export const ceilingPartitionSubServices: SubServiceDefinition[] = [
     en: {
       name: "Drywall Partition",
       h1: "Drywall Partition Installation in Kuala Lumpur & Selangor",
-      metaDescription: "Drywall partition walls in Kuala Lumpur & Selangor with metal stud framing, boarding both sides, jointing and skim. Drywall partition from RM7.50 per sqft.",
+      metaDescription: "Drywall partition walls in Kuala Lumpur & Selangor with metal stud framing, boarding both sides, jointing and skim. Drywall partition from RM8 per sqft.",
       title: "Renovix Home Services | Drywall Partition in KL & Selangor",
       lead: "A drywall partition divides a space quickly, without the weight and mess of brickwork. What you should decide up front is how much sound you need it to stop, because insulation and board choice have to go in before it is closed up.",
       suitableFor: [
@@ -352,7 +352,7 @@ export const ceilingPartitionSubServices: SubServiceDefinition[] = [
     ms: {
       name: "Partition Drywall",
       h1: "Pemasangan Partition Drywall di Kuala Lumpur & Selangor",
-      metaDescription: "Dinding partition drywall di Kuala Lumpur & Selangor dengan rangka stud logam, papan dua belah, sambungan dan skim. Dari RM7.50 sekaki persegi.",
+      metaDescription: "Dinding partition drywall di Kuala Lumpur & Selangor dengan rangka stud logam, papan dua belah, sambungan dan skim. Dari RM8 sekaki persegi.",
       title: "Renovix Home Services | Partition Drywall di KL & Selangor",
       lead: "Partition drywall membahagikan ruang dengan cepat, tanpa berat dan kekotoran kerja bata. Yang patut anda tentukan awal ialah berapa banyak bunyi anda perlukan ia halang, kerana penebat dan pilihan papan mesti masuk sebelum ia ditutup.",
       suitableFor: [
@@ -401,7 +401,7 @@ export const ceilingPartitionSubServices: SubServiceDefinition[] = [
     zh: {
       name: "轻钢龙骨隔墙",
       h1: "吉隆坡与雪兰莪轻钢龙骨隔墙施工",
-      metaDescription: "吉隆坡与雪兰莪的石膏板隔墙施工，含轻钢龙骨、双面封板、接缝处理与批荡。隔墙每平方尺从 RM7.50 起。",
+      metaDescription: "吉隆坡与雪兰莪的石膏板隔墙施工，含轻钢龙骨、双面封板、接缝处理与批荡。隔墙每平方尺从 RM8 起。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪石膏板隔墙",
       lead: "石膏板隔墙能快速分隔空间，没有砌砖的重量与脏乱。真正需要您先决定的是它要挡多少声音，因为隔音棉与板材规格必须在封板前就到位。",
       suitableFor: [
@@ -457,7 +457,7 @@ export const ceilingPartitionSubServices: SubServiceDefinition[] = [
     en: {
       name: "Ceiling Repair",
       h1: "Ceiling Repair in Kuala Lumpur & Selangor",
-      metaDescription: "Repair of cracked, sagging and water-damaged plaster ceilings in Kuala Lumpur & Selangor, including board replacement and skim. Ceiling repair from RM700 per job.",
+      metaDescription: "Repair of cracked, sagging and water-damaged plaster ceilings in Kuala Lumpur & Selangor, including board replacement and skim. Ceiling repair from RM800 per job.",
       title: "Renovix Home Services | Ceiling Repair in KL & Selangor",
       lead: "A damaged ceiling is usually telling you something. Cracks at the joints are one thing; a sagging or stained ceiling means water or a framing failure, and repairing the surface without addressing that is money spent twice.",
       suitableFor: [
@@ -501,7 +501,7 @@ export const ceilingPartitionSubServices: SubServiceDefinition[] = [
     ms: {
       name: "Pembaikan Siling",
       h1: "Pembaikan Siling di Kuala Lumpur & Selangor",
-      metaDescription: "Pembaikan siling plaster retak, melendut dan rosak air di Kuala Lumpur & Selangor, termasuk penggantian papan dan skim. Dari RM700 sekerja.",
+      metaDescription: "Pembaikan siling plaster retak, melendut dan rosak air di Kuala Lumpur & Selangor, termasuk penggantian papan dan skim. Dari RM800 sekerja.",
       title: "Renovix Home Services | Pembaikan Siling di KL & Selangor",
       lead: "Siling yang rosak biasanya memberitahu anda sesuatu. Retak pada sambungan satu hal; siling melendut atau bernoda bermakna air atau kegagalan rangka, dan membaiki permukaan tanpa menanganinya ialah wang dibelanja dua kali.",
       suitableFor: [
@@ -545,7 +545,7 @@ export const ceilingPartitionSubServices: SubServiceDefinition[] = [
     zh: {
       name: "天花修复",
       h1: "吉隆坡与雪兰莪天花修复",
-      metaDescription: "在吉隆坡与雪兰莪修复开裂、下垂与受水损的石膏天花，含换板与批荡。天花修复每次从 RM700 起。",
+      metaDescription: "在吉隆坡与雪兰莪修复开裂、下垂与受水损的石膏天花，含换板与批荡。天花修复每次从 RM800 起。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪天花修复",
       lead: "受损的天花通常在告诉您一些事。接缝开裂是一回事；下垂或出现水渍则意味着渗水或龙骨失效，只修表面而不处理成因，等于把钱花两遍。",
       suitableFor: [

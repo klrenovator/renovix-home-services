@@ -11,7 +11,7 @@ export const plumbingSubServices: SubServiceDefinition[] = [
       name: "Visible Pipe Leak Repair",
       h1: "Visible Pipe Leak Repair in Kuala Lumpur & Selangor",
       metaDescription:
-        "Repair an accessible leaking pipe (PVC, ABS or copper) in Kuala Lumpur & Selangor, up to one metre, sealed and water-tested. Visible pipe leak repair from RM150/job. Free quote.",
+        "Repair an accessible leaking pipe (PVC, ABS or copper) in Kuala Lumpur & Selangor, up to one metre, sealed and water-tested. Visible pipe leak repair from RM280/job. Free quote.",
       title: "Renovix Home Services | Visible Pipe Leak Repair in KL & Selangor",
       lead:
         "An accessible pipe leak — a dripping joint, a weeping pipe or a small spray under a sink — can be repaired directly at the source without hacking walls, if the damaged section is reachable.",
@@ -68,7 +68,7 @@ export const plumbingSubServices: SubServiceDefinition[] = [
       name: "Pembaikan Paip Bocor Kelihatan",
       h1: "Pembaikan Paip Bocor Kelihatan di Kuala Lumpur & Selangor",
       metaDescription:
-        "Baiki paip bocor yang mudah diakses (PVC, ABS atau kuprum) di Kuala Lumpur & Selangor, sehingga satu meter, dimeterai dan diuji air. Bermula dari RM150/kerja.",
+        "Baiki paip bocor yang mudah diakses (PVC, ABS atau kuprum) di Kuala Lumpur & Selangor, sehingga satu meter, dimeterai dan diuji air. Bermula dari RM280/kerja.",
       title: "Renovix Home Services | Pembaikan Paip Bocor di KL & Selangor",
       lead:
         "Kebocoran paip yang kelihatan — sendi menitis, paip berair atau semburan kecil di bawah sinki — boleh dibaiki terus di punca tanpa memecah dinding, jika bahagian rosak itu mudah dicapai.",
@@ -101,7 +101,7 @@ export const plumbingSubServices: SubServiceDefinition[] = [
       name: "明漏水管的维修",
       h1: "吉隆坡与雪兰莪明漏水管的维修",
       metaDescription:
-        "在吉隆坡与雪兰莪维修可接触的漏水管道（PVC、ABS 或铜管），最长一米，密封并通水测试。明漏水管维修每项从 RM150 起。免费报价。",
+        "在吉隆坡与雪兰莪维修可接触的漏水管道（PVC、ABS 或铜管），最长一米，密封并通水测试。明漏水管维修每项从 RM280 起。免费报价。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪明漏水管维修",
       lead:
         "明漏水管——水槽下渗水的接口、渗水管道或细小喷水——只要受损段可接触，便可直接在源头修复，无需凿墙。",
@@ -141,7 +141,7 @@ export const plumbingSubServices: SubServiceDefinition[] = [
       name: "Plumbing Call-Out & Inspection",
       h1: "Plumbing Call-Out & Inspection in Kuala Lumpur & Selangor",
       metaDescription:
-        "On-site plumbing inspection and diagnosis in Kuala Lumpur & Selangor. Find out what is actually wrong before committing to a repair. Call-out from RM80 per job, waived if you proceed.",
+        "On-site plumbing inspection and diagnosis in Kuala Lumpur & Selangor. Find out what is actually wrong before committing to a repair. Call-out from RM120 per job, waived if you proceed.",
       title: "Renovix Home Services | Plumbing Call-Out & Inspection",
       lead:
         "When you can see the symptom but not the cause, an inspection buys you a diagnosis — and the call-out fee is waived if you go ahead with the repair.",
@@ -181,7 +181,7 @@ export const plumbingSubServices: SubServiceDefinition[] = [
       name: "Panggilan & Pemeriksaan Paip",
       h1: "Panggilan & Pemeriksaan Paip di Kuala Lumpur & Selangor",
       metaDescription:
-        "Pemeriksaan dan diagnosis paip di tapak dalam Kuala Lumpur & Selangor. Ketahui masalah sebenar sebelum membuat pembaikan. Panggilan dari RM80 sekerja, dikecualikan jika anda teruskan.",
+        "Pemeriksaan dan diagnosis paip di tapak dalam Kuala Lumpur & Selangor. Ketahui masalah sebenar sebelum membuat pembaikan. Panggilan dari RM120 sekerja, dikecualikan jika anda teruskan.",
       title: "Renovix Home Services | Panggilan & Pemeriksaan Paip",
       lead:
         "Apabila anda nampak simptom tetapi bukan puncanya, pemeriksaan memberi anda diagnosis — dan yuran panggilan dikecualikan jika anda meneruskan pembaikan.",
@@ -221,7 +221,7 @@ export const plumbingSubServices: SubServiceDefinition[] = [
       name: "水管上门检查",
       h1: "吉隆坡与雪兰莪水管上门检查",
       metaDescription:
-        "吉隆坡与雪兰莪的现场水管检查与诊断。在决定维修之前先弄清楚问题所在。上门费每次从 RM80 起，若继续施工则免收。",
+        "吉隆坡与雪兰莪的现场水管检查与诊断。在决定维修之前先弄清楚问题所在。上门费每次从 RM120 起，若继续施工则免收。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪水管上门检查",
       lead:
         "当您看得到症状却找不到原因时，检查换来的是一个诊断——而且若您继续进行维修，上门费会免收。",
@@ -267,7 +267,7 @@ export const plumbingSubServices: SubServiceDefinition[] = [
     en: {
       name: "Concealed & In-Wall Leak Repair",
       h1: "Concealed & In-Wall Leak Repair in Kuala Lumpur & Selangor",
-      metaDescription: "Hidden pipe leaks inside walls and floors traced and repaired in Kuala Lumpur & Selangor, including opening up, repair and basic skim. Concealed leak repair from RM450 per job.",
+      metaDescription: "Hidden pipe leaks inside walls and floors traced and repaired in Kuala Lumpur & Selangor, including opening up, repair and basic skim. Concealed leak repair from RM550 per job.",
       title: "Renovix Home Services | Concealed & In-Wall Leak Repair",
       lead: "A concealed leak shows itself as a damp patch, a rising water bill or a musty smell long before you ever see water — which is why finding it accurately matters more than the repair itself.",
       suitableFor: [
@@ -307,7 +307,7 @@ export const plumbingSubServices: SubServiceDefinition[] = [
     ms: {
       name: "Pembaikan Kebocoran Tersembunyi & Dalam Dinding",
       h1: "Pembaikan Kebocoran Tersembunyi & Dalam Dinding di Kuala Lumpur & Selangor",
-      metaDescription: "Kebocoran paip tersembunyi dalam dinding dan lantai dijejaki dan dibaiki di Kuala Lumpur & Selangor, termasuk pembukaan, pembaikan dan skim asas. Dari RM450 sekerja.",
+      metaDescription: "Kebocoran paip tersembunyi dalam dinding dan lantai dijejaki dan dibaiki di Kuala Lumpur & Selangor, termasuk pembukaan, pembaikan dan skim asas. Dari RM550 sekerja.",
       title: "Renovix Home Services | Pembaikan Kebocoran Tersembunyi",
       lead: "Kebocoran tersembunyi menunjukkan diri sebagai tompok lembap, bil air meningkat atau bau hapak jauh sebelum anda nampak air — sebab itulah mencarinya dengan tepat lebih penting daripada pembaikan itu sendiri.",
       suitableFor: [
@@ -347,7 +347,7 @@ export const plumbingSubServices: SubServiceDefinition[] = [
     zh: {
       name: "隐蔽与墙内渗漏维修",
       h1: "吉隆坡与雪兰莪隐蔽与墙内渗漏维修",
-      metaDescription: "在吉隆坡与雪兰莪追查并修复墙体与地板内的隐蔽水管渗漏，含开孔、维修与基本批荡修补。隐蔽渗漏维修每次从 RM450 起。",
+      metaDescription: "在吉隆坡与雪兰莪追查并修复墙体与地板内的隐蔽水管渗漏，含开孔、维修与基本批荡修补。隐蔽渗漏维修每次从 RM550 起。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪隐蔽渗漏维修",
       lead: "隐蔽渗漏往往在您看到水之前，就先以潮湿痕迹、水费上升或霉味的形式出现——正因如此，准确找到它比维修本身更重要。",
       suitableFor: [
@@ -394,7 +394,7 @@ export const plumbingSubServices: SubServiceDefinition[] = [
     en: {
       name: "Tap & Faucet Replacement",
       h1: "Tap & Faucet Replacement in Kuala Lumpur & Selangor",
-      metaDescription: "Basin, kitchen and mixer tap replacement in Kuala Lumpur & Selangor — labour plus basic fittings, old tap removed and new one water-tested. Tap replacement from RM160 per unit.",
+      metaDescription: "Basin, kitchen and mixer tap replacement in Kuala Lumpur & Selangor — labour plus basic fittings, old tap removed and new one water-tested. Tap replacement from RM250 per unit.",
       title: "Renovix Home Services | Tap & Faucet Replacement in KL & Selangor",
       lead: "Replacing a tap is straightforward when the connections underneath are sound — most of the difficulty comes from corroded fittings and awkward access under a basin, not the tap itself.",
       suitableFor: [
@@ -438,7 +438,7 @@ export const plumbingSubServices: SubServiceDefinition[] = [
     ms: {
       name: "Penggantian Paip Air & Pili",
       h1: "Penggantian Paip Air & Pili di Kuala Lumpur & Selangor",
-      metaDescription: "Penggantian pili besen, dapur dan mixer di Kuala Lumpur & Selangor — upah dan pemasangan asas, pili lama ditanggalkan dan yang baharu diuji. Dari RM160 seunit.",
+      metaDescription: "Penggantian pili besen, dapur dan mixer di Kuala Lumpur & Selangor — upah dan pemasangan asas, pili lama ditanggalkan dan yang baharu diuji. Dari RM250 seunit.",
       title: "Renovix Home Services | Penggantian Paip Air & Pili",
       lead: "Menggantikan pili adalah mudah apabila sambungan di bawahnya masih kukuh — kebanyakan kesukaran datang daripada penyambung berkarat dan akses sempit di bawah besen, bukan pili itu sendiri.",
       suitableFor: [
@@ -482,7 +482,7 @@ export const plumbingSubServices: SubServiceDefinition[] = [
     zh: {
       name: "水龙头更换",
       h1: "吉隆坡与雪兰莪水龙头更换",
-      metaDescription: "吉隆坡与雪兰莪的面盆、厨房与混水龙头更换——含工资与基本配件，拆除旧龙头并对新龙头做通水测试。每个从 RM160 起。",
+      metaDescription: "吉隆坡与雪兰莪的面盆、厨房与混水龙头更换——含工资与基本配件，拆除旧龙头并对新龙头做通水测试。每个从 RM250 起。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪水龙头更换",
       lead: "只要下方的接头仍然完好，换水龙头就很直接——多数麻烦来自锈死的接头与面盆下方的狭窄空间，而不是龙头本身。",
       suitableFor: [
@@ -533,7 +533,7 @@ export const plumbingSubServices: SubServiceDefinition[] = [
     en: {
       name: "Toilet Flush & Mechanism Repair",
       h1: "Toilet Flush & Mechanism Repair in Kuala Lumpur & Selangor",
-      metaDescription: "Toilet flush, fill valve, flapper and base leak repair in Kuala Lumpur & Selangor. A running cistern wastes water continuously. Toilet repair from RM120 per job.",
+      metaDescription: "Toilet flush, fill valve, flapper and base leak repair in Kuala Lumpur & Selangor. A running cistern wastes water continuously. Toilet repair from RM350 per job.",
       title: "Renovix Home Services | Toilet Flush & Mechanism Repair",
       lead: "A toilet that runs continuously is one of the few faults that costs you money every hour it is left — the cistern refills silently and the water bill shows it long before you notice the sound.",
       suitableFor: [
@@ -573,7 +573,7 @@ export const plumbingSubServices: SubServiceDefinition[] = [
     ms: {
       name: "Pembaikan Sistem Pam Tandas",
       h1: "Pembaikan Sistem Pam Tandas di Kuala Lumpur & Selangor",
-      metaDescription: "Pembaikan pam, injap pengisi, flapper dan kebocoran dasar tandas di Kuala Lumpur & Selangor. Tangki yang mengalir berterusan membazir air. Dari RM120 sekerja.",
+      metaDescription: "Pembaikan pam, injap pengisi, flapper dan kebocoran dasar tandas di Kuala Lumpur & Selangor. Tangki yang mengalir berterusan membazir air. Dari RM350 sekerja.",
       title: "Renovix Home Services | Pembaikan Sistem Pam Tandas",
       lead: "Tandas yang mengalir berterusan antara sedikit kerosakan yang merugikan anda setiap jam ia dibiarkan — tangki mengisi semula secara senyap dan bil air menunjukkannya jauh sebelum anda perasan bunyinya.",
       suitableFor: [
@@ -613,7 +613,7 @@ export const plumbingSubServices: SubServiceDefinition[] = [
     zh: {
       name: "马桶冲水与配件维修",
       h1: "吉隆坡与雪兰莪马桶冲水与配件维修",
-      metaDescription: "吉隆坡与雪兰莪的马桶冲水、进水阀、密封盖与底座渗水维修。水箱持续进水会不断浪费水。马桶维修每次从 RM120 起。",
+      metaDescription: "吉隆坡与雪兰莪的马桶冲水、进水阀、密封盖与底座渗水维修。水箱持续进水会不断浪费水。马桶维修每次从 RM350 起。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪马桶冲水维修",
       lead: "持续流水的马桶，是少数每拖一小时就在花您钱的故障——水箱无声地不断补水，水费单会比您听见声音更早反映出来。",
       suitableFor: [
@@ -660,7 +660,7 @@ export const plumbingSubServices: SubServiceDefinition[] = [
     en: {
       name: "Drain & Toilet Unblocking",
       h1: "Drain & Toilet Unblocking in Kuala Lumpur & Selangor",
-      metaDescription: "Blocked toilets, sinks and floor traps cleared in Kuala Lumpur & Selangor using manual tools and augers. Drain unblocking from RM100 per job. Free quote.",
+      metaDescription: "Blocked toilets, sinks and floor traps cleared in Kuala Lumpur & Selangor using manual tools and augers. Drain unblocking from RM750 per job. Free quote.",
       title: "Renovix Home Services | Drain & Toilet Unblocking",
       lead: "Most household blockages are within reach of an auger — what matters is clearing it without damaging the pipe, and knowing when a repeat blockage means something structural.",
       suitableFor: [
@@ -700,7 +700,7 @@ export const plumbingSubServices: SubServiceDefinition[] = [
     ms: {
       name: "Membuka Longkang & Tandas Tersumbat",
       h1: "Membuka Longkang & Tandas Tersumbat di Kuala Lumpur & Selangor",
-      metaDescription: "Tandas, sinki dan perangkap lantai tersumbat dibersihkan di Kuala Lumpur & Selangor menggunakan alat manual dan auger. Dari RM100 sekerja. Sebut harga percuma.",
+      metaDescription: "Tandas, sinki dan perangkap lantai tersumbat dibersihkan di Kuala Lumpur & Selangor menggunakan alat manual dan auger. Dari RM750 sekerja. Sebut harga percuma.",
       title: "Renovix Home Services | Membuka Longkang Tersumbat",
       lead: "Kebanyakan sumbatan rumah berada dalam capaian auger — yang penting ialah membersihkannya tanpa merosakkan paip, dan tahu bila sumbatan berulang bermakna sesuatu yang berstruktur.",
       suitableFor: [
@@ -740,7 +740,7 @@ export const plumbingSubServices: SubServiceDefinition[] = [
     zh: {
       name: "通渠与马桶疏通",
       h1: "吉隆坡与雪兰莪通渠与马桶疏通",
-      metaDescription: "在吉隆坡与雪兰莪以手工工具与通渠弹簧疏通阻塞的马桶、水槽与地漏。通渠每次从 RM100 起。免费报价。",
+      metaDescription: "在吉隆坡与雪兰莪以手工工具与通渠弹簧疏通阻塞的马桶、水槽与地漏。通渠每次从 RM750 起。免费报价。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪通渠与马桶疏通",
       lead: "多数家庭阻塞都在通渠弹簧可及的范围内——关键在于疏通时不伤到管道，以及看得出反覆阻塞何时代表结构性问题。",
       suitableFor: [
@@ -787,7 +787,7 @@ export const plumbingSubServices: SubServiceDefinition[] = [
     en: {
       name: "Water Heater Installation",
       h1: "Water Heater Installation in Kuala Lumpur & Selangor",
-      metaDescription: "Instant and storage water heater installation in Kuala Lumpur & Selangor — plumbing connection plus coordination for the electrical point. Water heater installation from RM150 per unit.",
+      metaDescription: "Instant and storage water heater installation in Kuala Lumpur & Selangor — plumbing connection plus coordination for the electrical point. Water heater installation from RM220 per unit.",
       title: "Renovix Home Services | Water Heater Installation",
       lead: "A water heater installation is two trades meeting at one point on the wall: the plumbing connection and a properly rated electrical supply, which for a heater must include RCD protection.",
       suitableFor: [
@@ -831,7 +831,7 @@ export const plumbingSubServices: SubServiceDefinition[] = [
     ms: {
       name: "Pemasangan Pemanas Air",
       h1: "Pemasangan Pemanas Air di Kuala Lumpur & Selangor",
-      metaDescription: "Pemasangan pemanas air segera dan simpanan di Kuala Lumpur & Selangor — sambungan paip serta penyelarasan titik elektrik. Pemasangan pemanas air dari RM150 seunit.",
+      metaDescription: "Pemasangan pemanas air segera dan simpanan di Kuala Lumpur & Selangor — sambungan paip serta penyelarasan titik elektrik. Pemasangan pemanas air dari RM220 seunit.",
       title: "Renovix Home Services | Pemasangan Pemanas Air di KL & Selangor",
       lead: "Pemasangan pemanas air ialah dua bidang bertemu pada satu titik di dinding: sambungan paip dan bekalan elektrik berkadaran betul, yang bagi pemanas mesti termasuk perlindungan RCD.",
       suitableFor: [
@@ -875,7 +875,7 @@ export const plumbingSubServices: SubServiceDefinition[] = [
     zh: {
       name: "热水器安装",
       h1: "吉隆坡与雪兰莪热水器安装",
-      metaDescription: "吉隆坡与雪兰莪的即热式与储水式热水器安装——含水路连接与电源点位协调。热水器安装每台从 RM150 起。",
+      metaDescription: "吉隆坡与雪兰莪的即热式与储水式热水器安装——含水路连接与电源点位协调。热水器安装每台从 RM220 起。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪热水器安装",
       lead: "热水器安装是两个工种在墙上同一点交会：水路连接，以及规格正确的电源——对热水器而言，必须含漏电保护。",
       suitableFor: [

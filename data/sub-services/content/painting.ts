@@ -10,7 +10,7 @@ export const paintingSubServices: SubServiceDefinition[] = [
     en: {
       name: "Interior Painting",
       h1: "Interior Painting in Kuala Lumpur & Selangor",
-      metaDescription: "Interior wall and ceiling painting in Kuala Lumpur & Selangor with surface preparation, filling and two topcoats. Interior painting from RM1.20 per sqft, labour only.",
+      metaDescription: "Interior wall and ceiling painting in Kuala Lumpur & Selangor with surface preparation, filling and two topcoats. Interior painting from RM2 per sqft, labour only.",
       title: "Renovix Home Services | Interior Painting in KL & Selangor",
       lead: "The difference between a paint job that looks good for a year and one that looks good for five is almost entirely in the preparation — filling, sanding and priming — not in the brand of paint on the tin.",
       suitableFor: [
@@ -58,7 +58,7 @@ export const paintingSubServices: SubServiceDefinition[] = [
     ms: {
       name: "Cat Dalaman",
       h1: "Cat Dalaman di Kuala Lumpur & Selangor",
-      metaDescription: "Mengecat dinding dan siling dalaman di Kuala Lumpur & Selangor dengan penyediaan permukaan, tampalan dan dua lapisan atas. Dari RM1.20 sekaki persegi, upah sahaja.",
+      metaDescription: "Mengecat dinding dan siling dalaman di Kuala Lumpur & Selangor dengan penyediaan permukaan, tampalan dan dua lapisan atas. Dari RM2 sekaki persegi, upah sahaja.",
       title: "Renovix Home Services | Cat Dalaman di KL & Selangor",
       lead: "Perbezaan antara kerja cat yang kelihatan baik setahun dan yang kelihatan baik lima tahun hampir sepenuhnya pada penyediaan — menampal, mengampelas dan primer — bukan pada jenama cat dalam tin.",
       suitableFor: [
@@ -106,7 +106,7 @@ export const paintingSubServices: SubServiceDefinition[] = [
     zh: {
       name: "室内油漆",
       h1: "吉隆坡与雪兰莪室内油漆",
-      metaDescription: "吉隆坡与雪兰莪的室内墙面与天花油漆，含表面处理、批补与两道面漆。室内油漆每平方尺从 RM1.20 起（工资）。",
+      metaDescription: "吉隆坡与雪兰莪的室内墙面与天花油漆，含表面处理、批补与两道面漆。室内油漆每平方尺从 RM2 起（工资）。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪室内油漆",
       lead: "一次油漆能好看一年还是好看五年，几乎完全取决于前置处理——批补、打磨与底漆——而不是桶子上的品牌。",
       suitableFor: [
@@ -161,7 +161,7 @@ export const paintingSubServices: SubServiceDefinition[] = [
     en: {
       name: "Exterior Painting",
       h1: "Exterior Painting in Kuala Lumpur & Selangor",
-      metaDescription: "Exterior wall painting in Kuala Lumpur & Selangor with washing, crack treatment and weather-resistant coating. Exterior painting from RM1.50 per sqft, labour only.",
+      metaDescription: "Exterior wall painting in Kuala Lumpur & Selangor with washing, crack treatment and weather-resistant coating. Exterior painting from RM3 per sqft, labour only.",
       title: "Renovix Home Services | Exterior Painting in KL & Selangor",
       lead: "An exterior coat has a harder job than an interior one: driving rain, constant humidity and strong UV. Washing off the algae and treating cracks first is what stops the new coat failing early.",
       suitableFor: [
@@ -209,7 +209,7 @@ export const paintingSubServices: SubServiceDefinition[] = [
     ms: {
       name: "Cat Luaran",
       h1: "Cat Luaran di Kuala Lumpur & Selangor",
-      metaDescription: "Mengecat dinding luar di Kuala Lumpur & Selangor dengan pencucian, rawatan retak dan salutan tahan cuaca. Dari RM1.50 sekaki persegi, upah sahaja.",
+      metaDescription: "Mengecat dinding luar di Kuala Lumpur & Selangor dengan pencucian, rawatan retak dan salutan tahan cuaca. Dari RM3 sekaki persegi, upah sahaja.",
       title: "Renovix Home Services | Cat Luaran di KL & Selangor",
       lead: "Lapisan luar mempunyai tugas lebih berat daripada dalaman: hujan ditiup angin, kelembapan berterusan dan UV kuat. Mencuci alga dan merawat retak dahulu itulah yang menghalang lapisan baharu gagal awal.",
       suitableFor: [
@@ -257,7 +257,7 @@ export const paintingSubServices: SubServiceDefinition[] = [
     zh: {
       name: "外墙油漆",
       h1: "吉隆坡与雪兰莪外墙油漆",
-      metaDescription: "吉隆坡与雪兰莪的外墙油漆，含清洗、裂缝处理与耐候涂料施作。外墙油漆每平方尺从 RM1.50 起（工资）。",
+      metaDescription: "吉隆坡与雪兰莪的外墙油漆，含清洗、裂缝处理与耐候涂料施作。外墙油漆每平方尺从 RM3 起（工资）。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪外墙油漆",
       lead: "外墙涂层的处境比室内严苛得多：斜风雨、常年高湿与强紫外线。先把青苔洗掉、把裂缝处理好，新漆才不会提早失效。",
       suitableFor: [
@@ -312,7 +312,7 @@ export const paintingSubServices: SubServiceDefinition[] = [
     en: {
       name: "Full House Painting",
       h1: "Full House Painting in Kuala Lumpur & Selangor",
-      metaDescription: "Whole-house repainting in Kuala Lumpur & Selangor, priced by property type with preparation, priming and two topcoats throughout. Full house painting from RM1,500 per job.",
+      metaDescription: "Whole-house repainting in Kuala Lumpur & Selangor, priced by property type with preparation, priming and two topcoats throughout. Full house painting from RM2,500 per job.",
       title: "Renovix Home Services | Full House Painting in KL & Selangor",
       lead: "Painting a whole house at once is more efficient than doing it room by room — one set-up, one protection exercise, consistent colours and no visible joins between phases.",
       suitableFor: [
@@ -356,7 +356,7 @@ export const paintingSubServices: SubServiceDefinition[] = [
     ms: {
       name: "Cat Seluruh Rumah",
       h1: "Cat Seluruh Rumah di Kuala Lumpur & Selangor",
-      metaDescription: "Mengecat semula seluruh rumah di Kuala Lumpur & Selangor, disebut harga mengikut jenis hartanah dengan penyediaan, primer dan dua lapisan atas. Dari RM1,500 sekerja.",
+      metaDescription: "Mengecat semula seluruh rumah di Kuala Lumpur & Selangor, disebut harga mengikut jenis hartanah dengan penyediaan, primer dan dua lapisan atas. Dari RM2,500 sekerja.",
       title: "Renovix Home Services | Cat Seluruh Rumah di KL & Selangor",
       lead: "Mengecat seluruh rumah sekali gus lebih cekap berbanding bilik demi bilik — satu persediaan, satu kerja perlindungan, warna konsisten dan tiada sambungan kelihatan antara fasa.",
       suitableFor: [
@@ -400,7 +400,7 @@ export const paintingSubServices: SubServiceDefinition[] = [
     zh: {
       name: "全屋油漆",
       h1: "吉隆坡与雪兰莪全屋油漆",
-      metaDescription: "吉隆坡与雪兰莪的全屋重新粉刷，按房型报价，含全屋前置处理、底漆与两道面漆。全屋油漆每项从 RM1,500 起。",
+      metaDescription: "吉隆坡与雪兰莪的全屋重新粉刷，按房型报价，含全屋前置处理、底漆与两道面漆。全屋油漆每项从 RM2,500 起。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪全屋油漆",
       lead: "一次把整间房刷完，比一间一间分次做更有效率——只需一次进场与一次防护，颜色统一，也不会在分期之间留下看得见的接口。",
       suitableFor: [
@@ -451,7 +451,7 @@ export const paintingSubServices: SubServiceDefinition[] = [
     en: {
       name: "Wall Repair & Touch-Up Painting",
       h1: "Wall Repair & Touch-Up Painting in Kuala Lumpur & Selangor",
-      metaDescription: "Repair of cracked, peeling, mouldy or water-damaged walls in Kuala Lumpur & Selangor with filling, anti-mould treatment, skim and repaint. Wall repair from RM200 per job.",
+      metaDescription: "Repair of cracked, peeling, mouldy or water-damaged walls in Kuala Lumpur & Selangor with filling, anti-mould treatment, skim and repaint. Wall repair from RM350 per job.",
       title: "Renovix Home Services | Wall Repair & Touch-Up Painting",
       lead: "This is repair work rather than decorating: cracks filled, peeling material removed, mould treated and the surface skimmed back to something sound before any paint goes on.",
       suitableFor: [
@@ -496,7 +496,7 @@ export const paintingSubServices: SubServiceDefinition[] = [
     ms: {
       name: "Pembaikan Dinding & Cat Sentuh",
       h1: "Pembaikan Dinding & Cat Sentuh di Kuala Lumpur & Selangor",
-      metaDescription: "Pembaikan dinding retak, mengelupas, berkulat atau rosak air di Kuala Lumpur & Selangor dengan tampalan, rawatan anti-kulat, skim dan cat semula. Dari RM200 sekerja.",
+      metaDescription: "Pembaikan dinding retak, mengelupas, berkulat atau rosak air di Kuala Lumpur & Selangor dengan tampalan, rawatan anti-kulat, skim dan cat semula. Dari RM350 sekerja.",
       title: "Renovix Home Services | Pembaikan Dinding & Cat Sentuh",
       lead: "Ini kerja pembaikan dan bukan hiasan: retak ditampal, bahan mengelupas ditanggalkan, kulat dirawat dan permukaan diskim kembali kepada sesuatu yang kukuh sebelum sebarang cat disapu.",
       suitableFor: [
@@ -541,7 +541,7 @@ export const paintingSubServices: SubServiceDefinition[] = [
     zh: {
       name: "墙面修补与局部补漆",
       h1: "吉隆坡与雪兰莪墙面修补与局部补漆",
-      metaDescription: "在吉隆坡与雪兰莪修复开裂、起皮、发霉或受水损的墙面，含填补、防霉处理、批荡与重新上漆。墙面修补每次从 RM200 起。",
+      metaDescription: "在吉隆坡与雪兰莪修复开裂、起皮、发霉或受水损的墙面，含填补、防霉处理、批荡与重新上漆。墙面修补每次从 RM350 起。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪墙面修补与补漆",
       lead: "这是修复工作，而不是装饰：填补裂缝、铲除起皮层、处理霉菌，把表面批回坚实平整，然后才谈上漆。",
       suitableFor: [
