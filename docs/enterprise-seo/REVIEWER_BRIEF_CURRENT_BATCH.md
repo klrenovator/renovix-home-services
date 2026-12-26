@@ -1,8 +1,10 @@
 # Reviewer brief — current sub-service changes
 
-**Status: awaiting review.** This brief is for the uncommitted working version on branch `arena/a262e077-renovix-home-services`, based on commit `e97cd3e858edad68d58a161803855c9280ef35b5`. Live production URLs may still show older content; do not certify live pages as if they were this working version. Provide reviewers the actual branch preview or source and record the exact revision reviewed. Do not enter approvals on behalf of reviewers.
+**Status: awaiting review.** The previous batch was merged in PR #122 at commit `6a87aea443b1dd559d09a40ce6bd6142c60a2db4`. Subsequent internal review corrections are in the working version of branch `arena/7d4c7193-renovix-home-services`, based on that commit. Live production URLs may show different content and production deployment has not been verified. Provide reviewers an exact committed revision or its matching preview and record precisely what they reviewed; a later correction requires re-review. Do not enter approvals on behalf of reviewers.
 
 ## Owner direction
+
+The owner stated “Owner approval” in this conversation and subsequently instructed that this owner approval be treated as final. This records the owner’s general approval only: no page-by-page review, exact revision, fixed scope, qualifications, technical sign-off or language sign-off was provided.
 
 In this conversation the owner confirmed that Renovix can arrange qualified electrical personnel for socket, lighting, fan, distribution-board and water-heater electrical work. This is an owner statement, not independent verification of individual qualifications, licence scope or coverage at every site. The owner also said technical and professional EN/MS/ZH reviewers are available. No reviewer has yet submitted findings or approval for this batch.
 
@@ -114,4 +116,4 @@ Dates and named approvals must come from the actual reviewers. Record the owner'
 
 ## Internal checks already performed (not human sign-off)
 
-Local build, lint, type-check and 159 Node tests passed. Starting-price amounts and unit markers in the 129 localized metadata descriptions are covered by a catalogue comparison test. Locally built schema prices and FAQ presence were spot-checked across all 129 variants; these are not substitutes for reviewing the complete pages. These checks do not establish professional quality, every factual claim, the readiness of unrelated pages, or production deployment.
+At the prior merged revision, local build, lint, type-check and 159 Node tests passed. Subsequent working-version verification is recorded in `INTERNAL_REVIEW_PROGRESS.md`. Starting-price amounts and unit markers in the 129 localized metadata descriptions are covered by a catalogue comparison test. Locally built schema prices and FAQ presence were spot-checked across all 129 variants; these are not substitutes for reviewing the complete pages. These checks do not establish professional quality, every factual claim, the readiness of unrelated pages, or production deployment.

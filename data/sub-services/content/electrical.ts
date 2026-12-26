@@ -20,45 +20,14 @@ export const electricalSubServices: SubServiceDefinition[] = [
         "Replacing the habit of daisy-chaining extension leads.",
         "New power points alongside a renovation or new furniture layout.",
       ],
-      includes: [
-        "Choosing a safe feed point (spur or nearest circuit)",
-        "Running cable in proper conduit",
-        "Installing and testing a new 13A socket",
-        "Safe isolation and circuit check before work",
-      ],
+      includes: ["Confirm circuit assessment, protection and proposed location","Confirm wiring route, socket type, testing and materials","Confirm any reinstatement and additional charges"],
       excludes: [
         "Full house rewiring (see Full House Wiring)",
         "Relocating or upgrading the DB/consumer unit",
       ],
-      costFactors: [
-        {
-          title: "Run length and access",
-          description:
-            "A socket near an existing point is quick; a long run across a room or through concrete costs more.",
-        },
-        {
-          title: "Concealed vs surface",
-          description:
-            "Surface (casing) wiring is cheaper; chasing cable into the wall for a flush finish costs more.",
-        },
-        {
-          title: "Number of points",
-          description:
-            "Adding several sockets in one visit is more economical per point than a single call-out.",
-        },
-      ],
-      materials: [
-        {
-          title: "Socket and finish",
-          description:
-            "We fit standard 13A outlets; a matching brand and plate finish can be arranged.",
-        },
-      ],
-      process: [
-        { title: "Assess the circuit", description: "We check the nearest feed point and whether the circuit can take another socket safely." },
-        { title: "Isolate and run cable", description: "Power is isolated, cable is run and the new point is wired." },
-        { title: "Fit and test", description: "The socket is fitted and tested before power is restored." },
-      ],
+      costFactors: [{"title":"Run length and access","description":"The proposed route, access and existing conditions can affect the quotation."},{"title":"Wiring method","description":"Discuss a suitable wiring route and finish after qualified assessment; confirm the work in the quotation."},{"title":"Number of points","description":"The number and locations of points can affect the work and price. Confirm the total quotation."}],
+      materials: [{"title":"Socket and finish","description":"Discuss socket specifications, compatibility, materials and finish after assessment; confirm supply and charges in the quotation."}],
+      process: [{"title":"Assess","description":"A qualified person assesses the circuit, protection and proposed location before recommending work."},{"title":"Agree the scope","description":"Confirm wiring, materials, testing, reinstatement and charges in the written quotation."},{"title":"Carry out agreed work","description":"Appropriately qualified personnel perform the work and required checks according to applicable requirements."}],
       faqs: [
         { question: "Can I just plug an extension lead in instead?", answer: "Do not daisy-chain extension leads or exceed their ratings. If there are too few outlets or any signs of overheating, ask a qualified electrician to assess a suitable solution." },
         { question: "Do I need to add sockets during renovation only?", answer: "A full renovation is not necessarily required, but a qualified person must assess the existing circuit and the proposed work. Confirm scope and reinstatement in the quotation." },
@@ -78,21 +47,12 @@ export const electricalSubServices: SubServiceDefinition[] = [
         "Menggantikan tabiat menyambung sambungan wayar bertali.",
         "Titik kuasa baharu bersama renovasi atau susun atur perabot baharu.",
       ],
-      includes: [
-        "Memilih titik suapan yang selamat",
-        "Mengalirkan kabel dalam conduit yang betul",
-        "Memasang dan menguji soket 13A baharu",
-        "Pengasingan selamat dan semakan litar sebelum kerja",
-      ],
+      includes: ["Sahkan penilaian litar, perlindungan dan lokasi dicadangkan","Sahkan laluan pendawaian, jenis soket, ujian dan bahan","Sahkan pemulihan dan caj tambahan"],
       excludes: [
         "Pendawaian semula rumah penuh",
         "Memindah atau menaik taraf DB",
       ],
-      costFactors: [
-        { title: "Jarak dan akses", description: "Soket berhampiran titik sedia ada cepat; laluan panjang lebih mahal." },
-        { title: "Tersembunyi vs permukaan", description: "Pendawaian permukaan lebih murah; 'chasing' dalam dinding lebih mahal." },
-        { title: "Bilangan titik", description: "Menambah beberapa soket dalam satu lawatan lebih jimat per titik." },
-      ],
+      costFactors: [{"title":"Jarak dan akses","description":"Laluan, akses dan keadaan sedia ada boleh mempengaruhi sebut harga."},{"title":"Kaedah pendawaian","description":"Bincangkan laluan dan kemasan selepas penilaian berkelayakan; sahkan kerja dalam sebut harga."},{"title":"Bilangan titik","description":"Bilangan dan lokasi titik boleh mempengaruhi kerja dan harga. Sahkan jumlah sebut harga."}],
       faqs: [
         { question: "Boleh guna kabel penyambung sahaja?", answer: "Jangan sambung kabel penyambung secara bersiri atau melebihi kadarnya. Jika soket tidak mencukupi atau ada tanda terlalu panas, minta juruelektrik berkelayakan menilai penyelesaian yang sesuai." },
         { question: "Perlukah tambah soket hanya semasa renovasi?", answer: "Renovasi penuh tidak semestinya diperlukan, tetapi orang berkelayakan perlu menilai litar sedia ada dan kerja yang dicadangkan. Sahkan skop dan pemulihan dalam sebut harga." },
@@ -112,21 +72,12 @@ export const electricalSubServices: SubServiceDefinition[] = [
         "摆脱串接插线板的习惯。",
         "配合装修或新家具布局增设电源点。",
       ],
-      includes: [
-        "选择安全的取电点（分路或最近电路）",
-        "以规范线管敷设电线",
-        "安装并测试新的 13A 插座",
-        "施工前安全断电与电路检查",
-      ],
+      includes: ["确认回路评估、保护及建议位置","确认布线路径、插座类型、测试及材料","确认任何复原及额外费用"],
       excludes: [
         "全屋重新布线",
         "迁移或升级配电箱",
       ],
-      costFactors: [
-        { title: "走线距离与路径", description: "靠近现有插座的插座很快；跨越房间或混凝土的长路线更贵。" },
-        { title: "暗装与明装", description: "明装线槽较便宜；墙面开槽做暗装平齐更贵。" },
-        { title: "点位数量", description: "单次上门增设多个插座较每个点位单独出访更划算。" },
-      ],
+      costFactors: [{"title":"线路长度与施工通道","description":"建议路径、施工通道及现有状况可能影响报价。"},{"title":"布线方式","description":"经合资格人员评估后讨论合适路径和饰面；请在报价中确认工作。"},{"title":"点位数量","description":"点位数量和位置可能影响工作及价格，请确认总报价。"}],
       faqs: [
         { question: "只接插线板不行吗？", answer: "不要串接延长线或超过其额定值。如插座不足或有过热迹象，请合资格电工评估合适的解决方案。" },
         { question: "只能在装修时加插座吗？", answer: "不一定需要全面装修，但合资格人员须评估现有回路及建议工程。请在报价中确认范围及复原。" },
@@ -151,30 +102,15 @@ export const electricalSubServices: SubServiceDefinition[] = [
         "Replacing an old fitting with a different type.",
         "Adding a light point in an area that has never had one.",
       ],
-      includes: [
-        "Running cable from the nearest suitable point on the circuit",
-        "Fitting the light point and switch connection",
-        "Making good at the mounting position",
-        "Testing the point and confirming correct switching",
-      ],
+      includes: ["Confirm qualified circuit and lighting assessment","Confirm cable route, fittings, controls and testing","Confirm reinstatement and charges in the written quotation"],
       excludes: [
         "Supply of the light fitting unless agreed",
         "New circuit from the DB, quoted as separate electrical work",
         "Repainting the room after chasing walls",
         "Ceiling construction, which is quoted as ceiling work",
       ],
-      costFactors: [
-        { title: "Number of points", description: "Points are priced individually, and doing several at once is more efficient per point than a single one." },
-        { title: "Cable route", description: "A surface or ceiling-void route is quick; chasing into a wall takes considerably longer and needs making good." },
-        { title: "Ceiling type", description: "A plaster ceiling with access is easy; a solid concrete soffit means surface trunking or a false ceiling." },
-        { title: "Switching arrangement", description: "A two-way switch needs additional cable and is priced accordingly." },
-      ],
-      process: [
-        { title: "Check the circuit", description: "We confirm the existing circuit can take the additional load before adding to it." },
-        { title: "Plan the route", description: "The cable route is agreed with you, since it affects making good and the finished look." },
-        { title: "Run and connect", description: "Cable is run, the point installed and the switch connected." },
-        { title: "Test", description: "We test the point, confirm the switch works as intended and check nothing else on the circuit is affected." },
-      ],
+      costFactors: [{"title":"Number of points","description":"The number and location of points affect the proposed work; confirm the total price in the quotation."},{"title":"Cable route and access","description":"Existing conditions, route and access may affect the work and reinstatement."},{"title":"Fittings and controls","description":"The selected fittings, switching and compatibility may affect scope and charges."}],
+      process: [{"title":"Assess","description":"A qualified person assesses the circuit, protection, cable route and proposed fittings."},{"title":"Agree the scope","description":"Confirm wiring, fittings, controls, testing, reinstatement and charges in the written quotation."},{"title":"Carry out and check","description":"Appropriately qualified personnel carry out the agreed work and required checks."}],
       faqs: [
         { question: "Can you add a light point without breaking the wall?", answer: "The cable route depends on the site and must be assessed by a qualified person. Confirm whether wall opening, making good and repainting are needed and included in the quotation." },
         { question: "Will more downlights overload my circuit?", answer: "Even low-power fittings add load. A qualified person should assess circuit capacity, protection and the existing installation before additional lights are installed." },
@@ -193,30 +129,15 @@ export const electricalSubServices: SubServiceDefinition[] = [
         "Menggantikan lekapan lama dengan jenis berbeza.",
         "Menambah titik lampu di kawasan yang tidak pernah ada.",
       ],
-      includes: [
-        "Menarik kabel dari titik sesuai terdekat pada litar",
-        "Memasang titik lampu dan sambungan suis",
-        "Memulihkan kedudukan pemasangan",
-        "Menguji titik dan mengesahkan pensuisan betul",
-      ],
+      includes: ["Sahkan penilaian litar dan lampu oleh orang berkelayakan","Sahkan laluan kabel, lekapan, kawalan dan ujian","Sahkan pemulihan dan caj dalam sebut harga bertulis"],
       excludes: [
         "Bekalan lekapan lampu melainkan dipersetujui",
         "Litar baharu dari DB, disebut harga sebagai kerja elektrik berasingan",
         "Mengecat semula bilik selepas mengorek dinding",
         "Pembinaan siling, yang disebut harga sebagai kerja siling",
       ],
-      costFactors: [
-        { title: "Bilangan titik", description: "Titik disebut harga secara individu, dan membuat beberapa sekali gus lebih cekap setitik berbanding satu sahaja." },
-        { title: "Laluan kabel", description: "Laluan permukaan atau rongga siling cepat; mengorek dinding mengambil masa jauh lebih lama dan perlukan pemulihan." },
-        { title: "Jenis siling", description: "Siling plaster dengan akses mudah; soffit konkrit padat bermakna trunking permukaan atau siling palsu." },
-        { title: "Susunan pensuisan", description: "Suis dua hala perlukan kabel tambahan dan disebut harga sewajarnya." },
-      ],
-      process: [
-        { title: "Semak litar", description: "Kami mengesahkan litar sedia ada boleh menanggung beban tambahan sebelum menambahnya." },
-        { title: "Rancang laluan", description: "Laluan kabel dipersetujui dengan anda, kerana ia mempengaruhi pemulihan dan rupa akhir." },
-        { title: "Tarik dan sambung", description: "Kabel ditarik, titik dipasang dan suis disambung." },
-        { title: "Uji", description: "Kami menguji titik, mengesahkan suis berfungsi seperti dimaksudkan dan memeriksa tiada apa-apa lain pada litar terjejas." },
-      ],
+      costFactors: [{"title":"Bilangan titik","description":"Bilangan dan lokasi titik mempengaruhi kerja; sahkan jumlah harga dalam sebut harga."},{"title":"Laluan kabel dan akses","description":"Keadaan sedia ada, laluan dan akses boleh mempengaruhi kerja serta pemulihan."},{"title":"Lekapan dan kawalan","description":"Lekapan, pensuisan dan keserasian boleh mempengaruhi skop dan caj."}],
+      process: [{"title":"Nilai","description":"Orang berkelayakan menilai litar, perlindungan, laluan kabel dan lekapan yang dicadangkan."},{"title":"Persetujui skop","description":"Sahkan pendawaian, lekapan, kawalan, ujian, pemulihan dan caj dalam sebut harga bertulis."},{"title":"Jalankan dan semak","description":"Orang berkelayakan yang sesuai menjalankan kerja dan semakan yang diperlukan."}],
       faqs: [
         { question: "Bolehkah anda menambah titik lampu tanpa memecah dinding?", answer: "Laluan kabel bergantung pada tapak dan mesti dinilai oleh orang berkelayakan. Sahkan sama ada bukaan dinding, pemulihan dan cat semula diperlukan dan termasuk dalam sebut harga." },
         { question: "Adakah lebih banyak downlight akan membebani litar saya?", answer: "Lampu berkuasa rendah juga menambah beban. Orang berkelayakan perlu menilai kapasiti litar, perlindungan dan pemasangan sedia ada sebelum lampu tambahan dipasang." },
@@ -235,30 +156,15 @@ export const electricalSubServices: SubServiceDefinition[] = [
         "把旧灯具换成不同型式。",
         "在从未设过灯位的区域新增照明。",
       ],
-      includes: [
-        "从回路上最近的合适点位拉线",
-        "安装灯位并接好开关线路",
-        "在安装位置做修补复原",
-        "测试灯位并确认开关控制正确",
-      ],
+      includes: ["确认由合资格人员评估回路及灯具","确认布线路径、灯具、控制和测试","在书面报价中确认复原及费用"],
       excludes: [
         "灯具本身的供应，另行约定除外",
         "从配电箱拉新回路，另计为电气工程",
         "开槽后房间的重新油漆",
         "天花施工，另计为天花工程",
       ],
-      costFactors: [
-        { title: "灯位数量", description: "按点位计价；一次做多个，平均每个比只做一个更省。" },
-        { title: "走线路径", description: "明装或走天花夹层很快；墙面开槽则慢得多，还要修补。" },
-        { title: "天花形式", description: "可进人的石膏天花容易；实心混凝土楼底就得走明线槽或做假天花。" },
-        { title: "开关方式", description: "双控开关需要额外线路，会相应计价。" },
-      ],
-      process: [
-        { title: "检查回路", description: "在增加负载之前，先确认既有回路带得动。" },
-        { title: "规划路径", description: "走线路径会先与您确认，因为它影响修补范围与完成后的观感。" },
-        { title: "布线与接线", description: "拉线、安装灯位并接上开关。" },
-        { title: "测试", description: "测试灯位、确认开关如预期运作，并检查回路上其他设备不受影响。" },
-      ],
+      costFactors: [{"title":"点位数量","description":"点位数量及位置影响建议工作；请在报价中确认总价。"},{"title":"布线路径及作业通道","description":"现有状况、路径及作业通道可能影响工作和复原。"},{"title":"灯具及控制","description":"所选灯具、开关及兼容性可能影响范围和费用。"}],
+      process: [{"title":"评估","description":"合资格人员评估回路、保护装置、布线路径及建议灯具。"},{"title":"确认范围","description":"请在书面报价中确认布线、灯具、控制、测试、复原及费用。"},{"title":"施工及检查","description":"适当的合资格人员进行约定工作及所需检查。"}],
       faqs: [
         { question: "能不砸墙就加一个灯位吗？", answer: "线路路径取决于现场，必须由合资格人员评估。请在报价中确认是否需要并包含开墙、修补及补漆。" },
         { question: "多装几个筒灯会让回路超载吗？", answer: "低功率灯具也会增加负载。安装额外灯具前，合资格人员应评估回路容量、保护及现有装置。" },
@@ -279,35 +185,16 @@ export const electricalSubServices: SubServiceDefinition[] = [
       metaDescription: "Ceiling fan installation from RM120 per unit. Confirm the mounting, electrical work, fan supply and charges in the written quotation.",
       title: "Renovix Home Services | Ceiling Fan Installation in KL & Selangor",
       lead: "A qualified person should assess the electrical supply and a suitable structural mounting before ceiling fan installation. Confirm the fan, work and any additional requirements in the written quotation.",
-      suitableFor: [
-        "Replacing an existing fan with a new one.",
-        "Installing a fan where there is already a hook or fan point.",
-        "Adding a fan to a room that currently has only a light point.",
-      ],
-      includes: [
-        "Assembling and mounting the fan securely",
-        "Connecting to the existing point and regulator or wall control",
-        "Balancing the blades so the fan runs without wobble",
-        "Testing across all speed settings",
-      ],
+      suitableFor: ["Replacing or adding a fan, subject to assessment of supply, controls and structural support.","A location with an existing fan or light point still requires assessment before installation."],
+      includes: ["Confirm electrical and structural mounting assessment","Confirm fan supply, installation, controls and testing","Confirm any access, reinstatement and additional charges"],
       excludes: [
         "Supply of the fan unit unless agreed",
         "New circuit or new point where none exists, quoted as electrical work",
         "Strengthening a ceiling that cannot carry a fan",
         "Plaster ceiling repair",
       ],
-      costFactors: [
-        { title: "Existing point or new", description: "Swapping onto an existing fan point is the quickest case." },
-        { title: "Mounting condition", description: "A sound concrete hook is straightforward; a plaster ceiling needs a fixing back to the structure above." },
-        { title: "Fan type", description: "DC fans with remote receivers and multi-blade designs take longer to assemble and set up." },
-        { title: "Ceiling height", description: "High ceilings need extra access equipment and a downrod." },
-      ],
-      process: [
-        { title: "Check the mounting", description: "We confirm the hook or bracket is fixed to something structural, not just to the plaster board." },
-        { title: "Assemble", description: "The fan is assembled according to the manufacturer's instructions." },
-        { title: "Mount and connect", description: "The fan is hung and wired to the point and its control." },
-        { title: "Balance and test", description: "Blades are balanced and the fan run through all speeds to confirm it is stable and quiet." },
-      ],
+      costFactors: [{"title":"Existing point","description":"The existing supply, controls and mounting must be assessed; required changes can affect the quotation."},{"title":"Mounting and support","description":"The structure, mounting and manufacturer requirements influence the proposed work."},{"title":"Fan and access","description":"The model, ceiling height and safe access can affect the scope and charges."}],
+      process: [{"title":"Assess","description":"A suitably qualified person assesses the supply, controls and structural support against applicable requirements and the manufacturer instructions."},{"title":"Agree the scope","description":"Confirm the fan, mounting, electrical work, testing and any extra charges in the written quotation."},{"title":"Install and check","description":"Appropriately qualified personnel perform the agreed work and checks. Discuss any remaining issues before use."}],
       faqs: [
         { question: "Can a plaster ceiling hold a ceiling fan?", answer: "Plasterboard alone should not be assumed to support a fan. A suitably qualified person should assess a secure mounting to appropriate structural support and follow the fan manufacturer’s instructions." },
         { question: "Why does my fan wobble?", answer: "Wobble can have several causes, including damaged blades or an unsuitable mounting. Stop using the fan and arrange an inspection by a qualified person; do not attempt electrical or overhead repair yourself." },
@@ -321,35 +208,16 @@ export const electricalSubServices: SubServiceDefinition[] = [
       metaDescription: "Pemasangan kipas siling dari RM120 setiap unit. Sahkan pengikat, kerja elektrik, bekalan kipas dan caj dalam sebut harga bertulis.",
       title: "Renovix Home Services | Pemasangan Kipas Siling di KL & Selangor",
       lead: "Orang berkelayakan perlu menilai bekalan elektrik dan sokongan struktur yang sesuai sebelum pemasangan kipas siling. Sahkan kipas, kerja dan keperluan tambahan dalam sebut harga bertulis.",
-      suitableFor: [
-        "Menggantikan kipas sedia ada dengan yang baharu.",
-        "Memasang kipas di tempat yang sudah ada cangkuk atau titik kipas.",
-        "Menambah kipas ke bilik yang kini hanya ada titik lampu.",
-      ],
-      includes: [
-        "Memasang dan mengikat kipas dengan kukuh",
-        "Menyambung ke titik sedia ada dan pengatur atau kawalan dinding",
-        "Mengimbangi bilah supaya kipas berjalan tanpa goyang",
-        "Menguji semua tetapan kelajuan",
-      ],
+      suitableFor: ["Mengganti atau menambah kipas tertakluk pada penilaian bekalan, kawalan dan sokongan struktur.","Lokasi dengan titik kipas atau lampu sedia ada masih memerlukan penilaian sebelum pemasangan."],
+      includes: ["Sahkan penilaian elektrik dan sokongan struktur","Sahkan bekalan kipas, pemasangan, kawalan dan ujian","Sahkan akses, pemulihan dan caj tambahan"],
       excludes: [
         "Bekalan unit kipas melainkan dipersetujui",
         "Litar atau titik baharu di tempat yang tiada, disebut harga sebagai kerja elektrik",
         "Mengukuhkan siling yang tidak boleh menanggung kipas",
         "Pembaikan siling plaster",
       ],
-      costFactors: [
-        { title: "Titik sedia ada atau baharu", description: "Menukar pada titik kipas sedia ada ialah kes paling cepat." },
-        { title: "Keadaan pengikat", description: "Cangkuk konkrit kukuh mudah; siling plaster perlukan pengikat ke struktur di atas." },
-        { title: "Jenis kipas", description: "Kipas DC dengan penerima alat kawalan jauh dan reka bentuk berbilah banyak lebih lama dipasang dan ditetapkan." },
-        { title: "Ketinggian siling", description: "Siling tinggi perlukan peralatan akses tambahan dan downrod." },
-      ],
-      process: [
-        { title: "Semak pengikat", description: "Kami mengesahkan cangkuk atau braket diikat pada sesuatu yang berstruktur, bukan sekadar papan plaster." },
-        { title: "Pasang", description: "Kipas dipasang mengikut arahan pengeluar." },
-        { title: "Gantung dan sambung", description: "Kipas digantung dan didawai ke titik dan kawalannya." },
-        { title: "Imbang dan uji", description: "Bilah diimbangi dan kipas dijalankan pada semua kelajuan untuk mengesahkan ia stabil dan senyap." },
-      ],
+      costFactors: [{"title":"Titik sedia ada","description":"Bekalan, kawalan dan pengikat sedia ada perlu dinilai; perubahan boleh mempengaruhi sebut harga."},{"title":"Pengikat dan sokongan","description":"Struktur, pengikat dan keperluan pengilang mempengaruhi kerja yang dicadangkan."},{"title":"Kipas dan akses","description":"Model, ketinggian siling dan akses selamat boleh mempengaruhi skop dan caj."}],
+      process: [{"title":"Nilai","description":"Orang berkelayakan yang sesuai menilai bekalan, kawalan dan sokongan struktur mengikut keperluan berkaitan dan arahan pengilang."},{"title":"Persetujui skop","description":"Sahkan kipas, pengikat, kerja elektrik, ujian dan caj tambahan dalam sebut harga bertulis."},{"title":"Pasang dan semak","description":"Orang berkelayakan yang sesuai melakukan kerja dan semakan dipersetujui. Bincangkan sebarang isu sebelum penggunaan."}],
       faqs: [
         { question: "Bolehkah siling plaster menanggung kipas siling?", answer: "Jangan menganggap papan plaster sahaja dapat menanggung kipas. Orang berkelayakan yang sesuai perlu menilai pengikat pada sokongan struktur yang sesuai dan mengikuti arahan pengeluar." },
         { question: "Kenapa kipas saya bergoyang?", answer: "Goyangan boleh berpunca daripada beberapa sebab, termasuk bilah rosak atau pengikat tidak sesuai. Hentikan penggunaan kipas dan aturkan pemeriksaan oleh orang berkelayakan; jangan cuba membaiki elektrik atau kerja di atas kepala sendiri." },
@@ -363,35 +231,16 @@ export const electricalSubServices: SubServiceDefinition[] = [
       metaDescription: "吊扇安装每台从 RM120 起。请在书面报价中确认固定方式、电气工作、吊扇供应及费用。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪吊扇安装",
       lead: "吊扇安装前，应由合资格人员评估电源和合适的结构支撑。请在书面报价中确认吊扇、施工及额外要求。",
-      suitableFor: [
-        "把现有吊扇换成新的。",
-        "在已有吊钩或吊扇点位的位置安装。",
-        "为目前只有灯位的房间加装吊扇。",
-      ],
-      includes: [
-        "组装吊扇并牢固吊装",
-        "接至既有点位与调速器或墙控",
-        "调平扇叶，让运转不摇晃",
-        "逐档测试所有转速",
-      ],
+      suitableFor: ["更换或增设吊扇，须先评估电源、控制及结构支撑。","即使已有吊扇点位或灯位，安装前仍须评估。"],
+      includes: ["确认电气及结构支撑评估","确认吊扇供应、安装、控制及测试","确认任何作业通道、复原及额外费用"],
       excludes: [
         "吊扇本体的供应，另行约定除外",
         "原本没有点位时的新回路或新点位，另计为电气工程",
         "无法承重的天花加固",
         "石膏天花的修补",
       ],
-      costFactors: [
-        { title: "既有点位或全新点位", description: "在现有吊扇点位上更换是最快的情况。" },
-        { title: "固定条件", description: "坚实的混凝土吊钩很直接；石膏天花则需固定到上方结构。" },
-        { title: "吊扇类型", description: "带遥控接收器的直流风扇与多叶设计，组装与调试更费时。" },
-        { title: "天花高度", description: "挑高空间需要额外登高设备与加长吊杆。" },
-      ],
-      process: [
-        { title: "检查固定点", description: "确认吊钩或支架固定在结构体上，而不是只锁在石膏板上。" },
-        { title: "组装", description: "依制造商说明组装风扇。" },
-        { title: "吊装与接线", description: "吊起风扇，接至点位与其控制器。" },
-        { title: "调平与测试", description: "调平扇叶，并跑完所有转速，确认平稳且安静。" },
-      ],
+      costFactors: [{"title":"现有点位","description":"须评估现有电源、控制和固定方式；所需改动可能影响报价。"},{"title":"固定与支撑","description":"结构、固定方式及厂家要求影响建议工作。"},{"title":"吊扇与作业通道","description":"型号、天花高度及安全作业通道可能影响范围和费用。"}],
+      process: [{"title":"评估","description":"适当的合资格人员按适用要求和厂家说明评估电源、控制及结构支撑。"},{"title":"确认范围","description":"请在书面报价中确认吊扇、固定、电气工程、测试及额外费用。"},{"title":"安装与检查","description":"适当的合资格人员进行约定工作和检查。使用前请讨论任何尚存问题。"}],
       faqs: [
         { question: "石膏天花吊得住吊扇吗？", answer: "不能假定石膏板本身足以支撑吊扇。应由适当的合资格人员评估与合适结构支撑的牢固连接，并遵循制造商说明。" },
         { question: "我的吊扇为什么会晃？", answer: "摇晃可能有多种原因，包括扇叶损坏或固定方式不合适。请停止使用并安排合资格人员检查；不要自行进行电气或高处维修。" },
@@ -412,17 +261,8 @@ export const electricalSubServices: SubServiceDefinition[] = [
       metaDescription: "Distribution board replacement or upgrade starts from RM1,200 per unit. Confirm assessment, protection, parts and work in the written quotation.",
       title: "Renovix Home Services | DB Box Upgrade & Replacement",
       lead: "A distribution board is one part of an electrical installation. Have a qualified person assess the board, circuits and protective devices before deciding whether repair or upgrade is appropriate.",
-      suitableFor: [
-        "An older board with rewireable fuses and no RCD.",
-        "Nuisance tripping that needs circuits properly separated.",
-        "A house being rewired or having significant new circuits added.",
-      ],
-      includes: [
-        "Assessing the existing board and circuit arrangement",
-        "Supplying and installing a new distribution board",
-        "Fitting RCD protection and correctly rated MCBs per circuit",
-        "Labelling every circuit and testing before handover",
-      ],
+      suitableFor: ["A board or installation that needs qualified assessment, including an older board or repeated tripping.","A renovation or proposed circuit changes where the board and protective devices need assessment."],
+      includes: ["Confirm qualified assessment of the board, circuits and protection","Confirm proposed equipment, testing, isolation and handover","Confirm any wiring, reinstatement and charges in the written quotation"],
       excludes: [
         "Rewiring the circuits themselves, quoted as separate work",
         "Utility supply and metering work, which is the licensed supply authority's responsibility",
@@ -434,13 +274,7 @@ export const electricalSubServices: SubServiceDefinition[] = [
         { title: "Whether circuits need separating", description: "Splitting overloaded circuits into properly rated ones adds work beyond the board swap." },
         { title: "Board position", description: "A cramped or awkwardly located board takes longer to work on." },
       ],
-      process: [
-        { title: "Assess", description: "We inspect the existing board, identify each circuit and check the incoming arrangement." },
-        { title: "Isolate safely", description: "Power is isolated before any work begins on the board." },
-        { title: "Install the new board", description: "The new board is fitted with RCD protection and correctly rated MCBs for each circuit." },
-        { title: "Terminate and label", description: "Circuits are terminated, labelled clearly and the board closed up." },
-        { title: "Test", description: "Each circuit is tested and the RCD operation verified before handover." },
-      ],
+      process: [{"title":"Assess","description":"A qualified person assesses the board, circuits and protective devices before recommending work."},{"title":"Agree the scope","description":"Confirm equipment, isolation, testing, outage arrangements, reinstatement and charges in the written quotation."},{"title":"Carry out and check","description":"Appropriately qualified personnel perform the agreed work and required checks under applicable requirements; discuss handover and any remaining concerns."}],
       faqs: [
         { question: "What does an RCD actually do?", answer: "An RCD is designed to disconnect when it detects specified residual current. It does not prevent every shock or replace other protective measures. A qualified person should assess the installation and suitable protection." },
         { question: "My old board works fine. Why change it?", answer: "A board can supply power even when inspection or improvements are needed. Ask a qualified person to assess its condition and protective devices; the recommended work depends on the findings." },
@@ -454,17 +288,8 @@ export const electricalSubServices: SubServiceDefinition[] = [
       metaDescription: "Penggantian atau naik taraf papan agihan bermula dari RM1,200 setiap unit. Sahkan penilaian, perlindungan, alat ganti dan kerja dalam sebut harga bertulis.",
       title: "Renovix Home Services | Naik Taraf Kotak DB di KL & Selangor",
       lead: "Papan agihan ialah satu bahagian pemasangan elektrik. Minta orang berkelayakan menilai papan, litar dan alat perlindungan sebelum memutuskan pembaikan atau naik taraf.",
-      suitableFor: [
-        "Papan lama dengan fius boleh didawai semula dan tanpa RCD.",
-        "Trip mengganggu yang perlukan litar diasingkan dengan betul.",
-        "Rumah yang didawai semula atau menambah litar baharu yang ketara.",
-      ],
-      includes: [
-        "Menilai papan sedia ada dan susunan litar",
-        "Membekal dan memasang papan agihan baharu",
-        "Memasang perlindungan RCD dan MCB berkadaran betul setiap litar",
-        "Melabel setiap litar dan menguji sebelum penyerahan",
-      ],
+      suitableFor: ["Papan atau pemasangan yang memerlukan penilaian berkelayakan, termasuk papan lama atau trip berulang.","Renovasi atau cadangan perubahan litar yang memerlukan penilaian papan dan alat perlindungan."],
+      includes: ["Sahkan penilaian papan, litar dan perlindungan oleh orang berkelayakan","Sahkan peralatan, ujian, pengasingan dan penyerahan yang dicadangkan","Sahkan pendawaian, pemulihan dan caj dalam sebut harga bertulis"],
       excludes: [
         "Mendawai semula litar itu sendiri, disebut harga sebagai kerja berasingan",
         "Kerja bekalan dan pemeteran utiliti, tanggungjawab pihak berkuasa bekalan berlesen",
@@ -476,13 +301,7 @@ export const electricalSubServices: SubServiceDefinition[] = [
         { title: "Sama ada litar perlu diasingkan", description: "Memisahkan litar terlebih beban kepada yang berkadaran betul menambah kerja melebihi penukaran papan." },
         { title: "Kedudukan papan", description: "Papan yang sempit atau terletak janggal lebih lama dikerjakan." },
       ],
-      process: [
-        { title: "Nilai", description: "Kami memeriksa papan sedia ada, mengenal pasti setiap litar dan menyemak susunan masuk." },
-        { title: "Asingkan dengan selamat", description: "Kuasa diasingkan sebelum sebarang kerja bermula pada papan." },
-        { title: "Pasang papan baharu", description: "Papan baharu dipasang dengan perlindungan RCD dan MCB berkadaran betul untuk setiap litar." },
-        { title: "Tamatkan dan label", description: "Litar ditamatkan, dilabel dengan jelas dan papan ditutup." },
-        { title: "Uji", description: "Setiap litar diuji dan operasi RCD disahkan sebelum penyerahan." },
-      ],
+      process: [{"title":"Nilai","description":"Orang berkelayakan menilai papan, litar dan alat perlindungan sebelum mencadangkan kerja."},{"title":"Persetujui skop","description":"Sahkan peralatan, pengasingan, ujian, aturan gangguan bekalan, pemulihan dan caj dalam sebut harga bertulis."},{"title":"Jalankan dan semak","description":"Orang berkelayakan yang sesuai menjalankan kerja dan semakan yang diperlukan mengikut keperluan berkaitan; bincangkan penyerahan dan isu yang masih ada."}],
       faqs: [
         { question: "Apa sebenarnya yang RCD lakukan?", answer: "RCD direka untuk memutuskan bekalan apabila mengesan arus baki tertentu. Ia tidak mencegah setiap renjatan atau menggantikan perlindungan lain. Orang berkelayakan perlu menilai pemasangan dan perlindungan yang sesuai." },
         { question: "Papan lama saya berfungsi baik. Kenapa perlu tukar?", answer: "Papan masih boleh membekalkan kuasa walaupun pemeriksaan atau penambahbaikan diperlukan. Minta orang berkelayakan menilai keadaan dan alat perlindungan; kerja bergantung pada hasil penilaian." },
@@ -496,17 +315,8 @@ export const electricalSubServices: SubServiceDefinition[] = [
       metaDescription: "配电箱更换或升级每台从 RM1,200 起。请在书面报价中确认评估、保护装置、零件及施工。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪配电箱升级",
       lead: "配电箱只是电气装置的一部分。决定维修或升级前，请合资格人员评估配电箱、回路及保护装置。",
-      suitableFor: [
-        "仍使用可换保险丝、且没有漏电保护的旧配电箱。",
-        "需要把回路正确分开才能解决的频繁跳闸。",
-        "进行重新布线或新增大量回路的住宅。",
-      ],
-      includes: [
-        "评估既有配电箱与回路配置",
-        "供应并安装新的配电箱",
-        "配置漏电保护与各回路额定正确的断路器",
-        "为每个回路标示并在交付前测试",
-      ],
+      suitableFor: ["需要合资格人员评估的配电箱或装置，包括旧配电箱或反复跳闸。","装修或拟议回路变更时需要评估配电箱及保护装置的情况。"],
+      includes: ["确认由合资格人员评估配电箱、回路及保护装置","确认建议设备、测试、隔离及交付","在书面报价中确认任何布线、复原及费用"],
       excludes: [
         "回路本身的重新布线，另行报价",
         "供电与电表相关工程，属持牌供电单位的职责",
@@ -518,13 +328,7 @@ export const electricalSubServices: SubServiceDefinition[] = [
         { title: "是否需要拆分回路", description: "把超载回路拆成额定合理的多条，工作量超出单纯换箱。" },
         { title: "安装位置", description: "位置狭窄或别扭的配电箱施工更费时。" },
       ],
-      process: [
-        { title: "评估", description: "检查既有配电箱、辨识每条回路并查看进线配置。" },
-        { title: "安全断电", description: "动工前先切断电源。" },
-        { title: "安装新箱", description: "装上新配电箱，配置漏电保护与各回路正确额定的断路器。" },
-        { title: "端接与标示", description: "完成回路端接、清楚标示并封盖。" },
-        { title: "测试", description: "逐路测试，并在交付前验证漏电保护动作正常。" },
-      ],
+      process: [{"title":"评估","description":"合资格人员在建议工作前评估配电箱、回路及保护装置。"},{"title":"确认范围","description":"请在书面报价中确认设备、隔离、测试、停电安排、复原及费用。"},{"title":"施工及检查","description":"适当的合资格人员按适用要求进行约定工作和所需检查；请讨论交付及任何尚存问题。"}],
       faqs: [
         { question: "漏电保护器到底在做什么？", answer: "漏电保护器设计用于检测到特定剩余电流时断电。它不能防止所有触电，也不能代替其他保护措施。请合资格人员评估装置及适当保护。" },
         { question: "我的旧配电箱用得好好的，为什么要换？", answer: "配电箱即使需要检查或改善，也可能仍能供电。请合资格人员评估其状况及保护装置；建议工程取决于评估结果。" },
@@ -550,13 +354,7 @@ export const electricalSubServices: SubServiceDefinition[] = [
         "A property being renovated where walls are already open.",
         "An installation with repeated faults that patching no longer resolves.",
       ],
-      includes: [
-        "Site survey and a circuit-by-circuit plan",
-        "New cabling throughout with correctly rated circuits",
-        "New distribution board with RCD protection",
-        "Points, switches and accessories installed and terminated",
-        "Full testing and circuit labelling on completion",
-      ],
+      includes: ["Confirm the assessment, wiring plan and circuits","Confirm distribution board, protection, accessories and testing","Confirm openings, reinstatement and charges in the quotation"],
       excludes: [
         "Making good, plastering and repainting after chasing, unless quoted",
         "Supply authority metering and incoming service work",
@@ -569,13 +367,7 @@ export const electricalSubServices: SubServiceDefinition[] = [
         { title: "Occupied or empty", description: "An empty house can be rewired far more efficiently than one being lived in." },
         { title: "Making good", description: "Plastering and repainting after chasing is a significant part of the total if included." },
       ],
-      process: [
-        { title: "Survey and plan", description: "We walk the property, agree where every point goes and plan the circuits before quoting." },
-        { title: "First fix", description: "Cables are run and back boxes set while the walls are open." },
-        { title: "Board installation", description: "The new distribution board is installed and circuits brought back to it." },
-        { title: "Second fix", description: "Accessories, switches and fittings are installed and terminated." },
-        { title: "Test and label", description: "Every circuit is tested, labelled and handed over with the arrangement explained." },
-      ],
+      process: [{"title":"Assess and plan","description":"A qualified person assesses the installation and proposed circuits and protection."},{"title":"Agree the scope","description":"Confirm materials, work, safe occupancy arrangements, testing, reinstatement and charges in the written quotation."},{"title":"Carry out and check","description":"Appropriately qualified personnel carry out the agreed work and required checks; discuss handover and any remaining issues."}],
       faqs: [
         { question: "Can I live in the house during a rewire?", answer: "Occupancy depends on the work, isolation arrangements and site safety. Discuss the schedule and safe access with the qualified contractor before work; do not enter unsafe areas." },
         { question: "How do I know if my house actually needs rewiring?", answer: "Repeated tripping, burning smells, damaged wiring or shocks require prompt assessment by a qualified electrician. Do not touch exposed wiring or repeatedly reset a tripping device; if there is immediate danger, contact the appropriate emergency services. Inspection determines the work needed." },
@@ -594,13 +386,7 @@ export const electricalSubServices: SubServiceDefinition[] = [
         "Hartanah yang diubah suai di mana dinding sudah terbuka.",
         "Pemasangan dengan kerosakan berulang yang tampalan tidak lagi selesaikan.",
       ],
-      includes: [
-        "Tinjauan tapak dan pelan litar demi litar",
-        "Pengkabelan baharu menyeluruh dengan litar berkadaran betul",
-        "Papan agihan baharu dengan perlindungan RCD",
-        "Titik, suis dan aksesori dipasang dan ditamatkan",
-        "Ujian penuh dan pelabelan litar setelah siap",
-      ],
+      includes: ["Sahkan penilaian, pelan pendawaian dan litar","Sahkan papan agihan, perlindungan, aksesori dan ujian","Sahkan bukaan, pemulihan dan caj dalam sebut harga"],
       excludes: [
         "Pemulihan, plaster dan cat semula selepas mengorek, melainkan disebut harga",
         "Kerja pemeteran dan perkhidmatan masuk pihak berkuasa bekalan",
@@ -613,13 +399,7 @@ export const electricalSubServices: SubServiceDefinition[] = [
         { title: "Berpenghuni atau kosong", description: "Rumah kosong boleh didawai semula jauh lebih cekap berbanding yang didiami." },
         { title: "Pemulihan", description: "Plaster dan cat semula selepas mengorek ialah sebahagian besar jumlah jika disertakan." },
       ],
-      process: [
-        { title: "Tinjau dan rancang", description: "Kami meninjau hartanah, persetujui di mana setiap titik berada dan merancang litar sebelum menyebut harga." },
-        { title: "Pemasangan pertama", description: "Kabel ditarik dan kotak belakang dipasang semasa dinding terbuka." },
-        { title: "Pemasangan papan", description: "Papan agihan baharu dipasang dan litar dibawa kembali kepadanya." },
-        { title: "Pemasangan kedua", description: "Aksesori, suis dan lekapan dipasang dan ditamatkan." },
-        { title: "Uji dan label", description: "Setiap litar diuji, dilabel dan diserahkan dengan susunannya diterangkan." },
-      ],
+      process: [{"title":"Nilai dan rancang","description":"Orang berkelayakan menilai pemasangan serta litar dan perlindungan yang dicadangkan."},{"title":"Persetujui skop","description":"Sahkan bahan, kerja, aturan penghunian selamat, ujian, pemulihan dan caj dalam sebut harga bertulis."},{"title":"Jalankan dan semak","description":"Orang berkelayakan yang sesuai menjalankan kerja dan semakan yang diperlukan; bincangkan penyerahan dan isu yang masih ada."}],
       faqs: [
         { question: "Bolehkah saya tinggal di rumah semasa pendawaian semula?", answer: "Penghunian bergantung pada kerja, pengasingan bekalan dan keselamatan tapak. Bincangkan jadual serta akses selamat dengan kontraktor berkelayakan sebelum kerja; jangan masuk ke kawasan tidak selamat." },
         { question: "Bagaimana saya tahu rumah saya benar-benar perlu didawai semula?", answer: "Trip berulang, bau terbakar, wayar rosak atau renjatan memerlukan penilaian segera oleh juruelektrik berkelayakan. Jangan sentuh wayar terdedah atau menetapkan semula alat yang sering trip berulang kali; jika ada bahaya segera, hubungi perkhidmatan kecemasan yang sesuai. Pemeriksaan menentukan kerja diperlukan." },
@@ -638,13 +418,7 @@ export const electricalSubServices: SubServiceDefinition[] = [
         "正在装修、墙面已经开凿的物业。",
         "反覆出故障、修修补补已经解决不了的电气装置。",
       ],
-      includes: [
-        "现场勘查与逐回路的规划",
-        "全屋新线缆，回路额定正确",
-        "含漏电保护的新配电箱",
-        "点位、开关与配件的安装与端接",
-        "竣工时的完整测试与回路标示",
-      ],
+      includes: ["确认评估、布线计划及回路","确认配电箱、保护装置、配件及测试","在报价中确认开口、复原及费用"],
       excludes: [
         "开槽后的修补、批荡与油漆，另行报价除外",
         "供电单位的电表与进线工程",
@@ -657,13 +431,7 @@ export const electricalSubServices: SubServiceDefinition[] = [
         { title: "有人居住还是空置", description: "空屋的施工效率远高于住人的房子。" },
         { title: "后续修补", description: "若含在内，开槽后的批荡与油漆会占总价相当比重。" },
       ],
-      process: [
-        { title: "勘查与规划", description: "我们实地走一遍，与您确认每个点位的位置，并在报价前规划好回路。" },
-        { title: "第一阶段", description: "趁墙面敞开时完成穿线与预埋底盒。" },
-        { title: "配电箱安装", description: "装设新配电箱，并把各回路引回箱内。" },
-        { title: "第二阶段", description: "安装并端接面板、开关与灯具。" },
-        { title: "测试与标示", description: "逐路测试、清楚标示，并在交付时说明整体配置。" },
-      ],
+      process: [{"title":"评估与规划","description":"合资格人员评估装置及建议的回路和保护措施。"},{"title":"确认范围","description":"请在书面报价中确认材料、工作、安全居住安排、测试、复原及费用。"},{"title":"施工及检查","description":"适当的合资格人员进行约定工作及所需检查；请讨论交付及任何尚存问题。"}],
       faqs: [
         { question: "重新布线期间我能继续住吗？", answer: "施工期间能否居住取决于工作、断电安排及现场安全。开工前请与合资格承包商讨论时间表和安全通道；不要进入不安全区域。" },
         { question: "怎么判断我家真的需要重新布线？", answer: "反复跳闸、烧焦气味、损坏电线或触电需要合资格电工及时评估。不要触碰裸露电线或反复重置跳闸装置；如有即时危险，请联系适当的紧急服务。检查结果决定所需工作。" },
