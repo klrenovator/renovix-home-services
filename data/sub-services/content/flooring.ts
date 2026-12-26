@@ -10,7 +10,7 @@ export const flooringSubServices: SubServiceDefinition[] = [
     en: {
       name: "SPC Flooring Installation",
       h1: "SPC Flooring Installation in Kuala Lumpur & Selangor",
-      metaDescription: "SPC click-lock flooring supplied and installed in Kuala Lumpur & Selangor with subfloor levelling check and skirting. SPC flooring from RM5.50 per sqft installed.",
+      metaDescription: "SPC click-lock flooring supplied and installed in Kuala Lumpur & Selangor with subfloor levelling check and skirting. SPC flooring from RM8 per sqft installed.",
       title: "Renovix Home Services | SPC Flooring Installation",
       lead: "SPC has a rigid stone-composite core, which makes it the most dimensionally stable of the click-lock floors and the one that copes best with humidity — the usual reason people choose it over laminate here.",
       suitableFor: [
@@ -59,7 +59,7 @@ export const flooringSubServices: SubServiceDefinition[] = [
     ms: {
       name: "Pemasangan Lantai SPC",
       h1: "Pemasangan Lantai SPC di Kuala Lumpur & Selangor",
-      metaDescription: "Lantai SPC klik dibekal dan dipasang di Kuala Lumpur & Selangor dengan semakan kerataan lantai bawah dan skirting. Dari RM5.50 sekaki persegi dipasang.",
+      metaDescription: "Lantai SPC klik dibekal dan dipasang di Kuala Lumpur & Selangor dengan semakan kerataan lantai bawah dan skirting. Dari RM8 sekaki persegi dipasang.",
       title: "Renovix Home Services | Pemasangan Lantai SPC di KL & Selangor",
       lead: "SPC mempunyai teras komposit batu tegar, menjadikannya lantai klik paling stabil dari segi dimensi dan yang paling mampu menghadapi kelembapan — sebab biasa orang memilihnya berbanding laminat di sini.",
       suitableFor: [
@@ -108,7 +108,7 @@ export const flooringSubServices: SubServiceDefinition[] = [
     zh: {
       name: "SPC 石塑地板安装",
       h1: "吉隆坡与雪兰莪 SPC 石塑地板安装",
-      metaDescription: "吉隆坡与雪兰莪的 SPC 卡扣地板供应与安装，含基层平整度检查与踢脚线。SPC 地板每平方尺连工带料从 RM5.50 起。",
+      metaDescription: "吉隆坡与雪兰莪的 SPC 卡扣地板供应与安装，含基层平整度检查与踢脚线。SPC 地板每平方尺连工带料从 RM8 起。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪 SPC 地板安装",
       lead: "SPC 采用刚性石塑芯材，是卡扣类地板中尺寸最稳定、也最耐得住湿气的一种——这正是本地许多人不选强化木地板而选它的原因。",
       suitableFor: [
@@ -164,7 +164,7 @@ export const flooringSubServices: SubServiceDefinition[] = [
     en: {
       name: "Vinyl Flooring Installation",
       h1: "Vinyl Flooring Installation in Kuala Lumpur & Selangor",
-      metaDescription: "Vinyl plank and sheet flooring installed in Kuala Lumpur & Selangor with subfloor preparation and trims. Vinyl flooring from RM4.70 per sqft installed.",
+      metaDescription: "Vinyl plank and sheet flooring installed in Kuala Lumpur & Selangor with subfloor preparation and trims. Vinyl flooring from RM7 per sqft installed.",
       title: "Renovix Home Services | Vinyl Flooring Installation",
       lead: "Vinyl is softer and quieter underfoot than SPC or laminate, and it is thinner — which is why it shows every bump in the subfloor and why preparation is the part that determines the result.",
       suitableFor: [
@@ -212,7 +212,7 @@ export const flooringSubServices: SubServiceDefinition[] = [
     ms: {
       name: "Pemasangan Lantai Vinil",
       h1: "Pemasangan Lantai Vinil di Kuala Lumpur & Selangor",
-      metaDescription: "Lantai vinil papan dan kepingan dipasang di Kuala Lumpur & Selangor dengan penyediaan lantai bawah dan trim. Dari RM4.70 sekaki persegi dipasang.",
+      metaDescription: "Lantai vinil papan dan kepingan dipasang di Kuala Lumpur & Selangor dengan penyediaan lantai bawah dan trim. Dari RM7 sekaki persegi dipasang.",
       title: "Renovix Home Services | Pemasangan Lantai Vinil di KL & Selangor",
       lead: "Vinil lebih lembut dan senyap dipijak berbanding SPC atau laminat, dan ia lebih nipis — sebab itulah ia menunjukkan setiap bonggol pada lantai bawah dan penyediaan menjadi bahagian yang menentukan hasilnya.",
       suitableFor: [
@@ -260,7 +260,7 @@ export const flooringSubServices: SubServiceDefinition[] = [
     zh: {
       name: "卷材/片材地板安装",
       h1: "吉隆坡与雪兰莪乙烯基地板安装",
-      metaDescription: "吉隆坡与雪兰莪的乙烯基片材与卷材地板安装，含基层处理与收边。乙烯基地板每平方尺连工带料从 RM4.70 起。",
+      metaDescription: "吉隆坡与雪兰莪的乙烯基片材与卷材地板安装，含基层处理与收边。乙烯基地板每平方尺连工带料从 RM7 起。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪乙烯基地板安装",
       lead: "乙烯基地板比 SPC 或强化地板更柔软安静，也更薄——正因为薄，基层上每一处凹凸都会照实显出来，前置处理因此成了成败的关键。",
       suitableFor: [
@@ -315,7 +315,7 @@ export const flooringSubServices: SubServiceDefinition[] = [
     en: {
       name: "Laminate Flooring Installation",
       h1: "Laminate Flooring Installation in Kuala Lumpur & Selangor",
-      metaDescription: "Laminate flooring supplied and installed in Kuala Lumpur & Selangor with underlay, expansion gaps and trims. Laminate flooring from RM6 per sqft installed.",
+      metaDescription: "Laminate flooring supplied and installed in Kuala Lumpur & Selangor with underlay, expansion gaps and trims. Laminate flooring from RM10 per sqft installed.",
       title: "Renovix Home Services | Laminate Flooring Installation",
       lead: "Laminate usually gives the most convincing timber look for the money. The trade-off is its core: it is wood-based, so water that reaches a joint and stays there will swell the plank permanently.",
       suitableFor: [
@@ -364,7 +364,7 @@ export const flooringSubServices: SubServiceDefinition[] = [
     ms: {
       name: "Pemasangan Lantai Laminat",
       h1: "Pemasangan Lantai Laminat di Kuala Lumpur & Selangor",
-      metaDescription: "Lantai laminat dibekal dan dipasang di Kuala Lumpur & Selangor dengan underlay, celah pengembangan dan trim. Dari RM6 sekaki persegi dipasang.",
+      metaDescription: "Lantai laminat dibekal dan dipasang di Kuala Lumpur & Selangor dengan underlay, celah pengembangan dan trim. Dari RM10 sekaki persegi dipasang.",
       title: "Renovix Home Services | Pemasangan Lantai Laminat",
       lead: "Laminat biasanya memberi rupa kayu paling meyakinkan untuk harganya. Pertukarannya ialah terasnya: ia berasaskan kayu, jadi air yang sampai ke sambungan dan kekal di situ akan membengkakkan papan secara kekal.",
       suitableFor: [
@@ -413,7 +413,7 @@ export const flooringSubServices: SubServiceDefinition[] = [
     zh: {
       name: "强化木地板安装",
       h1: "吉隆坡与雪兰莪强化木地板安装",
-      metaDescription: "吉隆坡与雪兰莪的强化木地板供应与安装，含静音垫、伸缩缝与收边。强化地板每平方尺连工带料从 RM6 起。",
+      metaDescription: "吉隆坡与雪兰莪的强化木地板供应与安装，含静音垫、伸缩缝与收边。强化地板每平方尺连工带料从 RM10 起。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪强化木地板安装",
       lead: "就这个价位而言，强化地板通常能给出最像实木的观感。代价在于芯材：它是木基的，水一旦渗进接缝并滞留，板材就会永久性膨胀。",
       suitableFor: [
@@ -469,7 +469,7 @@ export const flooringSubServices: SubServiceDefinition[] = [
     en: {
       name: "Floor Hacking & Removal",
       h1: "Floor Hacking & Removal in Kuala Lumpur & Selangor",
-      metaDescription: "Removal of existing tiles, timber and vinyl flooring in Kuala Lumpur & Selangor with debris clearance, leaving a clean subfloor. Floor hacking from RM2 per sqft.",
+      metaDescription: "Removal of existing tiles, timber and vinyl flooring in Kuala Lumpur & Selangor with debris clearance, leaving a clean subfloor. Floor hacking from RM7 per sqft.",
       title: "Renovix Home Services | Floor Hacking & Removal in KL & Selangor",
       lead: "Removing an old floor is heavy, dusty work, and it is the stage that reveals what you are actually dealing with underneath — which is why we assess and report on the exposed subfloor rather than just clearing and leaving.",
       suitableFor: [
@@ -511,7 +511,7 @@ export const flooringSubServices: SubServiceDefinition[] = [
     ms: {
       name: "Memecah & Membuang Lantai",
       h1: "Memecah & Membuang Lantai di Kuala Lumpur & Selangor",
-      metaDescription: "Membuang jubin, kayu dan vinil sedia ada di Kuala Lumpur & Selangor dengan pembersihan sisa, meninggalkan lantai bawah bersih. Dari RM2 sekaki persegi.",
+      metaDescription: "Membuang jubin, kayu dan vinil sedia ada di Kuala Lumpur & Selangor dengan pembersihan sisa, meninggalkan lantai bawah bersih. Dari RM7 sekaki persegi.",
       title: "Renovix Home Services | Memecah & Membuang Lantai",
       lead: "Membuang lantai lama ialah kerja berat dan berhabuk, dan ia peringkat yang mendedahkan apa yang sebenarnya anda hadapi di bawahnya — sebab itulah kami menilai dan melaporkan lantai bawah terdedah dan bukan sekadar membersih dan beredar.",
       suitableFor: [
@@ -553,7 +553,7 @@ export const flooringSubServices: SubServiceDefinition[] = [
     zh: {
       name: "地面拆除与清运",
       h1: "吉隆坡与雪兰莪地面拆除与清运",
-      metaDescription: "在吉隆坡与雪兰莪拆除既有瓷砖、木地板与卷材地板并清运废料，交出干净基层。地面拆除每平方尺从 RM2 起。",
+      metaDescription: "在吉隆坡与雪兰莪拆除既有瓷砖、木地板与卷材地板并清运废料，交出干净基层。地面拆除每平方尺从 RM7 起。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪地面拆除与清运",
       lead: "拆掉旧地面是又重又脏的活，也是揭开底下真实状况的一步——正因如此，我们会对露出的基层做评估并如实告知，而不是清完就走。",
       suitableFor: [
@@ -602,7 +602,7 @@ export const flooringSubServices: SubServiceDefinition[] = [
     en: {
       name: "Floor Repair & Plank Replacement",
       h1: "Floor Repair & Plank Replacement in Kuala Lumpur & Selangor",
-      metaDescription: "Repair of lifting, swollen, squeaking and damaged floor planks in Kuala Lumpur & Selangor, including localised replacement. Floor repair from RM250 per job.",
+      metaDescription: "Repair of lifting, swollen, squeaking and damaged floor planks in Kuala Lumpur & Selangor, including localised replacement. Floor repair from RM280 per job.",
       title: "Renovix Home Services | Floor Repair & Plank Replacement",
       lead: "Most floor faults are localised and repairable — but the repair only holds if the reason the planks failed is dealt with, whether that is a missing expansion gap, an uneven subfloor or water reaching the joints.",
       suitableFor: [
@@ -646,7 +646,7 @@ export const flooringSubServices: SubServiceDefinition[] = [
     ms: {
       name: "Pembaikan Lantai & Penggantian Papan",
       h1: "Pembaikan Lantai & Penggantian Papan di Kuala Lumpur & Selangor",
-      metaDescription: "Pembaikan papan lantai terangkat, membengkak, berdecit dan rosak di Kuala Lumpur & Selangor, termasuk penggantian setempat. Dari RM250 sekerja.",
+      metaDescription: "Pembaikan papan lantai terangkat, membengkak, berdecit dan rosak di Kuala Lumpur & Selangor, termasuk penggantian setempat. Dari RM280 sekerja.",
       title: "Renovix Home Services | Pembaikan Lantai & Penggantian Papan",
       lead: "Kebanyakan kerosakan lantai bersifat setempat dan boleh dibaiki — tetapi pembaikan hanya bertahan jika sebab papan itu gagal diuruskan, sama ada celah pengembangan yang hilang, lantai bawah tidak rata atau air sampai ke sambungan.",
       suitableFor: [
@@ -690,7 +690,7 @@ export const flooringSubServices: SubServiceDefinition[] = [
     zh: {
       name: "地板维修与板材更换",
       h1: "吉隆坡与雪兰莪地板维修与板材更换",
-      metaDescription: "在吉隆坡与雪兰莪修复翘起、膨胀、异响与破损的地板，含局部换板。地板维修每次从 RM250 起。",
+      metaDescription: "在吉隆坡与雪兰莪修复翘起、膨胀、异响与破损的地板，含局部换板。地板维修每次从 RM280 起。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪地板维修与换板",
       lead: "多数地板问题是局部的、可以修的——但修得住的前提，是把板材当初失效的原因处理掉：可能是没留伸缩缝、基层不平，或是水渗进了接缝。",
       suitableFor: [

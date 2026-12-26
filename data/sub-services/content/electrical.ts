@@ -11,7 +11,7 @@ export const electricalSubServices: SubServiceDefinition[] = [
       name: "Power Socket / Plug Point Addition",
       h1: "Power Socket Addition in Kuala Lumpur & Selangor",
       metaDescription:
-        "Add a new 13A power socket or plug point in Kuala Lumpur & Selangor, wired to the nearest spur or DB in proper conduit. Power socket addition from RM80/point. Free quote.",
+        "Add a new 13A power socket or plug point in Kuala Lumpur & Selangor, wired to the nearest spur or DB in proper conduit. Power socket addition from RM120/point. Free quote.",
       title: "Renovix Home Services | Power Socket Addition in KL & Selangor",
       lead:
         "Running out of sockets is why most Malaysian homes end up covered in extension leads. We add a proper 13A power point at a safe location, wired correctly to the circuit.",
@@ -69,7 +69,7 @@ export const electricalSubServices: SubServiceDefinition[] = [
       name: "Tambah Soket / Titik Kuasa",
       h1: "Penambahan Soket Elektrik di Kuala Lumpur & Selangor",
       metaDescription:
-        "Tambah soket kuasa 13A baharu di Kuala Lumpur & Selangor, didawai ke spur atau DB terdekat dalam conduit yang betul. Bermula dari RM80/titik.",
+        "Tambah soket kuasa 13A baharu di Kuala Lumpur & Selangor, didawai ke spur atau DB terdekat dalam conduit yang betul. Bermula dari RM120/titik.",
       title: "Renovix Home Services | Penambahan Soket di KL & Selangor",
       lead:
         "Kehabisan soket ialah sebab kebanyakan rumah di Malaysia dipenuhi kabel penyambung. Kami tambah titik kuasa 13A yang betul di lokasi selamat, didawai dengan betul ke litar.",
@@ -103,7 +103,7 @@ export const electricalSubServices: SubServiceDefinition[] = [
       name: "增设插座 / 电源点",
       h1: "吉隆坡与雪兰莪增设电源插座",
       metaDescription:
-        "在吉隆坡与雪兰莪新增 13A 电源插座，以正确的线管接到最近的电源分路或配电箱。插座增设每点位从 RM80 起。免费报价。",
+        "在吉隆坡与雪兰莪新增 13A 电源插座，以正确的线管接到最近的电源分路或配电箱。插座增设每点位从 RM120 起。免费报价。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪增设电源插座",
       lead:
         "插座不够用，正是许多马来西亚家庭插线板接个不停的原因。我们会在安全位置增设规范的 13A 插座，正确接入电路。",
@@ -143,7 +143,7 @@ export const electricalSubServices: SubServiceDefinition[] = [
     en: {
       name: "Lighting Point Installation",
       h1: "Lighting Point Installation in Kuala Lumpur & Selangor",
-      metaDescription: "New light points, downlights and fitting replacement in Kuala Lumpur & Selangor, wired back to the existing circuit and tested. Lighting point installation from RM60 per point.",
+      metaDescription: "New light points, downlights and fitting replacement in Kuala Lumpur & Selangor, wired back to the existing circuit and tested. Lighting point installation from RM120 per point.",
       title: "Renovix Home Services | Lighting Point Installation",
       lead: "Adding a light point is mostly a question of where the cable can run and what the existing circuit can carry — the fitting itself is the last and easiest part of the job.",
       suitableFor: [
@@ -185,7 +185,7 @@ export const electricalSubServices: SubServiceDefinition[] = [
     ms: {
       name: "Pemasangan Titik Lampu",
       h1: "Pemasangan Titik Lampu di Kuala Lumpur & Selangor",
-      metaDescription: "Titik lampu baharu, downlight dan penggantian lekapan di Kuala Lumpur & Selangor, didawai ke litar sedia ada dan diuji. Pemasangan titik lampu dari RM60 setitik.",
+      metaDescription: "Titik lampu baharu, downlight dan penggantian lekapan di Kuala Lumpur & Selangor, didawai ke litar sedia ada dan diuji. Pemasangan titik lampu dari RM120 setitik.",
       title: "Renovix Home Services | Pemasangan Titik Lampu di KL & Selangor",
       lead: "Menambah titik lampu kebanyakannya soal di mana kabel boleh dilalukan dan apa yang litar sedia ada mampu tanggung — lekapan itu sendiri bahagian terakhir dan paling mudah.",
       suitableFor: [
@@ -227,7 +227,7 @@ export const electricalSubServices: SubServiceDefinition[] = [
     zh: {
       name: "灯位安装",
       h1: "吉隆坡与雪兰莪灯位安装",
-      metaDescription: "吉隆坡与雪兰莪的新增灯位、筒灯与灯具更换，接回既有回路并完成测试。灯位安装每个从 RM60 起。",
+      metaDescription: "吉隆坡与雪兰莪的新增灯位、筒灯与灯具更换，接回既有回路并完成测试。灯位安装每个从 RM120 起。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪灯位安装",
       lead: "新增一个灯位，主要看电线能从哪里走、既有回路还带得动多少——灯具本身反而是整个工序里最后也最简单的一步。",
       suitableFor: [
@@ -276,7 +276,7 @@ export const electricalSubServices: SubServiceDefinition[] = [
     en: {
       name: "Ceiling Fan Installation",
       h1: "Ceiling Fan Installation in Kuala Lumpur & Selangor",
-      metaDescription: "Ceiling fan installation and replacement in Kuala Lumpur & Selangor, including hook or bracket mounting and regulator connection. Fan installation from RM80 per unit.",
+      metaDescription: "Ceiling fan installation and replacement in Kuala Lumpur & Selangor, including hook or bracket mounting and regulator connection. Fan installation from RM120 per unit.",
       title: "Renovix Home Services | Ceiling Fan Installation in KL & Selangor",
       lead: "A ceiling fan installation stands or falls on the mounting. The electrical connection is routine; what needs judgement is whether the ceiling can actually carry a spinning load for years.",
       suitableFor: [
@@ -318,7 +318,7 @@ export const electricalSubServices: SubServiceDefinition[] = [
     ms: {
       name: "Pemasangan Kipas Siling",
       h1: "Pemasangan Kipas Siling di Kuala Lumpur & Selangor",
-      metaDescription: "Pemasangan dan penggantian kipas siling di Kuala Lumpur & Selangor, termasuk pemasangan cangkuk atau braket dan sambungan pengatur. Dari RM80 seunit.",
+      metaDescription: "Pemasangan dan penggantian kipas siling di Kuala Lumpur & Selangor, termasuk pemasangan cangkuk atau braket dan sambungan pengatur. Dari RM120 seunit.",
       title: "Renovix Home Services | Pemasangan Kipas Siling di KL & Selangor",
       lead: "Pemasangan kipas siling bergantung sepenuhnya pada pengikatnya. Sambungan elektrik itu rutin; yang perlukan pertimbangan ialah sama ada siling benar-benar boleh menanggung beban berputar bertahun-tahun.",
       suitableFor: [
@@ -360,7 +360,7 @@ export const electricalSubServices: SubServiceDefinition[] = [
     zh: {
       name: "吊扇安装",
       h1: "吉隆坡与雪兰莪吊扇安装",
-      metaDescription: "吉隆坡与雪兰莪的吊扇安装与更换，含吊钩或支架固定与调速器接线。吊扇安装每台从 RM80 起。",
+      metaDescription: "吉隆坡与雪兰莪的吊扇安装与更换，含吊钩或支架固定与调速器接线。吊扇安装每台从 RM120 起。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪吊扇安装",
       lead: "吊扇装得好不好，全看固定。接电只是例行工序；真正需要判断的是天花能不能承受一个旋转荷载连转好几年。",
       suitableFor: [
@@ -409,7 +409,7 @@ export const electricalSubServices: SubServiceDefinition[] = [
     en: {
       name: "DB Box Upgrade & Replacement",
       h1: "DB Box Upgrade & Replacement in Kuala Lumpur & Selangor",
-      metaDescription: "Distribution board replacement and upgrade in Kuala Lumpur & Selangor with RCD protection and correctly rated MCBs. DB box upgrade from RM400 per unit.",
+      metaDescription: "Distribution board replacement and upgrade in Kuala Lumpur & Selangor with RCD protection and correctly rated MCBs. DB box upgrade from RM1,200 per unit.",
       title: "Renovix Home Services | DB Box Upgrade & Replacement",
       lead: "The distribution board is where the safety of the whole installation is decided. An older board without RCD protection will still deliver power perfectly well — it just will not disconnect fast enough if someone contacts a live conductor.",
       suitableFor: [
@@ -451,7 +451,7 @@ export const electricalSubServices: SubServiceDefinition[] = [
     ms: {
       name: "Naik Taraf & Penggantian Kotak DB",
       h1: "Naik Taraf & Penggantian Kotak DB di Kuala Lumpur & Selangor",
-      metaDescription: "Penggantian dan naik taraf papan agihan di Kuala Lumpur & Selangor dengan perlindungan RCD dan MCB berkadaran betul. Naik taraf kotak DB dari RM400 seunit.",
+      metaDescription: "Penggantian dan naik taraf papan agihan di Kuala Lumpur & Selangor dengan perlindungan RCD dan MCB berkadaran betul. Naik taraf kotak DB dari RM1,200 seunit.",
       title: "Renovix Home Services | Naik Taraf Kotak DB di KL & Selangor",
       lead: "Papan agihan ialah tempat keselamatan seluruh pemasangan ditentukan. Papan lama tanpa perlindungan RCD masih akan membekalkan kuasa dengan baik — cuma ia tidak akan memutuskan cukup cepat jika seseorang menyentuh konduktor hidup.",
       suitableFor: [
@@ -493,7 +493,7 @@ export const electricalSubServices: SubServiceDefinition[] = [
     zh: {
       name: "配电箱升级与更换",
       h1: "吉隆坡与雪兰莪配电箱升级与更换",
-      metaDescription: "吉隆坡与雪兰莪的配电箱更换与升级，配置漏电保护与额定正确的微型断路器。配电箱升级每台从 RM400 起。",
+      metaDescription: "吉隆坡与雪兰莪的配电箱更换与升级，配置漏电保护与额定正确的微型断路器。配电箱升级每台从 RM1,200 起。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪配电箱升级",
       lead: "整套电气装置的安全性，是在配电箱这里决定的。没有漏电保护的旧配电箱一样能好好供电——它只是无法在有人触及带电导体时够快地断开。",
       suitableFor: [
@@ -542,7 +542,7 @@ export const electricalSubServices: SubServiceDefinition[] = [
     en: {
       name: "Full House Rewiring",
       h1: "Full House Rewiring in Kuala Lumpur & Selangor",
-      metaDescription: "Complete house rewiring in Kuala Lumpur & Selangor — new circuits, distribution board, points and testing. Full house wiring from RM5,000 per job, quoted after a site visit.",
+      metaDescription: "Complete house rewiring in Kuala Lumpur & Selangor — new circuits, distribution board, points and testing. Full house wiring from RM20,000 per job, quoted after a site visit.",
       title: "Renovix Home Services | Full House Rewiring in KL & Selangor",
       lead: "Rewiring is disruptive and rarely urgent until it suddenly is. The right moment is usually when a house is empty or already being renovated, because that is when the walls are open and the cost of making good is lowest.",
       suitableFor: [
@@ -586,7 +586,7 @@ export const electricalSubServices: SubServiceDefinition[] = [
     ms: {
       name: "Pendawaian Semula Seluruh Rumah",
       h1: "Pendawaian Semula Seluruh Rumah di Kuala Lumpur & Selangor",
-      metaDescription: "Pendawaian semula rumah lengkap di Kuala Lumpur & Selangor — litar baharu, papan agihan, titik dan ujian. Dari RM5,000 sekerja, disebut harga selepas lawatan tapak.",
+      metaDescription: "Pendawaian semula rumah lengkap di Kuala Lumpur & Selangor — litar baharu, papan agihan, titik dan ujian. Dari RM20,000 sekerja, disebut harga selepas lawatan tapak.",
       title: "Renovix Home Services | Pendawaian Semula Rumah di KL & Selangor",
       lead: "Pendawaian semula mengganggu dan jarang mendesak sehingga tiba-tiba ia mendesak. Masa yang betul biasanya apabila rumah kosong atau sedang diubah suai, kerana ketika itulah dinding terbuka dan kos pemulihan paling rendah.",
       suitableFor: [
@@ -630,7 +630,7 @@ export const electricalSubServices: SubServiceDefinition[] = [
     zh: {
       name: "全屋重新布线",
       h1: "吉隆坡与雪兰莪全屋重新布线",
-      metaDescription: "吉隆坡与雪兰莪的全屋重新布线——新回路、配电箱、点位与完整测试。全屋布线每项从 RM5,000 起，须现场勘查后报价。",
+      metaDescription: "吉隆坡与雪兰莪的全屋重新布线——新回路、配电箱、点位与完整测试。全屋布线每项从 RM20,000 起，须现场勘查后报价。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪全屋重新布线",
       lead: "重新布线扰民，而且在真的出事之前很少显得紧急。合适的时机通常是房子空置或本来就在装修的时候——那时墙是开的，修补的代价最低。",
       suitableFor: [
@@ -681,7 +681,7 @@ export const electricalSubServices: SubServiceDefinition[] = [
     en: {
       name: "Electrical Fault Finding",
       h1: "Electrical Fault Finding in Kuala Lumpur & Selangor",
-      metaDescription: "Systematic electrical fault finding for tripping, dead circuits and intermittent faults in Kuala Lumpur & Selangor. Troubleshooting from RM150 per job, repair quoted separately.",
+      metaDescription: "Systematic electrical fault finding for tripping, dead circuits and intermittent faults in Kuala Lumpur & Selangor. Troubleshooting from RM450 per job, repair quoted separately.",
       title: "Renovix Home Services | Electrical Fault Finding in KL & Selangor",
       lead: "Electrical fault finding requires assessment by appropriately qualified personnel. A cause may need further investigation, particularly if the fault is intermittent. Confirm inspection, testing and any repair scope in writing before work begins.",
       suitableFor: [
@@ -722,7 +722,7 @@ export const electricalSubServices: SubServiceDefinition[] = [
     ms: {
       name: "Mencari Kerosakan Elektrik",
       h1: "Mencari Kerosakan Elektrik di Kuala Lumpur & Selangor",
-      metaDescription: "Pencarian kerosakan elektrik sistematik untuk trip, litar mati dan kerosakan berselang di Kuala Lumpur & Selangor. Dari RM150 sekerja, pembaikan disebut harga berasingan.",
+      metaDescription: "Pencarian kerosakan elektrik sistematik untuk trip, litar mati dan kerosakan berselang di Kuala Lumpur & Selangor. Dari RM450 sekerja, pembaikan disebut harga berasingan.",
       title: "Renovix Home Services | Mencari Kerosakan Elektrik",
       lead: "Pencarian kerosakan elektrik memerlukan penilaian oleh pihak yang berkelayakan sewajarnya. Punca mungkin memerlukan siasatan lanjut, terutama jika kerosakan berlaku berselang. Sahkan skop pemeriksaan, ujian dan pembaikan secara bertulis sebelum kerja bermula.",
       suitableFor: [
@@ -763,7 +763,7 @@ export const electricalSubServices: SubServiceDefinition[] = [
     zh: {
       name: "电气故障排查",
       h1: "吉隆坡与雪兰莪电气故障排查",
-      metaDescription: "针对跳闸、回路断电与间歇性故障，在吉隆坡与雪兰莪进行系统化电气排查。排查每次从 RM150 起，维修另行报价。",
+      metaDescription: "针对跳闸、回路断电与间歇性故障，在吉隆坡与雪兰莪进行系统化电气排查。排查每次从 RM450 起，维修另行报价。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪电气故障排查",
       lead: "电气故障排查须由具备适当资格的人员评估。原因可能需要进一步调查，尤其是间歇性故障。开工前请书面确认检查、测试及任何维修的范围。",
       suitableFor: [

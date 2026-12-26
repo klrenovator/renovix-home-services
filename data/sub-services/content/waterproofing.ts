@@ -11,7 +11,7 @@ export const waterproofingSubServices: SubServiceDefinition[] = [
       name: "Bathroom Waterproofing with Tile Hack & Relay",
       h1: "Bathroom Waterproofing in Kuala Lumpur & Selangor",
       metaDescription:
-        "Full bathroom waterproofing: hack out tiles, apply a membrane, flood-test, screed and relay tiles across Kuala Lumpur & Selangor. Bathroom waterproofing from RM1,500/bathroom. Free quote.",
+        "Full bathroom waterproofing: hack out tiles, apply a membrane, flood-test, screed and relay tiles across Kuala Lumpur & Selangor. Bathroom waterproofing from RM2,200/bathroom. Free quote.",
       title: "Renovix Home Services | Bathroom Waterproofing in KL & Selangor",
       lead:
         "The only reliable way to stop a bathroom leaking to the unit below is to rebuild its waterproofing properly — tiles off, a fresh membrane, a flood test, then new tiles on top. We do all of it in one coordinated job.",
@@ -75,7 +75,7 @@ export const waterproofingSubServices: SubServiceDefinition[] = [
       name: "Kalis Air Bilik Air (Pecah & Pasang Jubin)",
       h1: "Kalis Air Bilik Air di Kuala Lumpur & Selangor",
       metaDescription:
-        "Kalis air bilik air penuh: pecah jubin, sapu membran, ujian banjir, screed dan pasang jubin baharu di Kuala Lumpur & Selangor. Bermula dari RM1,500/bilik air.",
+        "Kalis air bilik air penuh: pecah jubin, sapu membran, ujian banjir, screed dan pasang jubin baharu di Kuala Lumpur & Selangor. Bermula dari RM2,200/bilik air.",
       title: "Renovix Home Services | Kalis Air Bilik Air di KL & Selangor",
       lead:
         "Satu-satunya cara pasti untuk menghentikan kebocoran bilik air ke unit bawah ialah bina semula kalis airnya dengan betul — cabut jubin, membran baharu, ujian banjir, kemudian jubin baharu. Kami lakukan semua dalam satu kerja terkoordinasi.",
@@ -109,7 +109,7 @@ export const waterproofingSubServices: SubServiceDefinition[] = [
       name: "浴室防水（铲砖重铺）",
       h1: "吉隆坡与雪兰莪浴室防水",
       metaDescription:
-        "在吉隆坡与雪兰莪进行整间浴室防水：铲除瓷砖、涂刷防水层、满水测试、找平并重铺新砖。浴室防水每间从 RM1,500 起。免费报价。",
+        "在吉隆坡与雪兰莪进行整间浴室防水：铲除瓷砖、涂刷防水层、满水测试、找平并重铺新砖。浴室防水每间从 RM2,200 起。免费报价。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪浴室防水",
       lead:
         "要可靠阻止浴室渗漏到楼下，唯一方法是正确地重做防水层——铲除瓷砖、铺设新防水膜、做满水测试，再铺上新瓷砖。我们以一次协调工程全部完成。",
@@ -149,7 +149,7 @@ export const waterproofingSubServices: SubServiceDefinition[] = [
     en: {
       name: "PU Injection Crack Sealing",
       h1: "PU Injection Crack Sealing in Kuala Lumpur & Selangor",
-      metaDescription: "Polyurethane injection to seal active leaking cracks in concrete slabs and walls across Kuala Lumpur & Selangor. Works from inside without hacking. PU injection from RM350 per job.",
+      metaDescription: "Polyurethane injection to seal active leaking cracks in concrete slabs and walls across Kuala Lumpur & Selangor. Works from inside without hacking. PU injection from RM250 per injection point.",
       title: "Renovix Home Services | PU Injection Crack Sealing",
       lead: "PU injection is the method for a leak you can point at: a crack that is actively passing water. The resin is injected under pressure, expands on contact with the water and fills the crack from inside.",
       suitableFor: [
@@ -194,7 +194,7 @@ export const waterproofingSubServices: SubServiceDefinition[] = [
     ms: {
       name: "Suntikan PU Menutup Retak",
       h1: "Suntikan PU Menutup Retak di Kuala Lumpur & Selangor",
-      metaDescription: "Suntikan poliuretana untuk menutup retak bocor aktif pada papak dan dinding konkrit di Kuala Lumpur & Selangor. Tanpa memecah lantai. Suntikan PU dari RM350 sekerja.",
+      metaDescription: "Suntikan poliuretana untuk menutup retak bocor aktif pada papak dan dinding konkrit di Kuala Lumpur & Selangor. Tanpa memecah lantai. Suntikan PU dari RM250 setiap titik suntikan.",
       title: "Renovix Home Services | Suntikan PU Menutup Retak",
       lead: "Suntikan PU ialah kaedah untuk kebocoran yang boleh ditunjuk: retak yang sedang melepaskan air. Resin disuntik bertekanan, mengembang apabila bersentuhan air dan mengisi retak dari dalam.",
       suitableFor: [
@@ -239,7 +239,7 @@ export const waterproofingSubServices: SubServiceDefinition[] = [
     zh: {
       name: "PU 灌浆裂缝封堵",
       h1: "吉隆坡与雪兰莪 PU 灌浆裂缝封堵",
-      metaDescription: "在吉隆坡与雪兰莪以聚氨酯灌浆封堵混凝土楼板与墙体的活动渗漏裂缝，从室内施作、不需打掉地砖。PU 灌浆每次从 RM350 起。",
+      metaDescription: "在吉隆坡与雪兰莪以聚氨酯灌浆封堵混凝土楼板与墙体的活动渗漏裂缝，从室内施作、不需打掉地砖。PU 灌浆每个注浆点从 RM250 起。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪 PU 灌浆封堵",
       lead: "PU 灌浆适合那种指得出来的渗漏：一条正在过水的裂缝。树脂以压力注入，遇水膨胀，从内部把裂缝填满。",
       suitableFor: [
@@ -291,7 +291,7 @@ export const waterproofingSubServices: SubServiceDefinition[] = [
     en: {
       name: "Flat Roof Waterproofing",
       h1: "Flat Roof Waterproofing in Kuala Lumpur & Selangor",
-      metaDescription: "Membrane waterproofing for flat concrete roofs and rooftop slabs in Kuala Lumpur & Selangor, including surface preparation and coving. Flat roof waterproofing from RM8 per sqft.",
+      metaDescription: "Membrane waterproofing for flat concrete roofs and rooftop slabs in Kuala Lumpur & Selangor, including surface preparation and coving. Flat roof waterproofing from RM9 per sqft.",
       title: "Renovix Home Services | Flat Roof Waterproofing in KL & Selangor",
       lead: "On a flat roof in the Klang Valley, the membrane is doing a hard job: standing water after a downpour, then intense UV once the sun returns. Preparation and detailing at the edges decide how long it lasts.",
       suitableFor: [
@@ -336,7 +336,7 @@ export const waterproofingSubServices: SubServiceDefinition[] = [
     ms: {
       name: "Kalis Air Bumbung Rata",
       h1: "Kalis Air Bumbung Rata di Kuala Lumpur & Selangor",
-      metaDescription: "Kalis air membran untuk bumbung konkrit rata dan papak atas bumbung di Kuala Lumpur & Selangor, termasuk penyediaan permukaan dan coving. Dari RM8 sekaki persegi.",
+      metaDescription: "Kalis air membran untuk bumbung konkrit rata dan papak atas bumbung di Kuala Lumpur & Selangor, termasuk penyediaan permukaan dan coving. Dari RM9 sekaki persegi.",
       title: "Renovix Home Services | Kalis Air Bumbung Rata di KL & Selangor",
       lead: "Di bumbung rata Lembah Klang, membran melakukan kerja berat: air bertakung selepas hujan lebat, kemudian UV kuat sebaik matahari kembali. Penyediaan dan perincian di tepi menentukan berapa lama ia bertahan.",
       suitableFor: [
@@ -381,7 +381,7 @@ export const waterproofingSubServices: SubServiceDefinition[] = [
     zh: {
       name: "平屋顶防水",
       h1: "吉隆坡与雪兰莪平屋顶防水",
-      metaDescription: "为吉隆坡与雪兰莪的平顶混凝土屋面与天台楼板施作防水膜，含表面处理与阴角加强。平屋顶防水每平方尺从 RM8 起。",
+      metaDescription: "为吉隆坡与雪兰莪的平顶混凝土屋面与天台楼板施作防水膜，含表面处理与阴角加强。平屋顶防水每平方尺从 RM9 起。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪平屋顶防水",
       lead: "在巴生谷的平屋顶上，防水膜的工作并不轻松：暴雨后积水，太阳一出又是强烈紫外线。基层处理与边缘细部，决定了它能撑多久。",
       suitableFor: [

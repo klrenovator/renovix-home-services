@@ -16,7 +16,7 @@ export const handymanSubServices: SubServiceDefinition[] = [
       name: "Hourly Handyman Service",
       h1: "Hourly Handyman Service in Kuala Lumpur & Selangor",
       metaDescription:
-        "Book a reliable handyman by the hour in Kuala Lumpur & Selangor for general home repairs, assembly and maintenance. No job too small — starting from RM60/hour. Free quote.",
+        "Book a reliable handyman by the hour in Kuala Lumpur & Selangor for general home repairs, assembly and maintenance. No job too small — starting from RM80/hour. Free quote.",
       title: "Renovix Home Services | Hourly Handyman in KL & Selangor",
       lead:
         "One reliable handyman who charges by the hour is the simplest way to clear the pile of small fixes around your home — from a door that will not close to a shelf that needs hanging.",
@@ -98,7 +98,7 @@ export const handymanSubServices: SubServiceDefinition[] = [
       name: "Servis Handyman Mengikut Jam",
       h1: "Servis Handyman Mengikut Jam di Kuala Lumpur & Selangor",
       metaDescription:
-        "Tempah tukang serba boleh yang dipercayai mengikut jam di Kuala Lumpur & Selangor untuk pembaikan rumah am, pemasangan dan penyelenggaraan. Bermula dari RM60/jam.",
+        "Tempah tukang serba boleh yang dipercayai mengikut jam di Kuala Lumpur & Selangor untuk pembaikan rumah am, pemasangan dan penyelenggaraan. Bermula dari RM80/jam.",
       title: "Renovix Home Services | Handyman Mengikut Jam di KL & Selangor",
       lead:
         "Seorang tukang serba boleh yang dikira mengikut jam ialah cara paling mudah untuk menyelesaikan kerja-kerja kecil di rumah — daripada pintu yang tidak boleh ditutup hinggalah rak yang perlu dipasang.",
@@ -156,7 +156,7 @@ export const handymanSubServices: SubServiceDefinition[] = [
       name: "按小时家居维修服务",
       h1: "吉隆坡与雪兰莪按小时家居维修服务",
       metaDescription:
-        "在吉隆坡与雪兰莪按小时预订可靠的家居维修师傅，处理日常维修、安装与保养。每小时从 RM60 起。免费报价。",
+        "在吉隆坡与雪兰莪按小时预订可靠的家居维修师傅，处理日常维修、安装与保养。每小时从 RM80 起。免费报价。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪按小时维修",
       lead:
         "一位按小时计费的可靠维修师傅，是最简单解决家中零碎小修的方式——从关不上的门，到需要挂起的层架。",
@@ -205,7 +205,7 @@ export const handymanSubServices: SubServiceDefinition[] = [
       name: "Door Repair & Lock Replacement",
       h1: "Door Repair & Lock Replacement in Kuala Lumpur & Selangor",
       metaDescription:
-        "Repair sticky, squeaky or misaligned doors and replace faulty locks and handles in Kuala Lumpur & Selangor. Door repair & lock replacement from RM80/job. Free quote.",
+        "Repair sticky, squeaky or misaligned doors and replace faulty locks and handles in Kuala Lumpur & Selangor. Door repair & lock replacement from RM280/job. Free quote.",
       title: "Renovix Home Services | Door Repair & Lock Replacement",
       lead:
         "A door that scrapes, sticks, squeaks or will not lock is rarely a worn-out door — it is almost always a hinge, strike plate or lock that needs adjusting or replacing. We sort it at the source.",
@@ -263,7 +263,7 @@ export const handymanSubServices: SubServiceDefinition[] = [
       name: "Pembaikan Pintu & Penggantian Kunci",
       h1: "Pembaikan Pintu & Penggantian Kunci di Kuala Lumpur & Selangor",
       metaDescription:
-        "Baiki pintu yang macet, berdecit atau tidak sejajar serta ganti kunci dan pemegang yang rosak di Kuala Lumpur & Selangor. Bermula dari RM80/kerja.",
+        "Baiki pintu yang macet, berdecit atau tidak sejajar serta ganti kunci dan pemegang yang rosak di Kuala Lumpur & Selangor. Bermula dari RM280/kerja.",
       title: "Renovix Home Services | Pembaikan Pintu & Kunci di KL & Selangor",
       lead:
         "Pintu yang menggesel, macet, berdecit atau tidak boleh dikunci jarang bermakna pintu rosak — selalunya engsel, plat atau kunci yang perlu dilaraskan atau diganti.",
@@ -305,7 +305,7 @@ export const handymanSubServices: SubServiceDefinition[] = [
       name: "门维修与锁具更换",
       h1: "吉隆坡与雪兰莪门维修与锁具更换",
       metaDescription:
-        "在吉隆坡与雪兰莪维修卡滞、异响或错位的门，并更换故障的锁具与把手。门维修与锁具更换每项从 RM80 起。免费报价。",
+        "在吉隆坡与雪兰莪维修卡滞、异响或错位的门，并更换故障的锁具与把手。门维修与锁具更换每项从 RM280 起。免费报价。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪门维修与锁具更换",
       lead:
         "门擦地、卡滞、异响或锁不上，很少意味着门坏了——多半是铰链、锁舌片或锁需要调校或更换。我们从根源解决。",
@@ -354,7 +354,7 @@ export const handymanSubServices: SubServiceDefinition[] = [
       name: "TV Mounting & Shelf Installation",
       h1: "TV Mounting & Shelf Installation in Kuala Lumpur & Selangor",
       metaDescription:
-        "Secure TV wall mounting and shelf installation in Kuala Lumpur & Selangor for plasterboard, brick and concrete walls. From RM80/unit. Free quote.",
+        "Secure TV wall mounting and shelf installation in Kuala Lumpur & Selangor for plasterboard, brick and concrete walls. From RM380/unit. Free quote.",
       title: "Renovix Home Services | TV Mounting & Shelf Installation",
       lead:
         "A wall-mounted TV or shelf is only as safe as its fixing. We mount screens and fit shelves on the right wall material with the right anchors, so nothing comes down.",
@@ -412,7 +412,7 @@ export const handymanSubServices: SubServiceDefinition[] = [
       name: "Pemasangan TV & Rak di Dinding",
       h1: "Pemasangan TV & Rak di Dinding di Kuala Lumpur & Selangor",
       metaDescription:
-        "Pemasangan TV di dinding dan rak yang kukuh di Kuala Lumpur & Selangor untuk dinding plaster, bata dan konkrit. Bermula dari RM80/unit.",
+        "Pemasangan TV di dinding dan rak yang kukuh di Kuala Lumpur & Selangor untuk dinding plaster, bata dan konkrit. Bermula dari RM380/unit.",
       title: "Renovix Home Services | Pemasangan TV & Rak di KL & Selangor",
       lead:
         "TV atau rak yang dipasang di dinding hanya sekukuh penambatnya. Kami memasang skrin dan rak pada bahan dinding yang betul dengan anchor yang sesuai, supaya tidak terjatuh.",
@@ -454,7 +454,7 @@ export const handymanSubServices: SubServiceDefinition[] = [
       name: "电视挂架与层架安装",
       h1: "吉隆坡与雪兰莪电视挂架与层架安装",
       metaDescription:
-        "在吉隆坡与雪兰莪，为石膏板、砖墙与混凝土墙进行牢固的电视挂墙与层架安装。每单位从 RM80 起。免费报价。",
+        "在吉隆坡与雪兰莪，为石膏板、砖墙与混凝土墙进行牢固的电视挂墙与层架安装。每单位从 RM380 起。免费报价。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪电视挂架与层架安装",
       lead:
         "挂墙电视或层架的安全性取决于固定方式。我们根据墙体材质选用正确的膨胀螺丝来安装屏幕与层架，确保不会掉落。",
@@ -503,7 +503,7 @@ export const handymanSubServices: SubServiceDefinition[] = [
       name: "Regrout & Silicone Recaulking",
       h1: "Regrout & Silicone Recaulking in Kuala Lumpur & Selangor",
       metaDescription:
-        "Remove old, stained or crumbling grout and replace worn silicone seals in bathrooms and kitchens across KL & Selangor. From RM80/job. Free quote.",
+        "Remove old, stained or crumbling grout and replace worn silicone seals in bathrooms and kitchens across KL & Selangor. From RM280/job. Free quote.",
       title: "Renovix Home Services | Regrout & Silicone Recaulking",
       lead:
         "Crumbling grout and black silicone are not just ugly — they let water behind your tiles. We cut out the old joint and replace it so your tiles stay sealed and look clean.",
@@ -561,7 +561,7 @@ export const handymanSubServices: SubServiceDefinition[] = [
       name: "Kerja Semula Grout & Silikon",
       h1: "Kerja Semula Grout & Silikon di Kuala Lumpur & Selangor",
       metaDescription:
-        "Keluarkan grout lama yang bernoda atau hancur dan ganti pengedap silikon yang haus di bilik air dan dapur seluruh KL & Selangor. Bermula dari RM80/kerja.",
+        "Keluarkan grout lama yang bernoda atau hancur dan ganti pengedap silikon yang haus di bilik air dan dapur seluruh KL & Selangor. Bermula dari RM280/kerja.",
       title: "Renovix Home Services | Kerja Semula Grout & Silikon",
       lead:
         "Grout hancur dan silikon hitam bukan sahaja hodoh — ia membiarkan air masuk ke belakang jubin. Kami keluarkan sendi lama dan ganti supaya jubin kekal bersegel dan bersih.",
@@ -603,7 +603,7 @@ export const handymanSubServices: SubServiceDefinition[] = [
       name: "重新填缝与硅胶密封",
       h1: "吉隆坡与雪兰莪重新填缝与硅胶密封",
       metaDescription:
-        "在吉隆坡与雪兰莪清除老化、污渍或粉化的填缝剂，并更换浴室与厨房磨损的硅胶密封。每项从 RM80 起。免费报价。",
+        "在吉隆坡与雪兰莪清除老化、污渍或粉化的填缝剂，并更换浴室与厨房磨损的硅胶密封。每项从 RM280 起。免费报价。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪重新填缝与硅胶密封",
       lead:
         "粉化的填缝剂与发黑的硅胶不仅难看，还会让水渗到瓷砖背面。我们清除旧接缝并重新填补，让瓷砖保持密封、干净。",
@@ -652,7 +652,7 @@ export const handymanSubServices: SubServiceDefinition[] = [
       name: "Minor Home Repairs",
       h1: "Minor Home Repairs in Kuala Lumpur & Selangor",
       metaDescription:
-        "One trusted handyman for the small repairs that pile up — loose fittings, wall plugs, hooks, silicone, leaks and general fixes across KL & Selangor. From RM60/job. Free quote.",
+        "One trusted handyman for the small repairs that pile up — loose fittings, wall plugs, hooks, silicone, leaks and general fixes across KL & Selangor. From RM280/job. Free quote.",
       title: "Renovix Home Services | Minor Home Repairs in KL & Selangor",
       lead:
         "The small jobs around your home — a dripping tap washer, a loose toilet seat, a wobbly shelf, torn curtain hooks — are easiest fixed together by one reliable handyman in a single visit.",
@@ -694,7 +694,7 @@ export const handymanSubServices: SubServiceDefinition[] = [
       name: "Pembaikan Kecil Rumah",
       h1: "Pembaikan Kecil Rumah di Kuala Lumpur & Selangor",
       metaDescription:
-        "Seorang tukang yang dipercayai untuk pembaikan kecil yang bertimbun — kelengkapan longgar, plug dinding, cangkuk, silikon, kebocoran dan pembaikan am di KL & Selangor. Bermula dari RM60/kerja.",
+        "Seorang tukang yang dipercayai untuk pembaikan kecil yang bertimbun — kelengkapan longgar, plug dinding, cangkuk, silikon, kebocoran dan pembaikan am di KL & Selangor. Bermula dari RM280/kerja.",
       title: "Renovix Home Services | Pembaikan Kecil Rumah di KL & Selangor",
       lead:
         "Kerja kecil di rumah — sesendal pili menitis, tempat duduk tandas longgar, rak goyah, cangkuk langsir koyak — paling mudah diselesaikan oleh seorang tukang yang boleh diharap dalam satu lawatan.",
@@ -736,7 +736,7 @@ export const handymanSubServices: SubServiceDefinition[] = [
       name: "家居小修",
       h1: "吉隆坡与雪兰莪家居小修",
       metaDescription:
-        "一位可信赖的师傅处理家中累积的小修——松动的五金、墙塞、挂钩、硅胶、渗漏与一般修补，服务吉隆坡与雪兰莪。每项从 RM60 起。免费报价。",
+        "一位可信赖的师傅处理家中累积的小修——松动的五金、墙塞、挂钩、硅胶、渗漏与一般修补，服务吉隆坡与雪兰莪。每项从 RM280 起。免费报价。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪家居小修",
       lead:
         "家中的小活——滴水的水龙头垫圈、松动的马桶盖、摇晃的层架、脱落的窗帘钩——最适合由一位可靠的师傅一次上门一并处理。",
