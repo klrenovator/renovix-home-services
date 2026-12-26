@@ -1,0 +1,47 @@
+{
+  "note": "Historical source expressions, not verified scope or technical advice.",
+  "fields": {
+    "concealed-leak-repair": {
+      "en.metaDescription": "\"Hidden pipe leaks inside walls and floors traced and repaired in Kuala Lumpur & Selangor, including opening up, repair and basic skim. Concealed leak repair from RM550 per job.\"",
+      "en.faqs.1.answer": "\"No. Basic skim to make the opened area good is part of the job, so you get back a sound, paintable surface. What is not included is retiling or repainting the whole room, since matching existing tiles is a separate scope.\"",
+      "en.faqs.2.answer": "\"Because most of the work is not the repair. Tracing it accurately, opening the wall or floor, and then making the area good again are all labour that a visible leak under a sink simply does not need.\"",
+      "ms.metaDescription": "\"Kebocoran paip tersembunyi dalam dinding dan lantai dijejaki dan dibaiki di Kuala Lumpur & Selangor, termasuk pembukaan, pembaikan dan skim asas. Dari RM550 sekerja.\"",
+      "ms.faqs.1.answer": "\"Tidak. Skim asas untuk memulihkan kawasan yang dibuka termasuk dalam kerja, jadi anda mendapat permukaan kukuh yang boleh dicat. Yang tidak termasuk ialah penjubinan atau cat semula keseluruhan bilik, kerana memadankan jubin sedia ada ialah skop berasingan.\"",
+      "ms.faqs.2.answer": "\"Kerana kebanyakan kerja bukan pembaikan itu. Menjejakinya dengan tepat, membuka dinding atau lantai, dan kemudian memulihkan kawasan itu semuanya kerja yang kebocoran kelihatan di bawah sinki tidak perlukan.\"",
+      "zh.metaDescription": "\"在吉隆坡与雪兰莪追查并修复墙体与地板内的隐蔽水管渗漏，含开孔、维修与基本批荡修补。隐蔽渗漏维修每次从 RM550 起。\"",
+      "zh.faqs.1.answer": "\"不会。以基本批荡修复开孔区域包含在工程内，您拿回的是可以上漆的完好表面。不含的是整间房的重新贴砖或油漆，因为要配到现有瓷砖属于另一项工程范围。\"",
+      "zh.faqs.2.answer": "\"因为大部分工作并不是那个修补动作。精准追查、打开墙体或地板，再把区域修复回去，这些都是水槽下的明管渗漏根本不需要的人工。\""
+    },
+    "flat-roof-waterproofing": {
+      "en.metaDescription": "\"Membrane waterproofing for flat concrete roofs and rooftop slabs in Kuala Lumpur & Selangor, including surface preparation and coving. Flat roof waterproofing from RM9 per sqft.\"",
+      "en.faqs.1.answer": "\"Ideally yes. A membrane will tolerate occasional ponding, but a permanent puddle shortens its life significantly. If your slab has a low spot that never dries, correcting the fall with a screed before waterproofing is worth discussing, even though it adds cost.\"",
+      "en.faqs.2.answer": "\"Only if the existing layer is sound and compatible. If it is blistering, lifting or of unknown type, applying over it means the new system is only as good as the old bond underneath. In that case removal first is the honest recommendation.\"",
+      "ms.metaDescription": "\"Kalis air membran untuk bumbung konkrit rata dan papak atas bumbung di Kuala Lumpur & Selangor, termasuk penyediaan permukaan dan coving. Dari RM9 sekaki persegi.\"",
+      "ms.faqs.1.answer": "\"Sebaiknya ya. Membran boleh bertolak ansur dengan takungan sekali-sekala, tetapi lopak kekal memendekkan hayatnya dengan ketara. Jika papak anda ada bahagian rendah yang tidak pernah kering, membetulkan kecerunan dengan screed sebelum kalis air berbaloi dibincangkan, walaupun ia menambah kos.\"",
+      "ms.faqs.2.answer": "\"Hanya jika lapisan sedia ada kukuh dan serasi. Jika ia melepuh, terangkat atau tidak diketahui jenisnya, menyapu di atasnya bermakna sistem baharu hanya sebaik ikatan lama di bawahnya. Dalam kes itu, menanggalkan dahulu ialah saranan jujur.\"",
+      "zh.metaDescription": "\"为吉隆坡与雪兰莪的平顶混凝土屋面与天台楼板施作防水膜，含表面处理与阴角加强。平屋顶防水每平方尺从 RM9 起。\"",
+      "zh.faqs.1.answer": "\"最好是。防水膜能容忍偶发积水，但长期不干的水洼会明显缩短寿命。若您的楼板有个永远不干的低洼处，在做防水前先用找平层修正坡度是值得讨论的，尽管会增加费用。\"",
+      "zh.faqs.2.answer": "\"只有在旧层完好且材料相容时才可以。若它起泡、翘边或材质不明，盖上去等于新系统的寿命取决于底下那层旧粘结。这种情况下，先铲除才是诚实的建议。\""
+    },
+    "fan-installation": {
+      "en.metaDescription": "\"Ceiling fan installation and replacement in Kuala Lumpur & Selangor, including hook or bracket mounting and regulator connection. Fan installation from RM120 per unit.\"",
+      "en.lead": "\"A ceiling fan installation stands or falls on the mounting. The electrical connection is routine; what needs judgement is whether the ceiling can actually carry a spinning load for years.\"",
+      "en.faqs.0.answer": "\"Not on its own. Plaster board will not carry a spinning load safely — the fixing has to go back to the concrete soffit or to timber or metal framing above. If there is no suitable structure at the position you want, we will tell you before installing rather than after.\"",
+      "en.faqs.1.answer": "\"Usually one of three things: blades that are not balanced, a blade that has warped, or a mounting that is not fully tight. A small wobble is common with cheaper fans, but a growing wobble is worth attending to, because the movement gradually loosens the mounting.\"",
+      "en.faqs.2.answer": "\"Often yes, if the point is in the right position and there is structure to fix to. The load on a lighting circuit is not the issue — a fan draws little. The mounting is the real question, since a light point is not built to carry a fan.\"",
+      "en.faqs.3.answer": "\"Yes. They take a little longer because the receiver has to be housed at the canopy and paired with the remote, and some models need the wall switch to be left permanently on. We set it up and confirm all functions work before we finish.\"",
+      "ms.metaDescription": "\"Pemasangan dan penggantian kipas siling di Kuala Lumpur & Selangor, termasuk pemasangan cangkuk atau braket dan sambungan pengatur. Dari RM120 seunit.\"",
+      "ms.lead": "\"Pemasangan kipas siling bergantung sepenuhnya pada pengikatnya. Sambungan elektrik itu rutin; yang perlukan pertimbangan ialah sama ada siling benar-benar boleh menanggung beban berputar bertahun-tahun.\"",
+      "ms.faqs.0.answer": "\"Tidak dengan sendirinya. Papan plaster tidak akan menanggung beban berputar dengan selamat — pengikat mesti sampai ke soffit konkrit atau rangka kayu atau logam di atas. Jika tiada struktur sesuai pada kedudukan yang anda mahu, kami akan memberitahu sebelum memasang dan bukan selepas.\"",
+      "ms.faqs.1.answer": "\"Biasanya salah satu daripada tiga: bilah tidak seimbang, bilah yang bengkok, atau pengikat yang tidak cukup ketat. Goyangan kecil biasa pada kipas murah, tetapi goyangan yang semakin teruk berbaloi diberi perhatian, kerana pergerakan itu beransur melonggarkan pengikat.\"",
+      "ms.faqs.2.answer": "\"Selalunya boleh, jika titik itu pada kedudukan betul dan ada struktur untuk diikat. Beban pada litar lampu bukan isunya — kipas menarik sedikit sahaja. Pengikat ialah persoalan sebenar, kerana titik lampu tidak dibina untuk menanggung kipas.\"",
+      "ms.faqs.3.answer": "\"Ya. Ia mengambil masa sedikit lebih lama kerana penerima perlu ditempatkan di kanopi dan digandingkan dengan alat kawalan, dan sesetengah model perlukan suis dinding dibiarkan sentiasa hidup. Kami menyediakannya dan mengesahkan semua fungsi berjalan sebelum selesai.\"",
+      "zh.metaDescription": "\"吉隆坡与雪兰莪的吊扇安装与更换，含吊钩或支架固定与调速器接线。吊扇安装每台从 RM120 起。\"",
+      "zh.lead": "\"吊扇装得好不好，全看固定。接电只是例行工序；真正需要判断的是天花能不能承受一个旋转荷载连转好几年。\"",
+      "zh.faqs.0.answer": "\"单靠它不行。石膏板无法安全承受旋转荷载——固定件必须锁回上方的混凝土楼底或木、金属龙骨。如果您想要的位置上方没有合适结构，我们会在安装前而不是事后告知您。\"",
+      "zh.faqs.1.answer": "\"通常是三件事之一：扇叶不平衡、某片扇叶变形，或固定没有完全锁紧。便宜风扇有轻微晃动很常见，但越来越明显的晃动值得处理，因为晃动会逐渐把固定件松开。\"",
+      "zh.faqs.2.answer": "\"通常可以，前提是点位位置合适、上方有可固定的结构。照明回路的负载不是问题——风扇耗电很小。真正的问题是固定，因为灯位本来就不是为承受吊扇而设的。\"",
+      "zh.faqs.3.answer": "\"装。它会稍微久一点，因为接收器要藏进吊装罩内并与遥控配对，有些型号还要求墙面开关保持常开。我们会设定好，并在收工前确认所有功能正常。\""
+    }
+  }
+}

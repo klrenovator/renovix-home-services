@@ -11,10 +11,10 @@ export const tilingSubServices: SubServiceDefinition[] = [
       name: "Floor Tile Installation",
       h1: "Floor Tile Installation in Kuala Lumpur & Selangor",
       metaDescription:
-        "Supply and lay ceramic floor tiles on a prepared, level surface in Kuala Lumpur & Selangor, including adhesive and grouting. Floor tile installation from RM12/sqft. Free quote.",
+        "Ceramic floor tile installation starts from RM12 per sqft. Confirm tile supply, preparation, adhesive, grout and labour in the written quotation.",
       title: "Renovix Home Services | Floor Tile Installation in KL & Selangor",
       lead:
-        "A floor only looks right and lasts when the base under it is flat and stable. We prepare the surface, lay your tiles square and true, then grout to a clean finish.",
+        "The condition and preparation of the base matter for floor tiling. Have the area assessed and confirm the tile, materials and installation scope in the written quotation.",
       suitableFor: [
         "New floor tiling for living areas, hallways, kitchens and bedrooms.",
         "Replacing an old or dated floor with fresh ceramic tiles.",
@@ -66,19 +66,19 @@ export const tilingSubServices: SubServiceDefinition[] = [
         { title: "Clean up", description: "Excess grout is cleaned and the floor wiped for a finished look." },
       ],
       faqs: [
-        { question: "Can you lay tiles over my existing tiles?", answer: "Sometimes, but it raises the floor and can hide problems. We usually recommend hacking out old tiles so the new floor sits at the right level." },
+        { question: "Can you lay tiles over my existing tiles?", answer: "Installation over existing tiles depends on their condition, substrate, floor height and compatibility with the proposed system. An assessment should determine whether removal or preparation is needed." },
         { question: "How long does a floor take to lay?", answer: "It depends on area and pattern — typically a few days for a 100–200 sqft floor, plus grout drying time." },
-        { question: "Do you supply the tiles?", answer: "Yes, we can quote supply-and-lay. If you have already chosen tiles, we lay those and advise on adhesive and grout." },
+        { question: "Do you supply the tiles?", answer: "Discuss whether you or the contractor will supply the tiles. Confirm tile selection, quantity, adhesive, grout and labour in the written quotation." },
       ],
     },
     ms: {
       name: "Pemasangan Jubin Lantai",
       h1: "Pemasangan Jubin Lantai di Kuala Lumpur & Selangor",
       metaDescription:
-        "Bekal dan pasang jubin lantai seramik pada permukaan rata di Kuala Lumpur & Selangor, termasuk pelekat dan grout. Bermula dari RM12/kaki persegi.",
+        "Pemasangan jubin lantai seramik bermula dari RM12 setiap kaki persegi. Sahkan bekalan jubin, penyediaan, pelekat, grout dan tenaga kerja dalam sebut harga bertulis.",
       title: "Renovix Home Services | Pemasangan Jubin Lantai di KL & Selangor",
       lead:
-        "Lantai hanya kelihatan elok dan tahan lama apabila tapaknya rata dan stabil. Kami sediakan permukaan, pasang jubin anda dengan kemas, kemudian grout hingga bersih.",
+        "Keadaan dan penyediaan tapak penting untuk pemasangan jubin lantai. Dapatkan penilaian kawasan dan sahkan jubin, bahan serta skop pemasangan dalam sebut harga bertulis.",
       suitableFor: [
         "Jubin lantai baharu untuk ruang tamu, lorong, dapur dan bilik.",
         "Mengganti lantai lama dengan jubin seramik baharu.",
@@ -100,19 +100,19 @@ export const tilingSubServices: SubServiceDefinition[] = [
         { title: "Keadaan permukaan", description: "Permukaan rata paling cepat; leveling dan screed menambah masa." },
       ],
       faqs: [
-        { question: "Boleh pasang jubin di atas jubin sedia ada?", answer: "Kadangkala, tetapi ia menaikkan lantai dan boleh menyembunyikan masalah. Kami cadangkan mencabut jubin lama." },
+        { question: "Boleh pasang jubin di atas jubin sedia ada?", answer: "Pemasangan di atas jubin sedia ada bergantung pada keadaan jubin, substrat, aras lantai dan keserasian sistem. Penilaian diperlukan untuk menentukan pembuangan atau penyediaan." },
         { question: "Berapa lama lantai dipasang?", answer: "Bergantung luas dan corak — biasanya beberapa hari untuk 100–200 kaki persegi, ditambah masa grout kering." },
-        { question: "Adakah anda bekalkan jubin?", answer: "Ya, kami boleh sebut harga bekalan dan pasang. Jika anda sudah pilih jubin, kami pasang dan nasihatkan pelekat." },
+        { question: "Adakah anda bekalkan jubin?", answer: "Bincangkan sama ada anda atau kontraktor membekalkan jubin. Sahkan pilihan, kuantiti, pelekat, grout dan tenaga kerja dalam sebut harga bertulis." },
       ],
     },
     zh: {
       name: "地砖铺贴",
       h1: "吉隆坡与雪兰莪地砖铺贴",
       metaDescription:
-        "在吉隆坡与雪兰莪，于整平准备好的地面供应并铺贴瓷砖地板，包括胶粘剂与填缝。地砖铺贴每平方英尺从 RM12 起。免费报价。",
+        "陶瓷地砖安装每平方英尺从 RM12 起。请在书面报价中确认瓷砖供应、基面处理、胶粘剂、填缝及人工。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪地砖铺贴",
       lead:
-        "地面只有在底层平整稳定的前提下，铺出来的效果才好、才耐用。我们处理好基面、把地砖铺得方正到位，再填缝成干净收口。",
+        "基层状况和准备工作对铺设地砖很重要。请先评估现场，并在书面报价中确认瓷砖、材料和施工范围。",
       suitableFor: [
         "客厅、走廊、厨房与房间的新地砖铺贴。",
         "以新瓷砖替换旧地板。",
@@ -134,9 +134,9 @@ export const tilingSubServices: SubServiceDefinition[] = [
         { title: "地面状况", description: "平整现成的地面最快；找平与砂浆层会增加时间。" },
       ],
       faqs: [
-        { question: "可以在原有瓷砖上再铺一层吗？", answer: "有时可以，但会抬高地面并可能掩盖问题。我们通常建议铲除旧瓷砖，让新地面保持在正确标高。" },
+        { question: "可以在原有瓷砖上再铺一层吗？", answer: "能否铺在现有瓷砖上取决于瓷砖状况、基面、地面高度及系统相容性。应先评估是否需要拆除或处理。" },
         { question: "铺地砖需要多久？", answer: "视面积与铺法而定——100–200 平方英尺通常需数天，另加填缝干固时间。" },
-        { question: "你们供应瓷砖吗？", answer: "可以，我们能提供供料与铺贴报价。若您已选好瓷砖，我们负责铺贴并建议胶水与填缝剂。" },
+        { question: "你们供应瓷砖吗？", answer: "请讨论由您或承包商供应瓷砖，并在书面报价中确认瓷砖选择、数量、胶粘剂、填缝及人工。" },
       ],
     },
   },
@@ -585,9 +585,9 @@ export const tilingSubServices: SubServiceDefinition[] = [
     en: {
       name: "Tile Hacking & Removal",
       h1: "Tile Hacking & Removal in Kuala Lumpur & Selangor",
-      metaDescription: "Existing floor and wall tile hacking and debris removal in Kuala Lumpur & Selangor, leaving a substrate ready for retiling. Tile hacking from RM5 per sqft plus disposal.",
+      metaDescription: "Tile hacking starts from RM5 per sqft. Confirm protection, removal, debris disposal and substrate preparation in the written quotation.",
       title: "Renovix Home Services | Tile Hacking & Removal in KL & Selangor",
-      lead: "Hacking is the least glamorous part of a retiling job and the part most often underestimated — it is dusty, noisy, generates real weight in debris, and how it is done decides how much preparation the new floor needs.",
+      lead: "Tile removal can create dust, noise and debris. Assess the area and confirm protection, access, removal, disposal and any subsequent preparation in the written quotation.",
       suitableFor: [
         "A floor or wall being stripped back before retiling.",
         "Tiles that are widely hollow, cracked or lifting.",
@@ -617,18 +617,18 @@ export const tilingSubServices: SubServiceDefinition[] = [
         { title: "Assess the substrate", description: "We look at what is exposed and tell you whether levelling or waterproofing is needed before retiling." },
       ],
       faqs: [
-        { question: "How much mess does hacking make?", answer: "A lot, and it is fair to expect that. Fine dust travels, and tile debris is heavy. We seal off access routes and protect what stays, but if you are living in the property, plan for the room to be out of use and for dust to need cleaning afterwards." },
-        { question: "Do I need to hack, or can you tile over the old tiles?", answer: "It depends. Tiling over is possible when the existing tiles are firmly bonded and the extra floor height is acceptable. Hacking is the right call when tiles are hollow or lifting, when the floor height cannot rise, or when a bathroom needs waterproofing on the slab." },
-        { question: "Who disposes of the debris?", answer: "We bag and remove it from the property as part of the job. What varies is disposal at the other end: some condominiums and councils charge for bulk waste or require a specific contractor, and where that applies it is a cost we will flag before starting rather than after." },
-        { question: "Will hacking damage the slab underneath?", answer: "Done properly, no — the aim is to take off the tile and adhesive without gouging the substrate. What we do sometimes find is that the substrate was already uneven or patched under the old tiles. We tell you if that is the case, because it affects whether levelling is needed before retiling." },
+        { question: "How much mess does hacking make?", answer: "Tile removal can produce dust and debris. Discuss protection, access, cleaning and how long the room may be unavailable; confirm these in the quotation." },
+        { question: "Do I need to hack, or can you tile over the old tiles?", answer: "Whether old tiles should be removed depends on their condition, floor levels, substrate and the proposed installation or waterproofing system. A hollow sound alone does not establish failure; ask for an assessment." },
+        { question: "Who disposes of the debris?", answer: "Confirm who will bag, transport and dispose of debris, any building requirements and all related charges in the written quotation before work." },
+        { question: "Will hacking damage the slab underneath?", answer: "Removal can damage or expose defects in the substrate. Assess the condition and confirm protection, repair and any additional preparation or charges in the quotation; structural concerns need appropriate professional assessment." },
       ],
     },
     ms: {
       name: "Memecah & Membuang Jubin",
       h1: "Memecah & Membuang Jubin di Kuala Lumpur & Selangor",
-      metaDescription: "Memecah jubin lantai dan dinding sedia ada serta membuang sisa di Kuala Lumpur & Selangor, meninggalkan substrat sedia untuk dijubin semula. Dari RM5 sekaki persegi.",
+      metaDescription: "Kerja memecah jubin bermula dari RM5 setiap kaki persegi. Sahkan perlindungan, pembuangan, pelupusan sisa dan penyediaan substrat dalam sebut harga bertulis.",
       title: "Renovix Home Services | Memecah & Membuang Jubin di KL & Selangor",
-      lead: "Memecah ialah bahagian paling tidak menarik dalam kerja menjubin semula dan yang paling kerap dipandang ringan — ia berhabuk, bising, menghasilkan sisa yang benar-benar berat, dan cara ia dilakukan menentukan berapa banyak penyediaan lantai baharu perlukan.",
+      lead: "Pembuangan jubin boleh menghasilkan habuk, bunyi dan sisa. Nilai kawasan dan sahkan perlindungan, akses, pembuangan, pelupusan dan penyediaan seterusnya dalam sebut harga bertulis.",
       suitableFor: [
         "Lantai atau dinding yang ditanggalkan sebelum dijubin semula.",
         "Jubin yang kosong, retak atau terangkat secara meluas.",
@@ -658,18 +658,18 @@ export const tilingSubServices: SubServiceDefinition[] = [
         { title: "Nilai substrat", description: "Kami melihat apa yang terdedah dan memberitahu anda sama ada perataan atau kalis air diperlukan sebelum dijubin semula." },
       ],
       faqs: [
-        { question: "Berapa banyak kekotoran memecah jubin buat?", answer: "Banyak, dan wajar jangkakan itu. Habuk halus merebak, dan sisa jubin berat. Kami mengasingkan laluan akses dan melindungi apa yang kekal, tetapi jika anda tinggal di premis, rancang supaya bilik itu tidak digunakan dan habuk perlu dibersihkan selepasnya." },
-        { question: "Perlukah saya memecah, atau boleh anda jubin atas jubin lama?", answer: "Bergantung. Menjubin di atas boleh dilakukan apabila jubin sedia ada terikat kukuh dan tambahan ketinggian lantai boleh diterima. Memecah ialah pilihan betul apabila jubin kosong atau terangkat, apabila ketinggian lantai tidak boleh naik, atau apabila bilik air perlukan kalis air pada papak." },
-        { question: "Siapa yang membuang sisa?", answer: "Kami membungkus dan membuangnya dari premis sebagai sebahagian kerja. Yang berbeza ialah pelupusan di hujung sana: sesetengah kondominium dan majlis mengenakan bayaran untuk sisa pukal atau memerlukan kontraktor tertentu, dan jika itu terpakai ia kos yang kami akan maklumkan sebelum mula dan bukan selepas." },
-        { question: "Adakah memecah merosakkan papak di bawah?", answer: "Jika dibuat dengan betul, tidak — matlamatnya menanggalkan jubin dan pelekat tanpa mencederakan substrat. Apa yang kadangkala kami jumpa ialah substrat memang sudah tidak rata atau ditampal di bawah jubin lama. Kami memberitahu anda jika begitu, kerana ia mempengaruhi sama ada perataan diperlukan sebelum dijubin semula." },
+        { question: "Berapa banyak kekotoran memecah jubin buat?", answer: "Pembuangan jubin boleh menghasilkan habuk dan sisa. Bincangkan perlindungan, akses, pembersihan dan tempoh bilik tidak boleh digunakan; sahkan dalam sebut harga." },
+        { question: "Perlukah saya memecah, atau boleh anda jubin atas jubin lama?", answer: "Sama ada jubin lama perlu dibuang bergantung pada keadaannya, aras lantai, substrat dan sistem pemasangan atau kalis air. Bunyi berongga sahaja tidak membuktikan kegagalan; minta penilaian." },
+        { question: "Siapa yang membuang sisa?", answer: "Sahkan siapa membungkus, mengangkut dan melupuskan sisa, keperluan bangunan serta semua caj berkaitan dalam sebut harga bertulis sebelum kerja." },
+        { question: "Adakah memecah merosakkan papak di bawah?", answer: "Pembuangan boleh merosakkan atau mendedahkan kecacatan substrat. Nilai keadaan dan sahkan perlindungan, pembaikan serta penyediaan atau caj tambahan dalam sebut harga; masalah struktur memerlukan penilaian profesional yang sesuai." },
       ],
     },
     zh: {
       name: "瓷砖敲除与清运",
       h1: "吉隆坡与雪兰莪瓷砖敲除与清运",
-      metaDescription: "在吉隆坡与雪兰莪敲除既有地砖墙砖并清运废料，交出可供重新铺贴的基层。瓷砖敲除每平方尺从 RM5 起，另计处置费。",
+      metaDescription: "敲除瓷砖每平方英尺从 RM5 起。请在书面报价中确认保护、拆除、废料清运及基层处理。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪瓷砖敲除与清运",
-      lead: "敲除是重铺工程里最不起眼、也最常被低估的一环——它多尘、吵，废料重量相当可观，而敲除的方式直接决定新地面需要多少基层处理。",
+      lead: "拆除瓷砖可能产生粉尘、噪音和废料。请先评估现场，并在书面报价中确认保护、施工通道、拆除、清运及后续处理。",
       suitableFor: [
         "重新铺贴前需要清空的地面或墙面。",
         "大面积空鼓、开裂或翘起的瓷砖。",
@@ -699,10 +699,10 @@ export const tilingSubServices: SubServiceDefinition[] = [
         { title: "评估基层", description: "查看露出的基层，告诉您重铺前是否需要找平或做防水。" },
       ],
       faqs: [
-        { question: "敲砖会有多脏？", answer: "会很脏，这个预期是合理的。细尘会飘散，瓷砖废料也重。我们会封住通道、保护留下的物件，但如果您住在屋内，请预留该房间停用的时间，并预期事后仍需清扫粉尘。" },
-        { question: "一定要敲吗？能不能直接铺在旧砖上？", answer: "看情况。旧砖粘结牢固、且可以接受地面抬高时，可以直接铺贴。若砖已空鼓或翘起、地面标高不能再抬，或浴室需要在楼板上做防水，那就该敲。" },
-        { question: "废料谁负责处理？", answer: "我们会装袋并清运出您的住所，这包含在工程内。差别在于末端处置：部分公寓与市议会对大件废料另行收费或指定承包商，若适用，我们会在开工前而不是事后先告知这笔费用。" },
-        { question: "敲砖会伤到底下的楼板吗？", answer: "做法得当就不会——目标是把砖与粘结层清掉而不刨伤基层。我们有时会发现的是，旧砖底下的基层本来就不平或被补过。若是这种情况我们会告知您，因为它关系到重铺前是否需要找平。" },
+        { question: "敲砖会有多脏？", answer: "拆砖可能产生粉尘和废料。请讨论保护、出入、清洁及房间停用时间，并在报价中确认。" },
+        { question: "一定要敲吗？能不能直接铺在旧砖上？", answer: "是否拆除旧砖取决于其状况、地面高度、基面及建议的铺贴或防水系统。空鼓声本身不能证明失效；请先评估。" },
+        { question: "废料谁负责处理？", answer: "开工前请在书面报价中确认由谁装袋、运输和处理废料，以及大楼要求和所有相关费用。" },
+        { question: "敲砖会伤到底下的楼板吗？", answer: "拆除可能损坏基层或暴露原有缺陷。请评估状况，并在报价中确认保护、维修、额外处理及费用；结构疑虑需要适当的专业评估。" },
       ],
     },
   },

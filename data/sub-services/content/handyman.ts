@@ -16,10 +16,10 @@ export const handymanSubServices: SubServiceDefinition[] = [
       name: "Hourly Handyman Service",
       h1: "Hourly Handyman Service in Kuala Lumpur & Selangor",
       metaDescription:
-        "Book a reliable handyman by the hour in Kuala Lumpur & Selangor for general home repairs, assembly and maintenance. No job too small — starting from RM80/hour. Free quote.",
+        "Hourly handyman service starts from RM80 per hour. Confirm eligible work, minimum booking, parts and charges in the written quotation.",
       title: "Renovix Home Services | Hourly Handyman in KL & Selangor",
       lead:
-        "One reliable handyman who charges by the hour is the simplest way to clear the pile of small fixes around your home — from a door that will not close to a shelf that needs hanging.",
+        "Discuss the jobs and site conditions before booking. Confirm the work, hourly rate, minimum booking, parts and any travel or other charges in the written quotation.",
       suitableFor: [
         "A list of small, independent jobs better handled in one visit.",
         "Rental or older homes with everyday wear and tear.",
@@ -39,7 +39,7 @@ export const handymanSubServices: SubServiceDefinition[] = [
         {
           title: "Time on site",
           description:
-            "You pay per hour actually spent, so the total depends on how many jobs and how long each takes.",
+            "Time on site is one factor. Confirm the hourly rate, minimum booking, billing basis and any additional charges in the written quotation.",
         },
         {
           title: "Number of jobs",
@@ -80,17 +80,17 @@ export const handymanSubServices: SubServiceDefinition[] = [
         {
           question: "What is the minimum booking?",
           answer:
-            "We generally ask for a minimum of one hour so it is worth the visit; the hourly handyman service starts from RM60/hour.",
+            "The catalogue starting price is RM80 per hour. Minimum booking, travel and any other charges depend on the quotation; confirm them before the visit.",
         },
         {
           question: "Can I supply my own parts?",
           answer:
-            "Yes. We are happy to fit parts you have already bought, and can also advise on what to buy if you are unsure.",
+            "Discuss whether owner-supplied parts are suitable and accepted. Confirm compatibility, responsibilities and charges in the written quotation.",
         },
         {
           question: "Will one visit cover several small jobs?",
           answer:
-            "Usually yes. List them when you enquire so we can bring the right tools and estimate the time accurately.",
+            "Several jobs may be discussed for one visit, subject to scope, time and personnel. Confirm the list and charges in the written quotation.",
         },
       ],
     },
@@ -98,10 +98,10 @@ export const handymanSubServices: SubServiceDefinition[] = [
       name: "Servis Handyman Mengikut Jam",
       h1: "Servis Handyman Mengikut Jam di Kuala Lumpur & Selangor",
       metaDescription:
-        "Tempah tukang serba boleh yang dipercayai mengikut jam di Kuala Lumpur & Selangor untuk pembaikan rumah am, pemasangan dan penyelenggaraan. Bermula dari RM80/jam.",
+        "Servis handyman mengikut jam bermula dari RM80 setiap jam. Sahkan kerja, tempahan minimum, alat ganti dan caj dalam sebut harga bertulis.",
       title: "Renovix Home Services | Handyman Mengikut Jam di KL & Selangor",
       lead:
-        "Seorang tukang serba boleh yang dikira mengikut jam ialah cara paling mudah untuk menyelesaikan kerja-kerja kecil di rumah — daripada pintu yang tidak boleh ditutup hinggalah rak yang perlu dipasang.",
+        "Bincangkan kerja dan keadaan tapak sebelum tempahan. Sahkan kerja, kadar sejam, tempahan minimum, alat ganti dan caj perjalanan atau caj lain dalam sebut harga bertulis.",
       suitableFor: [
         "Senarai kerja kecil yang bebas dan lebih baik disiapkan dalam satu lawatan.",
         "Rumah sewa atau rumah lama yang mengalami haus dan lusuh harian.",
@@ -121,7 +121,7 @@ export const handymanSubServices: SubServiceDefinition[] = [
         {
           title: "Masa di tapak",
           description:
-            "Anda bayar mengikut jam sebenar, jadi jumlah bergantung pada berapa banyak kerja dan tempohnya.",
+            "Masa di tapak ialah salah satu faktor. Sahkan kadar sejam, tempahan minimum, asas bil dan caj tambahan dalam sebut harga bertulis.",
         },
         {
           title: "Bilangan kerja",
@@ -147,19 +147,19 @@ export const handymanSubServices: SubServiceDefinition[] = [
         { title: "Kerja dan serahan", description: "Tukang menyelesaikan senarai dan menerangkan apa yang telah dibaiki." },
       ],
       faqs: [
-        { question: "Apakah tempahan minimum?", answer: "Kami biasanya memerlukan minimum satu jam supaya berbaloi; servis handyman bermula dari RM60/jam." },
-        { question: "Bolehkah saya bekalkan alat ganti sendiri?", answer: "Ya. Kami gembira memasang alat ganti yang anda beli, dan boleh menasihati apa yang perlu dibeli." },
-        { question: "Boleh satu lawatan selesaikan beberapa kerja?", answer: "Selalunya ya. Senaraikan kerja itu semasa bertanya supaya kami membawa alatan yang betul." },
+        { question: "Apakah tempahan minimum?", answer: "Harga bermula katalog ialah RM80 setiap jam. Tempahan minimum, perjalanan dan caj lain bergantung pada sebut harga; sahkan sebelum lawatan." },
+        { question: "Bolehkah saya bekalkan alat ganti sendiri?", answer: "Bincangkan sama ada alat ganti yang dibekalkan pemilik sesuai dan diterima. Sahkan keserasian, tanggungjawab dan caj dalam sebut harga bertulis." },
+        { question: "Boleh satu lawatan selesaikan beberapa kerja?", answer: "Beberapa kerja boleh dibincangkan untuk satu lawatan, tertakluk pada skop, masa dan tenaga kerja. Sahkan senarai dan caj dalam sebut harga bertulis." },
       ],
     },
     zh: {
       name: "按小时家居维修服务",
       h1: "吉隆坡与雪兰莪按小时家居维修服务",
       metaDescription:
-        "在吉隆坡与雪兰莪按小时预订可靠的家居维修师傅，处理日常维修、安装与保养。每小时从 RM80 起。免费报价。",
+        "按小时计算的家居维修服务每小时从 RM80 起。请在书面报价中确认适用工作、最低预订时间、零件及费用。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪按小时维修",
       lead:
-        "一位按小时计费的可靠维修师傅，是最简单解决家中零碎小修的方式——从关不上的门，到需要挂起的层架。",
+        "预订前请讨论工作及现场情况，并在书面报价中确认工作、时薪、最低预订时间、零件、交通及其他费用。",
       suitableFor: [
         "多项独立小修，适合一次上门一并处理。",
         "出租或较旧房屋的日常磨损。",
@@ -176,7 +176,7 @@ export const handymanSubServices: SubServiceDefinition[] = [
         "专业工种，如全面电路布线或隐蔽水管工程",
       ],
       costFactors: [
-        { title: "现场时间", description: "按实际用时计费，总额取决于工作量与时数。" },
+        { title: "现场时间", description: "现场时间是其中一个因素。请在书面报价中确认时薪、最低预订、计费方式及额外费用。" },
         { title: "工作数量", description: "把多项小修并入一次上门通常比逐项叫人更划算。" },
         { title: "进出与路程", description: "位于吉隆坡与雪兰莪的位置及建筑进出会影响实际出访。" },
       ],
@@ -189,9 +189,9 @@ export const handymanSubServices: SubServiceDefinition[] = [
         { title: "施工与交接", description: "师傅逐项完成并说明所修理的内容。" },
       ],
       faqs: [
-        { question: "最低预订多久？", answer: "我们通常要求最少一小时，才值得上门一趟；按小时服务从 RM60/小时起。" },
-        { question: "我可以自备零件吗？", answer: "可以。我们乐意安装您已购买的零件，也可就选购提供建议。" },
-        { question: "一次上门能处理多项小修吗？", answer: "通常可以。预订时列出各项，我们便能带齐工具并准确估算时间。" },
+        { question: "最低预订多久？", answer: "目录起价为每小时 RM80。最低预订时间、交通及其他费用取决于报价；请在上门前确认。" },
+        { question: "我可以自备零件吗？", answer: "请讨论是否接受屋主自备零件及其是否合适，并在书面报价中确认兼容性、责任及费用。" },
+        { question: "一次上门能处理多项小修吗？", answer: "可讨论一次上门处理多项工作，但须视范围、时间及人员而定。请在书面报价中确认清单及费用。" },
       ],
     },
   },
@@ -205,10 +205,10 @@ export const handymanSubServices: SubServiceDefinition[] = [
       name: "Door Repair & Lock Replacement",
       h1: "Door Repair & Lock Replacement in Kuala Lumpur & Selangor",
       metaDescription:
-        "Repair sticky, squeaky or misaligned doors and replace faulty locks and handles in Kuala Lumpur & Selangor. Door repair & lock replacement from RM280/job. Free quote.",
+        "Door repair and lock replacement start from RM280 per job. Confirm assessment, parts, labour and charges in the written quotation.",
       title: "Renovix Home Services | Door Repair & Lock Replacement",
       lead:
-        "A door that scrapes, sticks, squeaks or will not lock is rarely a worn-out door — it is almost always a hinge, strike plate or lock that needs adjusting or replacing. We sort it at the source.",
+        "Door and lock problems can have different causes. Assess the door, frame and hardware, then confirm the repair, parts and charges in the written quotation.",
       suitableFor: [
         "Doors that drag on the frame, stick or will not close properly.",
         "Squeaky or dropped hinges and misaligned strike plates.",
@@ -254,19 +254,19 @@ export const handymanSubServices: SubServiceDefinition[] = [
         { title: "Test and finish", description: "The door is opened and closed and the lock tested before we leave." },
       ],
       faqs: [
-        { question: "Do I need a new door, or can it be repaired?", answer: "Most doors can be repaired. We only recommend replacement when the door or frame is genuinely beyond repair." },
-        { question: "Can you fit a lock I already bought?", answer: "Yes. Many customers supply their own lock; we fit, align and test it for you." },
-        { question: "My door sticks when it rains.", answer: "That usually means the door or frame is swelling with humidity. We can adjust or plane the door so it clears the frame." },
+        { question: "Do I need a new door, or can it be repaired?", answer: "Repair or replacement depends on the condition of the door and frame. Discuss the options and quotation after assessment." },
+        { question: "Can you fit a lock I already bought?", answer: "Discuss whether the owner-supplied lock is compatible and suitable. Confirm installation, parts and charges in the written quotation." },
+        { question: "My door sticks when it rains.", answer: "Sticking can have several causes, including moisture or alignment. Have the door and frame assessed before selecting a repair." },
       ],
     },
     ms: {
       name: "Pembaikan Pintu & Penggantian Kunci",
       h1: "Pembaikan Pintu & Penggantian Kunci di Kuala Lumpur & Selangor",
       metaDescription:
-        "Baiki pintu yang macet, berdecit atau tidak sejajar serta ganti kunci dan pemegang yang rosak di Kuala Lumpur & Selangor. Bermula dari RM280/kerja.",
+        "Pembaikan pintu dan penggantian kunci bermula dari RM280 setiap kerja. Sahkan penilaian, alat ganti, tenaga kerja dan caj dalam sebut harga bertulis.",
       title: "Renovix Home Services | Pembaikan Pintu & Kunci di KL & Selangor",
       lead:
-        "Pintu yang menggesel, macet, berdecit atau tidak boleh dikunci jarang bermakna pintu rosak — selalunya engsel, plat atau kunci yang perlu dilaraskan atau diganti.",
+        "Masalah pintu dan kunci boleh mempunyai punca berbeza. Nilai pintu, bingkai dan kelengkapan, kemudian sahkan pembaikan, alat ganti dan caj dalam sebut harga bertulis.",
       suitableFor: [
         "Pintu yang menggesel bingkai, macet atau tidak boleh ditutup dengan betul.",
         "Engsel berdecit atau kendur dan plat kunci tidak sejajar.",
@@ -296,19 +296,19 @@ export const handymanSubServices: SubServiceDefinition[] = [
         { title: "Uji dan kemas", description: "Pintu dibuka dan ditutup dan kunci diuji sebelum kami pergi." },
       ],
       faqs: [
-        { question: "Perlukah pintu baharu atau boleh dibaiki?", answer: "Kebanyakan pintu boleh dibaiki. Kami hanya cadangkan penggantian jika pintu atau bingkai benar-benar rosak." },
-        { question: "Bolehkah anda pasang kunci yang saya beli?", answer: "Ya. Ramai pelanggan bekalkan kunci sendiri; kami pasang, jajarkan dan uji untuk anda." },
-        { question: "Pintu saya macet bila hujan.", answer: "Biasanya pintu atau bingkai membengkak kerana kelembapan. Kami boleh laraskan pintu supaya tidak menggesel bingkai." },
+        { question: "Perlukah pintu baharu atau boleh dibaiki?", answer: "Pembaikan atau penggantian bergantung pada keadaan pintu dan bingkai. Bincangkan pilihan dan sebut harga selepas penilaian." },
+        { question: "Bolehkah anda pasang kunci yang saya beli?", answer: "Bincangkan sama ada kunci bekalan pemilik serasi dan sesuai. Sahkan pemasangan, alat ganti dan caj dalam sebut harga bertulis." },
+        { question: "Pintu saya macet bila hujan.", answer: "Pintu macet boleh berpunca daripada kelembapan, penjajaran atau sebab lain. Nilai pintu dan bingkai sebelum memilih pembaikan." },
       ],
     },
     zh: {
       name: "门维修与锁具更换",
       h1: "吉隆坡与雪兰莪门维修与锁具更换",
       metaDescription:
-        "在吉隆坡与雪兰莪维修卡滞、异响或错位的门，并更换故障的锁具与把手。门维修与锁具更换每项从 RM280 起。免费报价。",
+        "门维修及换锁每项从 RM280 起。请在书面报价中确认评估、零件、人工及费用。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪门维修与锁具更换",
       lead:
-        "门擦地、卡滞、异响或锁不上，很少意味着门坏了——多半是铰链、锁舌片或锁需要调校或更换。我们从根源解决。",
+        "门和锁的问题可能有不同原因。请先评估门、门框及五金，再在书面报价中确认维修、零件及费用。",
       suitableFor: [
         "门拖擦门框、卡住或无法关紧。",
         "铰链异响、下垂或锁舌片错位。",
@@ -338,9 +338,9 @@ export const handymanSubServices: SubServiceDefinition[] = [
         { title: "测试与完工", description: "离开前反复开关门并测试门锁。" },
       ],
       faqs: [
-        { question: "需要换新门还是可以维修？", answer: "大多数门可以维修。只有当门或门框确实无法修复时我们才建议更换。" },
-        { question: "可以安装我自己买的锁吗？", answer: "可以。许多客户自带门锁，我们负责安装、对位并测试。" },
-        { question: "下雨时门会卡住。", answer: "通常是门或门框因潮湿而膨胀。我们可调整或刨削门身，使其不再擦碰门框。" },
+        { question: "需要换新门还是可以维修？", answer: "维修还是更换取决于门及门框的状况。请在评估后讨论方案和报价。" },
+        { question: "可以安装我自己买的锁吗？", answer: "请讨论屋主自备门锁是否兼容及合适，并在书面报价中确认安装、零件及费用。" },
+        { question: "下雨时门会卡住。", answer: "门卡住可能由潮湿、对位或其他原因造成。选择维修方式前请评估门和门框。" },
       ],
     },
   },
@@ -354,10 +354,10 @@ export const handymanSubServices: SubServiceDefinition[] = [
       name: "TV Mounting & Shelf Installation",
       h1: "TV Mounting & Shelf Installation in Kuala Lumpur & Selangor",
       metaDescription:
-        "Secure TV wall mounting and shelf installation in Kuala Lumpur & Selangor for plasterboard, brick and concrete walls. From RM380/unit. Free quote.",
+        "TV mounting and shelf installation start from RM380 per unit. Confirm wall assessment, brackets, installation and charges in the written quotation.",
       title: "Renovix Home Services | TV Mounting & Shelf Installation",
       lead:
-        "A wall-mounted TV or shelf is only as safe as its fixing. We mount screens and fit shelves on the right wall material with the right anchors, so nothing comes down.",
+        "Mounting suitability depends on the wall, support, load, fixings and concealed services. Have the site assessed before installation and confirm the work and materials in the written quotation.",
       suitableFor: [
         "Wall-mounting a television at a comfortable viewing height.",
         "Fitting shelves, curtain tracks, mirrors and hooks securely.",
@@ -403,19 +403,19 @@ export const handymanSubServices: SubServiceDefinition[] = [
         { title: "Mount and check", description: "The TV or shelf is mounted and we confirm it is firm before leaving." },
       ],
       faqs: [
-        { question: "Can you mount on a plasterboard wall?", answer: "Yes. Hollow plasterboard needs the correct cavity anchors; we use fixings rated for the weight of your TV or shelf." },
-        { question: "Do you supply the bracket?", answer: "We can source and fit one rated for your TV, or mount the bracket you already bought." },
-        { question: "Can you hide the cables?", answer: "For TV mounting we tidy cables behind the screen; full in-wall concealment needs an electrician." },
+        { question: "Can you mount on a plasterboard wall?", answer: "Not every plasterboard wall is suitable. Have the wall, supporting structure and intended load assessed before choosing fixings; do not rely on anchor ratings alone." },
+        { question: "Do you supply the bracket?", answer: "Discuss bracket compatibility and supply after assessment. Confirm the bracket, installation and charges in the written quotation." },
+        { question: "Can you hide the cables?", answer: "Discuss cable routing and the scope before work. Electrical work must be assessed and performed by appropriately qualified personnel; confirm any separate charges." },
       ],
     },
     ms: {
       name: "Pemasangan TV & Rak di Dinding",
       h1: "Pemasangan TV & Rak di Dinding di Kuala Lumpur & Selangor",
       metaDescription:
-        "Pemasangan TV di dinding dan rak yang kukuh di Kuala Lumpur & Selangor untuk dinding plaster, bata dan konkrit. Bermula dari RM380/unit.",
+        "Pemasangan TV dan rak bermula dari RM380 setiap unit. Sahkan penilaian dinding, pendakap, pemasangan dan caj dalam sebut harga bertulis.",
       title: "Renovix Home Services | Pemasangan TV & Rak di KL & Selangor",
       lead:
-        "TV atau rak yang dipasang di dinding hanya sekukuh penambatnya. Kami memasang skrin dan rak pada bahan dinding yang betul dengan anchor yang sesuai, supaya tidak terjatuh.",
+        "Kesesuaian pemasangan bergantung pada dinding, sokongan, beban, pengikat dan perkhidmatan tersembunyi. Nilai tapak sebelum pemasangan dan sahkan kerja serta bahan dalam sebut harga bertulis.",
       suitableFor: [
         "Memasang televisyen di dinding pada ketinggian tontonan yang selesa.",
         "Memasang rak, trek langsir, cermin dan cangkuk dengan kukuh.",
@@ -445,19 +445,19 @@ export const handymanSubServices: SubServiceDefinition[] = [
         { title: "Pasang dan semak", description: "TV atau rak dipasang dan kami sahkan ia kukuh sebelum pergi." },
       ],
       faqs: [
-        { question: "Boleh pasang pada dinding plaster?", answer: "Ya. Plasterboard berongga memerlukan anchor yang betul; kami guna penambat yang sesuai dengan berat TV atau rak anda." },
-        { question: "Adakah anda bekalkan pendakap?", answer: "Kami boleh sediakan dan pasang pendakap yang sesuai, atau pasang pendakap yang anda beli." },
-        { question: "Boleh sembunyikan kabel?", answer: "Untuk pemasangan TV kami kemas kabel di belakang skrin; penyembunyian penuh dalam dinding memerlukan juruelektrik." },
+        { question: "Boleh pasang pada dinding plaster?", answer: "Tidak semua dinding plasterboard sesuai. Nilai dinding, struktur sokongan dan beban sebelum memilih pengikat; jangan bergantung pada kadar penambat sahaja." },
+        { question: "Adakah anda bekalkan pendakap?", answer: "Bincangkan keserasian dan bekalan pendakap selepas penilaian. Sahkan pendakap, pemasangan dan caj dalam sebut harga bertulis." },
+        { question: "Boleh sembunyikan kabel?", answer: "Bincangkan laluan kabel dan skop sebelum kerja. Kerja elektrik mesti dinilai dan dilakukan oleh orang berkelayakan yang sesuai; sahkan caj berasingan." },
       ],
     },
     zh: {
       name: "电视挂架与层架安装",
       h1: "吉隆坡与雪兰莪电视挂架与层架安装",
       metaDescription:
-        "在吉隆坡与雪兰莪，为石膏板、砖墙与混凝土墙进行牢固的电视挂墙与层架安装。每单位从 RM380 起。免费报价。",
+        "电视挂装及层架安装每件从 RM380 起。请在书面报价中确认墙面评估、支架、安装及费用。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪电视挂架与层架安装",
       lead:
-        "挂墙电视或层架的安全性取决于固定方式。我们根据墙体材质选用正确的膨胀螺丝来安装屏幕与层架，确保不会掉落。",
+        "能否挂装取决于墙体、支撑、荷载、固定件及暗藏管线。安装前请评估现场，并在书面报价中确认工作及材料。",
       suitableFor: [
         "将电视以舒适的观看高度挂上墙。",
         "牢固安装层架、窗帘轨、镜子与挂钩。",
@@ -487,9 +487,9 @@ export const handymanSubServices: SubServiceDefinition[] = [
         { title: "挂装并检查", description: "装好电视或层架，离开前确认稳固。" },
       ],
       faqs: [
-        { question: "可以在石膏板墙上挂装吗？", answer: "可以。中空石膏板需使用正确的空腔锚栓；我们会按电视或层架重量选用承重足够的固定件。" },
-        { question: "你们提供支架吗？", answer: "我们可以代购并安装适合您电视的支架，或安装您已购买的支架。" },
-        { question: "可以隐藏电线吗？", answer: "挂装电视时我们会在屏幕后方整理电线；完全入墙隐藏需要电工处理。" },
+        { question: "可以在石膏板墙上挂装吗？", answer: "并非所有石膏板墙都适合挂装。选择固定件前应评估墙体、支撑结构及预期荷载；不要只依赖锚栓的额定值。" },
+        { question: "你们提供支架吗？", answer: "评估后请讨论支架兼容性及供应，并在书面报价中确认支架、安装及费用。" },
+        { question: "可以隐藏电线吗？", answer: "施工前请讨论线缆走向及范围。电气工程须由适当合资格人员评估及实施；请确认另收费项目。" },
       ],
     },
   },
@@ -503,10 +503,10 @@ export const handymanSubServices: SubServiceDefinition[] = [
       name: "Regrout & Silicone Recaulking",
       h1: "Regrout & Silicone Recaulking in Kuala Lumpur & Selangor",
       metaDescription:
-        "Remove old, stained or crumbling grout and replace worn silicone seals in bathrooms and kitchens across KL & Selangor. From RM280/job. Free quote.",
+        "Regrouting and silicone work start from RM280 per job. Confirm assessment, preparation, materials and charges in the written quotation.",
       title: "Renovix Home Services | Regrout & Silicone Recaulking",
       lead:
-        "Crumbling grout and black silicone are not just ugly — they let water behind your tiles. We cut out the old joint and replace it so your tiles stay sealed and look clean.",
+        "Damaged joints or sealant may have different causes. Assess the area and any moisture source before selecting treatment; grout or silicone alone is not a waterproofing system.",
       suitableFor: [
         "Grout that is cracked, crumbling, stained or harbouring mould.",
         "Blackened or lifting silicone around baths, basins, sinks and showers.",
@@ -552,19 +552,19 @@ export const handymanSubServices: SubServiceDefinition[] = [
         { title: "Apply fresh finish", description: "New grout or silicone is applied and tooled for a clean, sealed joint." },
       ],
       faqs: [
-        { question: "Do I need to re-tile instead of regrouting?", answer: "Not if the tiles are sound. Regrouting renews the joints; tiles that are cracked, hollow or lifting are a separate repair." },
-        { question: "Will the new silicone stay clean?", answer: "We use mould-resistant silicone and finish it smooth so it is easier to keep clean." },
-        { question: "How long does regrouting take?", answer: "Small areas can be done in a visit; a full bathroom needs drying time before the joints are fully set." },
+        { question: "Do I need to re-tile instead of regrouting?", answer: "The appropriate repair depends on tile condition, substrate and moisture source. Have the area assessed before choosing regrouting or replacement." },
+        { question: "Will the new silicone stay clean?", answer: "Cleanliness and mould growth depend on moisture, ventilation, product and maintenance. Discuss preparation and the selected product; mould resistance is not a guarantee." },
+        { question: "How long does regrouting take?", answer: "Timing and curing depend on the area, conditions and product. Confirm the programme and manufacturer curing requirements before use." },
       ],
     },
     ms: {
       name: "Kerja Semula Grout & Silikon",
       h1: "Kerja Semula Grout & Silikon di Kuala Lumpur & Selangor",
       metaDescription:
-        "Keluarkan grout lama yang bernoda atau hancur dan ganti pengedap silikon yang haus di bilik air dan dapur seluruh KL & Selangor. Bermula dari RM280/kerja.",
+        "Kerja grout dan silikon bermula dari RM280 setiap kerja. Sahkan penilaian, penyediaan, bahan dan caj dalam sebut harga bertulis.",
       title: "Renovix Home Services | Kerja Semula Grout & Silikon",
       lead:
-        "Grout hancur dan silikon hitam bukan sahaja hodoh — ia membiarkan air masuk ke belakang jubin. Kami keluarkan sendi lama dan ganti supaya jubin kekal bersegel dan bersih.",
+        "Sambungan atau pengedap rosak boleh mempunyai punca berbeza. Nilai kawasan dan punca kelembapan sebelum memilih rawatan; grout atau silikon sahaja bukan sistem kalis air.",
       suitableFor: [
         "Grout yang retak, hancur, bernoda atau berkulat.",
         "Silikon yang menghitam atau terangkat di sekeliling tab, besen, sinki dan pancuran.",
@@ -594,19 +594,19 @@ export const handymanSubServices: SubServiceDefinition[] = [
         { title: "Sapuan kemasan baharu", description: "Grout atau silikon baharu disapu dan dikemas untuk sendi yang bersih." },
       ],
       faqs: [
-        { question: "Perlukah jubin semula?", answer: "Tidak jika jubin masih elok. Regrout memperbaharui sendi; jubin retak atau berongga ialah pembaikan berasingan." },
-        { question: "Silikon baharu kekal bersih?", answer: "Kami guna silikon anti-kulat dan kemas supaya mudah dijaga." },
-        { question: "Berapa lama kerja semula grout?", answer: "Kawasan kecil boleh siap dalam satu lawatan; bilik air penuh perlu masa kering." },
+        { question: "Perlukah jubin semula?", answer: "Pembaikan sesuai bergantung pada keadaan jubin, substrat dan punca kelembapan. Nilai kawasan sebelum memilih grout semula atau penggantian." },
+        { question: "Silikon baharu kekal bersih?", answer: "Kebersihan dan pertumbuhan kulat bergantung pada kelembapan, pengudaraan, produk dan penjagaan. Bincangkan penyediaan dan produk; ketahanan kulat bukan jaminan." },
+        { question: "Berapa lama kerja semula grout?", answer: "Masa kerja dan pengerasan bergantung pada kawasan, keadaan dan produk. Sahkan jadual dan keperluan pengerasan pengilang sebelum digunakan." },
       ],
     },
     zh: {
       name: "重新填缝与硅胶密封",
       h1: "吉隆坡与雪兰莪重新填缝与硅胶密封",
       metaDescription:
-        "在吉隆坡与雪兰莪清除老化、污渍或粉化的填缝剂，并更换浴室与厨房磨损的硅胶密封。每项从 RM280 起。免费报价。",
+        "重新填缝及硅胶施工每项从 RM280 起。请在书面报价中确认评估、准备、材料及费用。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪重新填缝与硅胶密封",
       lead:
-        "粉化的填缝剂与发黑的硅胶不仅难看，还会让水渗到瓷砖背面。我们清除旧接缝并重新填补，让瓷砖保持密封、干净。",
+        "接缝或密封胶损坏可能有不同原因。选择处理方式前请评估区域及潮湿来源；填缝剂或硅胶本身不是防水系统。",
       suitableFor: [
         "开裂、粉化、有污渍或发霉的填缝剂。",
         "浴缸、面盆、水槽与花洒周围发黑或翘起的硅胶。",
@@ -636,9 +636,9 @@ export const handymanSubServices: SubServiceDefinition[] = [
         { title: "施作新收口", description: "抹上新的填缝剂或硅胶并修整，形成干净密封的接缝。" },
       ],
       faqs: [
-        { question: "需要重铺瓷砖而不是重新填缝吗？", answer: "只要瓷砖完好就不需要。重新填缝可更新接缝；开裂、空鼓或翘起的瓷砖属于另一项维修。" },
-        { question: "新的硅胶能保持干净吗？", answer: "我们使用防霉硅胶并修整平滑，更易清洁。" },
-        { question: "重新填缝需要多久？", answer: "小面积可在一次上门完成；整个浴室需要干燥时间让接缝完全固化。" },
+        { question: "需要重铺瓷砖而不是重新填缝吗？", answer: "合适维修取决于瓷砖、基层及潮湿来源。选择重新填缝或更换前请评估现场。" },
+        { question: "新的硅胶能保持干净吗？", answer: "清洁程度及霉菌生长取决于潮湿、通风、产品和保养。请讨论准备工作及所选产品；防霉性能并非保证。" },
+        { question: "重新填缝需要多久？", answer: "施工及固化时间取决于面积、环境及产品。使用前请确认时间安排及厂家固化要求。" },
       ],
     },
   },
@@ -652,10 +652,10 @@ export const handymanSubServices: SubServiceDefinition[] = [
       name: "Minor Home Repairs",
       h1: "Minor Home Repairs in Kuala Lumpur & Selangor",
       metaDescription:
-        "One trusted handyman for the small repairs that pile up — loose fittings, wall plugs, hooks, silicone, leaks and general fixes across KL & Selangor. From RM280/job. Free quote.",
+        "Minor home repairs start from RM280 per job. Confirm the tasks, parts, labour, minimum booking and charges in the written quotation.",
       title: "Renovix Home Services | Minor Home Repairs in KL & Selangor",
       lead:
-        "The small jobs around your home — a dripping tap washer, a loose toilet seat, a wobbly shelf, torn curtain hooks — are easiest fixed together by one reliable handyman in a single visit.",
+        "Small repair needs vary by site. Describe the tasks for assessment and confirm suitable personnel, parts, labour and any call-out charges in the written quotation.",
       suitableFor: [
         "Collections of small fixes better done in one visit.",
         "Rental homes where small faults need quick attention.",
@@ -685,19 +685,19 @@ export const handymanSubServices: SubServiceDefinition[] = [
         { title: "Final check", description: "You review the completed work before we leave." },
       ],
       faqs: [
-        { question: "What counts as a minor repair?", answer: "Most everyday faults — fittings, seals, plugs, hooks, small leaks, adjustments — fall under minor repairs. Larger jobs are quoted separately." },
-        { question: "Do you carry parts with you?", answer: "We carry common fixings; for unusual parts we advise you in advance or source them." },
-        { question: "Can you come for just one small job?", answer: "Yes — there is no minimum beyond the call-out; fixing several small jobs together is more cost-effective." },
+        { question: "What counts as a minor repair?", answer: "The scope depends on the task and assessment. Describe each job; electrical and other specialist work require appropriately qualified personnel." },
+        { question: "Do you carry parts with you?", answer: "Parts availability depends on the task. Confirm who supplies them, compatibility and charges in the written quotation." },
+        { question: "Can you come for just one small job?", answer: "A single task may be possible subject to availability and site assessment. Confirm minimum booking, travel and any other charges before the visit." },
       ],
     },
     ms: {
       name: "Pembaikan Kecil Rumah",
       h1: "Pembaikan Kecil Rumah di Kuala Lumpur & Selangor",
       metaDescription:
-        "Seorang tukang yang dipercayai untuk pembaikan kecil yang bertimbun — kelengkapan longgar, plug dinding, cangkuk, silikon, kebocoran dan pembaikan am di KL & Selangor. Bermula dari RM280/kerja.",
+        "Pembaikan kecil rumah bermula dari RM280 setiap kerja. Sahkan tugas, alat ganti, tenaga kerja, tempahan minimum dan caj dalam sebut harga bertulis.",
       title: "Renovix Home Services | Pembaikan Kecil Rumah di KL & Selangor",
       lead:
-        "Kerja kecil di rumah — sesendal pili menitis, tempat duduk tandas longgar, rak goyah, cangkuk langsir koyak — paling mudah diselesaikan oleh seorang tukang yang boleh diharap dalam satu lawatan.",
+        "Keperluan pembaikan kecil berbeza mengikut tapak. Terangkan tugas untuk penilaian dan sahkan tenaga kerja sesuai, alat ganti serta caj panggilan dalam sebut harga bertulis.",
       suitableFor: [
         "Kumpulan pembaikan kecil yang lebih baik dalam satu lawatan.",
         "Rumah sewa dengan kerosakan kecil yang perlu perhatian segera.",
@@ -727,19 +727,19 @@ export const handymanSubServices: SubServiceDefinition[] = [
         { title: "Semakan akhir", description: "Anda menyemak kerja yang siap sebelum kami pergi." },
       ],
       faqs: [
-        { question: "Apa itu pembaikan kecil?", answer: "Kebanyakan kerosakan harian — kelengkapan, pengedap, plug, cangkuk, kebocoran kecil, pelarasan — termasuk pembaikan kecil. Kerja lebih besar dipetik berasingan." },
-        { question: "Adakah anda bawa alat ganti?", answer: "Kami bawa kelengkapan biasa; untuk bahagian luar biasa kami beritahu lebih awal atau cari." },
-        { question: "Boleh datang untuk satu kerja kecil?", answer: "Ya — tiada minimum selain panggilan; membaiki beberapa kerja kecil bersama lebih jimat." },
+        { question: "Apa itu pembaikan kecil?", answer: "Skop bergantung pada tugas dan penilaian. Terangkan setiap kerja; kerja elektrik dan bidang khusus memerlukan orang berkelayakan yang sesuai." },
+        { question: "Adakah anda bawa alat ganti?", answer: "Ketersediaan alat ganti bergantung pada tugas. Sahkan pembekal, keserasian dan caj dalam sebut harga bertulis." },
+        { question: "Boleh datang untuk satu kerja kecil?", answer: "Satu tugas mungkin boleh dilakukan tertakluk pada ketersediaan dan penilaian tapak. Sahkan tempahan minimum, perjalanan dan caj lain sebelum lawatan." },
       ],
     },
     zh: {
       name: "家居小修",
       h1: "吉隆坡与雪兰莪家居小修",
       metaDescription:
-        "一位可信赖的师傅处理家中累积的小修——松动的五金、墙塞、挂钩、硅胶、渗漏与一般修补，服务吉隆坡与雪兰莪。每项从 RM280 起。免费报价。",
+        "家居小修每项从 RM280 起。请在书面报价中确认工作、零件、人工、最低预订及费用。",
       title: "Renovix Home Services | 吉隆坡与雪兰莪家居小修",
       lead:
-        "家中的小活——滴水的水龙头垫圈、松动的马桶盖、摇晃的层架、脱落的窗帘钩——最适合由一位可靠的师傅一次上门一并处理。",
+        "小修需求因现场而异。请说明工作以便评估，并在书面报价中确认合适人员、零件、人工及上门费用。",
       suitableFor: [
         "多项小修，适合一次上门完成。",
         "出租房屋需尽快处理的小故障。",
@@ -769,9 +769,9 @@ export const handymanSubServices: SubServiceDefinition[] = [
         { title: "最后检查", description: "离开前请您验收完成的工作。" },
       ],
       faqs: [
-        { question: "什么算小修？", answer: "多数日常故障——五金、密封件、墙塞、挂钩、小渗漏、调校——都属于小修。较大工程会另行报价。" },
-        { question: "你们随身带零件吗？", answer: "我们携带常见固定件；不常见的零件会提前告知或代为采购。" },
-        { question: "只来做一个很小的工作可以吗？", answer: "可以——除出访外没有最低限制；把几项小修一起处理会更划算。" },
+        { question: "什么算小修？", answer: "范围取决于工作及评估。请说明每项工作；电气及其他专业工程需要适当合资格人员。" },
+        { question: "你们随身带零件吗？", answer: "零件供应取决于工作。请在书面报价中确认供应方、兼容性及费用。" },
+        { question: "只来做一个很小的工作可以吗？", answer: "视乎人员及现场评估，可能可以处理单项工作。请在上门前确认最低预订、交通及其他费用。" },
       ],
     },
   },
