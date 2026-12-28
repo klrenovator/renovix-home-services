@@ -1,6 +1,6 @@
 # Reviewer brief — current sub-service changes
 
-**Status: awaiting review.** The previous batch was merged in PR #122 at commit `6a87aea443b1dd559d09a40ce6bd6142c60a2db4`. Subsequent internal review corrections are in the working version of branch `arena/7d4c7193-renovix-home-services`, based on that commit. Live production URLs may show different content and production deployment has not been verified. Provide reviewers an exact committed revision or its matching preview and record precisely what they reviewed; a later correction requires re-review. Do not enter approvals on behalf of reviewers.
+**Status: awaiting review.** PR #122 and subsequent electrical corrections in PR #123 were merged; the latter merge commit is `a931226b75fcb2df7a47f810e6624d555049f28a`. Additional plumbing corrections are in the working version of branch `arena/e26d0613-renovix-home-services`, based on that commit. Live production URLs may show different content and production deployment has not been verified. Provide reviewers an exact committed revision or its matching preview and record precisely what they reviewed; a later correction requires re-review. Do not enter approvals on behalf of reviewers.
 
 ## Owner direction
 
@@ -27,8 +27,13 @@ Each path below exists in three variants: prepend `/en`, `/ms` or `/zh`. Review 
 | Flat roof waterproofing | `/services/waterproofing/flat-roof-waterproofing/` | RM9 per square foot |
 | PU injection | `/services/waterproofing/pu-injection/` | RM250 per injection point |
 | Bathroom waterproofing, proposed removal and reinstatement | `/services/waterproofing/bathroom-waterproofing/` | RM2,200 per bathroom |
+| Balcony waterproofing | `/services/waterproofing/balcony-waterproofing/` | RM1,200 per job |
+| External-wall seepage coating | `/services/waterproofing/wall-seepage/` | RM8 per square foot |
 | Ceramic floor tile installation | `/services/tiling/floor-tile-installation/` | RM12 per square foot |
 | Tile removal | `/services/tiling/tile-hacking/` | RM5 per square foot |
+| Porcelain floor tiling | `/services/tiling/porcelain-tile-installation/` | RM14 per square foot |
+| Bathroom tiling | `/services/tiling/bathroom-tiling/` | RM2,700 per job |
+| Tile repair | `/services/tiling/tile-repair/` | RM280 per job |
 | SPC flooring | `/services/flooring/spc-flooring/` | RM8 per square foot |
 | Vinyl flooring | `/services/flooring/vinyl-flooring/` | RM7 per square foot |
 | Laminate flooring | `/services/flooring/laminate-flooring/` | RM10 per square foot |
@@ -70,7 +75,7 @@ These are owner-supplied catalogue **starting** prices, not fixed quotes. Labour
 
 ## Plumbing, waterproofing, tiling and flooring reviewers
 
-- Check the six plumbing pages, flat-roof and bathroom waterproofing, PU injection, ceramic floor tiling, tile removal, all five listed flooring pages and the kitchen and bathroom renovation pages in all three languages.
+- Check the six plumbing pages, flat-roof and bathroom waterproofing, PU injection, ceramic and porcelain tiling, bathroom tiling, tile repair, tile removal, balcony waterproofing, wall seepage and all five listed flooring pages and the kitchen and bathroom renovation pages in all three languages.
 - Review leak tracing, opening and reinstatement, toilet and tap compatibility, drain chemicals, appropriate service boundaries, waterproofing system compatibility, drainage, inspection and testing.
 - Review bathroom waterproofing and PU process, materials and scope wording for method suitability, moisture sources, testing limitations, chemical handling and structural concerns. Verify no specific material, method, testing, repair result or extra fee is promised as included unless the owner has expressly approved it for the quoted job. Assess any remaining process and materials sections, not just the FAQ.
 - Check that shared-drain responsibility is not stated universally, that tile removal does not promise zero substrate damage and that no waterproofing or drain repair is described as risk-free or permanent. Check suitability of PU injection and safety of access, and assess hollow-tile claims, product-specific flooring, moisture and substrate preparation.
@@ -98,7 +103,7 @@ These are owner-supplied catalogue **starting** prices, not fixed quotes. Labour
 
 ## Professional EN/MS/ZH language review
 
-- Review all 129 rendered variants with the appropriate technical reviewer. Check meaning, units, local idiom, consistency, terminology, safety emphasis and whether the copy distinguishes a starting price from a fixed price.
+- Review all 144 rendered variants with the appropriate technical reviewer. Check meaning, units, local idiom, consistency, terminology, safety emphasis and whether the copy distinguishes a starting price from a fixed price.
 - Compare the translations to each other and to the approved source. A numeric match is not evidence of translation quality or technical correctness.
 - Record exact wording changes, location in the page and language. After corrections, re-review the changed version.
 
@@ -116,4 +121,8 @@ Dates and named approvals must come from the actual reviewers. Record the owner'
 
 ## Internal checks already performed (not human sign-off)
 
-At the prior merged revision, local build, lint, type-check and 159 Node tests passed. Subsequent working-version verification is recorded in `INTERNAL_REVIEW_PROGRESS.md`. Starting-price amounts and unit markers in the 129 localized metadata descriptions are covered by a catalogue comparison test. Locally built schema prices and FAQ presence were spot-checked across all 129 variants; these are not substitutes for reviewing the complete pages. These checks do not establish professional quality, every factual claim, the readiness of unrelated pages, or production deployment.
+At the prior merged revision, local build, lint, type-check and 159 Node tests passed. Subsequent working-version verification is recorded in `INTERNAL_REVIEW_PROGRESS.md`. Starting-price amounts and unit markers in the previously reviewed 129 localized metadata descriptions are covered by a catalogue comparison test; the five newly added services do not state a numerical price in their metadata and require separate review. Locally built schema prices and FAQ presence were spot-checked across all 129 variants; these are not substitutes for reviewing the complete pages. These checks do not establish professional quality, every factual claim, the readiness of unrelated pages, or production deployment.
+
+### FAQ follow-up
+
+See `INTERNAL_REVIEW_WET_FAQ_03.md` for porcelain quantity, tile matching/cosmetic repair, balcony drainage and wall repainting in EN/MS/ZH. These follow-up changes still require specialist and professional language review.
