@@ -1438,7 +1438,7 @@ export const ms: Dictionary = {
     guideTitle: "Setiap kawasan ada panduannya sendiri",
     guideDescription:
       "Jenis perumahan setempat, masalah yang kerap berlaku dan nota kerja yang praktikal untuk kejiranan dan pekan di seluruh Lembah Klang.",
-    note: "Tidak pasti sama ada kami meliputi kawasan anda? Tanya kami — kami berkhidmat di kebanyakan lokasi Lembah Klang.",
+    note: "Tidak pasti tentang lokasi anda? Tanya kami — ketersediaan di Kuala Lumpur dan Selangor dinilai mengikut kes.",
   },
   search: {
     inputLabel: "Cari di Renovix Home Services",

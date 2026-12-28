@@ -3,32 +3,32 @@ import type { ProblemDetail, ProblemPropertyType } from "./types";
 const tilingPropertyTypes: ProblemPropertyType[] = [
   {
     label: "Condominium",
-    note: "Bathroom, kitchen and balcony tile repair within high-rise units, including hollow or water-damaged tiles.",
+    note: "Check building-management permissions, access and any rules for wet areas.",
   },
   {
     label: "Apartment",
-    note: "Individual tile fixes sized for apartment floors, walls and wet areas.",
+    note: "Confirm access, management requirements and any limits on work or noise.",
   },
   {
     label: "Terrace House",
-    note: "Tile repair and replacement across living areas, kitchen and bathrooms in landed homes.",
+    note: "Discuss affected rooms, access and the proposed scope before work.",
   },
   {
     label: "Semi-D & Bungalow",
-    note: "Broader tiling scopes and outdoor areas where tiles are exposed to weather and traffic.",
+    note: "Outdoor exposure, access and the affected area may need assessment.",
   },
   {
     label: "Shop & Office",
-    note: "Tile repair in retail floors and commercial areas that are in constant daytime use.",
+    note: "Agree access, operating hours, safety arrangements and any business restrictions.",
   },
   {
     label: "New Homes",
-    note: "Fixing defects or damaged tiles in newly handed-over homes before moving in.",
+    note: "Check handover, builder or warranty requirements before arranging independent work.",
   },
 ];
 
 const tilingAreasNote =
-  "Tile repair and replacement are available across Kuala Lumpur, Selangor and the wider Klang Valley — from condos in the city centre to landed homes in the suburbs.";
+  "Tile service enquiries in Kuala Lumpur and Selangor are assessed case by case; confirm location and availability.";
 
 const tilingBase = {
   category: "tiling" as const,
@@ -41,114 +41,95 @@ const tilingBase = {
 export const tilingProblems: ProblemDetail[] = [
   {
     ...tilingBase,
+    areasNote: "Tile service enquiries in Kuala Lumpur and Selangor are assessed case by case; confirm location and availability.",
     slug: "broken-tile-repair",
     name: "Broken Tile Repair",
     title: "Renovix Home Services | Broken Tile Repair in KL & Selangor",
     metaDescription:
-      "Need a broken tile repaired in Kuala Lumpur or Selangor? We replace cracked, chipped or loose tiles without retiling the whole floor. Request a quote.",
+      "Broken and chipped tile repair in Kuala Lumpur and Selangor: discuss safe removal, replacement, matching and a written quotation.",
     h1: "Broken Tile Repair",
     subtitle:
-      "A single broken tile does not have to mean a full retile. Renovix replaces damaged tiles cleanly and matches them to the surrounding floor or wall.",
-    whatItMeans: [
-      "A broken tile is any tile that is chipped, cracked through, or shattered — usually on the face of the tile. It can be a small corner chip that catches your eye, or a tile that has split across its surface. Unlike a crack on the surface, a broken tile has lost physical material or split completely, so it will not hold together on its own.",
-      "Broken tiles are a common issue in Kuala Lumpur and Selangor homes. Because tiles are hard, they do not flex — so a strong impact, a heavy object dropped, or movement in the floor or wall beneath can shatter them. Leaving a broken tile is not just cosmetic: the exposed surface can collect dirt and moisture, let water reach the adhesive and base below, and eventually loosen neighbouring tiles.",
-    ],
-    commonCauses: [
-      "Heavy objects dropped onto the tile, such as pans, tools or furniture.",
-      "Movement or settling in the floor, wall or screed beneath the tile.",
-      "A poor initial installation with insufficient adhesive or no proper bedding.",
-      "Thermal movement from a balcony or outdoor area exposed to heat and rain.",
-      "Impact from things like a door that swings into a tile or a heavy appliance being shifted.",
-      "Age and wear, especially on thinner ceramic tiles in high-traffic areas.",
-    ],
-    warningSigns: [
-      "A visible chip, split or hole in the tile surface.",
-      "The tile feels loose or sounds hollow when tapped.",
-      "Cracks that spread from the broken tile into neighbouring tiles.",
-      "Sharp edges that could cut, or a tile that moves underfoot.",
-    ],
+      "Chipped, broken or loose tiles can have different causes. Assess the tile and surrounding area before choosing a repair.",
+    whatItMeans: ["A tile may be chipped, cracked or broken. The extent and location determine what can be assessed and which options may be suitable.","Damage may result from impact, movement, installation conditions or other factors. A hollow sound alone does not prove failure or identify its cause."],
+    commonCauses: ["Impact, wear or loading may affect a tile.","Movement of the substrate or floor may be relevant.","Installation conditions or product compatibility may need assessment.","Temperature and exposure may contribute depending on the site.","Moisture can have several sources and may require investigation.","Suspected structural movement or damage requires appropriate professional assessment and applicable approvals."],
+    warningSigns: ["Visible cracks, chips or missing material.","A loose or changing tile or joint.","Sharp edges or movement underfoot; keep people away from unsafe areas.","Dampness, staining or other changes nearby."],
     solutions: [
       {
-        title: "Single tile replacement",
+        title: "Assess the tile",
         description:
-          "The broken tile is carefully broken out, the bed cleaned, and a matching tile laid in its place with fresh adhesive and grout. This avoids touching the rest of the area.",
+          "Assess damage, substrate, possible causes and safe access; further investigation may be needed.",
       },
       {
-        title: "Matching the replacement tile",
+        title: "Discuss repair or replacement",
         description:
-          "We match size, finish and shade as closely as possible. Where the original tile is discontinued, we advise on the closest compatible option.",
+          "A local repair may be possible after assessment; confirm removal, protection and risk of damage.",
       },
       {
-        title: "Fixing the cause, not just the tile",
+        title: "Consider matching",
         description:
-          "If the tile broke because the bed was hollow or the screed moved, we address that underlying issue so the new tile does not fail the same way.",
+          "Replacement availability, shade, size and finish vary; an exact match is not guaranteed.",
       },
       {
-        title: "Regrouting after replacement",
+        title: "Confirm related work",
         description:
-          "Once the new tile is set, the joints are regrouted so the repair blends into the surrounding surface.",
+          "Discuss preparation, joints, disposal, curing and any moisture or structural assessment in the quotation.",
       },
     ],
-    whenToCall: [
-      "The tile is shattered or the break exposes the edge of a nearby tile.",
-      "The tile is hollow or loose underfoot, which indicates a bedding problem.",
-      "You cannot find a matching tile and need help identifying a compatible one.",
-      "The affected area is near water, such as a bathroom, shower or kitchen.",
-    ],
+    whenToCall: ["The tile is cracked, chipped, loose or changing.","Sharp edges or movement make the area unsafe.","Nearby tiles, joints or the substrate show changes.","Moisture or suspected structural damage needs assessment."],
     relatedServiceNote:
-      "Broken tile repair is carried out by our tiling team. We also coordinate with waterproofing where a leak may have caused the tile to fail.",
-    processTitle: "How We Repair a Broken Tile",
+      "Discuss tile repair, replacement and any specialist work as separate possible scopes; confirm availability, materials and charges in a written quotation.",
+    processTitle: "Assessing tile damage",
     processIntro:
-      "Replacing a single tile is precise work. This is the sequence we follow so the repair is secure and blends into the surrounding surface.",
+      "The work depends on the assessment and selected materials; agree the proposed scope in the written quotation.",
     processSteps: [
       {
-        title: "Assess the tile and the bed",
+        title: "Assess safely",
         description:
-          "We check the extent of the damage, whether the tile is hollow, and how much of the surrounding area is affected.",
+          "Observe the affected tile, surrounding area and possible causes. Sound alone does not prove failure.",
       },
       {
-        title: "Match the tile",
+        title: "Agree the work",
         description:
-          "We identify the size, finish and shade of the surrounding tiles and source the closest match available.",
+          "Confirm scope, safe access, removal, protection and potential damage to adjacent finishes.",
       },
       {
-        title: "Remove and rebed",
+        title: "Confirm materials",
         description:
-          "The broken tile is broken out, the old adhesive cleaned off, and the bed prepared before the new tile is set.",
+          "Discuss replacement supply, compatibility, matching limitations and any substrate preparation.",
       },
       {
-        title: "Grout and finish",
+        title: "Finish and follow up",
         description:
-          "The new tile is grouted, cleaned and checked so the repair sits flush with the rest of the floor or wall.",
+          "Confirm joint treatment, curing, cleaning, disposal and charges; no permanent result is guaranteed.",
       },
     ],
     propertyTypesIntro:
-      "Broken tile repair applies to any property type — the scope simply depends on how much of the surface is damaged.",
+      "Discuss safe access and any building-management requirements; availability in Kuala Lumpur and Selangor is case by case.",
     faqs: [
       {
         question: "Can a broken tile be repaired without replacing it?",
         answer:
-          "A small chip can sometimes be filled, but a tile that is split or has lost material is best replaced. We assess the damage and tell you honestly whether a repair or replacement is the right call.",
+          "A small chip may be suitable for cosmetic treatment, but the tile and substrate require assessment. Discuss limitations and costs.",
       },
       {
         question: "Do you need to replace the whole floor if one tile is broken?",
         answer:
-          "No. In most cases a single tile can be cut out and replaced on its own. We only recommend a larger retile if many tiles are failing or the bed beneath is badly damaged.",
+          "A local replacement may be possible, depending on the tile, substrate and safe access. Confirm the proposed scope and any removal in writing.",
       },
       {
         question: "Can you match an old or discontinued tile?",
         answer:
-          "We match size, finish and shade as closely as possible. Where the original is no longer available, we suggest the closest compatible option and explain the difference before starting.",
+          "An exact match may not be available. Discuss replacement supply, colour or size differences, alternatives and charges in the quotation.",
       },
       {
         question: "How long does a broken tile replacement take?",
         answer:
-          "Most single-tile replacements are finished within a morning, including adhesive cure time. Larger or multiple-tile repairs take longer depending on the extent of the damage.",
+          "Timing depends on access, preparation, materials and product curing. Request a project-specific schedule before work.",
       },
       {
         question: "Why did my tile break even though nothing hit it?",
         answer:
-          "Tiles often break because of movement or hollowness beneath them rather than a direct impact. We check the bed to find the real cause so the replacement does not fail again.",
+          "Damage can have several causes, including impact, movement and installation conditions. Arrange an assessment; a hollow sound alone does not establish the cause.",
       },
     ],
     relatedProblems: [
@@ -160,114 +141,95 @@ export const tilingProblems: ProblemDetail[] = [
   },
   {
     ...tilingBase,
+    areasNote: "Tile service enquiries in Kuala Lumpur and Selangor are assessed case by case; confirm location and availability.",
     slug: "cracked-tile-repair",
     name: "Cracked Tile Repair",
     title: "Renovix Home Services | Cracked Tile Repair in KL & Selangor",
     metaDescription:
-      "Cracked tiles repaired by Renovix across Kuala Lumpur & Selangor. Learn what causes tile cracks, the warning signs to watch for, possible solutions and when to call a tiling professional.",
+      "Cracked tile assessment in Kuala Lumpur and Selangor: discuss possible movement, substrate condition and repair options.",
     h1: "Cracked Tile Repair",
     subtitle:
-      "Hairline cracks in tiles tend to spread. Renovix finds the cause and repairs or replaces the cracked tile before it fails completely.",
-    whatItMeans: [
-      "A cracked tile has a fracture in its surface that has not necessarily split the tile apart. It can be a fine hairline crack that appears like a scratch, or a longer crack running across the tile. Unlike a chipped or shattered tile, a cracked tile is usually still in one piece — but it is no longer watertight or structurally sound.",
-      "Cracks are usually the first warning that something is moving beneath the surface, whether it is a settling screed, a hollow adhesive bed, or stress from temperature changes. In Kuala Lumpur homes, cracked tiles are especially common in bathrooms, kitchens and balconies where heat, moisture and heavy loads put the tile under constant pressure. If left, a crack can widen, admit moisture and start to lift the tile.",
-    ],
-    commonCauses: [
-      "Subsidence or settling of the screed or foundation below the tiles.",
-      "A hollow or partially bonded tile that flexes and cracks under weight.",
-      "Thermal expansion and contraction on balconies or outdoor floors.",
-      "Heavy loads or point loads concentrating stress on one tile.",
-      "Structural movement in a wall or floor, such as near a beam or a door frame.",
-      "Incorrect joint size or adhesive that was mixed or applied poorly originally.",
-    ],
-    warningSigns: [
-      "A crack running across a tile that grows over time.",
-      "Grinding or clicking sounds underfoot when you walk on the tile.",
-      "Cracks that appear in a line across several tiles, which suggests movement.",
-      "A crack near a grout line that slowly widens or lets water in.",
-    ],
+      "Cracked tiles can have different causes. Assess the tile, substrate and possible movement before choosing work.",
+    whatItMeans: ["A crack may be superficial or involve more of the tile. Appearance alone does not determine the cause or the condition beneath it.","Damage may involve impact, movement, installation conditions or moisture. Suspected structural damage requires appropriate professional assessment and any applicable approvals."],
+    commonCauses: ["Point loads, impact or other stress may be relevant.","A crack across tiles may relate to movement, but requires assessment.","Substrate condition and installation details may need investigation.","Temperature and exposure can contribute depending on the site.","Moisture can have several sources and may require investigation.","Suspected structural movement or damage requires appropriate professional assessment and applicable approvals."],
+    warningSigns: ["A visible hairline or wider crack across a tile.","Cracks across adjacent tiles or changing joints.","A loose tile or sharp edge; avoid unsafe areas.","Nearby dampness, staining or changes to the substrate."],
     solutions: [
       {
-        title: "Diagnose the cause first",
+        title: "Investigate the crack",
         description:
-          "We identify whether the crack is from a hollow bed, settlement or surface stress. Treating the symptom without the cause simply leads to a repeat crack.",
+          "Discuss the pattern, site conditions and possible causes; further investigation may be needed.",
       },
       {
-        title: "Repair or replace the tile",
+        title: "Consider surface treatment",
         description:
-          "A fine surface crack can sometimes be reset and sealed, but a crack that is structural usually needs the tile replaced.",
+          "A cosmetic treatment may be suitable in some cases after assessment; discuss appearance and limitations.",
       },
       {
-        title: "Rebedding a hollow tile",
+        title: "Consider replacement",
         description:
-          "Where the tile is hollow underneath, the tile is removed, the bed re-prepared with fresh adhesive, and the tile reset.",
+          "If proposed, confirm removal, matching, substrate preparation and damage risk.",
       },
       {
-        title: "Regrout and seal",
+        title: "Escalate structural concerns",
         description:
-          "The affected joints are regrouted and sealed so moisture cannot enter through the crack and cause further damage.",
+          "Suspected structural movement or damage needs appropriate professional assessment and approvals.",
       },
     ],
-    whenToCall: [
-      "The crack keeps widening or new cracks keep appearing.",
-      "The tile also sounds hollow or moves slightly underfoot.",
-      "The crack is in a wet area and water is getting into it.",
-      "You notice a line of cracks that could indicate structural movement.",
-    ],
+    whenToCall: ["The tile is cracked, chipped, loose or changing.","Sharp edges or movement make the area unsafe.","Nearby tiles, joints or the substrate show changes.","Moisture or suspected structural damage needs assessment."],
     relatedServiceNote:
-      "Cracked tile repair is handled by our tiling team. Where the crack relates to movement in the building, we advise you on the right next step.",
-    processTitle: "How We Approach a Cracked Tile",
+      "Discuss tile repair, replacement and any specialist work as separate possible scopes; confirm availability, materials and charges in a written quotation.",
+    processTitle: "Assessing tile damage",
     processIntro:
-      "Cracked tiles need a cause diagnosis before a repair so the fix lasts. Here is the approach we take.",
+      "The work depends on the assessment and selected materials; agree the proposed scope in the written quotation.",
     processSteps: [
       {
-        title: "Inspect the crack",
+        title: "Observe the pattern",
         description:
-          "We examine whether the crack is confined to the tile or a sign of movement in the bed or structure.",
+          "Assess the tile, adjacent joints and changes without assuming the cause from sound or appearance.",
       },
       {
-        title: "Check the bedding",
+        title: "Assess the substrate",
         description:
-          "We tap the tile to check for hollowness and assess the condition of the adhesive and screed beneath.",
+          "Discuss whether further investigation, safe access or specialist assessment is needed.",
       },
       {
-        title: "Repair or replace",
+        title: "Agree the proposed repair",
         description:
-          "Depending on the cause, we reset the bed or replace the tile, then grout the joints to match.",
+          "Confirm treatment or replacement, materials, possible damage and charges in writing.",
       },
       {
-        title: "Monitor and finish",
+        title: "Confirm follow-up",
         description:
-          "The repaired area is cleaned and checked, and we advise you on anything to watch for in future.",
+          "Discuss curing, finish, limitations and any further monitoring; no permanent result is guaranteed.",
       },
     ],
     propertyTypesIntro:
-      "Cracked tile repair applies to every property type, with larger or more complex cases on bigger floors and outdoor areas.",
+      "Discuss safe access and any building-management requirements; availability in Kuala Lumpur and Selangor is case by case.",
     faqs: [
       {
         question: "Can a hairline crack be filled instead of replacing the tile?",
         answer:
-          "Sometimes a purely cosmetic crack can be filled and sealed. If the crack is structural or the tile is hollow, the tile needs to be replaced. We check before deciding.",
+          "A surface treatment may be possible after assessment, but suitability depends on the crack, tile and substrate. Confirm the work and limitations in writing.",
       },
       {
         question: "Will a cracked tile eventually break?",
         answer:
-          "Often yes. A crack can widen under load and admit moisture, which accelerates hollowness. It is usually best to address it before the tile fails completely.",
+          "A crack may change or remain stable; it is not possible to predict failure from appearance alone. Arrange an assessment if the condition changes or the area is unsafe.",
       },
       {
         question: "Why do several tiles crack in a line?",
         answer:
-          "A line of cracks suggests movement in the floor or wall beneath rather than individual tile faults. This should be assessed to rule out a structural issue.",
+          "A line of cracks may have several causes, including movement. Suspected structural damage requires assessment by an appropriate professional.",
       },
       {
         question: "Do cracked balcony tiles need urgent attention?",
         answer:
-          "Yes — outdoor tiles are exposed to weather, and a crack lets water through to the finish below. It is wise to fix it before the bed deteriorates.",
+          "Outdoor exposure may be relevant, but a crack alone does not establish a leak or its urgency. Avoid unsafe areas and arrange appropriate assessment.",
       },
       {
         question: "How much of the tile is removed for a repaired crack?",
         answer:
-          "For a replacement, the single tile is cut out. For a filled surface crack, only a small amount of the surface is worked on, so the tile remains in place.",
+          "Removal depends on the assessed tile, substrate and chosen method. Confirm the extent, potential damage, reinstatement and charges in the written quotation.",
       },
     ],
     relatedProblems: [
@@ -279,114 +241,95 @@ export const tilingProblems: ProblemDetail[] = [
   },
   {
     ...tilingBase,
+    areasNote: "Tile service enquiries in Kuala Lumpur and Selangor are assessed case by case; confirm location and availability.",
     slug: "loose-tile-repair",
     name: "Loose Tile Repair",
     title: "Renovix Home Services | Loose Tile Repair in KL & Selangor",
     metaDescription:
-      "Loose or lifting tiles repaired and re-secured in Kuala Lumpur & Selangor. Learn the causes of loose tiles, warning signs, solutions and when to call a tiling professional.",
+      "Loose or lifting tile assessment in Kuala Lumpur and Selangor: discuss movement, possible causes and repair options.",
     h1: "Loose Tile Repair",
     subtitle:
-      "A loose tile can shift, crack and let water through. Renovix lifts it, re-beds it and secures it back to a firm, level surface.",
-    whatItMeans: [
-      "A loose tile is one that has lost its grip on the adhesive bed beneath it. It may move slightly when you step on it, feel springy, or be noticeably raised at one corner. Loose tiles often give a hollow or tapping sound when knocked, and if left they can crack, lift completely, or let water reach the surface and structure below.",
-      "Loose tiles are one of the most common tiling failures in Malaysian homes and are usually the result of poor adhesion, an uneven bed, movement in the base, or trapped moisture. A single loose tile is a warning, but when several loosen together it often points to a bedding or waterproofing problem that needs to be addressed before retiling the area.",
-    ],
-    commonCauses: [
-      "Insufficient adhesive coverage when the tile was originally laid.",
-      "An uneven or dusty bed that never bonded properly to the tile.",
-      "Movement or settling of the screed and floor beneath.",
-      "Moisture trapped under the tile, often from a nearby leak or poor waterproofing.",
-      "Thermal movement on balconies and outdoor floors where tiles expand and contract.",
-      "Tiles laid with too large a gap or without proper joint allowance.",
-    ],
-    warningSigns: [
-      "A tile that moves or feels springy when you press on it.",
-      "A hollow or tapping sound when you knock on the tile.",
-      "A raised corner or edge that catches your foot or collects dust.",
-      "Grout cracking around a tile that was once firm.",
-    ],
+      "A loose or raised tile may be a trip or sharp-edge hazard. Keep clear and arrange an assessment before choosing a repair.",
+    whatItMeans: ["A loose tile may move or lift, but the cause cannot be confirmed from appearance or sound alone.","Movement, installation conditions or moisture may be relevant. Further investigation may be needed, especially where several tiles are affected."],
+    commonCauses: ["Impact, wear or loading may affect a tile.","Movement of the substrate or floor may be relevant.","Installation conditions or product compatibility may need assessment.","Temperature and exposure may contribute depending on the site.","Moisture can have several sources and may require investigation.","Suspected structural movement or damage requires appropriate professional assessment and applicable approvals."],
+    warningSigns: ["A tile that moves or lifts underfoot; keep clear of unsafe areas.","Raised edges or broken pieces that may cause trips or cuts.","Changing joints or cracks around the tile.","Dampness or staining near the affected area."],
     solutions: [
       {
-        title: "Re-bedding a loose tile",
+        title: "Assess the tile",
         description:
-          "The tile is lifted, the old adhesive cleaned away, and the bed re-prepared with fresh adhesive before the tile is reset securely.",
+          "Assess damage, substrate, possible causes and safe access; further investigation may be needed.",
       },
       {
-        title: "Addressing the underlying bed",
+        title: "Discuss repair or replacement",
         description:
-          "If the base is uneven or poorly bonded, we repair the screed or bed first so the re-set tile sits on a sound surface.",
+          "A local repair may be possible after assessment; confirm removal, protection and risk of damage.",
       },
       {
-        title: "Checking for moisture",
+        title: "Consider matching",
         description:
-          "Where moisture is the cause, we identify the source and coordinate with waterproofing so the tile does not loosen again.",
+          "Replacement availability, shade, size and finish vary; an exact match is not guaranteed.",
       },
       {
-        title: "Regrouting the joints",
+        title: "Confirm related work",
         description:
-          "Once the tile is reset, the surrounding grout is renewed so the tile is sealed and stable.",
+          "Discuss preparation, joints, disposal, curing and any moisture or structural assessment in the quotation.",
       },
     ],
-    whenToCall: [
-      "More than one tile is loose, which can indicate a wider bedding issue.",
-      "The tile is also cracked or lifting at the edge.",
-      "The loose tile is in a wet area such as a bathroom or balcony.",
-      "The floor feels hollow across a larger area, suggesting a failing bed.",
-    ],
+    whenToCall: ["A tile moves, lifts or creates a trip hazard.","Several tiles or joints are changing.","Cracking or sharp edges are present.","Moisture or seepage needs investigation."],
     relatedServiceNote:
-      "Loose tile repair is a tiling job. Where trapped moisture is the cause, we coordinate with our waterproofing team.",
-    processTitle: "How We Re-Secure a Loose Tile",
+      "Discuss tile repair, replacement and any specialist work as separate possible scopes; confirm availability, materials and charges in a written quotation.",
+    processTitle: "Assessing tile damage",
     processIntro:
-      "Re-securing a loose tile is about a sound bed, not just fresh adhesive. This is the process we follow.",
+      "The work depends on the assessment and selected materials; agree the proposed scope in the written quotation.",
     processSteps: [
       {
-        title: "Locate and inspect the tile",
+        title: "Assess safely",
         description:
-          "We find every loose tile and check the extent of the hollowness and any surrounding damage.",
+          "Observe the affected tile, surrounding area and possible causes. Sound alone does not prove failure.",
       },
       {
-        title: "Lift and clean the bed",
+        title: "Agree the work",
         description:
-          "The tile is lifted, the old adhesive scraped away, and the base prepared for a good bond.",
+          "Confirm scope, safe access, removal, protection and potential damage to adjacent finishes.",
       },
       {
-        title: "Re-bed and level",
+        title: "Confirm materials",
         description:
-          "Fresh adhesive is applied and the tile is set back flush with the surrounding surface.",
+          "Discuss replacement supply, compatibility, matching limitations and any substrate preparation.",
       },
       {
-        title: "Grout and seal",
+        title: "Finish and follow up",
         description:
-          "The joints are regrouted and the area cleaned so the repair is neat and watertight.",
+          "Confirm joint treatment, curing, cleaning, disposal and charges; no permanent result is guaranteed.",
       },
     ],
     propertyTypesIntro:
-      "Loose tile repair applies to all property types. Larger or repeated cases are common on older terraced homes and weather-exposed balconies.",
+      "Discuss safe access and any building-management requirements; availability in Kuala Lumpur and Selangor is case by case.",
     faqs: [
       {
         question: "Can a loose tile be re-glued without removing it?",
         answer:
-          "No — to fix a loose tile properly it must be lifted and the bed re-prepared. Injecting adhesive seldom gives a reliable bond and can leave the tile sitting proud.",
+          "Repair methods depend on assessment of the tile, substrate and installation. Discuss removal, injection where appropriate, limitations and costs with a qualified tiling professional.",
       },
       {
         question: "Why do tiles loosen years after they were installed?",
         answer:
-          "Loose tiles usually fail because the adhesive never fully bonded, or because movement or moisture built up over time. The original installation and the conditions beneath matter more than age.",
+          "Movement, installation conditions, moisture or other factors may be relevant. An assessment is needed; age alone does not identify the cause.",
       },
       {
         question: "Is a loose tile a sign of a bigger problem?",
         answer:
-          "Sometimes. If only one tile is loose it is often an isolated fault. If several are loose or the floor is hollow over a wide area, a bedding or waterproofing problem is likely.",
+          "Possibly, but the number of loose tiles alone does not diagnose the underlying issue. Assess nearby conditions and investigate further where needed.",
       },
       {
         question: "Can a loose tile cause water damage?",
         answer:
-          "Yes. A loose tile lets water slip through the joints and reach the base, which can damage the screed and the surface below, especially in wet areas.",
+          "Moisture can have several sources; a loose tile alone does not prove water damage or a waterproofing failure. Arrange investigation if dampness or seepage is present.",
       },
       {
         question: "Will the repair be visible?",
         answer:
-          "We match the tile and grout as closely as possible. Lifted and re-set tiles typically sit flat against the surrounding surface, so the repair is discreet.",
+          "Appearance depends on the tile, joint and materials. Exact matching or an invisible finish may not be possible; confirm alternatives and costs in the quotation.",
       },
     ],
     relatedProblems: [
@@ -398,6 +341,7 @@ export const tilingProblems: ProblemDetail[] = [
   },
   {
     ...tilingBase,
+    areasNote: "Tile service enquiries in Kuala Lumpur and Selangor are assessed case by case; confirm location and availability.",
     slug: "hollow-tile-problems",
     name: "Hollow Tile Problems",
     title: "Renovix Home Services | Hollow Tile Problems in KL & Selangor",
@@ -410,14 +354,7 @@ export const tilingProblems: ProblemDetail[] = [
       "A tile may sound hollow or drum-like when tapped, but sound alone cannot identify its cause or confirm bond quality. Tile construction, substrate and installation can affect the sound; an assessment may be needed.",
       "A change in sound is not proof that a tile will lift or crack. Loose, raised or cracked tiles can create sharp edges or a trip hazard; keep clear and arrange assessment. In wet areas, report moisture or seepage so the complete assembly can be investigated rather than assuming the sound identifies the source.",
     ],
-    commonCauses: [
-      "Adhesive applied with insufficient coverage, leaving un-bonded areas under the tile.",
-      "A dusty, uneven or too-soft bed that the tile could not grip.",
-      "Tiles laid on a bed that had not fully cured or was too wet.",
-      "Movement in the screed or structure separating the tile from its base.",
-      "Moisture getting under the tile and weakening the adhesive over time.",
-      "Expansion and contraction lifting the tile slightly off its bed.",
-    ],
+    commonCauses: ["Impact, wear or loading may affect a tile.","Movement of the substrate or floor may be relevant.","Installation conditions or product compatibility may need assessment.","Temperature and exposure may contribute depending on the site.","Moisture can have several sources and may require investigation.","Suspected structural movement or damage requires appropriate professional assessment and applicable approvals."],
     warningSigns: [
       "A hollow or drumming sound when you tap the tile with a light object.",
       "The tile sounds hollow across its centre rather than at the edge.",
@@ -453,8 +390,8 @@ export const tilingProblems: ProblemDetail[] = [
       "You notice dampness or seepage near hollow tiles.",
     ],
     relatedServiceNote:
-      "Describe the damage and any moisture when requesting an assessment. Confirm the scope and specialist availability before agreeing to work.",
-    processTitle: "How We Fix Hollow Tiles",
+      "Describe the damage and any moisture when requesting an assessment. Confirm the proposed scope, specialist availability, materials and charges in a written quotation.",
+    processTitle: "Assessing hollow-sounding tiles",
     processIntro:
       "The appropriate response depends on the assessment. Discuss the findings and proposed scope before any tiles are removed.",
     processSteps: [
@@ -480,7 +417,7 @@ export const tilingProblems: ProblemDetail[] = [
       },
     ],
     propertyTypesIntro:
-      "Hollow tiles can occur in any property type. They are often found in older apartments and homes where tiling spans several years of use.",
+      "Discuss safe access and any building-management requirements; availability in Kuala Lumpur and Selangor is case by case.",
     faqs: [
       {
         question: "How do I check for hollow tiles at home?",
@@ -517,114 +454,95 @@ export const tilingProblems: ProblemDetail[] = [
   },
   {
     ...tilingBase,
+    areasNote: "Tile service enquiries in Kuala Lumpur and Selangor are assessed case by case; confirm location and availability.",
     slug: "uneven-tiles",
     name: "Uneven Tiles",
     title: "Renovix Home Services | Uneven Tile Floors in KL & Selangor",
     metaDescription:
-      "Uneven tiles, lippage and sloping floors fixed in Kuala Lumpur & Selangor. Learn the causes of uneven tiling, warning signs, levelling solutions and when to call a tiling professional.",
+      "Uneven tiles in Kuala Lumpur and Selangor: discuss raised edges, floor falls, possible causes and assessed repair options.",
     h1: "Uneven Tiles",
     subtitle:
-      "Tiles at different heights create tripping hazards and let dirt and water collect. Renovix levels uneven floors and corrects lippage.",
-    whatItMeans: [
-      "Uneven tiles describes a floor or wall surface where individual tiles sit at different heights — a condition often called lippage. The difference may be small, but over a large floor it becomes obvious, creating a lip that catches the foot, pockets where dirt and water collect, and a finish that looks unfinished.",
-      "Uneven floors are more than a cosmetic concern. They can be a tripping hazard, make furniture wobble, and prevent water from draining correctly in bathrooms. They often result from a poorly leveled screed, tiles laid without proper leveling systems, or movement in the base after installation. In Kuala Lumpur homes, uneven floors are common in older properties and in renovations where tiling was rushed.",
-    ],
-    commonCauses: [
-      "A screed or floor base that was not leveled before tiling.",
-      "Inconsistent tile thickness or warped tiles used in the same area.",
-      "Tiles laid without leveling clips or spacers to keep them flush.",
-      "Adhesive applied at uneven thickness across the floor.",
-      "Settlement or movement in the base after the tiles were laid.",
-      "Rushing the installation to avoid cutting or to save time.",
-    ],
-    warningSigns: [
-      "A visible lip or step between adjoining tiles.",
-      "Walking over the floor reveals a raised edge or a slight pivot underfoot.",
-      "Dust, crumbs or water pooling in the joints between tiles.",
-      "Furniture rocking or wobbling on what should be a flat floor.",
-    ],
+      "Raised tile edges can cause trips. Assess the surface and any intended drainage fall before choosing work.",
+    whatItMeans: ["Lippage is a height difference between adjacent tile edges. Its significance depends on the tile, layout, measured conditions and applicable requirements.","A floor may also have an intended slope toward a drain. Lippage and drainage fall are different; do not assume that a wet-area floor should be completely level."],
+    commonCauses: ["Tile dimensions, shape or layout may contribute.","The substrate and preparation may need assessment.","Adhesive and installation conditions may be relevant.","Movement or changes after installation may be involved.","Existing floor falls and drain positions require consideration.","Suspected structural movement requires appropriate professional assessment and applicable approvals."],
+    warningSigns: ["A raised edge or height difference between adjacent tiles.","A change in the surface or nearby joints.","A possible trip hazard; keep clear of unsafe areas.","Water collecting where drainage performance is a concern."],
     solutions: [
       {
-        title: "Level and screed before retiling",
+        title: "Assess the surface",
         description:
-          "Where the floor is genuinely uneven, we level and screed the base before laying new tiles so the surface is flat.",
+          "Measure the affected area and consider tile characteristics, existing falls, drainage and access.",
       },
       {
-        title: "Re-set individual uneven tiles",
+        title: "Discuss local options",
         description:
-          "Where only one or a few tiles sit proud, we lift, re-bed and reset them flush with the surrounding floor.",
+          "Depending on the assessment, a local repair or replacement may be considered; confirm removal risks and matching.",
       },
       {
-        title: "Correct lippage during installation",
+        title: "Discuss broader work",
         description:
-          "For new tiling, we use leveling systems and consistent bedding to keep every tile at the same height.",
+          "Where appropriate, discuss preparation or retiling, intended drainage fall, materials and specialist requirements.",
       },
       {
-        title: "Grout and finish the joints",
+        title: "Confirm limitations",
         description:
-          "Once the surface is level, joints are grouted cleanly so the floor reads as one flat, finished surface.",
+          "Agree the scope, tolerances or acceptance criteria, finish and charges in a written quotation.",
       },
     ],
-    whenToCall: [
-      "The uneven area creates a tripping hazard or a noticeable step.",
-      "Water is pooling on a bathroom or balcony floor instead of draining.",
-      "Several tiles are affected and the floor appears to slope or hollow.",
-      "You are planning new tiling and want to avoid the problem from the start.",
-    ],
+    whenToCall: ["A raised edge creates a trip risk.","The surface or joints are changing.","Water collects where drainage is expected.","Proposed works affect a drain or suspected structural issue."],
     relatedServiceNote:
-      "Uneven floors are a tiling and preparation issue. We also coordinate with flooring and general renovation where the whole surface needs redoing.",
-    processTitle: "How We Level Uneven Tiles",
+      "Discuss tile repair, replacement and any specialist work as separate possible scopes; confirm availability, materials and charges in a written quotation.",
+    processTitle: "Assessing uneven tiles",
     processIntro:
-      "Correcting an uneven floor depends on whether tiles are already laid or you are preparing for new tiling. This is the approach.",
+      "The response depends on the measurements, intended fall, site conditions and agreed quotation.",
     processSteps: [
       {
-        title: "Measure the level",
+        title: "Assess safely",
         description:
-          "We check the floor across the area to identify where the surface varies and whether the screed is the cause.",
+          "Observe the affected surface and keep clear of unsafe edges.",
       },
       {
-        title: "Decide between re-setting and retiling",
+        title: "Measure and investigate",
         description:
-          "Depending on the extent, we either re-set the affected tiles or recommend a full level and retile for a clean result.",
+          "Discuss measurements, tile characteristics, falls, drainage and any further investigation.",
       },
       {
-        title: "Level the base",
+        title: "Agree options",
         description:
-          "Where retiling is needed, we apply a leveling screed so the new tiles sit on a truly flat surface.",
+          "Confirm whether local or broader work is proposed, including access, risk to nearby finishes and matching.",
       },
       {
-        title: "Lay and finish flush",
+        title: "Confirm finish",
         description:
-          "New tiles are laid and finished with consistent joints and grout, so the whole floor is level.",
+          "Agree materials, drainage requirements, curing, acceptance criteria and charges before work.",
       },
     ],
     propertyTypesIntro:
-      "Uneven tiles can affect any property type, from single tiles in a bathroom to a full ground floor in a large home.",
+      "Discuss safe access and any building-management requirements; availability in Kuala Lumpur and Selangor is case by case.",
     faqs: [
       {
         question: "What is tile lippage?",
         answer:
-          "Lippage is the difference in height between two adjoining tiles, creating a raised edge or lip. It is usually caused by uneven bedding or tiles of differing thickness.",
+          "Lippage is a height difference between adjacent tile edges. Significance depends on the tile and applicable requirements; it does not by itself identify the cause.",
       },
       {
         question: "Can uneven tiles be fixed without removing them?",
         answer:
-          "If the difference is small and the tile is sound, you can sometimes grind the edge and re-grout. For a real lip or a hollow tile, the tile usually needs to be re-set or replaced.",
+          "Options depend on the tile, substrate, edge and finish. Grinding can damage finishes and may not be suitable; ask a qualified professional to assess options before any work.",
       },
       {
         question: "Is an uneven floor dangerous?",
         answer:
-          "It can be. A raised lip is a tripping hazard, and in bathrooms uneven floors stop water draining correctly, which can lead to stains and slippage.",
+          "A raised edge can create a trip hazard. Keep clear of unsafe areas; assess drainage separately where water collects.",
       },
       {
         question: "How much does it cost to level a floor before tiling?",
         answer:
-          "The cost depends on the size of the area and how much leveling compound is needed. We provide a quotation after inspecting the surface and the scope of the correction.",
+          "Cost depends on access, measured conditions, preparation, materials and scope. Request a written quotation; no fixed price is implied.",
       },
       {
         question: "Will leveling clips stop uneven tiles?",
         answer:
-          "Yes, leveling clips and a consistent bed are the standard way to prevent lippage. They hold adjoining tiles flush while the adhesive cures.",
+          "Levelling clips can assist installation but do not ensure a particular result. Tile shape, substrate, layout, workmanship and product requirements also matter.",
       },
     ],
     relatedProblems: [
@@ -636,85 +554,66 @@ export const tilingProblems: ProblemDetail[] = [
   },
   {
     ...tilingBase,
+    areasNote: "Tile service enquiries in Kuala Lumpur and Selangor are assessed case by case; confirm location and availability.",
     slug: "tile-grout-problems",
     name: "Tile Grout Problems",
     title: "Renovix Home Services | Tile Grout Problems in KL & Selangor",
     metaDescription:
-      "Crumbling, stained or missing tile grout fixed in Kuala Lumpur & Selangor. Learn the causes of grout problems, warning signs, regrouting solutions and when to call a tiler.",
+      "Tile grout concerns in Kuala Lumpur and Selangor: discuss visible damage, possible moisture sources and a quotation for assessed work.",
     h1: "Tile Grout Problems",
     subtitle:
-      "Grout holds tiles together and keeps water out. When it wears or crumbles, Renovix regrouts so your tiles stay secure and sealed.",
-    whatItMeans: [
-      "Tile grout is the material that fills the joints between tiles. It does more than make the surface look tidy — it locks the tiles together, spreads load and, critically, stops water and dirt reaching the adhesive bubble and base below. When grout wears, cracks, crumbles or stains, the joints lose their protective function.",
-      "Grout problems are some of the most common tiling issues in Malaysian homes and commercial spaces. In wet areas, worn grout lets moisture soak through to the screed, which can cause hollow tiles, mould and even seepage into the room below. In high-traffic areas, grout wears away and leaves the tiles with no lateral support, so they start to loosen.",
-    ],
-    commonCauses: [
-      "Age and wear in high-traffic areas where grout is walked over repeatedly.",
-      "Incorrectly mixed grout that was too wet, too dry or not fully sealed.",
-      "Expansion and contraction of tiles squeezing the grout over time.",
-      "Moisture and cleaning chemicals breaking the grout down.",
-      "Grout joints that were too wide or too narrow for the tile size.",
-      "Missing or worn sealant that allowed water and dirt into the joints.",
-    ],
-    warningSigns: [
-      "Grout that is powdery, crumbly or flaking out of the joints.",
-      "Dark staining or mould in the grout that will not clean off.",
-      "Cracks running along the grout lines between tiles.",
-      "Loose or hollow tiles appearing next to a failing grout line.",
-    ],
+      "Cracked, loose or stained grout can have several causes. Assess the joints, tiles and possible moisture sources before selecting work.",
+    whatItMeans: ["Grout fills joints between tiles; product properties and joint design vary. Grout and tiles alone do not form a waterproofing system.","Changes to joints or nearby tiles warrant assessment. Staining or a hollow sound alone does not establish the cause, tile failure or the condition of waterproofing."],
+    commonCauses: ["Wear and cleaning exposure may affect joint material.","Product selection, mixing or installation conditions may be relevant.","Movement of tiles or the substrate may affect joints.","Moisture may have more than one source.","Joint design and product compatibility may need review.","Further investigation can be needed before a cause is identified."],
+    warningSigns: ["Missing, cracked or crumbling joint material.","Visible staining or suspected mould.","Changes in joints or nearby tiles.","Dampness or stains near the affected area."],
     solutions: [
       {
         title: "Regrouting the affected area",
         description:
-          "Old, failing grout is scraped out and replaced with fresh grout matched to the existing colour.",
+          "Discuss whether regrouting is suitable after assessing the joints, tiles and source.",
       },
       {
         title: "Sealing the grout",
         description:
-          "After regrouting, we apply a sealer to protect the joints from water and staining — especially important in bathrooms and kitchens.",
+          "Ask whether a sealer is appropriate for the selected product; it is not a waterproofing system.",
       },
       {
         title: "Repairing individual joints",
         description:
-          "Where only a few joints have failed, we spot-repair them rather than redoing the whole surface.",
+          "Discuss local repair or replacement, matching, scope and any limitations.",
       },
       {
         title: "Addressing the cause",
         description:
-          "If grout keeps failing, we check the joint width, the tile edges and any underlying movement, and advise on a lasting fix.",
+          "Investigate possible moisture or movement before selecting treatment; further specialist assessment may be needed.",
       },
     ],
-    whenToCall: [
-      "Grout is crumbling and leaving the tiles unsupported.",
-      "Mould will not come off the grout in a wet area.",
-      "Water is seeping through the joints into the floor below.",
-      "The grout is failing alongside hollow or loose tiles.",
-    ],
+    whenToCall: ["Joint material is missing, cracked or changing.","There is persistent damp, staining or suspected mould.","Tiles are loose, damaged or changing.","There is concern about water below or near electrical equipment; avoid unsafe areas and seek appropriate help."],
     relatedServiceNote:
-      "Grout repair is part of our tiling service. Where moisture is involved, we coordinate with waterproofing to protect the surface beneath.",
+      "Discuss regrouting, tile repair or waterproofing as separate possible scopes; confirm availability, assessment and charges in a written quotation.",
     processTitle: "How We Regrout Tiles",
     processIntro:
-      "A clean regrout restores a sealed, stable surface. Here is the sequence we follow.",
+      "The work depends on the condition and selected products; confirm the proposed scope in a written quotation.",
     processSteps: [
       {
         title: "Assess the joints",
         description:
-          "We check the condition of the grout, the width and depth of the joints, and whether any tiles are loose beneath.",
+          "Assess visible joints, tiles and possible moisture sources; further investigation may be needed.",
       },
       {
         title: "Remove the old grout",
         description:
-          "Worn or failing grout is carefully scraped out without damaging the tile edges.",
+          "Confirm proposed removal, protection, disposal and risk of damage.",
       },
       {
         title: "Apply fresh grout",
         description:
-          "New grout is mixed and pressed into the joints, then wiped clean for a neat finish.",
+          "If agreed, use materials compatible with the assessed joint and follow product instructions.",
       },
       {
         title: "Seal and clean",
         description:
-          "The grout is sealed to protect against moisture, and the surface is cleaned and polished.",
+          "Confirm finishing, any sealer, curing, cleaning and charges in the written quotation.",
       },
     ],
     propertyTypesIntro:
@@ -723,27 +622,27 @@ export const tilingProblems: ProblemDetail[] = [
       {
         question: "Why does grout crumble and fall out?",
         answer:
-          "Grout crumbles when it was mixed too wet or dry, when the joint width is wrong, or when moisture and wear have broken it down over time.",
+          "Wear, product selection, installation, moisture or movement may contribute. Arrange an assessment before determining the cause.",
       },
       {
         question: "Can old grout be cleaned instead of replaced?",
         answer:
-          "Surface staining can sometimes be cleaned, but grout that is crumbling, cracked or deeply stained usually needs to be removed and replaced for a lasting fix.",
+          "Cleaning or replacement may be considered depending on the material, condition and cause. Discuss safe treatment and a written scope.",
       },
       {
         question: "How long does a regrout last?",
         answer:
-          "With correct mixing, sealing and reasonable care, a regrout typically lasts for many years. Sealing the joints greatly extends its life.",
+          "Performance varies with product, use, substrate and exposure. No particular lifespan or permanent result is guaranteed.",
       },
       {
         question: "Should grout be replaced before waterproofing a bathroom?",
         answer:
-          "Yes — sound, well-sealed grout is part of a watertight surface. If grout is failing, we recommend regrouting and sealing before or as part of waterproofing work.",
+          "The sequence depends on the assessed system and proposed waterproofing work. Tiles and grout alone are not a waterproofing system; confirm preparation, reinstatement and charges in writing.",
       },
       {
         question: "Is it worth sealing grout after regrouting?",
         answer:
-          "Yes. Sealing makes the grout much more resistant to water, dirt and staining, which is particularly worthwhile in bathrooms, kitchens and balconies.",
+          "A sealer may be suitable for some products and conditions. Check manufacturer instructions and confirm whether it is needed and included; sealer alone does not resolve an underlying leak.",
       },
     ],
     relatedProblems: [
@@ -755,114 +654,95 @@ export const tilingProblems: ProblemDetail[] = [
   },
   {
     ...tilingBase,
+    areasNote: "Tile service enquiries in Kuala Lumpur and Selangor are assessed case by case; confirm location and availability.",
     slug: "bathroom-tile-problems",
     name: "Bathroom Tile Problems",
     title: "Renovix Home Services | Bathroom Tile Problems in KL & Selangor",
     metaDescription:
-      "Bathroom tile problems in Kuala Lumpur & Selangor — cracked, loose, hollow or water-damaged bathroom tiles repaired. Learn the causes, warning signs, solutions and when to call a tiler.",
+      "Bathroom tile concerns in Kuala Lumpur and Selangor: discuss visible damage, possible moisture sources and a quotation for assessed work.",
     h1: "Bathroom Tile Problems",
     subtitle:
-      "Bathroom tiles face water, heat and constant use. Renovix repairs cracked, hollow and water-damaged tiles and protects the room beneath.",
-    whatItMeans: [
-      "Bathroom tiles are under more stress than anywhere else in the home. They are constantly wet, exposed to heat and humidity, and walked on barefoot daily. Over time this combination causes tiles to crack, hollow out, loosen, or let water seep through to the floor and walls below. Bathroom tile problems are therefore not just about appearance — a failing tile can quickly turn into a waterproofing problem.",
-      "A damaged bathroom tile in Kuala Lumpur is often the visible sign of a deeper issue. Poor original waterproofing, insufficient adhesive, a cracked screed or a leaking pipe behind the wall can all cause tiles to fail in a bathroom. Because the room is so wet, problems also tend to spread: a cracked tile lets water into the bed, which loosens neighbouring tiles and can eventually damage the floor below.",
-    ],
-    commonCauses: [
-      "Insufficient or failed waterproofing beneath the tiles.",
-      "A hollow tile bed that flexes underfoot and cracks.",
-      "Water seeping behind tiles through cracked grout or a missing tile.",
-      "Settlement or movement in the bathroom floor slab or screed.",
-      "Poor original installation with insufficient adhesive or leveling.",
-      "A concealed leaking pipe or fitting behind the wall or floor.",
-    ],
-    warningSigns: [
-      "Cracked, hollow or loose tiles in the shower, floor or wall.",
-      "Discoloured or soft grout, or dark staining around the tiles.",
-      "A damp or musty smell in the bathroom.",
-      "Seepage or dampness appearing on the ceiling of the room below.",
-    ],
+      "Cracked, loose or changing bathroom tiles can have different causes. Assess the tiles, substrate, drainage and possible moisture sources before selecting work.",
+    whatItMeans: ["Bathroom tile damage may involve impact, movement, installation conditions, moisture or other factors. A hollow sound alone does not prove tile failure.","Tiles and grout alone are not a waterproofing system. Visible signs cannot determine the condition of a concealed membrane; further investigation may be needed."],
+    commonCauses: ["Impact, wear or movement may affect tiles.","Substrate condition and installation details may be relevant.","Moisture may have several sources, including plumbing or drainage.","Waterproofing condition may require investigation.","Joint and product compatibility can affect the proposed work.","Suspected structural movement requires appropriate professional assessment and applicable approvals."],
+    warningSigns: ["Cracked, loose or changing tiles.","Stained or deteriorating joints.","Persistent moisture or a damp smell.","A stain or damp area on an adjacent wall or ceiling."],
     solutions: [
       {
-        title: "Repair the affected tiles",
+        title: "Assess tile repair",
         description:
-          "Cracked, hollow or loose bathroom tiles are lifted, re-bedded or replaced with matching tiles.",
+          "Discuss local repair, matching, removal risk and reinstatement after assessment.",
       },
       {
-        title: "Re-waterproof the wet area",
+        title: "Assess the wet-area system",
         description:
-          "Where the waterproof membrane has failed, we coordinate with our waterproofing team to renew it before retiling.",
+          "Discuss drainage, waterproofing condition and product compatibility; further investigation may be required.",
       },
       {
-        title: "Regrout and seal the joints",
+        title: "Discuss joint treatment",
         description:
-          "Failing grout is replaced and sealed so water cannot get through the joints into the bed.",
+          "Confirm the selected grout or sealant; neither alone is a waterproofing system.",
       },
       {
-        title: "Trace any plumbing issue",
+        title: "Investigate plumbing",
         description:
-          "If a leak is the cause, we coordinate with plumbing to repair the pipe or fitting before the tiles are redone.",
+          "Discuss investigation and qualified plumbing work if indicated; confirm scope and availability.",
       },
     ],
-    whenToCall: [
-      "Bathroom tiles are cracking, hollowing or loosening in a wet area.",
-      "You notice dampness or staining on the ceiling below the bathroom.",
-      "Water is pooling or draining slowly on the bathroom floor.",
-      "The grout is stained, mouldy or failing and water is getting through.",
-    ],
+    whenToCall: ["Tiles are cracked, loose or changing.","Dampness or staining appears on a nearby wall or ceiling.","Water pools or drainage changes.","Suspected mould or joint damage persists."],
     relatedServiceNote:
-      "Bathroom tile work is a tiling job that often needs waterproofing and plumbing coordination. Renovix can handle all three through one team.",
-    processTitle: "How We Approach Bathroom Tile Problems",
+      "Discuss tiling, waterproofing and plumbing as potentially separate scopes. Confirm availability, responsibility, testing, reinstatement and charges in a written quotation.",
+    processTitle: "Assessing bathroom tile concerns",
     processIntro:
-      "Bathroom tile repairs need to consider the wet environment, not just the tile itself. This is how we work.",
+      "The approach depends on the findings and selected system; confirm the proposed work in a written quotation.",
     processSteps: [
       {
-        title: "Assess the bathroom",
+        title: "Assess safely",
         description:
-          "We inspect the tiles, grout, floor slope and moisture to understand the scope and any hidden cause.",
+          "Assess visible tiles, joints, drainage and possible moisture sources; further investigation may be needed.",
       },
       {
-        title: "Check waterproofing and plumbing",
+        title: "Discuss related systems",
         description:
-          "We look for signs of a failed membrane or a concealed leak before deciding on the repair approach.",
+          "Consider relevant waterproofing, plumbing and management requirements before selecting work.",
       },
       {
-        title: "Repair or replace the tiles",
+        title: "Agree the scope",
         description:
-          "Damaged tiles are re-bedded or replaced, with regrouting and sealing to make the surface watertight.",
+          "Confirm product supply, removal, protection, risk of damage and any related work or charges.",
       },
       {
-        title: "Coordinate related work",
+        title: "Work and follow up",
         description:
-          "Where waterproofing or plumbing is involved, we sequence the work so the bathroom is finished correctly.",
+          "Carry out agreed work; discuss curing, testing where appropriate and reinstatement.",
       },
     ],
     propertyTypesIntro:
-      "Bathroom tile problems affect every property type. They are especially relevant in condos and apartments where a leak can affect neighbours below.",
+      "Discuss safe access and any building-management requirements; availability in Kuala Lumpur and Selangor is case by case.",
     faqs: [
       {
         question: "Why do bathroom tiles fail so often?",
         answer:
-          "Bathrooms combine water, heat, humidity and bare feet, which is hard on tiles. Poor waterproofing, a hollow bed or a concealed leak accelerate failure.",
+          "Tile damage can have several causes, including impact, movement, installation and moisture. A professional assessment can inform the proposed work.",
       },
       {
         question: "Do bathroom tile repairs always need waterproofing?",
         answer:
-          "Not always, but if the tile failed because of moisture, re-waterproofing is usually needed to stop it recurring. We check the membrane and advise accordingly.",
+          "Not always. The selected repair depends on the tile, substrate and wet-area system; confirm any waterproofing, testing and reinstatement in the quotation.",
       },
       {
         question: "Can a bathroom tile problem affect the floor below?",
         answer:
-          "Yes. Water that gets through a cracked tile or failed grout can travel down and cause staining or damage to the ceiling below. This is why bathroom issues should be addressed promptly.",
+          "Moisture affecting a room below can have several sources. A stain alone does not identify the path; arrange an assessment and keep away from unsafe ceilings or electrical hazards.",
       },
       {
         question: "Will you remove the whole bathroom floor to repair one tile?",
         answer:
-          "No. A single damaged tile can usually be cut out and replaced. We only recommend a full retile when many tiles are failing or the wet area needs re-waterproofing.",
+          "A local repair may be possible, but access, matching and the underlying system need assessment. Confirm removal, risk of damage, replacement and charges in writing.",
       },
       {
         question: "How do I know if my bathroom needs re-waterproofing?",
         answer:
-          "Signs include water stains on the ceiling below, a damp smell, peeling paint or tiles that keep loosening. A professional can confirm the condition of the membrane.",
+          "Stains, dampness or changing tiles may warrant investigation but do not prove membrane failure. A professional may need further investigation to assess the condition and repair options.",
       },
     ],
     relatedProblems: [
@@ -874,114 +754,95 @@ export const tilingProblems: ProblemDetail[] = [
   },
   {
     ...tilingBase,
+    areasNote: "Tile service enquiries in Kuala Lumpur and Selangor are assessed case by case; confirm location and availability.",
     slug: "kitchen-tile-problems",
     name: "Kitchen Tile Problems",
     title: "Renovix Home Services | Kitchen Tile Problems in KL & Selangor",
     metaDescription:
-      "Kitchen tile problems in Kuala Lumpur & Selangor — cracked, hollow, stained or water-damaged kitchen tiles repaired. Learn causes, warning signs, solutions and when to call a tiler.",
+      "Kitchen tile concerns in Kuala Lumpur and Selangor: discuss damage, moisture, safe access and a written quotation.",
     h1: "Kitchen Tile Problems",
     subtitle:
-      "Kitchen tiles take spills, heat and heavy traffic. Renovix repairs damaged kitchen floor and wall tiles and restores a clean, durable surface.",
-    whatItMeans: [
-      "Kitchen tiles work hard. The kitchen floor and the walls around the bench face spills, splashes of oil and water, dropped utensils and the weight of heavy appliances. Over time this wears the tiles and grout, and can lead to cracked, hollow or stained tiles that are difficult to keep clean. Kitchen tile problems are common in both older homes and recently renovated ones alike.",
-      "Kitchen tiling differs from a bathroom in a few ways. There is less standing water but more impact and abrasion, and the splashback area is exposed to oil and heat as well as moisture. A cracked kitchen tile or stained grout not only looks tired, it can allow dirt to penetrate and make the surface harder to keep hygienic — which matters in a room where food is prepared.",
-    ],
-    commonCauses: [
-      "Heavy objects dropped on the kitchen floor, such as pots and pans.",
-      "Frequent spills that penetrate the grout and reach the tile bed.",
-      "Adhesive or leveling problems that leave tiles hollow or uneven.",
-      "Movement in the kitchen floor or the return of a splashback tile.",
-      "Staining from oil, food or coloured liquids that soak into the grout.",
-      "A concealed leak behind the sink or under the tiled surface.",
-    ],
-    warningSigns: [
-      "Cracked, chipped or hollow tiles on the floor or splashback.",
-      "Grout that is stained, greasy or crumbling around the bench.",
-      "A tile that lifts at the edge or sounds hollow when tapped.",
-      "Water or damp appearing around the sink or on the floor below.",
-    ],
+      "Cracked tiles, changing joints or dampness in a kitchen may have different causes. Assess the area and access before selecting work.",
+    whatItMeans: ["Kitchen floors and splashbacks can show chips, cracks, stained joints or loose tiles. Appearance alone does not establish the cause or the work needed.","Moisture near a sink or appliance can have several sources. Sound alone does not prove tile failure, and investigation may require access or specialist input."],
+    commonCauses: ["Impact or loads may affect tiles.","Staining may arise from use or cleaning exposure.","Substrate or installation conditions may be relevant.","Movement or changes around joints may contribute.","Moisture may come from plumbing, appliances or other sources.","Suspected structural damage requires appropriate professional assessment and applicable approvals."],
+    warningSigns: ["Chipped, cracked, raised or loose tiles.","Stained, missing or changing joint material.","Dampness or stains near fixtures or appliances.","Sharp edges or trip risks; keep clear of unsafe areas."],
     solutions: [
       {
-        title: "Replace damaged tiles",
+        title: "Assess tiles and joints",
         description:
-          "Cracked or broken kitchen tiles are cut out and replaced with matching tiles, including under appliances where needed.",
+          "Consider visible damage, movement, possible moisture sources and safe access.",
       },
       {
-        title: "Regrout and seal the joints",
+        title: "Discuss tile options",
         description:
-          "Stained or failing grout is replaced and sealed so the surface is easier to clean and stays hygienic.",
+          "Local repair or replacement may be possible; confirm removal risk, supply and matching limitations.",
       },
       {
-        title: "Re-bed hollow tiles",
+        title: "Discuss joint work",
         description:
-          "Hollow or loose kitchen tiles are lifted, re-bedded and reset flush on a sound base.",
+          "Joint treatment depends on the product, substrate and assessment; grout alone is not waterproofing.",
       },
       {
-        title: "Trace a leak behind the tiles",
+        title: "Investigate moisture",
         description:
-          "If the problem is moisture from the sink or plumbing, we coordinate with plumbing before touching the tile.",
+          "Where indicated, discuss plumbing or other specialist investigation, permissions and separate charges.",
       },
     ],
-    whenToCall: [
-      "Several kitchen tiles are cracking, hollowing or lifting.",
-      "Grout is badly stained or crumbling and water is getting through.",
-      "A tile under an appliance has cracked and needs to be removed.",
-      "There is dampness or a leak near the sink or under the floor.",
-    ],
+    whenToCall: ["Tiles move, lift or create a sharp-edge hazard.","Joints or nearby finishes are changing.","Dampness or suspected leakage appears near fixtures.","Appliances or cabinets may limit safe access."],
     relatedServiceNote:
-      "Kitchen tile repair is a tiling job. Where a leak is involved, we coordinate with plumbing, and with general renovation for larger kitchen upgrades.",
-    processTitle: "How We Repair Kitchen Tile Problems",
+      "Discuss tile repair, replacement and any specialist work as separate possible scopes; confirm availability, materials and charges in a written quotation.",
+    processTitle: "Assessing kitchen tile concerns",
     processIntro:
-      "Kitchen tile repairs are done carefully to work around appliances and fixtures. This is the approach.",
+      "Access, investigation and the chosen work depend on site conditions and the written quotation.",
     processSteps: [
       {
-        title: "Inspect the affected area",
+        title: "Assess safely",
         description:
-          "We assess the tiles, grout and any moisture to pin down the extent and cause of the problem.",
+          "Observe affected tiles, joints and moisture without assuming the source.",
       },
       {
-        title: "Plan around fixtures",
+        title: "Plan access",
         description:
-          "We plan the repair so it can be carried out around the sink, cabinets and appliances without unnecessary disruption.",
+          "Agree who moves or isolates appliances and fixtures; use appropriately qualified personnel where required.",
       },
       {
-        title: "Repair or replace the tiles",
+        title: "Agree proposed work",
         description:
-          "Damaged tiles are re-bedded or replaced, and the joints are regrouted and sealed.",
+          "Confirm removal, preparation, replacement supply, matching and any plumbing or specialist scope.",
       },
       {
-        title: "Clean and finish",
+        title: "Confirm reinstatement",
         description:
-          "The area is cleaned and left tidy, with the surface ready for normal kitchen use.",
+          "Discuss curing, cleaning, disposal, safe return to use and charges in the written quotation.",
       },
     ],
     propertyTypesIntro:
-      "Kitchen tile problems affect all property types. They are most common in terraced homes and apartments where kitchens see daily cooking.",
+      "Discuss safe access and any building-management requirements; availability in Kuala Lumpur and Selangor is case by case.",
     faqs: [
       {
         question: "Can a kitchen tile under an oven or cabinet be replaced?",
         answer:
-          "Yes. We can cut out and replace a tile beneath an appliance, though the appliance may need to be moved. We plan the job so it is done safely.",
+          "Access beneath an appliance or cabinet depends on its installation and safe removal. Agree responsibility, qualified personnel where required, access and reinstatement before work.",
       },
       {
         question: "Why has my kitchen grout gone dark and won't clean?",
         answer:
-          "Staining and grime soak into unsealed or porous grout. Replacing and sealing the grout is usually the most reliable way to restore a clean surface.",
+          "Staining can have several causes and does not by itself establish the condition of the joint. Discuss suitable cleaning or joint work after assessment.",
       },
       {
         question: "Are kitchen splashback tiles more likely to crack?",
         answer:
-          "Splashback tiles can crack from impact or from movement in the wall, and they are exposed to heat and oil. A cracked splashback tile should be replaced before water or grime gets in.",
+          "Impact, movement or other conditions may be relevant; appearance alone cannot determine the cause. Discuss repair options and avoid sharp edges.",
       },
       {
         question: "Do kitchen tile repairs take a long time?",
         answer:
-          "Most individual tile or grout repairs are completed within a day. Larger repairs, like a section of the floor, take a little longer depending on the scope.",
+          "Timing depends on access, investigation, materials and curing requirements. Request a project-specific schedule before work.",
       },
       {
         question: "Should I regrout or replace the whole kitchen floor?",
         answer:
-          "If only the grout or a few tiles are failing, regrouting or targeted replacement is enough. A full retile is only recommended if the bed or tiles are failing across the floor.",
+          "Either local work or wider work may be suitable depending on assessment. Discuss options, limitations, scope and costs in a written quotation.",
       },
     ],
     relatedProblems: [
@@ -993,114 +854,95 @@ export const tilingProblems: ProblemDetail[] = [
   },
   {
     ...tilingBase,
+    areasNote: "Tile service enquiries in Kuala Lumpur and Selangor are assessed case by case; confirm location and availability.",
     slug: "water-seepage-through-tiles",
     name: "Water Seepage Through Tiles",
     title: "Renovix Home Services | Tile Water Seepage in KL & Selangor",
     metaDescription:
-      "Water seeping through tiles in Kuala Lumpur & Selangor — what it means, common causes, warning signs, waterproofing solutions and when to call a professional.",
+      "Moisture near tiled areas in Kuala Lumpur and Selangor: discuss possible sources, safe assessment and the scope of a written quotation.",
     h1: "Water Seepage Through Tiles",
     subtitle:
-      "Water moving through tiles is a warning that the wet area beneath has failed. Renovix finds the source and seals it properly.",
-    whatItMeans: [
-      "Water seepage through tiles happens when moisture travels through the tile joints, cracks or a failed membrane behind the tiles and reaches the screed or the structure below. It is often noticed not in the bathroom itself, but on the ceiling of the room below, or as damp patches, mould or a rising water stain on the wall. Because the tiles themselves look fine, the problem can go unnoticed for some time.",
-      "Seepage is more than a nuisance — it can damage the concrete slab, rot timber, corrode steel reinforcement and create a health issue from mould. In condominiums it can also affect the neighbour below, which makes it important to address early. The cause is usually a failed or absent waterproofing layer, cracked grout, a hollow tile, or a concealed plumbing leak that allows water to migrate through the tiled surface.",
-    ],
-    commonCauses: [
-      "Failed or absent waterproofing membrane under the tiles.",
-      "Cracked, missing or unsealed grout letting water through the joints.",
-      "Hollow or loose tiles with a gap beneath for water to travel.",
-      "A concealed leak from a pipe or fitting behind the tiles.",
-      "The waterproofing only covering part of the wet area, e.g. not the walls.",
-      "Movement or settling in the floor creating fine cracks water can follow.",
-    ],
-    warningSigns: [
-      "A water stain or damp patch appearing on the ceiling below the wet area.",
-      "Musty smell, mould or peeling paint on a nearby wall.",
-      "Water staining or discolouration around the edges of the bathroom or balcony.",
-      "Tiles that feel cool, damp or begin to sound hollow.",
-    ],
+      "Dampness near tiles can have multiple sources. Assess the affected area, drainage and possible moisture paths before choosing a repair.",
+    whatItMeans: ["Water stains near a tiled area or in a room below do not identify where water entered. Plumbing, drainage, walls and waterproofing are among the possibilities.","Tiles and grout alone are not a waterproofing system. A hollow sound or visible stain does not establish the condition of concealed work; further investigation may be needed."],
+    commonCauses: ["Rainwater, plumbing or drainage may contribute depending on the site.","Junctions, penetrations and adjoining surfaces may require assessment.","The existing waterproofing system and substrate may need investigation.","Movement or damage may be relevant and requires assessment.","Condensation or other sources may also need consideration.","Suspected structural damage requires appropriate professional assessment and applicable approvals."],
+    warningSigns: ["Dampness or a stain below or beside the tiled area.","Persistent moisture or a damp smell.","Changes in tiles or joint material.","Staining or damage on an adjacent wall or ceiling."],
     solutions: [
       {
-        title: "Identify the source",
+        title: "Investigate the source",
         description:
-          "We trace where the water is entering — through the tiles, a broken membrane or a pipe — so the fix targets the right point.",
+          "Assess visible signs and possible sources; further investigation or access may be required.",
       },
       {
-        title: "Re-waterproof the wet area",
+        title: "Discuss waterproofing",
         description:
-          "Where the membrane has failed, we strip back the affected surface, renew the waterproofing and retile where needed.",
+          "If appropriate after assessment, discuss the system, preparation, testing and reinstatement.",
       },
       {
-        title: "Repair grout and replace damaged tiles",
+        title: "Discuss tile and joint work",
         description:
-          "Failing grout is renewed and sealed, and hollow or cracked tiles are repaired so water cannot get through them.",
+          "Confirm removal, matching and joint treatment; tiles and grout alone are not waterproofing.",
       },
       {
-        title: "Coordinate with plumbing",
+        title: "Discuss plumbing",
         description:
-          "If a concealed pipe or fitting is the cause, we coordinate with plumbing to repair it before the surface is closed up.",
+          "If indicated, confirm qualified plumbing investigation, work and charges.",
       },
     ],
-    whenToCall: [
-      "There is a water stain or damp patch on the ceiling below a wet area.",
-      "Water is still seeping after you have resealed the grout.",
-      "You notice mould or peeling paint spreading on a nearby wall.",
-      "You live in a condo unit and the leak is likely to affect a neighbour.",
-    ],
+    whenToCall: ["Dampness or stains appear below or beside the area.","Moisture continues after previous work.","Tiles, joints or nearby finishes are changing.","A strata property or neighbour may be affected; contact management and discuss access and responsibility."],
     relatedServiceNote:
-      "Seepage through tiles is a waterproofing issue as much as a tiling one. Renovix coordinates waterproofing, tiling and plumbing through a single team.",
-    processTitle: "How We Stop Seepage Through Tiles",
+      "Investigation, waterproofing, tiling and plumbing may be separate scopes. Confirm availability, permissions, responsibilities and charges in the written quotation.",
+    processTitle: "Assessing moisture near tiles",
     processIntro:
-      "Stopping seepage means fixing the path the water takes. This is how we approach it.",
+      "The source and treatment cannot be determined from appearance alone. Discuss the proposed work and limitations before agreeing to a quotation.",
     processSteps: [
       {
-        title: "Trace the water path",
+        title: "Assess safely",
         description:
-          "We inspect the wet area, the grout, the membrane and the surrounding structure to locate the source of the water.",
+          "Observe accessible signs and possible paths; further investigation may be needed.",
       },
       {
-        title: "Repair the source",
+        title: "Agree investigation",
         description:
-          "We fix the cause — whether it is a failed membrane, cracked grout, hollow tile or a plumbing leak.",
+          "Confirm access, permissions, any opening and associated charges in writing.",
       },
       {
-        title: "Renew the waterproofing",
+        title: "Select suitable work",
         description:
-          "Where needed, we apply a fresh waterproofing membrane across the wet area so the surface is watertight.",
+          "Discuss compatible treatment, qualified personnel and testing where appropriate.",
       },
       {
-        title: "Retile and seal",
+        title: "Confirm reinstatement",
         description:
-          "The affected tiles are reinstalled or repaired and the joints are grouted and sealed to complete the fix.",
+          "Confirm curing, finishes, disposal and follow-up; no permanent result is guaranteed.",
       },
     ],
     propertyTypesIntro:
-      "Seepage through tiles is most common in bathrooms, balconies and toilets, but it can affect any property type where a wet area is tiled.",
+      "In strata properties, notify management and check access, shared-area requirements and responsibility; these depend on the circumstances.",
     faqs: [
       {
         question: "Why do my bathroom tiles look fine but the ceiling below is stained?",
         answer:
-          "Water can travel through joints, cracks or a failed membrane behind intact tiles, so the surface can look fine while moisture is passing through. This is why a stain below is a strong signal.",
+          "A ceiling stain can have several sources even when tiles look intact. Arrange an assessment; appearance alone does not determine the leak path.",
       },
       {
         question: "Is resealing the grout enough to stop seepage?",
         answer:
-          "Not always. If the waterproofing membrane has failed, resealing the grout will only slow the problem. The membrane usually needs to be renewed for a lasting fix.",
+          "Not necessarily. Grout and sealer alone are not a waterproofing system and may not address the source; discuss assessment and repair options.",
       },
       {
         question: "Can seepage damage the building structure?",
         answer:
-          "Yes. Long-term moisture can damage the slab, corrode steel and encourage mould. It is worth addressing before the damage spreads.",
+          "Prolonged moisture may affect materials and may warrant structural assessment. Ask an appropriate professional to evaluate suspected structural damage and necessary approvals.",
       },
       {
         question: "Do I need to remove all the tiles to fix seepage?",
         answer:
-          "It depends on the extent. Sometimes only part of the wet area needs to be opened up. We assess and recommend the least invasive approach that still fixes the cause.",
+          "The extent of removal depends on the source, substrate and chosen system. Confirm investigation, removal, risk of damage, reinstatement and charges in writing.",
       },
       {
         question: "I live in a condo — who is responsible for a leaked waterproofing?",
         answer:
-          "The responsibility depends on the location of the fault. We can assess the source and advise on how to coordinate with the management where the issue concerns the building.",
+          "Responsibility depends on the circumstances and property arrangements. Notify management, discuss access and seek appropriate advice; assessment alone does not determine liability.",
       },
     ],
     relatedProblems: [

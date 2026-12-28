@@ -116,3 +116,7 @@ See `docs/enterprise-seo/CURRENT_BRANCH_REVIEW.md` for the targeted 33-page meta
 The preserved old ranges are not owner-approved current maximums. Do not recreate them by guessing or advertise a starting price as a fixed price. Do not treat older date fields as proof of a review of the new prices or of technical/translation review. Real search evidence, outstanding overlap decisions, qualified technical review, professional language review and production publishing gates also remain.
 
 See the test suite and the output of `npm run audit:pricing`, `npm run seo:metadata-price-review`, type-check, lint and build. Test results are local only and do not verify deployment.
+
+## Painting cost-guide follow-up
+
+The existing house-painting-by-property-type guide now distinguishes catalogue starting prices from quotation-specific work, preparation, coats, supply and site access in EN/MS/ZH. See `INTERNAL_REVIEW_BLOG_PAINTING_01.md`. This is not full blog or website reconciliation; independent technical and professional language reviews remain outstanding.

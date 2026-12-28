@@ -7,25 +7,19 @@ export const translation: ServiceTranslation = {
   metaDescription:
     "Kerja lantai di Kuala Lumpur & Selangor — vinyl, SPC, laminate, parquet dan lantai kayu, penggantian, pembaikan, leveling dan skirting. Sebut harga percuma.",
   h1: "Kerja Lantai & Pemasangan Lantai di Kuala Lumpur & Selangor",
-  intro: [
-    "Lantai baharu boleh mengubah rupa sesebuah ruang dalam masa satu hari, tetapi hasilnya bergantung pada apa yang ada di bawahnya. Subfloor yang tidak rata akan menyebabkan papan berbunyi, bergerak dan bercelah tidak lama selepas dipasang.",
-    "Renovix memasang, membaiki dan mengganti lantai vinyl, SPC, laminate, parquet dan lantai kayu untuk rumah dan pejabat di Kuala Lumpur, Selangor dan Lembah Klang, termasuk kerja leveling, screeding dan skirting. Untuk kawasan basah, kami akan cadangkan [kerja jubin](/services/tiling) sebagai pilihan yang lebih sesuai.",
-  ],
+  intro: ["Pilihan lantai bergantung pada penggunaan, permukaan sedia ada, kelembapan dan produk yang dipilih. Bincangkan pemasangan, penggantian atau pembaikan di Kuala Lumpur atau Selangor; ketersediaan perlu disahkan.","Nilai lantai asas dan semak arahan pengilang sebelum memilih vinyl, SPC, lamina atau sistem lain. Sahkan bahan, persediaan, pemasangan dan sebarang [kerja jubin](/services/tiling), [renovasi](/services/general-renovation) atau [handyman](/services/handyman) dalam sebut harga bertulis."],
   overviewTitle: "Pemasangan, Pembaikan & Penggantian Lantai",
   overviewIntro: "Kerja lantai yang baik bermula dengan subfloor yang rata, kering dan bersih.",
-  overviewParagraphs: [
-    "Kami mengukur ruang, memeriksa keadaan subfloor dan menyemak kelembapan sebelum mencadangkan bahan. Setiap bahan mempunyai kelebihan tersendiri — SPC lebih stabil dan tahan lembap, laminate memberi rupa kayu pada kos lebih rendah, vinyl lebih lembut dan senyap, manakala parquet dan kayu memberi kemasan yang paling premium.",
-    "Semasa pemasangan, permukaan diratakan, underlay dipasang jika perlu, dan papan disusun mengikut arah cahaya dan bentuk ruang. Skirting dipasang di akhir untuk menutup tepi dengan kemas, dan sisa lantai lama diuruskan keluar.",
-  ],
+  overviewParagraphs: ["Nilai permukaan sedia ada, aras dan kelembapan sebelum menentukan persediaan, underlay atau pemasangan. Kesesuaian dan pengeringan bergantung pada sistem pilihan.","Lantai rosak boleh mempunyai pelbagai punca. Bincangkan siasatan, pembaikan atau penggantian, padanan produk, pelupusan dan pemulihan dalam sebut harga bertulis."],
   highlights: [
-    { title: "Pilihan bahan yang luas", description: "Vinyl, SPC, laminate, parquet dan lantai kayu mengikut keperluan ruang." },
-    { title: "Penyediaan subfloor", description: "Leveling dan screeding supaya lantai baharu duduk rata dan senyap." },
-    { title: "Pembaikan & penggantian", description: "Papan rosak diganti tanpa perlu membuka keseluruhan lantai." },
-    { title: "Kemasan lengkap", description: "Skirting, tepi dan peralihan antara bilik disiapkan dengan kemas." },
+    { title: "Pilihan bahan yang luas", description: "Bincangkan produk yang tersedia dan kesesuaiannya untuk penggunaan." },
+    { title: "Penyediaan subfloor", description: "Nilai lantai asas dan sahkan sebarang persediaan, perataan atau rawatan lembapan." },
+    { title: "Pembaikan & penggantian", description: "Nilai sama ada pembaikan setempat atau penggantian sesuai; padanan mungkin terhad." },
+    { title: "Kemasan lengkap", description: "Sahkan skirting, trim dan kemasan dalam sebut harga bertulis." },
   ],
-  subServicesIntro: "Kerja lantai di bawah boleh ditempah untuk satu bilik atau keseluruhan rumah.",
+  subServicesIntro: "Bincangkan kerja lantai yang tersedia untuk tapak dan sahkan skop dalam sebut harga.",
   subServices: [
-    { name: "Lantai Vinyl", description: "Lantai vinyl yang lembut, senyap dan mudah diselenggara." },
+    { name: "Lantai Vinyl", description: "Bincangkan produk vinyl yang tersedia dan kesesuaiannya untuk penggunaan." },
     { name: "Lantai SPC", description: "Lantai SPC yang stabil dan lebih tahan lembap." },
     { name: "Lantai Laminate", description: "Rupa kayu dengan permukaan tahan calar pada kos berpatutan." },
     { name: "Lantai Parquet", description: "Parquet untuk kemasan klasik di ruang tamu dan bilik tidur." },
@@ -37,14 +31,14 @@ export const translation: ServiceTranslation = {
     { name: "Pemasangan Skirting", description: "Skirting dipasang untuk menutup tepi dan melindungi dinding." },
   ],
   problemsTitle: "Masalah Lantai Yang Kami Selesaikan",
-  problemsIntro: "Masalah lantai selalunya bermula di bawah permukaan, bukan pada papan itu sendiri.",
+  problemsIntro: "Masalah lantai boleh mempunyai pelbagai punca. Nilai kawasan terjejas dan keadaan di bawahnya sebelum memilih kerja.",
   problems: [
     { title: "Lantai rosak akibat air", description: "Papan yang mengembang atau melengkung selepas terkena air." },
     { title: "Permukaan tercalar & haus", description: "Kesan calar dan lapisan kemasan yang sudah nipis." },
     { title: "Papan terangkat atau bercelah", description: "Sambungan yang terbuka kerana pergerakan atau pemasangan yang terlalu rapat." },
     { title: "Lantai tidak rata", description: "Subfloor bergelombang yang menyebabkan papan bergoyang." },
     { title: "Lantai lama atau rosak", description: "Kemasan lama yang menjejaskan rupa keseluruhan ruang." },
-    { title: "Papan berbunyi atau longgar", description: "Bunyi berkeriut kerana underlay atau lekatan yang tidak sekata." },
+    { title: "Papan berbunyi atau longgar", description: "Papan longgar atau berbunyi memerlukan penilaian; isu struktur yang disyaki memerlukan penilaian profesional yang sesuai." },
   ],
   propertyTypesIntro: "Pilihan bahan lantai bergantung pada jenis hartanah dan cara ruang itu digunakan.",
   propertyTypes: [
@@ -56,36 +50,36 @@ export const translation: ServiceTranslation = {
     { label: "Projek Renovasi", note: "Lantai dipasang selepas kerja basah dan cat siap." },
   ],
   processTitle: "Proses Kerja Lantai Kami",
-  processIntro: "Urutan yang sama untuk setiap pemasangan supaya hasilnya rata dan senyap.",
+  processIntro: "Langkah bergantung pada keadaan tapak dan produk pilihan; persetujui kerja serta caj dalam sebut harga.",
   processSteps: [
-    { title: "Ukuran & Pemeriksaan", description: "Ruang diukur dan keadaan subfloor serta kelembapan diperiksa." },
-    { title: "Pemilihan Bahan", description: "Kami cadangkan bahan mengikut penggunaan ruang dan bajet." },
-    { title: "Penyediaan Subfloor", description: "Lantai lama dibuang, permukaan diratakan dan dibersihkan." },
-    { title: "Pemasangan & Kemasan", description: "Papan dipasang, skirting dikemas dan tapak dibersihkan." },
+    { title: "Ukuran & Pemeriksaan", description: "Bincangkan ukuran, keadaan sedia ada dan sebarang penilaian lembapan." },
+    { title: "Pemilihan Bahan", description: "Bincangkan kesesuaian produk, bekalan dan keperluan pengilang." },
+    { title: "Penyediaan Subfloor", description: "Sahkan sebarang pembuangan, persediaan, perataan dan pengeringan dalam sebut harga bertulis." },
+    { title: "Pemasangan & Kemasan", description: "Jalankan pemasangan dan kemasan yang dipersetujui; sahkan pembersihan dan pelupusan." },
   ],
   whyTitle: "Kenapa Pilih Renovix untuk Kerja Lantai",
-  whyIntro: "Lantai yang dipasang dengan betul kekal rata, senyap dan mudah dijaga.",
+  whyIntro: "Bincangkan bahan pilihan, penilaian tapak, skop dan ketersediaan sebelum menempah.",
   whyChoose: [
-    { title: "Subfloor didahulukan", description: "Kami tidak memasang di atas permukaan yang tidak rata." },
-    { title: "Panduan bahan yang jujur", description: "Kami terangkan kelebihan dan had setiap jenis lantai." },
-    { title: "Pemasangan teliti", description: "Susunan papan dan potongan tepi dirancang supaya kemas." },
-    { title: "Pembaikan setempat", description: "Papan rosak boleh diganti tanpa membuka seluruh lantai." },
-    { title: "Kemasan lengkap", description: "Skirting dan peralihan antara bilik disiapkan sekali." },
-    { title: "Liputan KL & Selangor", description: "Kami berkhidmat di seluruh Kuala Lumpur, Selangor dan Lembah Klang." },
+    { title: "Subfloor didahulukan", description: "Bincangkan keadaan dan kesesuaian lantai asas sedia ada." },
+    { title: "Panduan bahan yang jujur", description: "Bandingkan keperluan dan had produk tertentu." },
+    { title: "Pemasangan teliti", description: "Sahkan pemasangan dan persediaan dalam sebut harga bertulis." },
+    { title: "Pembaikan setempat", description: "Bincangkan kemungkinan pembaikan setempat selepas penilaian." },
+    { title: "Kemasan lengkap", description: "Sahkan skirting, trim dan kemasan tanpa menganggapnya termasuk." },
+    { title: "Liputan KL & Selangor", description: "Ketersediaan di Kuala Lumpur dan Selangor dinilai mengikut kes." },
   ],
   areasNote:
-    "Kerja lantai tersedia di seluruh Kuala Lumpur, Selangor dan Lembah Klang untuk rumah, kondominium dan pejabat.",
+    "Pertanyaan lantai di Kuala Lumpur dan Selangor dinilai mengikut kes; sahkan lokasi dan ketersediaan.",
   faqs: [
-    { question: "Apa beza vinyl, SPC dan laminate?", answer: "Vinyl lebih lembut dan senyap dipijak. SPC mempunyai teras mineral yang lebih keras dan lebih stabil terhadap lembapan serta perubahan suhu. Laminate mempunyai teras kayu termampat dengan lapisan atas tahan calar, dan lebih sensitif kepada air." },
-    { question: "Boleh lantai baharu dipasang di atas jubin sedia ada?", answer: "Selalunya boleh jika jubin masih melekat kukuh, rata dan kering. Sambungan grout yang dalam mungkin perlu diisi dahulu supaya permukaannya sekata. Aras lantai akan naik sedikit, jadi pintu mungkin perlu dilaraskan." },
-    { question: "Perlukah underlay?", answer: "Untuk kebanyakan pemasangan laminate dan SPC, underlay membantu mengurangkan bunyi dan meratakan perbezaan kecil pada subfloor. Sesetengah produk sudah mempunyai underlay terlekat." },
-    { question: "Lantai jenis apa sesuai untuk dapur dan bilik air?", answer: "Untuk bilik air, jubin masih pilihan terbaik. Untuk dapur, SPC atau vinyl boleh digunakan kerana kedua-duanya lebih tahan tumpahan air berbanding laminate atau kayu." },
-    { question: "Boleh papan rosak diganti satu per satu?", answer: "Untuk pemasangan click-lock, papan boleh diganti jika ia berdekatan dengan tepi atau jika beberapa baris boleh dibuka. Untuk lantai yang dilekat, penggantian setempat juga boleh dibuat, tetapi padanan warna bergantung pada ketersediaan stok." },
-    { question: "Berapa lama pemasangan lantai mengambil masa?", answer: "Satu bilik lazimnya boleh disiapkan dalam sehari. Rumah penuh mengambil beberapa hari, terutamanya jika lantai lama perlu dibuang dan permukaan perlu di-level dahulu." },
+    { question: "Apa beza vinyl, SPC dan laminate?", answer: "Vinyl, SPC dan lamina berbeza mengikut produk dan sistem. Bandingkan spesifikasi pengilang, keperluan pemasangan serta kesesuaian untuk penggunaan dan pendedahan lembapan." },
+    { question: "Boleh lantai baharu dipasang di atas jubin sedia ada?", answer: "Pemasangan di atas jubin mungkin boleh dilakukan selepas menilai lekatan, kerataan, kelembapan, aras dan arahan produk pilihan. Sahkan persediaan atau pembuangan dalam sebut harga bertulis." },
+    { question: "Perlukah underlay?", answer: "Keperluan underlay bergantung pada produk, substrat dan sistem pemasangan. Semak arahan pengilang dan sahkan sama ada bekalan serta pemasangan termasuk dalam sebut harga bertulis." },
+    { question: "Lantai jenis apa sesuai untuk dapur dan bilik air?", answer: "Kesesuaian kawasan basah bergantung pada produk, pendedahan air, substrat, saliran dan arahan pengilang. Lantai sahaja tidak menggantikan sistem kalis air yang sesuai." },
+    { question: "Boleh papan rosak diganti satu per satu?", answer: "Penggantian setempat mungkin boleh dilakukan bergantung pada sistem, kerosakan dan padanan bahan. Nilai kawasan dan sahkan pembuangan, penggantian dan caj dalam sebut harga." },
+    { question: "Berapa lama pemasangan lantai mengambil masa?", answer: "Tempoh bergantung pada luas, akses, persediaan, pengeringan dan produk pilihan. Minta jadual khusus projek sebelum kerja." },
   ],
 
   materialsIntro:
-    "Kami membekal dan memasang bahan lantai standard dengan sistem click-lock atau glue-down yang sesuai untuk rumah di Malaysia.",
+    "Bincangkan ketersediaan dan kesesuaian produk serta sistem pemasangan; sahkan bekalan dalam sebut harga.",
   materials: [
     {
       title: "Lantai SPC (Stone Polymer Composite)",
@@ -110,7 +104,7 @@ export const translation: ServiceTranslation = {
     {
       title: "Underlay & Skirting",
       description:
-        "Underlay IXPE/EVA yang sudah terlekat untuk SPC premium, skirting untuk kemasan tepi yang kemas.",
+        "Semak sama ada produk mempunyai underlay terlekat dan sesuai dengan substrat; sahkan bekalan dan skirting dalam sebut harga.",
     },
     {
       title: "Self-Levelling & Screed",
@@ -124,60 +118,50 @@ export const translation: ServiceTranslation = {
     {
       title: "Bahan & Ketebalan",
       description:
-        "SPC asas berbanding 7.5mm IXPE, vinyl 3mm berbanding 5mm, gred laminate — lapisan haus lebih tebal lebih mahal.",
+        "Spesifikasi, kualiti dan aturan bekalan produk boleh mempengaruhi kos.",
     },
     {
       title: "Saiz Kawasan",
       description:
-        "Kawasan lebih besar lebih rendah sekaki persegi; pemasang terus dari kilang mengiklankan kadar lebih rendah dengan syarat keluasan minimum untuk kerja pukal.",
+        "Luas ukuran, susun atur dan caj minimum boleh mempengaruhi sebut harga; sahkan asas kiraan.",
     },
     {
       title: "Keadaan Lantai Asas",
       description:
-        "Keadaan lantai asas dan lantai sedia ada mempengaruhi penyediaan. Sahkan levelling, screeding atau pembuangan dalam sebut harga.",
+        "Keadaan lantai asas dan lantai sedia ada mempengaruhi persediaan. Sahkan perataan, screeding atau pembuangan dalam sebut harga.",
     },
     {
       title: "Kerumitan Corak",
       description:
-        "Susunan lurus adalah standard; herringbone atau chevron memerlukan pemotongan terperinci dengan kadar lebih tinggi.",
+        "Corak dan potongan boleh mempengaruhi tenaga kerja dan kos.",
     },
     {
       title: "Perabot & Akses",
       description:
-        "Memindahkan perabot, membuang lantai lama, perlindungan lif kondominium dan pelupusan — sahkan sama ada ia termasuk.",
+        "Sahkan pemindahan perabot, akses, perlindungan dan pelupusan dalam sebut harga.",
     },
     {
       title: "Skirting & Kemasan",
       description:
-        "Skirting, transition strip dan stair nosing — pilihan tetapi mempengaruhi rupa akhir.",
+        "Sahkan skirting, peralihan, kemasan tangga dan sebarang caj.",
     },
   ],
   duration: {
-    intro: "SPC dan vinyl lebih pantas berbanding kerja jubin kerana sistem click-lock.",
+    intro: "Tempoh berbeza mengikut tapak, sistem lantai dan skop. Minta jadual khusus projek.",
     items: [
-      { label: "SPC / Vinyl (500 kaki persegi)", value: "1–2 hari susunan lurus" },
-      { label: "SPC / Vinyl (1000 kaki persegi)", value: "2–3 hari" },
-      { label: "Lantai Laminate", value: "1–3 hari setiap 500–1000 kaki persegi" },
-      { label: "Hacking Lantai Lama", value: "1–3 hari termasuk pelupusan" },
-      { label: "Levelling Lantai Asas", value: "Setengah hari hingga 1 hari termasuk pengeringan" },
-      { label: "Pembaikan Lantai (Kembung/Rosak)", value: "Setengah hari hingga 2 hari" },
+      { label: "SPC / Vinyl (500 kaki persegi)", value: "Sahkan jadual bagi kerja yang dipersetujui." },
+      { label: "SPC / Vinyl (1000 kaki persegi)", value: "Sahkan jadual bagi kerja yang dipersetujui." },
+      { label: "Lantai Laminate", value: "Sahkan jadual bagi kerja yang dipersetujui." },
+      { label: "Hacking Lantai Lama", value: "Sahkan jadual bagi kerja yang dipersetujui." },
+      { label: "Levelling Lantai Asas", value: "Sahkan jadual bagi kerja yang dipersetujui." },
+      { label: "Pembaikan Lantai (Kembung/Rosak)", value: "Sahkan jadual bagi kerja yang dipersetujui." },
     ],
-    note: "SPC selalunya boleh dipasang atas jubin sedia ada yang rata dan melekat kukuh, menjimatkan kos hacking dan gangguan.",
+    note: "Pemasangan di atas jubin memerlukan penilaian dan keserasian produk; pembuangan atau penyediaan mungkin masih diperlukan.",
   },
-  includes: [
-    "Bahan lantai untuk kawasan yang dinyatakan berserta lebihan 5–10%",
-    "Underlay jika tidak terlekat pada papan",
-    "Pemasangan secara click-lock atau glue-down",
-    "Pembersihan asas",
-  ],
-  excludes: [
-    "Memindahkan perabot dan membuang lantai lama kecuali dinyatakan",
-    "Levelling dan screeding lantai asas: sahkan skop dalam sebut harga",
-    "Skirting dan transition strip kecuali disenaraikan",
-    "Pembuangan jubin sedia ada: sahkan skop dalam sebut harga",
-  ],
-  includesTitle: "Apa yang biasanya termasuk dalam pemasangan lantai",
-  excludesTitle: "Apa yang mungkin disebut harga berasingan",
+  includes: ["Sahkan produk lantai, kuantiti dan bekalan","Sahkan underlay dan kesesuaiannya","Sahkan kaedah pemasangan dan tenaga kerja","Sahkan pembersihan dan pelupusan"],
+  excludes: ["Sahkan pemindahan perabot dan pembuangan lantai sedia ada","Sahkan perataan dan screeding","Sahkan skirting dan jalur peralihan","Sahkan sebarang caj berasingan dan keperluan akses"],
+  includesTitle: "Kerja lantai untuk dibincangkan",
+  excludesTitle: "Perkara tambahan untuk disahkan",
   answerFirst: [
     {
       question: "Berapa kos lantai SPC di Malaysia?",
@@ -197,7 +181,7 @@ export const translation: ServiceTranslation = {
     {
       question: "Berapa lama biasanya pemasangan lantai mengambil masa?",
       answer:
-        "SPC atau vinyl 500 kaki persegi mengambil 1–2 hari, 1000 kaki persegi 2–3 hari untuk susunan lurus. Laminate 1–3 hari. Hacking lantai lama 1–3 hari termasuk pelupusan. Levelling lantai asas setengah hari termasuk pengeringan. Corak herringbone mengambil masa lebih lama.",
+        "Jadual bergantung pada projek. Bincangkan akses, peraturan tapak, keperluan pengerasan dan penyelarasan kerja lain; sahkan tarikh yang dicadangkan secara bertulis.",
     },
   ],
 };

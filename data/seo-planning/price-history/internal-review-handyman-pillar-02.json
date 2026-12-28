@@ -1,0 +1,26 @@
+{
+  "note": "Historical source only; not approved terms or scope.",
+  "fields": {
+    "en": {
+      "includes": "[\n    \"Labour and basic tools for specified tasks\",\n    \"Installation, repair, alignment and testing\",\n    \"Basic cleaning after work\",\n    \"Fixed quote from photos on WhatsApp for most jobs\",\n  ]",
+      "excludes": "[\n    \"Materials, brackets, locks, grout unless specified\",\n    \"Specialist electrical or plumbing beyond handyman scope\",\n    \"Full room painting beyond touch-up (refer to painting specialist)\",\n    \"Furniture moving beyond work area\",\n  ]",
+      "includesTitle": "\"What handyman service usually includes\"",
+      "excludesTitle": "\"What may be quoted separately\"",
+      "answerFirst.1.answer": "\"Handyman includes small carpentry, grouting, silicone, picture hanging, door and cabinet repair, TV mounting, flat-pack assembly, lock/door work, minor repairs and installations. Labour includes basic tools, materials extra. Whole-room painting is referred to painting specialist. Most jobs quoted fixed from photos on WhatsApp.\""
+    },
+    "ms": {
+      "includes": "[\n    \"Kos kerja dan alat asas untuk tugas yang dinyatakan\",\n    \"Pemasangan, pembaikan, penjajaran dan ujian\",\n    \"Pembersihan asas selepas kerja\",\n    \"Minta sebut harga bertulis berdasarkan skop, keadaan tapak dan bahan yang diperlukan\",\n  ]",
+      "excludes": "[\n    \"Bahan, bracket, kunci dan grout kecuali dinyatakan\",\n    \"Kerja pakar elektrik atau paip di luar skop handyman\",\n    \"Mengecat satu bilik penuh selain touch-up (rujuk khidmat mengecat)\",\n    \"Memindahkan perabot di luar kawasan kerja\",\n  ]",
+      "includesTitle": "\"Apa yang biasanya termasuk dalam khidmat handyman\"",
+      "excludesTitle": "\"Apa yang mungkin disebut harga berasingan\"",
+      "answerFirst.1.answer": "\"Handyman merangkumi kerja kayu kecil, grouting, silikon, gantung gambar, pembaikan pintu dan kabinet, pemasangan TV, pemasangan perabot flat-pack, kerja kunci dan pintu, serta pembaikan dan pemasangan kecil. Kos kerja termasuk alat asas, bahan berasingan. Mengecat satu bilik penuh dirujuk kepada pasukan mengecat. Kebanyakan kerja boleh disebut harga tetap daripada gambar di WhatsApp.\""
+    },
+    "zh": {
+      "includes": "[\n    \"指定任务的工钱与基本工具\",\n    \"安装、维修、校正与测试\",\n    \"完工后的基本清洁\",\n    \"多数项目可凭 WhatsApp 照片固定报价\",\n  ]",
+      "excludes": "[\n    \"除非注明，材料、支架、锁具与填缝剂\",\n    \"超出万能工范围的专业电力或水管工程\",\n    \"除局部补漆外的整房油漆（请参考油漆服务）\",\n    \"工作范围以外的家具搬移\",\n  ]",
+      "includesTitle": "\"万能工服务通常包含\"",
+      "excludesTitle": "\"可能另行报价的项目\"",
+      "answerFirst.1.answer": "\"包含小型木作、填缝、玻璃胶、挂画、门与橱柜维修、电视挂装、组合家具安装、门锁工程，以及各类小型维修与安装。工钱含基本工具，材料另计。整房油漆会转介给油漆团队。多数项目可凭 WhatsApp 照片固定报价。\""
+    }
+  }
+}

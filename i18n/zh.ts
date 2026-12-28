@@ -1354,7 +1354,7 @@ export const zh: Dictionary = {
     guideTitle: "每个地区都有专属指南",
     guideDescription:
       "整理巴生谷各地段与城镇的房屋类型、常见问题以及实际施工须知。",
-    note: "不确定我们是否服务您的地区？欢迎询问 — 巴生谷大部分地点我们都能到。",
+    note: "不确定您的地点是否可安排？请咨询我们——吉隆坡及雪兰莪的服务按个案确认。",
   },
   search: {
     inputLabel: "搜索 Renovix Home Services",

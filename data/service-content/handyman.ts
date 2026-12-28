@@ -342,20 +342,10 @@ export const handyman: ServiceDetail = {
     ],
     note: "Small jobs scheduled according to current workload; we give realistic date when you enquire and confirm before arriving.",
   },
-  includes: [
-    "Labour and basic tools for specified tasks",
-    "Installation, repair, alignment and testing",
-    "Basic cleaning after work",
-    "Fixed quote from photos on WhatsApp for most jobs",
-  ],
-  excludes: [
-    "Materials, brackets, locks, grout unless specified",
-    "Specialist electrical or plumbing beyond handyman scope",
-    "Full room painting beyond touch-up (refer to painting specialist)",
-    "Furniture moving beyond work area",
-  ],
-  includesTitle: "What handyman service usually includes",
-  excludesTitle: "What may be quoted separately",
+  includes: ["Confirm labour, tools and specific tasks","Confirm installation, repair and any testing","Confirm cleaning and disposal","Confirm whether site inspection is needed"],
+  excludes: ["Confirm materials and parts such as brackets, locks or grout","Confirm specialist electrical or plumbing work and personnel","Confirm painting work and any separate service scope","Confirm furniture moving, access and additional charges"],
+  includesTitle: "Handyman work to discuss",
+  excludesTitle: "Additional items to confirm",
   answerFirst: [
     {
       question: "What does handyman service typically cost in KL & Selangor?",
@@ -363,7 +353,7 @@ export const handyman: ServiceDetail = {
     },
     {
       question: "What does handyman service include?",
-      answer: "Handyman includes small carpentry, grouting, silicone, picture hanging, door and cabinet repair, TV mounting, flat-pack assembly, lock/door work, minor repairs and installations. Labour includes basic tools, materials extra. Whole-room painting is referred to painting specialist. Most jobs quoted fixed from photos on WhatsApp.",
+      answer: "Discuss the requested tasks and availability. Confirm labour, tools, materials, parts, testing, access, call-out and any specialist work or charges in a written quotation. Photos may help describe the job, but an inspection may still be needed.",
     },
     {
       question: "Can handyman do TV mounting and shelf installation?",

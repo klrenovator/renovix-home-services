@@ -39,59 +39,22 @@ export const waterproofingSystemsCompared: ArticleDefinition = {
   en: {
     title: "Renovix Home Services | Cementitious vs PU vs Torch-On",
     metaDescription:
-      "Which waterproofing system suits your bathroom, balcony, flat roof or external wall in Malaysia — cementitious, PU coating, torch-on membrane or PU injection. Rates and honest limits.",
+      "Compare waterproofing systems for bathrooms, balconies, roofs and walls in Kuala Lumpur and Selangor. Discuss assessment, suitability and quotation scope.",
     h1: "Cementitious vs PU vs Torch-On Waterproofing: Which System for Which Surface",
     excerpt:
-      "Waterproofing is not one product. Matching the system to the surface — and to whether it will be tiled, walked on or exposed to sun — is what decides how long it lasts.",
+      "Compare waterproofing options and their limitations; system selection depends on the assessed source, substrate, exposure and manufacturer instructions.",
     question: "Which waterproofing system should I use — cementitious, PU or torch-on?",
     answer:
-      "Use cementitious waterproofing under tiles in wet areas such as bathrooms, because it bonds to the screed and tile adhesive sticks to it. Use a PU or acrylic liquid membrane on exposed surfaces that flex and sit in the sun, such as balconies and some flat roofs, because it stays elastic. Use torch-on bituminous membrane on larger flat roofs that need a thick, robust, fully sealed sheet. PU injection is not a membrane at all — it is a targeted repair that seals a specific crack or ingress point from within the concrete. Our rates for each are below.",
-    keyPoints: [
-      "Cementitious systems are the standard under tiles — they bond to the substrate and are tileable.",
-      "PU and acrylic liquid membranes stay flexible, so they handle sun-exposed surfaces that move.",
-      "Torch-on membrane is a thick sheet system best suited to larger flat roof areas.",
-      "PU injection fixes a specific leak path; it does not waterproof a whole surface.",
-      "Preparation and detailing — falls, upstands, corners, floor traps — matter more than the brand of product.",
-    ],
+      "There is no universal system for every leak or surface. Cementitious, liquid-applied and sheet systems have different product requirements; PU injection targets an assessed leak path rather than waterproofing an entire surface. A suitable professional should assess the source, substrate, drainage, access and selected product before work is specified. Confirm availability, testing, reinstatement and charges in the written quotation.",
+    keyPoints: ["System compatibility depends on the specific product, substrate, exposure and installation instructions.","Tiles and grout alone do not replace a suitable wet-area waterproofing system.","PU injection may address an assessed path; it is not a whole-surface membrane or a guaranteed permanent cure.","Torch-on work involves open flame and requires appropriate trained personnel, fire precautions and site permissions.","Catalogue prices below are starting prices for separate services, not prices or guaranteed availability for each system."],
     sections: [
       {
         heading: "The systems compared",
         blocks: [
           {
             type: "table",
-            columns: ["System", "How it works", "Where it belongs", "Honest limits"],
-            rows: [
-              [
-                "Cementitious",
-                "Cement-based slurry brushed or trowelled onto the screed, bonding to it",
-                "Bathrooms, wet kitchens, yards, anywhere that will be tiled over",
-                "Rigid — it does not bridge a moving crack, and it is not designed to sit exposed to sunlight",
-              ],
-              [
-                "PU / acrylic liquid membrane",
-                "Liquid coating that cures into a continuous elastic film",
-                "Balconies, exposed slabs, some flat roofs, planter boxes",
-                "Needs a clean, dry, properly prepared base; UV performance depends on the product and on being applied at the right thickness",
-              ],
-              [
-                "Torch-on bituminous membrane",
-                "Rolled bituminous sheet melted onto the substrate with a torch",
-                "Larger flat roofs and areas needing a thick, robust sheet",
-                "Requires open-flame work and skilled lapping; not suited to small, intricate internal areas",
-              ],
-              [
-                "PU injection",
-                "Resin injected into a crack, expanding to seal the water path",
-                "A specific, identified leak point — a slab crack, a construction joint, a ceiling ingress",
-                "Repairs one path only; it is not a substitute for waterproofing a surface",
-              ],
-              [
-                "External wall coating",
-                "Elastomeric coating applied to a prepared external wall",
-                "Wall seepage and rain-driven damp on the outside face",
-                "Only works if the source is the wall face — not if water is arriving from a leaking pipe or roof",
-              ],
-            ],
+            columns: ["System","What to discuss","Potential application","Limitations and checks"],
+            rows: [["Cementitious system","Product type, substrate and tile-system compatibility","Some wet areas, subject to assessment","Movement, exposure, curing and manufacturer requirements vary by product"],["Liquid-applied membrane","Product formulation, substrate, preparation and exposure","Some balconies, roofs or other surfaces, subject to assessment","Compatibility, application and UV or traffic resistance vary by product"],["Torch-on sheet","Access, fire precautions, substrate and sheet compatibility","Some roof applications after assessment","Open flame needs appropriate trained personnel, fire precautions and permissions"],["PU injection","Source investigation, injection location and proposed repair","Some identified leakage paths","May treat a path, not the whole surface; results cannot be guaranteed"],["External wall treatment","Moisture source, substrate and proposed coating","Some rain-exposed walls after assessment","A coating is not suitable for every cause, including concealed leaks"]],
           },
         ],
       },
@@ -100,18 +63,12 @@ export const waterproofingSystemsCompared: ArticleDefinition = {
         blocks: [
           {
             type: "list",
-            items: [
-              "Bathroom floor and wet walls: cementitious membrane over a properly falled screed, flood tested, then tiled. This is the standard for a reason — the tile adhesive needs something to bond to.",
-              "Balcony: a flexible liquid membrane where the surface is exposed and moves with the heat, or a cementitious system if it will be tiled over. The critical detail is the upstand at the door threshold.",
-              "Flat roof: torch-on for larger areas needing a robust sheet; liquid membrane where the geometry is complicated with many upstands and penetrations.",
-              "External wall with seepage: an elastomeric coating after the cracks are treated — but only once you are sure the water is coming through the wall face and not from a pipe or the roof above.",
-              "A single identified crack leaking into a ceiling: PU injection, which seals the path without opening the whole slab.",
-            ],
+            items: ["Bathrooms: discuss the wet-area system, drainage, substrate and tile compatibility after assessment.","Balconies: assess leak paths, thresholds, drainage, finishes and building-management requirements.","Roofs: assess access, drainage, substrate, exposure and system compatibility before selection.","Damp walls: investigate rain entry, plumbing, condensation and other possible causes before selecting treatment.","Cracks or joints: discuss investigation and whether injection or another approach is suitable; confirm the proposed scope."],
           },
           {
             type: "callout",
-            title: "The system matters less than the detailing",
-            text: "Most failures we are called to are not product failures. They are at the edges: no upstand behind the shower, membrane stopped short of the door, the fall running away from the trap, or a penetration that was never sealed. Water finds the detail that was skipped.",
+            title: "Details and safety matter",
+            text: "Drains, junctions, penetrations and substrate condition need assessment for the selected system. Discuss safe access, building permissions, product compatibility and any testing before work.",
           },
         ],
       },
@@ -120,7 +77,7 @@ export const waterproofingSystemsCompared: ArticleDefinition = {
         blocks: [
           {
             type: "paragraph",
-            text: "These are the published starting rates for the waterproofing scopes we carry out. Which one applies depends on the surface and on whether existing finishes have to come off first.",
+            text: "The table shows starting prices for separate catalogue services, not prices for individual waterproofing products or a combined package. Confirm the proposed system, preparation, testing, access, reinstatement and charges in the written quotation.",
           },
           {
             type: "pricing",
@@ -143,32 +100,32 @@ export const waterproofingSystemsCompared: ArticleDefinition = {
               {
                 title: "Find out where the water is actually coming from",
                 description:
-                  "Coating the wrong surface is the most expensive mistake in this trade. A stain on a ceiling can come from the bathroom above, a roof, a façade or a pipe, and each has a different answer.",
+                  "Assess visible symptoms and possible sources; further investigation may be necessary before the cause is known.",
               },
               {
                 title: "Prepare the substrate",
                 description:
-                  "Loose material is removed, cracks are treated and the surface is cleaned. No membrane bonds to dust, laitance or a damp, contaminated base.",
+                  "Confirm preparation and treatment after assessment, following the selected manufacturer’s instructions.",
               },
               {
                 title: "Correct the falls",
                 description:
-                  "Water has to run to the outlet. Where the screed falls the wrong way or ponds, that is corrected before waterproofing, not compensated for afterwards.",
+                  "Assess drainage and levels; agree any proposed corrections and responsibility in the quotation.",
               },
               {
                 title: "Apply the system to the right thickness",
                 description:
-                  "Coats are applied in the specified number and direction, with corners, upstands and pipe penetrations detailed properly — these are where leaks start.",
+                  "Select a compatible system and qualified personnel; confirm materials, application and safe access.",
               },
               {
                 title: "Flood test",
                 description:
-                  "The area is filled and left to stand, and the space below is checked. A membrane that has not been tested is an assumption, not a result.",
+                  "Agree whether testing is appropriate, its method, responsibility, permissions and limitations; testing does not guarantee a permanent result.",
               },
               {
                 title: "Protect and finish",
                 description:
-                  "Tiles, screed or a protective layer go over the membrane where the surface will be used. An unprotected membrane in a trafficked area wears through.",
+                  "Confirm curing, protection, finishes, reinstatement, disposal and charges in the written quotation.",
               },
             ],
           },
@@ -179,16 +136,11 @@ export const waterproofingSystemsCompared: ArticleDefinition = {
         blocks: [
           {
             type: "paragraph",
-            text: "Any honest answer here is a range, not a number. A tiled bathroom membrane that was properly detailed and is protected by the tile above it lasts a long time; an exposed coating on a balcony that bakes in the sun and is never recoated has a much shorter life. What shortens all of them is the same short list: poor preparation, insufficient thickness, missing upstands, unsealed penetrations, and standing water that never drains. We do not publish a lifespan figure for any system because the substrate and the detailing decide it, not the tin.",
+            text: "Performance varies with product, substrate, exposure, application, drainage and maintenance. No permanent result or universal lifespan can be guaranteed. Ask about product instructions, any written warranty terms and their limitations for the proposed work.",
           },
           {
             type: "list",
-            items: [
-              "Keep floor traps and roof outlets clear — standing water is the enemy of every system.",
-              "Check the silicone at the shower corners and floor-to-wall junction once a year and replace it when it lifts or discolours.",
-              "On an exposed balcony or flat roof, inspect the coating after each rainy season for cracking, blistering or thin spots.",
-              "Fix a small crack in a coating early. Water that gets under a membrane spreads sideways and lifts far more than the crack itself.",
-            ],
+            items: ["Keep drains clear only where safe to do so; report blocked or inaccessible outlets.","Observe visible joints and finishes from a safe position and report changes.","Arrange an appropriate inspection if new dampness, damage or leakage appears.","Do not access unsafe heights, roofs or damaged areas; consult building management where applicable."],
           },
         ],
       },
@@ -197,88 +149,51 @@ export const waterproofingSystemsCompared: ArticleDefinition = {
       {
         question: "Can I apply PU coating over my bathroom tiles instead of hacking?",
         answer:
-          "It is not the right solution for a bathroom floor. The membrane belongs under the tiles, bonded to the screed, so a coating over the finished tile surface is walked on, worn through and interrupted by every grout line and the floor trap. Where hacking is not possible, the honest alternative is to identify the specific leak path and treat that instead.",
+          "Some products may be suitable over existing tiles, but the leak path, substrate, exposure and manufacturer instructions must be assessed. Confirm whether removal, testing or another method is needed in the written quotation.",
       },
       {
         question: "Is torch-on better than a liquid membrane?",
         answer:
-          "Neither is better in general — they suit different surfaces. Torch-on gives a thick, robust sheet that works well over larger flat roof areas. Liquid membranes are seamless and easier to detail around many upstands, pipes and awkward corners.",
+          "Neither is universally better. Compare the specific products, substrate, exposure, access, fire precautions and professional recommendations before deciding.",
       },
       {
         question: "What is a flood test and why does it matter?",
         answer:
-          "The waterproofed area is sealed, filled with water and left to stand while the space below is monitored. It is the only way to prove the membrane works before it is covered with tiles. Skipping it means the first test is your neighbour's ceiling.",
+          "A flood test may be considered for some systems and sites, subject to safe conditions, permissions and the selected product. Discuss the method, responsibility and limitations; one test does not guarantee future performance.",
       },
       {
         question: "Do I need to waterproof a balcony that is already tiled?",
         answer:
-          "Only if it is leaking or the detailing has failed. If water is reaching the room below or the ceiling under it, the membrane beneath those tiles is either absent or breached, and a surface coating over old tiles is at best a temporary measure.",
+          "Tiles alone do not establish whether a waterproofing system is present or sound. Assess the balcony, drainage and any leak paths before choosing work; check management requirements where relevant.",
       },
       {
         question: "Will waterproofing fix my damp wall?",
         answer:
-          "It depends on why the wall is damp. If rain is driving through the external face, an external coating after crack treatment is the right answer. If a pipe is leaking inside the wall, or water is tracking down from a roof or balcony above, coating the wall changes nothing — the source has to be found first.",
+          "A damp wall can have several causes, including rain entry, plumbing or condensation. Investigate the source and substrate before selecting treatment; a coating is not a universal solution.",
       },
     ],
     closing:
-      "Tell us which surface is leaking, what is above and below it, and whether the problem follows rain or follows water use inside the home. That is what determines the system — and we would rather diagnose it correctly than sell you the wrong membrane.",
+      "Share safe photos and observations about the affected area. Site assessment and, where applicable, building-management coordination may be needed before a cause, system or written quotation can be confirmed.",
   },
   ms: {
     title: "Renovix Home Services | Kalis Air Simen vs PU vs Torch-On",
     metaDescription:
-      "Sistem kalis air mana yang sesuai untuk bilik air, balkoni, bumbung rata atau dinding luar anda di Malaysia — berasaskan simen, salutan PU, membran torch-on atau suntikan PU.",
+      "Bandingkan sistem kalis air bilik air, balkoni, bumbung dan dinding di Kuala Lumpur dan Selangor. Bincangkan penilaian, kesesuaian dan skop sebut harga.",
     h1: "Kalis Air Simen vs PU vs Torch-On: Sistem Mana untuk Permukaan Mana",
     excerpt:
-      "Kalis air bukan satu produk sahaja. Memadankan sistem dengan permukaan — dan sama ada ia akan dijubin, dipijak atau terdedah kepada matahari — itulah yang menentukan jangka hayatnya.",
+      "Bandingkan pilihan kalis air dan hadnya; pemilihan bergantung pada punca, substrat, pendedahan dan arahan pengilang yang dinilai.",
     question: "Sistem kalis air mana yang patut saya guna — simen, PU atau torch-on?",
     answer:
-      "Gunakan kalis air berasaskan simen di bawah jubin untuk kawasan basah seperti bilik air, kerana ia melekat pada screed dan pelekat jubin boleh melekat padanya. Gunakan membran cecair PU atau akrilik pada permukaan terdedah yang lentur dan terkena matahari, seperti balkoni dan sesetengah bumbung rata, kerana ia kekal elastik. Gunakan membran bitumen torch-on pada bumbung rata yang lebih besar yang memerlukan kepingan tebal, kukuh dan tertutup sepenuhnya. Suntikan PU bukan membran langsung — ia pembaikan khusus yang menutup retakan atau titik resapan tertentu dari dalam konkrit. Kadar kami bagi setiap satu ada di bawah.",
-    keyPoints: [
-      "Sistem berasaskan simen ialah standard di bawah jubin — ia melekat pada permukaan dan boleh dijubin.",
-      "Membran cecair PU dan akrilik kekal fleksibel, jadi ia sesuai untuk permukaan terdedah matahari yang bergerak.",
-      "Membran torch-on ialah sistem kepingan tebal yang paling sesuai untuk kawasan bumbung rata yang lebih besar.",
-      "Suntikan PU membaiki laluan bocor tertentu; ia tidak mengalis-airkan keseluruhan permukaan.",
-      "Persediaan dan perincian — kecerunan, dinding naik, sudut, perangkap lantai — lebih penting daripada jenama produk.",
-    ],
+      "Tiada satu sistem yang sesuai untuk setiap kebocoran atau permukaan. Sistem simen, sapuan cecair dan kepingan mempunyai keperluan produk berbeza; suntikan PU menyasarkan laluan bocor yang dinilai, bukan mengalis air seluruh permukaan. Profesional yang sesuai perlu menilai punca, substrat, saliran, akses dan produk sebelum kerja ditentukan. Sahkan ketersediaan, ujian, pemulihan dan caj dalam sebut harga bertulis.",
+    keyPoints: ["Keserasian sistem bergantung pada produk, substrat, pendedahan dan arahan pemasangan.","Jubin dan grout sahaja tidak menggantikan sistem kalis air kawasan basah yang sesuai.","Suntikan PU mungkin menangani laluan yang dinilai; ia bukan membran seluruh permukaan atau jaminan penyelesaian kekal.","Kerja torch-on menggunakan api terbuka dan memerlukan personel terlatih, langkah kebakaran serta kebenaran tapak yang sesuai.","Harga katalog di bawah ialah harga bermula untuk servis berasingan, bukan harga atau jaminan ketersediaan bagi setiap sistem."],
     sections: [
       {
         heading: "Perbandingan sistem",
         blocks: [
           {
             type: "table",
-            columns: ["Sistem", "Cara ia berfungsi", "Tempat sesuai", "Batasan jujur"],
-            rows: [
-              [
-                "Berasaskan simen",
-                "Buburan simen disapu atau ditrowel pada screed dan melekat padanya",
-                "Bilik air, dapur basah, ruang jemur, mana-mana yang akan dijubin",
-                "Tegar — ia tidak merentasi retakan yang bergerak, dan tidak direka untuk terdedah kepada cahaya matahari",
-              ],
-              [
-                "Membran cecair PU / akrilik",
-                "Salutan cecair yang mengeras menjadi filem elastik berterusan",
-                "Balkoni, lantai terdedah, sesetengah bumbung rata, kotak penanam",
-                "Perlu asas bersih, kering dan disediakan dengan betul; prestasi UV bergantung pada produk dan ketebalan yang betul",
-              ],
-              [
-                "Membran bitumen torch-on",
-                "Kepingan bitumen digulung dan dilekatkan dengan api ke permukaan",
-                "Bumbung rata lebih besar dan kawasan yang perlukan kepingan tebal dan kukuh",
-                "Melibatkan kerja api terbuka dan kemahiran bertindih; tidak sesuai untuk kawasan dalaman kecil dan rumit",
-              ],
-              [
-                "Suntikan PU",
-                "Resin disuntik ke dalam retakan dan mengembang menutup laluan air",
-                "Titik bocor yang khusus dan dikenal pasti — retak lantai, sambungan binaan, resapan siling",
-                "Membaiki satu laluan sahaja; ia bukan pengganti kalis air seluruh permukaan",
-              ],
-              [
-                "Salutan dinding luar",
-                "Salutan elastomerik disapu pada dinding luar yang disediakan",
-                "Resapan dinding dan lembap akibat hujan pada permukaan luar",
-                "Hanya berkesan jika puncanya permukaan dinding — bukan jika air datang dari paip bocor atau bumbung",
-              ],
-            ],
+            columns: ["Sistem","Perkara untuk dibincangkan","Kemungkinan penggunaan","Had dan semakan"],
+            rows: [["Sistem simen","Jenis produk, substrat dan keserasian sistem jubin","Sesetengah kawasan basah, tertakluk pada penilaian","Pergerakan, pendedahan, pengerasan dan keperluan berbeza mengikut produk"],["Membran sapuan cecair","Formulasi produk, substrat, persediaan dan pendedahan","Sesetengah balkoni, bumbung atau permukaan lain selepas penilaian","Keserasian, sapuan dan ketahanan UV atau pijakan berbeza mengikut produk"],["Kepingan torch-on","Akses, langkah kebakaran, substrat dan keserasian kepingan","Sesetengah bumbung selepas penilaian","Api terbuka memerlukan personel terlatih, langkah kebakaran dan kebenaran yang sesuai"],["Suntikan PU","Siasatan punca, lokasi suntikan dan pembaikan dicadangkan","Sesetengah laluan kebocoran yang dikenal pasti","Mungkin merawat satu laluan, bukan seluruh permukaan; hasil tidak dijamin"],["Rawatan dinding luar","Punca lembapan, substrat dan salutan dicadangkan","Sesetengah dinding terdedah hujan selepas penilaian","Salutan tidak sesuai untuk setiap punca, termasuk kebocoran tersembunyi"]],
           },
         ],
       },
@@ -287,18 +202,12 @@ export const waterproofingSystemsCompared: ArticleDefinition = {
         blocks: [
           {
             type: "list",
-            items: [
-              "Lantai bilik air dan dinding basah: membran berasaskan simen di atas screed yang bercerun betul, diuji dengan air bertakung, kemudian dijubin. Ini standard atas sebab yang jelas — pelekat jubin memerlukan sesuatu untuk melekat.",
-              "Balkoni: membran cecair fleksibel jika permukaan terdedah dan bergerak dengan haba, atau sistem berasaskan simen jika ia akan dijubin. Perincian paling kritikal ialah dinding naik di ambang pintu.",
-              "Bumbung rata: torch-on untuk kawasan lebih besar yang perlukan kepingan kukuh; membran cecair jika geometrinya rumit dengan banyak dinding naik dan tembusan.",
-              "Dinding luar yang meresap: salutan elastomerik selepas retakan dirawat — tetapi hanya setelah anda pasti air datang melalui permukaan dinding dan bukan daripada paip atau bumbung di atas.",
-              "Satu retakan dikenal pasti yang bocor ke siling: suntikan PU, yang menutup laluan itu tanpa membuka seluruh lantai konkrit.",
-            ],
+            items: ["Bilik air: bincangkan sistem kawasan basah, saliran, substrat dan keserasian jubin selepas penilaian.","Balkoni: nilai laluan bocor, ambang, saliran, kemasan dan keperluan pengurusan bangunan.","Bumbung: nilai akses, saliran, substrat, pendedahan dan keserasian sistem sebelum memilih.","Dinding lembap: siasat kemasukan hujan, paip, pemeluwapan dan punca lain sebelum memilih rawatan.","Retak atau sambungan: bincangkan siasatan dan kesesuaian suntikan atau kaedah lain; sahkan skop dicadangkan."],
           },
           {
             type: "callout",
-            title: "Sistem kurang penting berbanding perincian",
-            text: "Kebanyakan kegagalan yang kami panggil untuk baiki bukan kegagalan produk. Ia berlaku di bahagian tepi: tiada dinding naik di belakang pancuran, membran berhenti sebelum pintu, kecerunan mengalir menjauhi perangkap, atau tembusan yang tidak pernah ditutup. Air akan menemui perincian yang dilangkau.",
+            title: "Perincian dan keselamatan penting",
+            text: "Saliran, sambungan, penembusan dan keadaan substrat perlu dinilai untuk sistem pilihan. Bincangkan akses selamat, kebenaran bangunan, keserasian produk dan sebarang ujian sebelum kerja.",
           },
         ],
       },
@@ -307,7 +216,7 @@ export const waterproofingSystemsCompared: ArticleDefinition = {
         blocks: [
           {
             type: "paragraph",
-            text: "Ini kadar permulaan rasmi bagi skop kalis air yang kami jalankan. Yang mana terpakai bergantung pada permukaan dan sama ada kemasan sedia ada perlu dibuang dahulu.",
+            text: "Jadual menunjukkan harga bermula untuk servis katalog berasingan, bukan harga produk kalis air tertentu atau pakej gabungan. Sahkan sistem, persediaan, ujian, akses, pemulihan dan caj dalam sebut harga bertulis.",
           },
           {
             type: "pricing",
@@ -330,32 +239,32 @@ export const waterproofingSystemsCompared: ArticleDefinition = {
               {
                 title: "Cari dari mana air sebenarnya datang",
                 description:
-                  "Menyalut permukaan yang salah ialah kesilapan paling mahal dalam bidang ini. Kesan pada siling boleh datang dari bilik air di atas, bumbung, fasad atau paip, dan setiap satu ada jawapan berbeza.",
+                  "Nilai tanda dan kemungkinan punca; siasatan lanjut mungkin diperlukan sebelum punca diketahui.",
               },
               {
                 title: "Sediakan permukaan",
                 description:
-                  "Bahan longgar dibuang, retakan dirawat dan permukaan dibersihkan. Tiada membran melekat pada habuk, lapisan simen longgar atau asas yang lembap dan tercemar.",
+                  "Sahkan persediaan dan rawatan selepas penilaian, mengikut arahan pengilang produk pilihan.",
               },
               {
                 title: "Betulkan kecerunan",
                 description:
-                  "Air mesti mengalir ke saluran keluar. Jika screed bercerun ke arah salah atau air bertakung, ia dibetulkan sebelum kerja kalis air, bukan diselaraskan selepasnya.",
+                  "Nilai saliran dan aras; persetujui pembetulan serta tanggungjawab dalam sebut harga.",
               },
               {
                 title: "Sapu sistem pada ketebalan yang betul",
                 description:
-                  "Lapisan disapu mengikut bilangan dan arah yang ditetapkan, dengan sudut, dinding naik dan tembusan paip diperincikan dengan betul — di situlah kebocoran bermula.",
+                  "Pilih sistem serasi dan personel berkelayakan; sahkan bahan, sapuan dan akses selamat.",
               },
               {
                 title: "Ujian air bertakung",
                 description:
-                  "Kawasan itu diisi air dan dibiarkan, dan ruang di bawah diperiksa. Membran yang tidak diuji ialah andaian, bukan hasil.",
+                  "Persetujui sama ada ujian sesuai, kaedah, tanggungjawab, kebenaran dan hadnya; ujian tidak menjamin hasil kekal.",
               },
               {
                 title: "Lindungi dan kemaskan",
                 description:
-                  "Jubin, screed atau lapisan pelindung dipasang di atas membran jika permukaan itu akan digunakan. Membran tanpa perlindungan di kawasan trafik akan haus.",
+                  "Sahkan pengerasan, perlindungan, kemasan, pemulihan, pelupusan dan caj dalam sebut harga bertulis.",
               },
             ],
           },
@@ -366,16 +275,11 @@ export const waterproofingSystemsCompared: ArticleDefinition = {
         blocks: [
           {
             type: "paragraph",
-            text: "Jawapan jujur di sini ialah julat, bukan angka tetap. Membran bilik air berjubin yang diperinci dengan betul dan dilindungi jubin di atasnya bertahan lama; salutan terdedah pada balkoni yang terkena panas matahari dan tidak pernah disapu semula mempunyai jangka hayat jauh lebih pendek. Apa yang memendekkan kesemuanya ialah senarai yang sama: persediaan lemah, ketebalan tidak cukup, dinding naik tiada, tembusan tidak ditutup, dan air bertakung yang tidak pernah kering. Kami tidak menerbitkan angka jangka hayat untuk mana-mana sistem kerana permukaan dan perincian yang menentukannya, bukan tin produk itu.",
+            text: "Prestasi berbeza mengikut produk, substrat, pendedahan, sapuan, saliran dan penyelenggaraan. Tiada hasil kekal atau jangka hayat sejagat boleh dijamin. Tanya arahan produk, sebarang syarat jaminan bertulis dan hadnya untuk kerja dicadangkan.",
           },
           {
             type: "list",
-            items: [
-              "Pastikan perangkap lantai dan saluran bumbung tidak tersumbat — air bertakung ialah musuh setiap sistem.",
-              "Periksa silikon di sudut pancuran dan pertemuan lantai-dinding setahun sekali dan gantikan apabila ia terangkat atau bertukar warna.",
-              "Pada balkoni atau bumbung rata terdedah, periksa salutan selepas setiap musim hujan untuk retak, gelembung atau bahagian nipis.",
-              "Baiki retakan kecil pada salutan lebih awal. Air yang masuk di bawah membran merebak ke sisi dan mengangkat kawasan jauh lebih luas daripada retakan itu sendiri.",
-            ],
+            items: ["Pastikan saliran tidak tersumbat hanya jika selamat; laporkan saluran yang tersumbat atau tidak boleh diakses.","Perhatikan sambungan dan kemasan yang kelihatan dari tempat selamat dan laporkan perubahan.","Aturkan pemeriksaan sesuai jika lembapan, kerosakan atau kebocoran baharu muncul.","Jangan akses tempat tinggi, bumbung atau kawasan rosak yang tidak selamat; rujuk pengurusan bangunan jika berkaitan."],
           },
         ],
       },
@@ -384,88 +288,51 @@ export const waterproofingSystemsCompared: ArticleDefinition = {
       {
         question: "Bolehkah saya sapu salutan PU di atas jubin bilik air tanpa memecah?",
         answer:
-          "Ia bukan penyelesaian yang betul untuk lantai bilik air. Membran sepatutnya berada di bawah jubin dan melekat pada screed, jadi salutan di atas permukaan jubin siap akan dipijak, haus dan terputus di setiap garisan grout serta perangkap lantai. Jika memecah tidak dapat dilakukan, alternatif jujurnya ialah mengenal pasti laluan bocor tertentu dan merawatnya.",
+          "Sesetengah produk mungkin sesuai di atas jubin, tetapi laluan bocor, substrat, pendedahan dan arahan pengilang perlu dinilai. Sahkan sama ada pembuangan, ujian atau kaedah lain diperlukan dalam sebut harga bertulis.",
       },
       {
         question: "Adakah torch-on lebih baik daripada membran cecair?",
         answer:
-          "Tiada yang lebih baik secara umum — kedua-duanya sesuai untuk permukaan berbeza. Torch-on memberi kepingan tebal dan kukuh yang berfungsi baik untuk kawasan bumbung rata yang lebih besar. Membran cecair pula tanpa sambungan dan lebih mudah diperincikan mengelilingi banyak dinding naik, paip dan sudut yang sukar.",
+          "Tiada yang sentiasa lebih baik. Bandingkan produk, substrat, pendedahan, akses, langkah kebakaran dan nasihat profesional sebelum memilih.",
       },
       {
         question: "Apa itu ujian air bertakung dan kenapa ia penting?",
         answer:
-          "Kawasan yang dikalis air ditutup, diisi air dan dibiarkan sementara ruang di bawah dipantau. Itulah satu-satunya cara membuktikan membran berfungsi sebelum ia ditutup dengan jubin. Melangkaunya bermakna ujian pertama anda ialah siling jiran.",
+          "Ujian takungan mungkin dipertimbangkan untuk sesetengah sistem dan tapak, tertakluk pada keadaan selamat, kebenaran dan produk pilihan. Bincangkan kaedah, tanggungjawab dan hadnya; satu ujian tidak menjamin prestasi masa hadapan.",
       },
       {
         question: "Perlukah saya mengalis-airkan balkoni yang sudah berjubin?",
         answer:
-          "Hanya jika ia bocor atau perinciannya sudah gagal. Jika air sampai ke bilik di bawah atau siling di bawahnya, membran di bawah jubin itu sama ada tiada atau sudah pecah, dan salutan permukaan di atas jubin lama pada terbaiknya hanyalah langkah sementara.",
+          "Jubin sahaja tidak membuktikan sistem kalis air wujud atau berkeadaan baik. Nilai balkoni, saliran dan laluan bocor sebelum memilih kerja; semak keperluan pengurusan jika berkaitan.",
       },
       {
         question: "Adakah kerja kalis air akan membaiki dinding lembap saya?",
         answer:
-          "Bergantung pada kenapa dinding itu lembap. Jika hujan menembusi permukaan luar, salutan luar selepas rawatan retakan ialah jawapan yang betul. Jika paip bocor di dalam dinding, atau air menjalar turun dari bumbung atau balkoni di atas, menyalut dinding tidak mengubah apa-apa — puncanya perlu ditemui dahulu.",
+          "Dinding lembap boleh mempunyai beberapa punca, termasuk hujan, paip atau pemeluwapan. Siasat punca dan substrat sebelum memilih rawatan; salutan bukan penyelesaian sejagat.",
       },
     ],
     closing:
-      "Beritahu kami permukaan mana yang bocor, apa yang berada di atas dan di bawahnya, dan sama ada masalah itu mengikut hujan atau mengikut penggunaan air di dalam rumah. Itulah yang menentukan sistemnya — dan kami lebih rela membuat diagnosis yang betul daripada menjual membran yang salah.",
+      "Kongsikan gambar yang diambil dengan selamat dan pemerhatian kawasan terjejas. Penilaian tapak dan penyelarasan pengurusan bangunan jika berkaitan mungkin diperlukan sebelum punca, sistem atau sebut harga bertulis disahkan.",
   },
   zh: {
     title: "Renovix Home Services | 水泥基、PU 与热熔卷材防水对比（马来西亚）",
     metaDescription:
-      "在马来西亚，浴室、阳台、平台屋顶或外墙该用哪种防水系统 —— 水泥基、PU 涂膜、热熔卷材或 PU 灌注。附费率与真实局限。",
+      "比较吉隆坡与雪兰莪浴室、阳台、屋顶及墙面防水系统；请讨论评估、适用性及报价范围。",
     h1: "水泥基、PU 与热熔卷材防水：哪种系统配哪种基面",
     excerpt:
-      "防水不是单一产品。把系统与基面匹配 —— 以及它是否会被铺砖、被踩踏或暴晒 —— 才是决定使用年限的关键。",
+      "比较防水选择及其限制；系统选择取决于评估后的来源、基层、环境及厂家说明。",
     question: "我该用哪种防水系统 —— 水泥基、PU 还是热熔卷材？",
     answer:
-      "浴室等潮湿区域的瓷砖之下，使用水泥基防水，因为它与砂浆层粘结，瓷砖胶也能附着其上。阳台与部分平台屋顶等会热胀冷缩、日晒暴露的表面，使用 PU 或丙烯酸液体防水涂膜，因为它保持弹性。面积较大、需要厚实完整卷材的平台屋顶，使用沥青热熔卷材。PU 灌注根本不是防水层 —— 它是从混凝土内部封堵特定裂缝或渗水点的针对性维修。各项费率见下文。",
-    keyPoints: [
-      "水泥基系统是瓷砖之下的标准做法 —— 它与基面粘结，且可直接铺砖。",
-      "PU 与丙烯酸液体涂膜保持柔韧，适合会变形的日晒表面。",
-      "热熔卷材是厚型片材系统，最适合面积较大的平台屋顶。",
-      "PU 灌注解决的是某一条渗漏路径，不能替代整个面的防水。",
-      "基层处理与细部收口 —— 坡度、返边、阴角、地漏 —— 比产品品牌更重要。",
-    ],
+      "没有一种系统适用于所有渗漏或表面。水泥基、液态及卷材系统的产品要求不同；PU 注浆针对评估后的渗漏路径，并非为整个表面防水。确定工作前，适当专业人员应评估来源、基层、排水、通道及所选产品。请在书面报价中确认供应、测试、复原及费用。",
+    keyPoints: ["系统兼容性取决于具体产品、基层、环境及安装说明。","瓷砖及填缝本身不能替代合适的湿区防水系统。","PU 注浆可能处理评估后的路径；它不是整面防水层，也不保证永久解决。","火烤卷材涉及明火，需要适当受训人员、消防措施及现场许可。","下列目录价格为不同服务的起价，不代表每种系统的价格或保证可提供。"],
     sections: [
       {
         heading: "各系统对比",
         blocks: [
           {
             type: "table",
-            columns: ["系统", "工作原理", "适用位置", "实话说的局限"],
-            rows: [
-              [
-                "水泥基",
-                "水泥基浆料刷涂或抹涂于砂浆层并与之粘结",
-                "浴室、湿厨房、晒衣区，以及任何将铺砖的位置",
-                "刚性 —— 无法跨越活动裂缝，也不适合长期暴露在阳光下",
-              ],
-              [
-                "PU / 丙烯酸液体涂膜",
-                "液态涂料固化成连续弹性膜",
-                "阳台、外露楼板、部分平台屋顶、种植槽",
-                "需要洁净、干燥、处理妥当的基面；耐紫外线表现取决于产品与施工厚度是否达标",
-              ],
-              [
-                "沥青热熔卷材",
-                "沥青卷材以火焰加热熔粘于基面",
-                "面积较大的平台屋顶，以及需要厚实卷材的区域",
-                "涉及明火作业与熟练的搭接工艺；不适合狭小复杂的室内空间",
-              ],
-              [
-                "PU 灌注",
-                "树脂注入裂缝后膨胀，封堵渗水通道",
-                "已确认的具体漏点 —— 楼板裂缝、施工缝、天花渗水点",
-                "只处理一条渗漏路径；不能替代整面基层防水",
-              ],
-              [
-                "外墙涂层",
-                "在处理好的外墙面施作弹性涂层",
-                "外墙渗水与雨水导致的受潮",
-                "只有在水确实由墙面渗入时才有效 —— 若来自漏水管道或屋顶则无用",
-              ],
-            ],
+            columns: ["系统","可讨论事项","可能应用","限制及检查"],
+            rows: [["水泥基系统","产品类型、基层及瓷砖系统兼容性","评估后用于部分湿区","位移、环境、固化及厂家要求因产品而异"],["液态防水膜","产品配方、基层、准备及环境","评估后用于部分阳台、屋顶或其他表面","兼容性、施工及抗紫外线或耐踩踏性因产品而异"],["火烤卷材","通道、消防措施、基层及卷材兼容性","评估后用于部分屋顶","明火需要适当受训人员、消防措施及许可"],["PU 注浆","来源调查、注浆位置及拟议维修","部分已确认的渗漏路径","可能处理一条路径，并非整个表面；不保证结果"],["外墙处理","潮湿来源、基层及拟议涂层","评估后用于部分受雨墙面","涂层并不适合所有原因，包括隐藏漏水"]],
           },
         ],
       },
@@ -474,18 +341,12 @@ export const waterproofingSystemsCompared: ArticleDefinition = {
         blocks: [
           {
             type: "list",
-            items: [
-              "浴室地面与湿区墙面：在坡度正确的砂浆层上做水泥基防水，做闭水试验，然后铺砖。这是标准做法自有其道理 —— 瓷砖胶需要可粘结的基面。",
-              "阳台：表面外露且随温度变形时用柔性液体涂膜；若将铺砖则用水泥基系统。最关键的细部是门槛处的返边高度。",
-              "平台屋顶：面积较大、需要厚实卷材时用热熔卷材；若几何形状复杂、返边与穿管多，则用液体涂膜。",
-              "渗水的外墙：先处理裂缝再施作弹性涂层 —— 但前提是确认水确实由墙面渗入，而非来自管道或上方屋顶。",
-              "已确认某条裂缝渗漏至天花：做 PU 灌注，在不拆开整块楼板的前提下封堵通道。",
-            ],
+            items: ["浴室：评估后讨论湿区系统、排水、基层及瓷砖兼容性。","阳台：评估渗漏路径、门槛、排水、饰面及楼宇管理要求。","屋顶：选择前评估通道、排水、基层、环境及系统兼容性。","潮湿墙面：选择处理前调查雨水、水管、冷凝及其他可能原因。","裂缝或接缝：讨论调查及注浆或其他方法是否适合，并确认拟议范围。"],
           },
           {
             type: "callout",
-            title: "系统的重要性不及细部收口",
-            text: "我们被叫去处理的失效，多数不是产品失效，而是发生在边缘：淋浴区背后没做返边、防水层没延伸到门口、坡度背向地漏，或穿管从未做密封。水总会找到被省略的那一处细节。",
+            title: "细节与安全同样重要",
+            text: "排水口、交接处、穿透处及基层状况需按所选系统评估。施工前请讨论安全通道、楼宇许可、产品兼容性及任何测试。",
           },
         ],
       },
@@ -494,7 +355,7 @@ export const waterproofingSystemsCompared: ArticleDefinition = {
         blocks: [
           {
             type: "paragraph",
-            text: "以下是我们承接的各类防水工序的公开起价。具体适用哪一项，取决于基面情况以及是否需要先拆除现有饰面。",
+            text: "表格显示不同目录服务的起价，不是特定防水产品价格或组合套餐。请在书面报价中确认拟议系统、准备、测试、通道、复原及费用。",
           },
           {
             type: "pricing",
@@ -517,32 +378,32 @@ export const waterproofingSystemsCompared: ArticleDefinition = {
               {
                 title: "先弄清水到底从哪来",
                 description:
-                  "在错误的表面做涂层，是这个行业里最贵的错误。天花上的水渍可能来自楼上浴室、屋顶、外立面或管道，各自的解法完全不同。",
+                  "评估可见迹象及可能来源；确定原因前可能需要进一步调查。",
               },
               {
                 title: "处理基面",
                 description:
-                  "清除松散物、处理裂缝、清洁表面。任何防水层都无法粘结在灰尘、浮浆或潮湿受污染的基面上。",
+                  "评估后根据所选厂家说明确认准备及处理。",
               },
               {
                 title: "修正坡度",
                 description:
-                  "水必须流向排水口。若砂浆层坡向错误或积水，要在防水施工前修正，而不是事后弥补。",
+                  "评估排水及标高；在报价中商定任何拟议修正及责任。",
               },
               {
                 title: "按规定厚度施作",
                 description:
-                  "按规定的道数与方向施作，阴角、返边与穿管处做好细部收口 —— 渗漏正是从这些地方开始的。",
+                  "选择兼容系统及合资格人员；确认材料、施工及安全通道。",
               },
               {
                 title: "闭水试验",
                 description:
-                  "蓄水静置，并观察下方空间。未经测试的防水层只是假设，不是结果。",
+                  "商定测试是否合适、方法、责任、许可及限制；测试不保证永久有效。",
               },
               {
                 title: "保护与收面",
                 description:
-                  "若该面会被使用，则在防水层上做瓷砖、砂浆层或保护层。人员走动区域的裸露防水层会被磨穿。",
+                  "在书面报价中确认固化、保护、饰面、复原、废料处理及费用。",
               },
             ],
           },
@@ -553,16 +414,11 @@ export const waterproofingSystemsCompared: ArticleDefinition = {
         blocks: [
           {
             type: "paragraph",
-            text: "诚实的答案是一个区间，而不是一个数字。细部做到位、上方有瓷砖保护的浴室防水层可以用很久；而阳台上长年暴晒、从未重新涂布的外露涂层，寿命则短得多。缩短所有系统寿命的原因都是同一份清单：基层处理不良、厚度不足、缺少返边、穿管未密封，以及长期排不掉的积水。我们不为任何系统公布使用年限数字，因为决定它的是基面与细部，而不是产品罐子。",
+            text: "性能随产品、基层、环境、施工、排水及维护而异。无法保证永久有效或统一寿命。请询问产品说明、任何书面保修条款及其限制。",
           },
           {
             type: "list",
-            items: [
-              "保持地漏与屋面排水口畅通 —— 积水是所有系统的头号敌人。",
-              "每年检查淋浴区阴角与墙地交接处的玻璃胶，一旦翘起或变色就更换。",
-              "外露阳台或平台屋顶，每个雨季后检查涂层是否开裂、起泡或偏薄。",
-              "涂层上的小裂缝要尽早修。渗到防水层下面的水会横向扩散，掀起的范围远大于裂缝本身。",
-            ],
+            items: ["仅在安全情况下保持排水口畅通；堵塞或无法安全进入时请报告。","从安全位置观察可见接缝及饰面，并报告变化。","出现新的潮湿、损坏或渗漏时安排适当检查。","不要进入不安全的高处、屋顶或受损区域；如适用请咨询楼宇管理方。"],
           },
         ],
       },
@@ -571,30 +427,30 @@ export const waterproofingSystemsCompared: ArticleDefinition = {
       {
         question: "可以不打拆，直接在浴室瓷砖上刷 PU 涂层吗？",
         answer:
-          "对浴室地面而言这不是正确做法。防水层应位于瓷砖之下并与砂浆层粘结；刷在成品瓷砖表面的涂层会被踩踏磨损，并被每一条填缝线与地漏打断。若确实无法打拆，诚实的替代方案是找出具体渗漏路径并针对处理。",
+          "某些产品可能适用于现有瓷砖，但必须评估渗漏路径、基层、环境及厂家说明。请在书面报价中确认是否需要拆除、测试或其他方法。",
       },
       {
         question: "热熔卷材比液体涂膜更好吗？",
         answer:
-          "笼统地说没有谁更好 —— 它们适用于不同基面。热熔卷材能形成厚实坚固的片层，适合面积较大的平台屋顶。液体涂膜无接缝，在返边、穿管与不规则转角多的位置更容易做好细部。",
+          "没有一种方法总是更好。决定前请比较具体产品、基层、环境、通道、消防措施及专业建议。",
       },
       {
         question: "什么是闭水试验，为什么重要？",
         answer:
-          "把做完防水的区域封住蓄水静置，同时观察下方空间。这是在铺砖覆盖前证明防水有效的唯一方法。省略它，等于把第一次测试留给邻居的天花板。",
+          "某些系统和现场可能考虑蓄水测试，但须符合安全条件、许可及所选产品要求。请讨论方法、责任及限制；一次测试不能保证未来表现。",
       },
       {
         question: "已经铺砖的阳台还需要做防水吗？",
         answer:
-          "只有在漏水或细部已失效时才需要。如果水已到达楼下房间或其天花，说明瓷砖下方的防水层要么没有，要么已破损；在旧砖表面刷涂层，充其量只是临时措施。",
+          "单凭瓷砖不能证明防水系统存在或状况良好。选择工作前请评估阳台、排水及可能渗漏路径；如适用请确认管理要求。",
       },
       {
         question: "做防水能解决我家的潮湿墙面吗？",
         answer:
-          "取决于墙为什么潮。若雨水从外墙面渗入，处理裂缝后施作外墙涂层是正确答案。若墙内管道漏水，或水从上方屋顶、阳台顺流而下，刷墙面涂层毫无作用 —— 必须先找到源头。",
+          "墙面潮湿可能有多种原因，包括雨水、水管或冷凝。选择处理前应调查来源及基层；涂层并非通用解决方案。",
       },
     ],
     closing:
-      "请告诉我们哪个面在渗漏、它的上方与下方分别是什么，以及问题是随下雨出现还是随家中用水出现。这决定了该用哪种系统 —— 比起卖您一套错误的防水，我们更愿意先把诊断做对。",
+      "请分享从安全位置拍摄的照片及受影响区域的观察。确认原因、系统或书面报价前，可能需要现场评估及适用的楼宇管理协调。",
   },
 };

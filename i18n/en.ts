@@ -1423,7 +1423,7 @@ export const en: Dictionary = {
     guideTitle: "Every area has its own guide",
     guideDescription:
       "Local housing stock, common problems and practical service notes for neighbourhoods and towns across the Klang Valley.",
-    note: "Not sure if we cover your area? Ask us — we serve most Klang Valley locations.",
+    note: "Not sure about your location? Ask us — availability in Kuala Lumpur and Selangor is assessed case by case.",
   },
   search: {
     inputLabel: "Search Renovix Home Services",

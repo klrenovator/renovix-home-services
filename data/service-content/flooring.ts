@@ -8,46 +8,40 @@ export const flooring: ServiceDetail = {
   metaDescription:
     "Vinyl, SPC, laminate, parquet and wooden flooring installation, replacement and repair in Kuala Lumpur & Selangor. Floor leveling, screeding and skirting. Free quote.",
   h1: "Flooring Services in Kuala Lumpur & Selangor",
-  intro: [
-    "The floor is the largest surface in any room, and it takes the most abuse — foot traffic, dropped items, spills, pets and furniture. Choosing the right flooring for Kuala Lumpur's climate matters as much as the installation: moisture, humidity and subfloor condition all affect how long a floor lasts. Renovix provides flooring services across the Klang Valley for vinyl, SPC, laminate, parquet and wooden flooring — covering new installation, replacement, repair, leveling and skirting.",
-    "We advise honestly on the right floor type for each room: waterproof SPC and vinyl for kitchens, bathrooms and homes with kids or pets; laminate for cost-effective living spaces; parquet and wood where a natural look is wanted. Whatever the floor, the work starts with the subfloor — leveling and screeding where needed — and finishes with skirting and trims so the room looks complete. Flooring work can also be combined with [tiling](/services/tiling), [general renovation](/services/general-renovation) and [handyman](/services/handyman) jobs in one visit or project.",
-  ],
+  intro: ["Flooring choice depends on the intended use, existing surface, moisture conditions and selected product. Discuss installation, replacement or repair for your property in Kuala Lumpur or Selangor; availability is subject to confirmation.","Assess the existing subfloor and check the manufacturer’s instructions before selecting vinyl, SPC, laminate or another flooring system. Confirm materials, preparation, installation and any [tiling](/services/tiling), [renovation](/services/general-renovation) or [handyman](/services/handyman) work in a written quotation."],
   overviewTitle: "Flooring Installation, Replacement & Repair",
   overviewIntro:
     "A floor is only as good as its subfloor. We prepare the base properly, install the floor carefully and finish it cleanly.",
-  overviewParagraphs: [
-    "For new flooring, we start by checking the existing floor: its level, moisture condition and suitability for the new material. Where the subfloor is uneven, we level or screed it before installation. The flooring is then installed with proper underlayment, expansion gaps and trimming, followed by skirting and trims for a finished edge.",
-    "For repairs and replacements, we assess the damage — water-warped planks, scratched or dented sections, lifting edges or worn-through finishes — and repair or replace the affected area. Where an old floor has reached the end of its life, we remove it and install the new floor in its place, coordinating with renovation work where needed.",
-  ],
+  overviewParagraphs: ["Assess the existing surface, levels and moisture before deciding on preparation, underlay or installation. Suitability and drying requirements depend on the selected system.","Damaged flooring can have different causes. Discuss investigation, repair or replacement, product matching, disposal and reinstatement in the written quotation."],
   highlights: [
     {
       title: "Wide material range",
       description:
-        "Vinyl, SPC, laminate, parquet and wooden flooring — installed or replaced.",
+        "Discuss available flooring products and their suitability for the intended use.",
     },
     {
       title: "Subfloor preparation",
       description:
-        "Leveling and screeding before installation so the finished floor sits flat.",
+        "Assess the subfloor and confirm any preparation, levelling or moisture treatment.",
     },
     {
       title: "Repair & replacement",
       description:
-        "Damaged planks and sections repaired or replaced without redoing the whole room.",
+        "Assess whether local repair or replacement is suitable; matching may be limited.",
     },
     {
       title: "Complete finishing",
       description:
-        "Skirting, trims and edge finishing so the room looks complete.",
+        "Confirm skirting, trims and finishing in the written quotation.",
     },
   ],
   subServicesIntro:
-    "Renovix covers the full range of flooring work — new floors, replacements, repairs and preparation.",
+    "Discuss which flooring work is available for the site and confirm scope in the quotation.",
   subServices: [
     {
       name: "Vinyl Flooring",
       description:
-        "Vinyl flooring installed — a practical, waterproof option for busy homes.",
+        "Discuss available vinyl products and suitability for the intended use.",
     },
     {
       name: "SPC Flooring",
@@ -97,7 +91,7 @@ export const flooring: ServiceDetail = {
   ],
   problemsTitle: "Flooring Problems We Solve",
   problemsIntro:
-    "Flooring problems are usually visible early — but they get worse quickly once water is involved. Here is what we fix.",
+    "Flooring issues have different possible causes. Assess the affected area and underlying condition before choosing work.",
   problems: [
     {
       title: "Water-damaged flooring",
@@ -127,7 +121,7 @@ export const flooring: ServiceDetail = {
     {
       title: "Squeaky or loose boards",
       description:
-        "Wooden floors that creak or move underfoot due to loose boards or fixings.",
+        "Loose or squeaking boards require assessment; suspected structural issues need appropriate professional assessment.",
     },
   ],
   propertyTypesIntro:
@@ -160,105 +154,105 @@ export const flooring: ServiceDetail = {
   ],
   processTitle: "Our Flooring Process",
   processIntro:
-    "A good floor starts below the surface. This is the sequence we follow on every installation.",
+    "The steps depend on site conditions and the selected product; agree the work and charges in the quotation.",
   processSteps: [
     {
       title: "Measurement & Assessment",
       description:
-        "We measure the area and check the subfloor's level, moisture and suitability.",
+        "Discuss measurement, existing conditions and any moisture assessment.",
     },
     {
       title: "Material Selection",
       description:
-        "We discuss flooring options, underlayment needs and the right choice for each room.",
+        "Discuss product suitability, supply and manufacturer requirements.",
     },
     {
       title: "Subfloor Preparation",
       description:
-        "Uneven areas are leveled or screeded, and the subfloor is cleaned and prepared.",
+        "Confirm any removal, preparation, levelling and drying in the written quotation.",
     },
     {
       title: "Installation & Finishing",
       description:
-        "The floor is installed with proper expansion gaps, then finished with skirting and trims.",
+        "Carry out agreed installation and finishing; confirm cleaning and disposal.",
     },
   ],
   whyTitle: "Why Choose Renovix for Flooring",
   whyIntro:
-    "Flooring is a long-term investment in a room. Here is how we make sure it lasts.",
+    "Discuss the selected materials, site assessment, scope and availability before booking.",
   whyChoose: [
     {
       title: "Subfloor-first approach",
       description:
-        "We level and prepare the base before installing, so the floor stays flat and stable.",
+        "Discuss the condition and suitability of the existing subfloor.",
     },
     {
       title: "Honest material guidance",
       description:
-        "Clear advice on vinyl, SPC, laminate, parquet and wood for your rooms and budget.",
+        "Compare the requirements and limitations of specific products.",
     },
     {
       title: "Careful installation",
       description:
-        "Proper underlayment, expansion gaps and trimming on every job.",
+        "Confirm installation and any preparation in the written quotation.",
     },
     {
       title: "Repair in place",
       description:
-        "Damaged sections replaced without redoing the entire floor where possible.",
+        "Discuss whether local repair is feasible after assessment.",
     },
     {
       title: "Complete finishing",
       description:
-        "Skirting and trims included so the room is finished, not just floored.",
+        "Confirm skirting, trims and finishing rather than assuming inclusion.",
     },
     {
       title: "KL & Selangor coverage",
       description:
-        "Flooring services across Kuala Lumpur, Selangor and the Klang Valley.",
+        "Availability in Kuala Lumpur and Selangor is assessed case by case.",
     },
   ],
   areasNote:
-    "Flooring installation, replacement and repair services are available across Kuala Lumpur, Selangor and the wider Klang Valley.",
+    "Flooring enquiries in Kuala Lumpur and Selangor are assessed case by case; confirm location and availability.",
   faqs: [
     {
       question: "How much does SPC flooring cost in Malaysia?",
-      answer: "Flooring quotations depend on the material, installation and subfloor condition. Levelling, moisture treatment or removal of existing flooring may be needed; confirm the assessment, materials and work in the written quotation.",
+      answer: "The catalogue shows an SPC installation starting price per square foot; the final quotation depends on the selected product, measured area and site conditions. Confirm supply, labour and any additional work in writing.",
     },
 
     {
       question: "What is the difference between vinyl, SPC and laminate flooring?",
       answer:
-        "Vinyl is a flexible, fully waterproof sheet or plank option. SPC is a rigid core floor with strong water resistance and stability. Laminate has a printed wood-look surface over a fibreboard core and is cost-effective, but less suited to wet areas. We help you match the floor to each room.",
+        "Vinyl, SPC and laminate differ by product and system. Compare manufacturer specifications, installation requirements and suitability for the intended use and moisture exposure.",
     },
     {
       question: "Can new flooring be installed over existing tiles?",
       answer:
-        "In many cases yes, if the tiles are level, sound and the height works for doors and transitions. We check the surface first — where the existing floor is uneven or failing, removal or leveling comes first.",
+        "Installation over tiles may be possible after assessing adhesion, flatness, moisture, levels and the chosen product’s instructions. Confirm any preparation or removal in the written quotation.",
     },
     {
       question: "Is underlayment necessary?",
       answer:
-        "For most floating floors, yes — underlayment provides cushioning, moisture protection and sound reduction. The right underlayment depends on the floor type and the subfloor, and we include it as part of the installation.",
+        "Underlay requirements depend on the product, substrate and installation system. Check manufacturer instructions and confirm whether supply and installation are included in the written quotation.",
     },
     {
       question: "Which flooring is best for kitchens and bathrooms?",
       answer:
-        "Waterproof options such as vinyl and SPC are the common choice for kitchens and wet areas. We can advise on suitable ranges and how to handle transitions with tiled areas.",
+        "Wet-area suitability depends on the specific product, water exposure, substrate, drainage and manufacturer instructions. Flooring alone does not replace an appropriate waterproofing system.",
     },
     {
       question: "Can damaged planks be replaced individually?",
       answer:
-        "In many cases yes — individual planks or sections can be lifted and replaced if matching material is available. If the floor has been discontinued, we suggest the closest match or a repair approach that blends in.",
+        "Local replacement may be possible depending on the floor system, damage and matching material. Assess the area and confirm removal, replacement and charges in the quotation.",
     },
     {
       question: "How long does a flooring installation take?",
       answer:
-        "A single room can often be done in a day or two; larger homes take longer depending on area, subfloor preparation and the material. We give a schedule after measuring the space.",
+        "Timing depends on area, access, preparation, drying and the selected product. Request a project-specific schedule before work.",
     },
   ],
 
-  materialsIntro: "We supply and install standard flooring materials with click-lock or glue-down systems suited to Malaysian homes.",
+  materialsIntro: "Discuss availability and suitability of flooring products and installation systems; confirm supply in the quotation.",
   materials: [
     {
       title: "SPC Flooring (Stone Polymer Composite)",
@@ -278,7 +272,7 @@ export const flooring: ServiceDetail = {
     },
     {
       title: "Underlay & Skirting",
-      description: "IXPE/EVA underlay pre-attached for premium SPC, skirting for tidy edge finish.",
+      description: "Check whether the product includes attached underlay and whether it is compatible with the substrate; confirm supply and skirting in the quotation.",
     },
     {
       title: "Self-Levelling & Screed",
@@ -289,11 +283,11 @@ export const flooring: ServiceDetail = {
   costFactors: [
     {
       title: "Material & Thickness",
-      description: "SPC entry vs 7.5mm IXPE, vinyl 3mm vs 5mm, laminate grade — thicker wear layer costs more.",
+      description: "Product specifications, quality and supply arrangements can affect cost.",
     },
     {
       title: "Area Size",
-      description: "Larger areas lower per sqft; factory-direct installers advertise lower rates with minimum-area requirements for bulk jobs.",
+      description: "Measured area, layout and any minimum charges can affect the quotation; confirm the basis.",
     },
     {
       title: "Subfloor Condition",
@@ -301,43 +295,33 @@ export const flooring: ServiceDetail = {
     },
     {
       title: "Pattern Complexity",
-      description: "Straight lay standard; herringbone/chevron requires intricate cutting, higher rate.",
+      description: "Pattern and cutting requirements can affect labour and cost.",
     },
     {
       title: "Furniture & Access",
-      description: "Furniture moving, old flooring removal, condo lift protection, disposal — confirm if included.",
+      description: "Furniture moving, access, protection and disposal should be confirmed in the quotation.",
     },
     {
       title: "Skirting & Finishing",
-      description: "Skirting, transition strips, stair nosing — optional but affects final look.",
+      description: "Confirm skirting, transitions and stair finishing and any charges.",
     },
   ],
   duration: {
-    intro: "SPC and vinyl are faster than tiling due to click-lock system.",
+    intro: "Timing varies by site, flooring system and scope. Ask for a project-specific schedule.",
     items: [
-      { label: "SPC / Vinyl (500 sqft)", value: "1–2 days straight lay" },
-      { label: "SPC / Vinyl (1000 sqft)", value: "2–3 days" },
-      { label: "Laminate Flooring", value: "1–3 days per 500–1000 sqft" },
-      { label: "Old Floor Hacking", value: "1–3 days plus disposal" },
-      { label: "Subfloor Levelling", value: "Half day to 1 day plus drying" },
-      { label: "Floor Repair (Swollen/Damaged)", value: "Half day to 2 days" },
+      { label: "SPC / Vinyl (500 sqft)", value: "Confirm the schedule for the agreed work." },
+      { label: "SPC / Vinyl (1000 sqft)", value: "Confirm the schedule for the agreed work." },
+      { label: "Laminate Flooring", value: "Confirm the schedule for the agreed work." },
+      { label: "Old Floor Hacking", value: "Confirm the schedule for the agreed work." },
+      { label: "Subfloor Levelling", value: "Confirm the schedule for the agreed work." },
+      { label: "Floor Repair (Swollen/Damaged)", value: "Confirm the schedule for the agreed work." },
     ],
-    note: "SPC can often be laid over existing flat well-bonded tiles, avoiding hacking cost and disruption.",
+    note: "Installation over existing tiles requires assessment and product compatibility; removal or preparation may still be necessary.",
   },
-  includes: [
-    "Flooring material for specified area plus 5–10% wastage",
-    "Underlay if not pre-attached",
-    "Installation with click-lock or glue-down",
-    "Basic cleaning",
-  ],
-  excludes: [
-    "Furniture moving and old flooring removal unless specified",
-    "Subfloor levelling and screeding: confirm scope in quotation",
-    "Skirting, transition strips unless listed",
-    "Existing tile removal: confirm scope in quotation",
-  ],
-  includesTitle: "What flooring installation usually includes",
-  excludesTitle: "What may be quoted separately",
+  includes: ["Confirm flooring product, quantity and supply","Confirm underlay and its suitability","Confirm installation method and labour","Confirm cleaning and disposal"],
+  excludes: ["Confirm furniture moving and existing-floor removal","Confirm levelling and screeding","Confirm skirting and transition strips","Confirm any separate charges and access requirements"],
+  includesTitle: "Flooring work to discuss",
+  excludesTitle: "Additional items to confirm",
   answerFirst: [
     {
       question: "What does flooring typically cost in KL & Selangor?",
@@ -353,7 +337,7 @@ export const flooring: ServiceDetail = {
     },
     {
       question: "How long does flooring installation take?",
-      answer: "SPC or vinyl 500 sqft takes 1–2 days, 1000 sqft 2–3 days straight lay. Laminate 1–3 days. Old floor hacking 1–3 days plus disposal. Subfloor levelling half day plus drying. Herringbone pattern takes longer.",
+      answer: "The schedule is project-specific. Discuss access, site restrictions, curing requirements and any sequencing with other trades; confirm the proposed dates in writing.",
     },
   ],
   searchIntents: [

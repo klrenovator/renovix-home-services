@@ -169,20 +169,10 @@ export const translation: ServiceTranslation = {
     ],
     note: "Kerja kecil dijadualkan mengikut beban kerja semasa; kami beri tarikh yang realistik semasa anda bertanya dan sahkan sebelum tiba.",
   },
-  includes: [
-    "Kos kerja dan alat asas untuk tugas yang dinyatakan",
-    "Pemasangan, pembaikan, penjajaran dan ujian",
-    "Pembersihan asas selepas kerja",
-    "Minta sebut harga bertulis berdasarkan skop, keadaan tapak dan bahan yang diperlukan",
-  ],
-  excludes: [
-    "Bahan, bracket, kunci dan grout kecuali dinyatakan",
-    "Kerja pakar elektrik atau paip di luar skop handyman",
-    "Mengecat satu bilik penuh selain touch-up (rujuk khidmat mengecat)",
-    "Memindahkan perabot di luar kawasan kerja",
-  ],
-  includesTitle: "Apa yang biasanya termasuk dalam khidmat handyman",
-  excludesTitle: "Apa yang mungkin disebut harga berasingan",
+  includes: ["Sahkan tenaga kerja, alat dan tugas tertentu","Sahkan pemasangan, pembaikan dan sebarang ujian","Sahkan pembersihan dan pelupusan","Sahkan sama ada pemeriksaan tapak diperlukan"],
+  excludes: ["Sahkan bahan dan alat ganti seperti bracket, kunci atau grout","Sahkan kerja dan personel pakar elektrik atau paip","Sahkan kerja cat dan sebarang skop servis berasingan","Sahkan pemindahan perabot, akses dan caj tambahan"],
+  includesTitle: "Kerja handyman untuk dibincangkan",
+  excludesTitle: "Perkara tambahan untuk disahkan",
   answerFirst: [
     {
       question: "Berapa kos khidmat handyman di Malaysia?",
@@ -192,7 +182,7 @@ export const translation: ServiceTranslation = {
     {
       question: "Apa yang termasuk dalam khidmat handyman?",
       answer:
-        "Handyman merangkumi kerja kayu kecil, grouting, silikon, gantung gambar, pembaikan pintu dan kabinet, pemasangan TV, pemasangan perabot flat-pack, kerja kunci dan pintu, serta pembaikan dan pemasangan kecil. Kos kerja termasuk alat asas, bahan berasingan. Mengecat satu bilik penuh dirujuk kepada pasukan mengecat. Kebanyakan kerja boleh disebut harga tetap daripada gambar di WhatsApp.",
+        "Bincangkan tugas dan ketersediaan yang diminta. Sahkan tenaga kerja, alat, bahan, alat ganti, ujian, akses, caj panggilan serta kerja pakar atau caj lain dalam sebut harga bertulis. Gambar boleh membantu menerangkan kerja, tetapi pemeriksaan mungkin masih diperlukan.",
     },
     {
       question: "Boleh handyman pasang TV dan rak dinding?",
