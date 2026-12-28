@@ -124,14 +124,7 @@ export const bathroomRebuildCostGuide: ArticleDefinition = {
         blocks: [
           {
             type: "list",
-            items: [
-              "Bathroom size. A master bathroom carries more tile area and more waterproofing than a small guest WC, but the fixed setup cost is nearly the same — which is why small bathrooms look expensive per square foot.",
-              "Moving plumbing points. Keeping the toilet, trap and shower where they are is the cheapest possible layout. Every point moved means chasing, rerouting and re-testing.",
-              "Tile format and finish. Standard ceramic is quickest. Large-format porcelain needs a flatter substrate and more careful setting; mosaic and feature strips add cutting time.",
-              "Condition behind the tiles. Rotten screed, a cracked slab or corroded old pipework is only discovered after hacking, and honest contractors re-quote at that point rather than pretend it was included.",
-              "Property type and access. High-floor condominium units mean lift bookings, restricted hacking hours and porterage; landed homes usually allow a faster, cheaper site setup.",
-              "Sanitary ware you supply. Many owners buy their own toilet and mixer; we install what you buy, which takes the fittings out of the contractor's margin entirely.",
-            ],
+            items: ["Size and layout affect measured areas, access and proposed work; confirm how the quotation is calculated.","Moving plumbing points depends on the existing system, drainage, access and proposed design; confirm work and charges.","Tile product, size, pattern and substrate can affect materials, cuts and installation.","Concealed conditions may need further assessment. Suspected structural damage requires appropriate professional assessment and any required approvals.","Property rules, safe access, working hours, protection and disposal can affect scope and timing.","Discuss whether the customer or contractor supplies fittings and confirm product, compatibility, labour and charges."],
           },
         ],
       },
@@ -140,43 +133,17 @@ export const bathroomRebuildCostGuide: ArticleDefinition = {
         blocks: [
           {
             type: "paragraph",
-            text: "Most people arrive at a rebuild because of water, not because of looks. Work through this honestly before committing to the bigger scope.",
+            text: "The appropriate scope depends on assessment; the observations below do not diagnose a cause or guarantee a particular repair.",
           },
           {
             type: "table",
-            columns: ["What you are seeing", "Likely scope", "Read next"],
-            rows: [
-              [
-                "Damp patch on the ceiling of the room below the bathroom",
-                "Diagnosis first — could be a pipe, could be the membrane",
-                "Bathroom leakage guide",
-              ],
-              [
-                "Grout dark, crumbling or missing; silicone mouldy",
-                "Regrout and recaulk — no rebuild",
-                "Regrout and silicone maintenance guide",
-              ],
-              [
-                "A few cracked or hollow tiles, floor otherwise sound",
-                "Tile repair and replacement",
-                "Bathroom tile problems guide",
-              ],
-              [
-                "Water seeping through the tiled floor into the slab",
-                "Hack, re-waterproof and relay",
-                "Water seepage through tiles guide",
-              ],
-              [
-                "Layout no longer works, fittings at end of life, seepage as well",
-                "Full rebuild",
-                "This guide",
-              ],
-            ],
+            columns: ["Observation","What to discuss after assessment","Related guide"],
+            rows: [["Damp ceiling below a bathroom","Investigate possible sources before choosing work","Bathroom leakage guide"],["Damaged grout or mouldy sealant","Assess joints, moisture source and suitable treatment","Regrout and silicone maintenance guide"],["Cracked, loose or hollow-sounding tiles","Assess tiles and substrate; sound alone does not establish failure","Bathroom tile problems guide"],["Water near a tiled floor","Investigate source, drainage and waterproofing system","Water seepage through tiles guide"],["Layout, fittings or several concerns","Compare assessed repair and renovation options","This guide"]],
           },
           {
             type: "callout",
             title: "Diagnose before you demolish",
-            text: "A ceiling stain under a bathroom has several possible causes, and only one of them needs the floor taken up. Our ceiling-stain diagnosis guide walks through how to tell them apart before you spend anything.",
+            text: "A ceiling stain may have multiple causes. Keep away from damaged or sagging material and water near electrical fittings; arrange appropriate assessment and seek emergency help for immediate danger.",
           },
         ],
       },
@@ -185,15 +152,11 @@ export const bathroomRebuildCostGuide: ArticleDefinition = {
         blocks: [
           {
             type: "paragraph",
-            text: "The single biggest scheduling factor is the waterproofing: the membrane has to cure and the flood test has to stand, and neither can be rushed without gambling on the whole job. If your home has only one bathroom, plan for it to be out of use for the duration and tell us at quotation stage — the sequence can be arranged to shorten the unusable window, but it cannot be removed.",
+            text: "Timing depends on the agreed work, access, product curing, availability, permissions and whether testing is appropriate. If the bathroom is needed during work, discuss access and temporary arrangements before booking; confirm the schedule and responsibilities in writing.",
           },
           {
             type: "list",
-            items: [
-              "Condominium and strata units usually need a renovation permit and a deposit from building management before hacking can start — apply early, as approval is the most common cause of delay.",
-              "Choose and buy your tiles and sanitary ware before the works begin; waiting for a back-ordered tile stops everything after the waterproofing.",
-              "Agree what happens if the screed or pipework behind the tiles turns out to be worse than expected, in writing, before work starts.",
-            ],
+            items: ["Check current building-management requirements, permissions, deposits and working hours where applicable.","Confirm who supplies tiles and fittings, availability, quantities and delivery dates.","Agree how unexpected conditions, additional assessment and changes to scope or charges will be handled before work proceeds."],
           },
         ],
       },
@@ -212,7 +175,7 @@ export const bathroomRebuildCostGuide: ArticleDefinition = {
       {
         question: "How much extra does moving the toilet position cost?",
         answer:
-          "It depends on how far the soil outlet has to travel and whether the fall can be maintained without raising the floor. It is quoted case by case after we see the existing layout, because a 30cm shift and a wall-to-wall relocation are completely different jobs.",
+          "The cost depends on the existing plumbing, drainage, access, proposed layout and any required permissions. Ask for assessment and confirm work and charges in a written quotation.",
       },
       {
         question: "Do you supply the tiles and sanitary ware, or should I buy them?",
@@ -222,11 +185,11 @@ export const bathroomRebuildCostGuide: ArticleDefinition = {
       {
         question: "Will the quotation change after hacking starts?",
         answer:
-          "It can, if what is behind the tiles is materially different from what was visible — badly degraded screed, a cracked slab or corroded concealed pipework. We tell you before proceeding and price the additional work as a separate item rather than folding it in quietly.",
+          "Unexpected conditions may require further assessment or changes. Discuss the findings and agree any revised scope and charges in writing before additional work proceeds.",
       },
     ],
     closing:
-      "If you are weighing a rebuild against a repair, send photographs of the bathroom and of anything you can see in the room below, along with the property type and area. We will tell you which scope the evidence points to before quoting.",
+      "Share safe photos, the property type and relevant observations. An assessment may be needed before choosing repair or renovation and confirming a written quotation.",
   },
   ms: {
     title: "Renovix Home Services | Panduan Kos Bina Semula Bilik Air",
@@ -317,14 +280,7 @@ export const bathroomRebuildCostGuide: ArticleDefinition = {
         blocks: [
           {
             type: "list",
-            items: [
-              "Saiz bilik air. Bilik air utama mempunyai lebih banyak luas jubin dan kalis air berbanding tandas tetamu, tetapi kos persediaan tetapnya hampir sama — sebab itulah bilik air kecil kelihatan mahal setiap kaki persegi.",
-              "Memindahkan titik paip. Mengekalkan kedudukan tandas, perangkap dan pancuran ialah susun atur paling jimat. Setiap titik yang dipindahkan bermakna kerja memahat, mengalih dan menguji semula.",
-              "Format dan kemasan jubin. Seramik biasa paling cepat. Porselin format besar memerlukan permukaan lebih rata dan pemasangan lebih teliti; mozek dan jalur hiasan menambah masa pemotongan.",
-              "Keadaan di sebalik jubin. Screed reput, lantai konkrit retak atau paip lama berkarat hanya ditemui selepas pemecahan, dan kontraktor yang jujur akan memberi sebut harga tambahan pada ketika itu, bukan berpura-pura ia sudah termasuk.",
-              "Jenis hartanah dan akses. Unit kondominium di tingkat tinggi memerlukan tempahan lif, waktu memecah yang terhad dan kerja mengangkut; rumah bertanah biasanya membolehkan persediaan tapak lebih cepat dan murah.",
-              "Kelengkapan yang anda beli sendiri. Ramai pemilik membeli tandas dan pengadun sendiri; kami memasang apa yang anda beli, dan itu mengeluarkan kos kelengkapan daripada margin kontraktor.",
-            ],
+            items: ["Saiz dan susun atur mempengaruhi ukuran, akses dan kerja dicadangkan; sahkan cara kiraan sebut harga.","Pemindahan titik paip bergantung pada sistem sedia ada, saliran, akses dan reka bentuk; sahkan kerja dan caj.","Produk, saiz, corak dan substrat jubin boleh mempengaruhi bahan, potongan dan pemasangan.","Keadaan tersembunyi mungkin memerlukan penilaian lanjut. Kerosakan struktur yang disyaki memerlukan penilaian profesional serta kelulusan yang berkaitan.","Peraturan hartanah, akses selamat, waktu kerja, perlindungan dan pelupusan boleh mempengaruhi skop dan masa.","Bincangkan sama ada pelanggan atau kontraktor membekalkan kelengkapan dan sahkan produk, keserasian, tenaga kerja dan caj."],
           },
         ],
       },
@@ -333,43 +289,17 @@ export const bathroomRebuildCostGuide: ArticleDefinition = {
         blocks: [
           {
             type: "paragraph",
-            text: "Kebanyakan pemilik memikirkan bina semula kerana masalah air, bukan kerana rupa. Nilaikan senarai ini dengan jujur sebelum memilih skop yang lebih besar.",
+            text: "Skop yang sesuai bergantung pada penilaian; pemerhatian berikut tidak menentukan punca atau menjamin pembaikan tertentu.",
           },
           {
             type: "table",
-            columns: ["Apa yang anda lihat", "Skop yang mungkin", "Baca seterusnya"],
-            rows: [
-              [
-                "Kesan lembap pada siling bilik di bawah bilik air",
-                "Diagnosis dahulu — mungkin paip, mungkin membran",
-                "Panduan kebocoran bilik air",
-              ],
-              [
-                "Grout gelap, hancur atau hilang; silikon berkulat",
-                "Grout semula dan silikon semula — tiada bina semula",
-                "Panduan penyelenggaraan grout dan silikon",
-              ],
-              [
-                "Beberapa jubin retak atau berongga, lantai lain masih kukuh",
-                "Pembaikan dan penggantian jubin",
-                "Panduan masalah jubin bilik air",
-              ],
-              [
-                "Air meresap melalui lantai berjubin ke dalam lantai konkrit",
-                "Pecah, kalis air semula dan pasang semula",
-                "Panduan resapan air melalui jubin",
-              ],
-              [
-                "Susun atur tidak sesuai lagi, kelengkapan lama, ditambah masalah resapan",
-                "Bina semula sepenuhnya",
-                "Panduan ini",
-              ],
-            ],
+            columns: ["Pemerhatian","Perkara dibincangkan selepas penilaian","Panduan berkaitan"],
+            rows: [["Siling lembap di bawah bilik air","Siasat kemungkinan punca sebelum memilih kerja","Panduan kebocoran bilik air"],["Grout rosak atau pengedap berkulat","Nilai sambungan, punca lembapan dan rawatan sesuai","Panduan penyelenggaraan grout dan silikon"],["Jubin retak, longgar atau berbunyi kosong","Nilai jubin dan substrat; bunyi sahaja tidak membuktikan kegagalan","Panduan masalah jubin bilik air"],["Air berhampiran lantai berjubin","Siasat punca, saliran dan sistem kalis air","Panduan resapan air melalui jubin"],["Susun atur, kelengkapan atau beberapa masalah","Bandingkan pilihan pembaikan dan renovasi selepas penilaian","Panduan ini"]],
           },
           {
             type: "callout",
             title: "Buat diagnosis sebelum memecah",
-            text: "Kesan air pada siling di bawah bilik air ada beberapa punca, dan hanya satu daripadanya memerlukan lantai dibuka. Panduan diagnosis kesan siling kami menerangkan cara membezakannya sebelum anda berbelanja.",
+            text: "Kesan pada siling boleh mempunyai pelbagai punca. Jauhi bahan rosak atau melendut dan air berhampiran kelengkapan elektrik; aturkan penilaian sesuai dan dapatkan bantuan kecemasan jika ada bahaya segera.",
           },
         ],
       },
@@ -378,15 +308,11 @@ export const bathroomRebuildCostGuide: ArticleDefinition = {
         blocks: [
           {
             type: "paragraph",
-            text: "Faktor jadual terbesar ialah kerja kalis air: membran perlu mengering dan ujian air bertakung perlu dibiarkan, dan kedua-duanya tidak boleh dipercepatkan tanpa mempertaruhkan keseluruhan kerja. Jika rumah anda hanya ada satu bilik air, jangkakan ia tidak boleh digunakan sepanjang tempoh kerja dan beritahu kami semasa sebut harga — urutan kerja boleh disusun untuk memendekkan tempoh itu, tetapi tidak boleh dihapuskan.",
+            text: "Tempoh bergantung pada kerja dipersetujui, akses, pengerasan produk, ketersediaan, kebenaran dan kesesuaian ujian. Jika bilik air diperlukan semasa kerja, bincangkan akses dan aturan sementara sebelum menempah; sahkan jadual dan tanggungjawab secara bertulis.",
           },
           {
             type: "list",
-            items: [
-              "Unit kondominium dan strata biasanya memerlukan permit renovasi dan deposit daripada pengurusan bangunan sebelum kerja memecah bermula — mohon awal, kerana kelulusan ialah punca kelewatan paling biasa.",
-              "Pilih dan beli jubin serta kelengkapan sanitari sebelum kerja bermula; menunggu jubin kehabisan stok akan menghentikan semua kerja selepas peringkat kalis air.",
-              "Persetujui secara bertulis apa yang berlaku jika screed atau paip di sebalik jubin lebih teruk daripada jangkaan, sebelum kerja dimulakan.",
-            ],
+            items: ["Semak keperluan semasa pengurusan bangunan, kebenaran, deposit dan waktu kerja jika berkaitan.","Sahkan pembekal jubin dan kelengkapan, ketersediaan, kuantiti dan tarikh penghantaran.","Persetujui cara mengendalikan keadaan tidak dijangka, penilaian tambahan serta perubahan skop atau caj sebelum kerja diteruskan."],
           },
         ],
       },
@@ -405,7 +331,7 @@ export const bathroomRebuildCostGuide: ArticleDefinition = {
       {
         question: "Berapa kos tambahan untuk memindahkan kedudukan tandas?",
         answer:
-          "Ia bergantung pada sejauh mana saluran kumbahan perlu dipanjangkan dan sama ada kecerunan boleh dikekalkan tanpa menaikkan lantai. Ia disebut harga mengikut kes selepas kami melihat susun atur sedia ada, kerana anjakan 30cm dan pemindahan ke dinding bertentangan ialah dua kerja yang berbeza sama sekali.",
+          "Kos bergantung pada paip sedia ada, saliran, akses, susun atur dan kebenaran yang diperlukan. Minta penilaian dan sahkan kerja serta caj dalam sebut harga bertulis.",
       },
       {
         question: "Adakah anda membekalkan jubin dan kelengkapan sanitari, atau saya perlu beli sendiri?",
@@ -415,11 +341,11 @@ export const bathroomRebuildCostGuide: ArticleDefinition = {
       {
         question: "Adakah sebut harga akan berubah selepas kerja memecah bermula?",
         answer:
-          "Boleh berubah, jika keadaan di sebalik jubin berbeza secara ketara daripada yang kelihatan — screed yang teruk rosak, lantai konkrit retak atau paip tersembunyi berkarat. Kami memaklumkan anda sebelum meneruskan dan mengira kerja tambahan sebagai item berasingan, bukan memasukkannya secara senyap.",
+          "Keadaan tidak dijangka mungkin memerlukan penilaian lanjut atau perubahan. Bincangkan penemuan dan persetujui skop serta caj yang disemak secara bertulis sebelum kerja tambahan diteruskan.",
       },
     ],
     closing:
-      "Jika anda menimbang antara bina semula dan pembaikan, hantarkan gambar bilik air dan apa-apa yang kelihatan di bilik bawah, bersama jenis hartanah dan kawasan anda. Kami akan beritahu skop mana yang disokong oleh bukti sebelum memberi sebut harga.",
+      "Kongsikan gambar yang diambil dengan selamat, jenis hartanah dan pemerhatian berkaitan. Penilaian mungkin diperlukan sebelum memilih pembaikan atau renovasi dan mengesahkan sebut harga bertulis.",
   },
   zh: {
     title: "Renovix Home Services | 浴室翻新重建费用指南（吉隆坡与雪兰莪）",
@@ -510,14 +436,7 @@ export const bathroomRebuildCostGuide: ArticleDefinition = {
         blocks: [
           {
             type: "list",
-            items: [
-              "浴室面积。主卧浴室的铺砖与防水面积都比客用小卫更大，但固定的进场成本几乎相同 —— 这也是小浴室换算成每平方尺显得偏贵的原因。",
-              "移动水路点位。马桶、地漏与花洒维持原位是最省钱的布局。每移动一个点位，都意味着开槽、改道与重新试压。",
-              "瓷砖规格与饰面。普通瓷砖最快。大板瓷砖需要更平整的基层与更细致的铺贴；马赛克与装饰腰线会增加切割时间。",
-              "瓷砖背后的实际状况。砂浆层酥烂、楼板开裂或暗管锈蚀，都只有打拆后才会发现；负责任的承包商会在那时另行报价，而不是假装原本就已包含。",
-              "房产类型与出入条件。高楼层公寓需预约电梯、限制打拆时段并安排搬运；有地住宅通常可以更快、更省地完成进场准备。",
-              "由您自购的洁具。许多屋主自行选购马桶与龙头，我们负责安装，这样洁具费用就完全不进承包商的利润里。",
-            ],
+            items: ["面积及布局影响测量范围、通道及拟议工作；请确认报价计算方式。","移动水管点位取决于现有系统、排水、通道及拟议设计；请确认工作及费用。","瓷砖产品、规格、图案及基层可能影响材料、切割和安装。","隐藏状况可能需要进一步评估。怀疑结构损坏时需要适当专业评估及相关审批。","房产规定、安全通道、施工时间、保护及废料处理可能影响范围及时间。","请讨论洁具由客户还是承包商供应，并确认产品、兼容性、人工及费用。"],
           },
         ],
       },
@@ -526,43 +445,17 @@ export const bathroomRebuildCostGuide: ArticleDefinition = {
         blocks: [
           {
             type: "paragraph",
-            text: "多数人考虑重建是因为漏水，而不是因为外观。在决定更大的工程范围之前，先如实对照以下情况。",
+            text: "适当范围取决于评估；以下观察不能诊断原因或保证特定维修。",
           },
           {
             type: "table",
-            columns: ["您看到的状况", "可能的工程范围", "延伸阅读"],
-            rows: [
-              [
-                "浴室楼下房间的天花出现湿斑",
-                "先做诊断 —— 可能是管道，也可能是防水层",
-                "浴室漏水指南",
-              ],
-              [
-                "填缝发黑、粉化或脱落；玻璃胶发霉",
-                "重新填缝与打胶 —— 无需重建",
-                "填缝与玻璃胶保养指南",
-              ],
-              [
-                "几块瓷砖开裂或空鼓，其余地面仍牢固",
-                "瓷砖维修与更换",
-                "浴室瓷砖问题指南",
-              ],
-              [
-                "水从铺砖地面渗入楼板",
-                "打拆、重做防水并重铺",
-                "瓷砖渗水指南",
-              ],
-              [
-                "布局不再合用、洁具老旧，同时还有渗水",
-                "完整重建",
-                "本篇指南",
-              ],
-            ],
+            columns: ["观察","评估后可讨论事项","相关指南"],
+            rows: [["浴室下方天花潮湿","选择工作前调查可能来源","浴室漏水指南"],["填缝损坏或密封胶发霉","评估接缝、潮湿来源及适当处理","填缝及密封胶维护指南"],["瓷砖开裂、松动或空响","评估瓷砖及基层；单凭声音不能证明失效","浴室瓷砖问题指南"],["瓷砖地面附近有水","调查来源、排水及防水系统","瓷砖渗水指南"],["布局、洁具或多项问题","比较评估后的维修及翻新方案","本指南"]],
           },
           {
             type: "callout",
             title: "先诊断，再动工",
-            text: "浴室下方的天花水渍可能有好几种成因，其中只有一种需要掀开地面。我们的天花水渍诊断指南说明如何在花钱之前分辨它们。",
+            text: "天花水渍可能有多种原因。远离损坏或下垂材料及电气设备附近的水；安排适当评估，即时危险时寻求紧急帮助。",
           },
         ],
       },
@@ -571,15 +464,11 @@ export const bathroomRebuildCostGuide: ArticleDefinition = {
         blocks: [
           {
             type: "paragraph",
-            text: "影响工期最大的因素是防水：防水层需要养护，闭水试验需要静置，两者都不能赶工，否则等于拿整个工程去赌。如果家中只有一间浴室，请预计整个施工期间都无法使用，并在报价阶段告诉我们 —— 工序可以调整以缩短不可用的时段，但无法完全避免。",
+            text: "时间取决于商定工作、通道、产品固化、供应、许可及测试是否合适。如施工期间需要使用浴室，预约前请讨论通道及临时安排；以书面确认时间及责任。",
           },
           {
             type: "list",
-            items: [
-              "公寓与分层地契单位通常需要先向管理处申请装修准证并缴付按金，才能开始打拆 —— 请尽早申请，审批是最常见的延误原因。",
-              "在开工前选定并买好瓷砖与洁具；等待缺货瓷砖会让防水之后的所有工序停摆。",
-              "在开工前以书面约定：若瓷砖背后的砂浆层或管道状况比预期更差，该如何处理与计价。",
-            ],
+            items: ["如适用，请确认楼宇管理方当前的要求、许可、押金及施工时间。","确认瓷砖和洁具的供应方、供应情况、数量及交货日期。","施工继续前，商定如何处理意外状况、额外评估及范围或费用变更。"],
           },
         ],
       },
@@ -588,30 +477,30 @@ export const bathroomRebuildCostGuide: ArticleDefinition = {
       {
         question: "如果浴室以前从没漏过水，还需要做防水吗？",
         answer:
-          "应在评估现有状况及建议工程后考虑适合湿区的防水系统。请与合资格专业人员讨论系统、准备和测试。",
+          "选择湿区防水方案前，应评估现有状况及拟议工作。请与合资格专业人员讨论系统、基层准备和测试。",
       },
       {
         question: "可以保留现有瓷砖，只重做防水吗？",
         answer:
-          "能否保留现有瓷砖取决于渗漏来源、基面和建议系统。请要求评估及书面范围；表面处理不能自动替代对根本原因的修复。",
+          "现有瓷砖能否保留取决于漏水来源、基层及拟议系统。请索取评估和书面范围；表面处理不一定能替代底层原因的维修。",
       },
       {
         question: "移动马桶位置要额外多少钱？",
         answer:
-          "取决于排污管需要延伸多远，以及在不垫高地面的前提下能否保持坡度。我们会在查看现有布局后按个案报价，因为移动 30 公分与整面墙的位移，是完全不同的两件工程。",
+          "费用取决于现有水管、排水、通道、拟议布局及所需许可。请索取评估，并在书面报价中确认工作及费用。",
       },
       {
         question: "瓷砖与洁具由你们供应，还是我自己买？",
         answer:
-          "请讨论由您或承包商供应瓷砖及卫浴配件，并在书面报价中确认产品、数量、人工与责任。",
+          "请讨论瓷砖及洁具由您还是承包商供应，并在书面报价中确认产品选择、数量、人工及责任。",
       },
       {
         question: "打拆开始后报价会变吗？",
         answer:
-          "有可能，前提是瓷砖背后的状况与表面所见有实质差异 —— 例如砂浆层严重劣化、楼板开裂或暗管锈蚀。我们会在继续施工前告知您，并将增加的工作列为独立项目计价，而不是悄悄并入原价。",
+          "意外状况可能需要进一步评估或变更。请讨论检查结果，并在额外施工前以书面商定修订范围及费用。",
       },
     ],
     closing:
-      "如果您正在重建与维修之间犹豫，请把浴室以及楼下可见状况的照片，连同房产类型与所在区域发给我们。我们会先根据证据告诉您应该选择哪种工程范围，再谈报价。",
+      "请提供从安全位置拍摄的照片、房产类型及相关观察。选择维修或翻新并确认书面报价前可能需要评估。",
   },
 };

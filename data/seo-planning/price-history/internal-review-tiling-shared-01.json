@@ -1,0 +1,37 @@
+{
+  "note": "Historical source expressions, not verified coverage or scope.",
+  "fields": {
+    "en": {
+      "note.0": "\"Bathroom, kitchen and balcony tile repair within high-rise units, including hollow or water-damaged tiles.\"",
+      "note.1": "\"Individual tile fixes sized for apartment floors, walls and wet areas.\"",
+      "note.2": "\"Tile repair and replacement across living areas, kitchen and bathrooms in landed homes.\"",
+      "note.3": "\"Broader tiling scopes and outdoor areas where tiles are exposed to weather and traffic.\"",
+      "note.4": "\"Tile repair in retail floors and commercial areas that are in constant daytime use.\"",
+      "note.5": "\"Fixing defects or damaged tiles in newly handed-over homes before moving in.\"",
+      "areasNote": "\"Tile repair and replacement are available across Kuala Lumpur, Selangor and the wider Klang Valley — from condos in the city centre to landed homes in the suburbs.\"",
+      "globalAreasBlockNote": "\"Not sure if we cover your area? Ask us — we serve most Klang Valley locations.\""
+    },
+    "ms": {
+      "note.0": "\"Pembaikan jubin bilik air, dapur dan balkoni dalam unit bertingkat tinggi, termasuk jubin berongga atau rosak akibat air.\"",
+      "note.1": "\"Pembaikan jubin setempat untuk lantai, dinding dan kawasan basah pangsapuri.\"",
+      "note.2": "\"Pembaikan dan penggantian jubin di ruang tamu, dapur dan bilik air rumah landed.\"",
+      "note.3": "\"Skop lebih luas termasuk kawasan luar yang terdedah kepada cuaca dan lalu lalang.\"",
+      "note.4": "\"Pembaikan jubin di ruang niaga yang digunakan sepanjang waktu operasi.\"",
+      "note.5": "\"Membaiki kecacatan atau jubin rosak di rumah yang baru diserahkan sebelum berpindah.\"",
+      "areasNote": "\"Pembaikan dan penggantian jubin tersedia di seluruh Kuala Lumpur, Selangor dan Lembah Klang — daripada kondominium di tengah bandar sehingga rumah landed di pinggir bandar.\"",
+      "propertyTypesIntro": "\"Kami membaiki jubin di semua jenis hartanah di KL dan Selangor. Ini cara kerja itu berbeza mengikut jenis rumah anda.\"",
+      "globalAreasBlockNote": "\"Tidak pasti sama ada kami meliputi kawasan anda? Tanya kami — kami berkhidmat di kebanyakan lokasi Lembah Klang.\""
+    },
+    "zh": {
+      "note.0": "\"高楼单位内的浴室、厨房与阳台瓷砖维修，包括空鼓与受水损坏的瓷砖。\"",
+      "note.1": "\"针对单位地面、墙面与潮湿区域的局部瓷砖维修。\"",
+      "note.2": "\"客厅、厨房与浴室的瓷砖维修与更换。\"",
+      "note.3": "\"范围更大，含日晒雨淋与人流较多的户外区域。\"",
+      "note.4": "\"营业时间内持续使用的商业空间瓷砖维修。\"",
+      "note.5": "\"入住前修补新交屋单位的瓷砖缺陷与破损。\"",
+      "areasNote": "\"瓷砖维修与更换服务覆盖吉隆坡、雪兰莪与整个巴生谷——从市中心公寓到郊区的有地住宅。\"",
+      "propertyTypesIntro": "\"我们为吉隆坡与雪兰莪各类房型提供瓷砖维修。以下是不同房型在做法上的差别。\"",
+      "globalAreasBlockNote": "\"不确定我们是否服务您的地区？欢迎询问 — 巴生谷大部分地点我们都能到。\""
+    }
+  }
+}

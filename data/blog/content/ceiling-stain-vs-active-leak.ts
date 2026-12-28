@@ -31,46 +31,40 @@ export const ceilingStainVsActiveLeak: ArticleDefinition = {
   en: {
     title: "Renovix Home Services | Ceiling Stain or Active Leak? How to Tell",
     metaDescription:
-      "How to tell an old, dried ceiling stain from an active leak in a Malaysian home, what each cause looks like, and which trade to call. Practical diagnosis before you repair.",
-    h1: "Ceiling Stain or Active Leak? How to Diagnose It Before You Repair",
+      "Ceiling stains in Kuala Lumpur and Selangor: safe observations, possible sources and when to seek professional assessment.",
+    h1: "Ceiling Stain or Active Leak? Safe Observations and Assessment",
     excerpt:
-      "A dried mark from a fixed problem and a live leak look almost identical from the floor. Here is how to tell them apart, and why repairing the ceiling first is the wrong order.",
+      "A ceiling stain can have several causes. Record changes from a safe position and arrange an assessment; do not touch or test a damaged ceiling.",
     question: "Is my ceiling stain an old mark or an active leak?",
     answer:
-      "Mark the outline of the stain in pencil, note the date, and check it again after two or three days — including after heavy rain and after someone showers in the room above. A stain that grows past your pencil line, feels damp, or reappears after being sealed is an active leak. A stain that stays exactly where it is, feels dry and hard, and never changes is historical. Repairing or painting the ceiling before the source is fixed only hides the problem until it bleeds through again.",
-    keyPoints: [
-      "Outline and date the stain — growth over days is the clearest evidence of an active leak.",
-      "Rain-linked stains point at the roof, the façade or an upper balcony; shower-linked stains point at the bathroom above.",
-      "A stain that appears with no rain and no bathroom above usually means a concealed pipe.",
-      "Sagging, soft or bulging plaster is a different situation from a flat stain and should be treated as unsafe until inspected.",
-      "Fix the source first, dry the ceiling out, then repair and repaint. Any other order wastes the repair.",
-    ],
+      "A stain alone cannot confirm whether a leak is active or identify its source. Observe and photograph changes from a safe position, noting rain or water use. Keep away from sagging, bulging or shedding material and water near electrical fittings; arrange an appropriate professional assessment and contact emergency services if there is immediate danger.",
+    keyPoints: ["Photographs and dates can help an assessment, but an unchanged stain does not prove the leak has stopped.","Rain and upstairs water use are useful observations, not proof of a source.","A stain may have multiple causes; concealed services and other locations may need investigation.","Keep people away from damaged, sagging or bulging ceilings and water near electrical fittings.","Confirm investigation, repair, drying and reinstatement in a written quotation."],
     sections: [
       {
-        heading: "The three-day test anyone can do",
+        heading: "Safe observations before an assessment",
         blocks: [
           {
             type: "steps",
             items: [
               {
-                title: "Outline it",
+                title: "Observe from a safe position",
                 description:
-                  "Draw a light pencil line around the edge of the stain and write the date beside it. This is the only reliable way to see change, because a slow spread is invisible day to day.",
+                  "If safe, take dated photographs from the floor without going underneath damaged material.",
               },
               {
-                title: "Log what happens around it",
+                title: "Record relevant timing",
                 description:
-                  "Note heavy rain, and note when the bathroom above is used. If the mark darkens or spreads within a few hours of either, you have your correlation.",
+                  "Note changes, rain or water use; these observations alone do not identify the source.",
               },
               {
-                title: "Touch it",
+                title: "Do not touch the ceiling",
                 description:
-                  "A live leak leaves the surface cool and soft or slightly spongy. A historical stain is dry, hard and often chalky at the edges.",
+                  "Do not touch, press or mark a ceiling that may be damaged. Keep away from water near electrical fittings.",
               },
               {
-                title: "Look above, not just at the ceiling",
+                title: "Discuss possible sources",
                 description:
-                  "Check the floor of the room above for damp grout lines, loose skirting or a wet cabinet base, and check the corridor or riser for a service pipe running over that spot.",
+                  "Tell the professional what is above the affected area if known. Do not enter unsafe or inaccessible areas.",
               },
             ],
           },
@@ -81,44 +75,13 @@ export const ceilingStainVsActiveLeak: ArticleDefinition = {
         blocks: [
           {
             type: "table",
-            columns: ["What you observe", "Most likely source", "Who handles it"],
-            rows: [
-              [
-                "Stain darkens during or after heavy rain only",
-                "Roof, gutter, parapet or external wall ingress",
-                "Waterproofing",
-              ],
-              [
-                "Stain worsens after the bathroom above is used",
-                "Failed bathroom waterproofing or a fitting leak upstairs",
-                "Waterproofing, sometimes plumbing",
-              ],
-              [
-                "Stain appears steadily with no rain and no bathroom above",
-                "Concealed pipe in the slab or ceiling void",
-                "Plumbing",
-              ],
-              [
-                "Ring-shaped mark, dry, unchanged for months",
-                "Historical leak already fixed",
-                "Ceiling repair and repainting",
-              ],
-              [
-                "Plaster sagging, bulging or dropping crumbs",
-                "Saturated board or failing fixings",
-                "Stop using the area and have it inspected",
-              ],
-              [
-                "Stain along the line where wall meets ceiling",
-                "External wall seepage tracking inward",
-                "Waterproofing",
-              ],
-            ],
+            columns: ["Observation","Possible consideration","Next step"],
+            rows: [["Changes after rain","Roof, external wall or another route may be involved","Arrange an assessment"],["Changes with upstairs water use","Plumbing, wet-area system or another source may be involved","Discuss investigation and access"],["Stain with no obvious pattern","Concealed services or other sources may require investigation","Arrange appropriate assessment"],["Unchanged stain","Appearance alone does not establish whether the source is resolved","Discuss assessment before finishing"],["Sagging, bulging or falling material","Potential ceiling failure","Keep people away and seek urgent help"],["Water near electrical fittings","Possible electrical hazard","Keep away and seek qualified help; contact emergency services if there is immediate danger"]],
           },
           {
             type: "callout",
             title: "A sagging ceiling is not a cosmetic problem",
-            text: "Flat stains can wait for a scheduled visit. Plaster that is visibly sagging, bulging or shedding material has lost its strength and can come down. Keep people out from underneath it and get it looked at rather than pushing on it to test.",
+            text: "A stain alone does not establish safety. Keep people away from sagging, bulging or shedding material and water near electrical fittings. Do not touch the ceiling or affected electrical equipment. Seek appropriate professional help; contact emergency services if there is immediate danger.",
           },
         ],
       },
@@ -127,7 +90,7 @@ export const ceilingStainVsActiveLeak: ArticleDefinition = {
         blocks: [
           {
             type: "paragraph",
-            text: "The most common and most expensive mistake is skimming and repainting a stained ceiling before the source has been found. Water travels along the slab and the ceiling frame, so the visible mark can be some distance from the entry point — and a fresh coat of paint over damp board will blister, then stain again, usually within weeks.",
+            text: "A visible stain does not necessarily show where water entered. Investigation, repair and drying depend on the findings; painting alone does not resolve an ongoing moisture source.",
           },
           {
             type: "steps",
@@ -135,22 +98,22 @@ export const ceilingStainVsActiveLeak: ArticleDefinition = {
               {
                 title: "1. Trace the source",
                 description:
-                  "Correlate the stain with rain and with upstairs water use, inspect the area above, and where needed test the suspected point rather than guessing.",
+                  "Assess visible signs and possible sources safely; further investigation may be needed.",
               },
               {
                 title: "2. Stop the water",
                 description:
-                  "Depending on the finding, that is a pipe repair, a bathroom waterproofing scope, external wall or roof treatment, or targeted PU injection where the ingress point is specific.",
+                  "Discuss the proposed treatment and any access, testing or permissions in the written quotation.",
               },
               {
                 title: "3. Let it dry",
                 description:
-                  "A soaked ceiling needs time with airflow before it is closed up. Sealing damp material in guarantees mould and a second failure.",
+                  "Assess moisture and drying conditions before closing or finishing; damp material can contribute to mould or damage.",
               },
               {
                 title: "4. Repair and finish",
                 description:
-                  "Damaged board is replaced or patched, a stain-blocking sealer goes on so the old mark cannot bleed through, then the ceiling is repainted.",
+                  "Confirm whether material replacement, preparation, primer and painting are included; follow the selected product requirements.",
               },
             ],
           },
@@ -161,7 +124,7 @@ export const ceilingStainVsActiveLeak: ArticleDefinition = {
         blocks: [
           {
             type: "paragraph",
-            text: "Diagnosis and repair are separate scopes, and it is honest to price them that way. These are our published starting rates for the work a ceiling leak usually leads to.",
+            text: "These are separate catalogue starting prices, not a combined package or confirmation of the cause. Confirm investigation, access, treatment and reinstatement in the written quotation.",
           },
           {
             type: "pricing",
@@ -179,16 +142,11 @@ export const ceilingStainVsActiveLeak: ArticleDefinition = {
         blocks: [
           {
             type: "paragraph",
-            text: "In stratified housing — condominiums, apartments and serviced units across KL and Selangor — a ceiling leak often originates in the unit above or in common property such as a riser or a flat roof. Under Malaysian strata practice, that makes it a matter to raise with the management corporation as well as with your neighbour, because access and responsibility both have to be arranged before anyone can work.",
+            text: "For a strata property, notify building management and discuss access, records and responsibility with the relevant parties. The source and responsibility require investigation and depend on the circumstances.",
           },
           {
             type: "list",
-            items: [
-              "Photograph the stain with the date visible and keep the record as it develops.",
-              "Notify building management in writing and ask them to log the complaint.",
-              "Ask management to help arrange access for an appropriate professional to inspect the area above. Finding the source may require further investigation.",
-              "Do not repair your ceiling while the source is still upstairs; you will simply pay twice.",
-            ],
+            items: ["If safe, photograph the stain from a safe position and record when it changes.","Notify building management and ask how to report the issue.","Discuss safe access for an appropriate professional to investigate, including any permissions.","Confirm investigation, source treatment and reinstatement separately in the written quotation."],
           },
         ],
       },
@@ -197,75 +155,69 @@ export const ceilingStainVsActiveLeak: ArticleDefinition = {
       {
         question: "Can you find the leak without hacking my ceiling open?",
         answer:
-          "Often yes. Correlating the stain with rain and with upstairs water use, inspecting the floor above and testing the suspected fitting will identify most sources. Opening up is a last step, used when the evidence points into a concealed void and there is no other way to see the pipe.",
+          "Some sources may be investigated without opening the ceiling, but the method depends on access and findings. Confirm any opening, testing and reinstatement in the written quotation.",
       },
       {
         question: "The stain has not changed in a year. Do I still need to investigate?",
         answer:
-          "If it is dry, hard and has not moved through a full rainy season, it is very likely historical. Seal it with a stain-blocking primer before repainting, otherwise the old mark will bleed through the new paint.",
+          "A stain that appears unchanged does not prove a leak has stopped. Arrange an assessment and discuss investigation and finishing before work.",
       },
       {
         question: "Why did my ceiling stain come back after painting?",
         answer:
-          "Because the water source was never stopped. Paint is not a barrier to water arriving from above; it only covers the mark. When the stain returns in the same place, treat it as confirmation that the leak is still live.",
+          "A returning stain may have several causes, including ongoing moisture or a previous mark showing through. Arrange an assessment before choosing treatment.",
       },
       {
         question: "Is a leaking ceiling dangerous?",
         answer:
-          "A flat stain is not, but saturated plaster is heavy and its fixings weaken. If the ceiling is sagging, bulging or dropping material — or if water is running near light fittings — keep people away from underneath, avoid switching on affected lights, and have it inspected.",
+          "A stain alone cannot establish safety. Keep people away from sagging, bulging or falling material and water near electrical fittings. Do not touch affected equipment; contact emergency services if there is immediate danger and seek qualified help.",
       },
       {
         question: "How long should the ceiling dry before repair?",
         answer:
-          "Until it is genuinely dry, which depends on how saturated the board is and how much airflow the space gets. We assess it on site rather than committing to a fixed number of days, because closing up damp material is what causes the repair to fail.",
+          "Drying depends on the material, moisture, ventilation and selected repair system. Ask a professional to assess conditions and confirm the proposed work and timing.",
       },
     ],
     closing:
-      "Send a photograph of the stain with your pencil outline and the date, tell us what is directly above the room, and whether it changes with rain or with someone showering. That is usually enough for us to point at the likely source before any work is quoted.",
+      "If safe, share dated photographs taken from a safe position and describe relevant observations. A site assessment may be needed before the cause or quotation can be confirmed.",
   },
   ms: {
     title: "Renovix Home Services | Kesan Siling atau Bocor Aktif?",
     metaDescription:
-      "Cara membezakan kesan air lama pada siling daripada kebocoran yang masih aktif di rumah Malaysia, rupa setiap punca, dan bidang mana yang perlu dipanggil.",
-    h1: "Kesan Siling atau Bocor Aktif? Buat Diagnosis Sebelum Membaiki",
+      "Kesan siling di Kuala Lumpur dan Selangor: pemerhatian selamat, kemungkinan punca dan masa mendapatkan penilaian profesional.",
+    h1: "Kesan Siling atau Bocor Aktif? Pemerhatian Selamat dan Penilaian",
     excerpt:
-      "Kesan kering daripada masalah lama dan kebocoran aktif kelihatan hampir sama dari bawah. Inilah cara membezakannya, dan kenapa membaiki siling dahulu ialah urutan yang salah.",
+      "Kesan siling boleh mempunyai beberapa punca. Catat perubahan dari tempat selamat dan aturkan penilaian; jangan sentuh atau uji siling yang rosak.",
     question: "Adakah kesan pada siling saya kesan lama atau kebocoran aktif?",
     answer:
-      "Tandakan garis luar kesan itu dengan pensel, catat tarikhnya, dan periksa semula selepas dua atau tiga hari — termasuk selepas hujan lebat dan selepas seseorang mandi di bilik atas. Kesan yang merebak melepasi garis pensel, terasa lembap, atau muncul semula selepas ditutup ialah kebocoran aktif. Kesan yang kekal di tempat sama, terasa kering dan keras, serta tidak pernah berubah ialah kesan lama. Membaiki atau mengecat siling sebelum puncanya dibaiki hanya menyembunyikan masalah sehingga ia timbul semula.",
-    keyPoints: [
-      "Tandakan garis luar dan tarikh pada kesan itu — perebakan dalam beberapa hari ialah bukti paling jelas kebocoran aktif.",
-      "Kesan berkait hujan menunjukkan bumbung, fasad atau balkoni atas; kesan berkait mandi menunjukkan bilik air di atas.",
-      "Kesan yang muncul tanpa hujan dan tanpa bilik air di atas biasanya bermakna paip tersembunyi.",
-      "Plaster yang melendut, lembut atau membonjol ialah keadaan berbeza daripada kesan rata dan perlu dianggap tidak selamat sehingga diperiksa.",
-      "Baiki puncanya dahulu, keringkan siling, kemudian baiki dan cat semula. Urutan lain hanya membazirkan kerja pembaikan.",
-    ],
+      "Kesan sahaja tidak dapat mengesahkan kebocoran aktif atau puncanya. Perhatikan dan ambil gambar perubahan dari tempat selamat, serta catat hujan atau penggunaan air. Jauhi bahan melendut, membonjol atau gugur dan air berhampiran kelengkapan elektrik; aturkan penilaian profesional yang sesuai dan hubungi perkhidmatan kecemasan jika ada bahaya segera.",
+    keyPoints: ["Gambar dan tarikh membantu penilaian, tetapi kesan yang tidak berubah tidak membuktikan kebocoran berhenti.","Hujan dan penggunaan air di atas ialah pemerhatian, bukan bukti punca.","Kesan boleh mempunyai pelbagai punca; saluran tersembunyi dan lokasi lain mungkin perlu disiasat.","Jauhkan orang daripada siling rosak, melendut atau membonjol dan air berhampiran kelengkapan elektrik.","Sahkan siasatan, pembaikan, pengeringan dan pemulihan dalam sebut harga bertulis."],
     sections: [
       {
-        heading: "Ujian tiga hari yang sesiapa boleh buat",
+        heading: "Pemerhatian selamat sebelum penilaian",
         blocks: [
           {
             type: "steps",
             items: [
               {
-                title: "Tandakan garis luarnya",
+                title: "Perhatikan dari tempat selamat",
                 description:
-                  "Lukis garis pensel nipis di sekeliling tepi kesan dan tulis tarikh di sebelahnya. Inilah satu-satunya cara yang boleh dipercayai untuk melihat perubahan, kerana perebakan perlahan tidak kelihatan dari hari ke hari.",
+                  "Jika selamat, ambil gambar bertarikh dari lantai tanpa berada di bawah bahan yang rosak.",
               },
               {
-                title: "Catat apa yang berlaku di sekitarnya",
+                title: "Catat masa yang berkaitan",
                 description:
-                  "Catat hujan lebat, dan catat bila bilik air di atas digunakan. Jika kesan menjadi gelap atau merebak dalam beberapa jam selepas salah satunya, anda sudah menemui kaitannya.",
+                  "Catat perubahan, hujan atau penggunaan air; pemerhatian sahaja tidak menentukan punca.",
               },
               {
-                title: "Sentuh permukaannya",
+                title: "Jangan sentuh siling",
                 description:
-                  "Kebocoran aktif meninggalkan permukaan sejuk dan lembut atau sedikit lembik. Kesan lama pula kering, keras dan selalunya berdebu di tepi.",
+                  "Jangan sentuh, tekan atau tandakan siling yang mungkin rosak. Jauhi air berhampiran kelengkapan elektrik.",
               },
               {
-                title: "Periksa bahagian atas, bukan siling sahaja",
+                title: "Bincangkan kemungkinan punca",
                 description:
-                  "Periksa lantai bilik di atas untuk garis grout lembap, kaki dinding longgar atau tapak kabinet basah, dan periksa koridor atau ruang paip untuk saluran yang melintasi kawasan itu.",
+                  "Beritahu profesional apa yang berada di atas kawasan terjejas jika diketahui. Jangan masuk ke kawasan tidak selamat atau sukar diakses.",
               },
             ],
           },
@@ -276,44 +228,13 @@ export const ceilingStainVsActiveLeak: ArticleDefinition = {
         blocks: [
           {
             type: "table",
-            columns: ["Apa yang anda perhatikan", "Punca paling mungkin", "Siapa mengendalikannya"],
-            rows: [
-              [
-                "Kesan menjadi gelap semasa atau selepas hujan lebat sahaja",
-                "Resapan bumbung, longkang bumbung, parapet atau dinding luar",
-                "Kalis air",
-              ],
-              [
-                "Kesan bertambah teruk selepas bilik air di atas digunakan",
-                "Kalis air bilik air gagal atau kebocoran kelengkapan di atas",
-                "Kalis air, kadangkala paip",
-              ],
-              [
-                "Kesan muncul berterusan tanpa hujan dan tanpa bilik air di atas",
-                "Paip tersembunyi dalam lantai konkrit atau ruang siling",
-                "Paip",
-              ],
-              [
-                "Tanda berbentuk bulatan, kering, tidak berubah berbulan-bulan",
-                "Kebocoran lama yang sudah dibaiki",
-                "Pembaikan siling dan cat semula",
-              ],
-              [
-                "Plaster melendut, membonjol atau berguguran",
-                "Papan tepu atau pengikat yang gagal",
-                "Berhenti menggunakan kawasan itu dan minta pemeriksaan",
-              ],
-              [
-                "Kesan pada garisan pertemuan dinding dan siling",
-                "Resapan dinding luar menjalar ke dalam",
-                "Kalis air",
-              ],
-            ],
+            columns: ["Pemerhatian","Kemungkinan yang perlu dipertimbangkan","Langkah seterusnya"],
+            rows: [["Berubah selepas hujan","Bumbung, dinding luar atau laluan lain mungkin terlibat","Aturkan penilaian"],["Berubah ketika air digunakan di atas","Paip, sistem kawasan basah atau punca lain mungkin terlibat","Bincangkan siasatan dan akses"],["Kesan tanpa corak jelas","Saluran tersembunyi atau punca lain mungkin perlu disiasat","Aturkan penilaian sesuai"],["Kesan tidak berubah","Rupa sahaja tidak membuktikan punca sudah selesai","Bincangkan penilaian sebelum kemasan"],["Bahan melendut, membonjol atau gugur","Kemungkinan kegagalan siling","Jauhkan orang dan dapatkan bantuan segera"],["Air berhampiran kelengkapan elektrik","Kemungkinan bahaya elektrik","Jauhi dan dapatkan bantuan berkelayakan; hubungi kecemasan jika bahaya segera"]],
           },
           {
             type: "callout",
             title: "Siling melendut bukan masalah kosmetik",
-            text: "Kesan rata boleh menunggu lawatan berjadual. Plaster yang jelas melendut, membonjol atau gugur telah hilang kekuatannya dan boleh jatuh. Jauhkan orang dari bawahnya dan minta pemeriksaan, jangan ditekan untuk menguji.",
+            text: "Kesan sahaja tidak menentukan keselamatan. Jauhkan orang daripada bahan melendut, membonjol atau gugur dan air berhampiran kelengkapan elektrik. Jangan sentuh siling atau peralatan terjejas. Dapatkan bantuan profesional; hubungi perkhidmatan kecemasan jika ada bahaya segera.",
           },
         ],
       },
@@ -322,7 +243,7 @@ export const ceilingStainVsActiveLeak: ArticleDefinition = {
         blocks: [
           {
             type: "paragraph",
-            text: "Kesilapan paling biasa dan paling mahal ialah melapis dan mengecat semula siling bernoda sebelum puncanya ditemui. Air bergerak di sepanjang lantai konkrit dan rangka siling, jadi tanda yang kelihatan mungkin jauh daripada titik masuk — dan lapisan cat baharu di atas papan lembap akan menggelembung, kemudian bernoda semula, biasanya dalam beberapa minggu.",
+            text: "Kesan yang kelihatan tidak semestinya menunjukkan tempat air masuk. Siasatan, pembaikan dan pengeringan bergantung pada penemuan; cat sahaja tidak menyelesaikan punca lembapan yang masih ada.",
           },
           {
             type: "steps",
@@ -330,22 +251,22 @@ export const ceilingStainVsActiveLeak: ArticleDefinition = {
               {
                 title: "1. Jejak puncanya",
                 description:
-                  "Kaitkan kesan itu dengan hujan dan penggunaan air di tingkat atas, periksa kawasan di atas, dan jika perlu uji titik yang disyaki dan bukan sekadar meneka.",
+                  "Nilai tanda dan kemungkinan punca dengan selamat; siasatan lanjut mungkin diperlukan.",
               },
               {
                 title: "2. Hentikan airnya",
                 description:
-                  "Bergantung pada penemuan, ia mungkin pembaikan paip, skop kalis air bilik air, rawatan dinding luar atau bumbung, atau suntikan PU khusus jika titik masuknya spesifik.",
+                  "Bincangkan rawatan, akses, ujian atau kebenaran dalam sebut harga bertulis.",
               },
               {
                 title: "3. Biarkan ia kering",
                 description:
-                  "Siling yang tepu memerlukan masa dengan pengaliran udara sebelum ditutup semula. Menutup bahan yang masih lembap menjamin kulat dan kegagalan kedua.",
+                  "Nilai kelembapan dan keadaan pengeringan sebelum menutup atau mengemas; bahan lembap boleh menyumbang kepada kulat atau kerosakan.",
               },
               {
                 title: "4. Baiki dan kemaskan",
                 description:
-                  "Papan yang rosak diganti atau ditampal, penutup penghalang noda disapu supaya kesan lama tidak menembusi, kemudian siling dicat semula.",
+                  "Sahkan sama ada penggantian bahan, penyediaan, primer dan cat termasuk; ikut keperluan produk pilihan.",
               },
             ],
           },
@@ -356,7 +277,7 @@ export const ceilingStainVsActiveLeak: ArticleDefinition = {
         blocks: [
           {
             type: "paragraph",
-            text: "Diagnosis dan pembaikan ialah skop berasingan, dan jujur untuk menghargakannya sedemikian. Ini kadar permulaan rasmi kami bagi kerja yang biasanya berpunca daripada kebocoran siling.",
+            text: "Ini harga bermula katalog untuk servis berasingan, bukan pakej gabungan atau pengesahan punca. Sahkan siasatan, akses, rawatan dan pemulihan dalam sebut harga bertulis.",
           },
           {
             type: "pricing",
@@ -374,16 +295,11 @@ export const ceilingStainVsActiveLeak: ArticleDefinition = {
         blocks: [
           {
             type: "paragraph",
-            text: "Di perumahan strata — kondominium, apartmen dan unit servis di KL dan Selangor — kebocoran siling selalunya berpunca dari unit di atas atau harta bersama seperti ruang paip atau bumbung rata. Mengikut amalan strata di Malaysia, ini bermakna perkara itu perlu dibangkitkan kepada perbadanan pengurusan dan juga jiran anda, kerana akses dan tanggungjawab kedua-duanya perlu diuruskan sebelum sesiapa boleh bekerja.",
+            text: "Bagi hartanah strata, maklumkan pengurusan bangunan dan bincangkan akses, rekod serta tanggungjawab dengan pihak berkaitan. Punca dan tanggungjawab memerlukan siasatan dan bergantung pada keadaan.",
           },
           {
             type: "list",
-            items: [
-              "Ambil gambar kesan itu dengan tarikh yang jelas dan simpan rekod perkembangannya.",
-              "Maklumkan kepada pengurusan bangunan secara bertulis dan minta aduan itu direkodkan.",
-              "Minta pihak pengurusan membantu mengatur akses untuk pemeriksaan kawasan di atas oleh profesional yang sesuai. Mencari punca mungkin memerlukan siasatan lanjut.",
-              "Jangan baiki siling anda sementara puncanya masih di tingkat atas; anda hanya akan membayar dua kali.",
-            ],
+            items: ["Jika selamat, ambil gambar kesan dari tempat selamat dan catat perubahannya.","Maklumkan pengurusan bangunan dan tanya cara melaporkan masalah.","Bincangkan akses selamat untuk profesional yang sesuai menyiasat, termasuk sebarang kebenaran.","Sahkan siasatan, rawatan punca dan pemulihan secara berasingan dalam sebut harga bertulis."],
           },
         ],
       },
@@ -392,75 +308,69 @@ export const ceilingStainVsActiveLeak: ArticleDefinition = {
       {
         question: "Bolehkah anda mencari kebocoran tanpa memecah siling saya?",
         answer:
-          "Selalunya boleh. Mengaitkan kesan dengan hujan dan penggunaan air di tingkat atas, memeriksa lantai di atas dan menguji kelengkapan yang disyaki akan mengenal pasti kebanyakan punca. Membuka siling ialah langkah terakhir, digunakan apabila bukti menunjuk ke ruang tersembunyi dan tiada cara lain untuk melihat paip itu.",
+          "Sesetengah punca mungkin disiasat tanpa membuka siling, tetapi kaedah bergantung pada akses dan penemuan. Sahkan sebarang pembukaan, ujian dan pemulihan dalam sebut harga bertulis.",
       },
       {
         question: "Kesan itu tidak berubah selama setahun. Perlukah saya masih menyiasat?",
         answer:
-          "Jika ia kering, keras dan tidak bergerak sepanjang satu musim hujan penuh, ia sangat mungkin kesan lama. Tutup dengan primer penghalang noda sebelum mengecat semula, jika tidak kesan lama akan menembusi cat baharu.",
+          "Kesan yang tidak berubah tidak membuktikan kebocoran telah berhenti. Aturkan penilaian dan bincangkan siasatan serta kemasan sebelum kerja.",
       },
       {
         question: "Kenapa kesan pada siling saya muncul semula selepas dicat?",
         answer:
-          "Kerana sumber airnya tidak pernah dihentikan. Cat bukan penghalang kepada air yang datang dari atas; ia hanya menutup tandanya. Apabila kesan itu kembali di tempat yang sama, anggap ia sebagai pengesahan bahawa kebocoran masih aktif.",
+          "Kesan yang muncul semula boleh mempunyai beberapa punca, termasuk lembapan berterusan atau kesan lama menembusi cat. Aturkan penilaian sebelum memilih rawatan.",
       },
       {
         question: "Adakah siling bocor berbahaya?",
         answer:
-          "Kesan rata tidak berbahaya, tetapi plaster yang tepu adalah berat dan pengikatnya melemah. Jika siling melendut, membonjol atau berguguran — atau air mengalir berhampiran lampu — jauhkan orang dari bawahnya, elakkan menghidupkan lampu yang terjejas, dan minta pemeriksaan.",
+          "Kesan sahaja tidak menentukan keselamatan. Jauhkan orang daripada bahan melendut, membonjol atau gugur dan air berhampiran kelengkapan elektrik. Jangan sentuh peralatan terjejas; hubungi perkhidmatan kecemasan jika ada bahaya segera dan dapatkan bantuan berkelayakan.",
       },
       {
         question: "Berapa lama siling perlu kering sebelum dibaiki?",
         answer:
-          "Sehingga ia benar-benar kering, bergantung pada tahap ketepuan papan dan pengaliran udara di ruang itu. Kami menilainya di tapak dan bukan menetapkan bilangan hari, kerana menutup bahan lembap itulah yang menyebabkan pembaikan gagal.",
+          "Pengeringan bergantung pada bahan, kelembapan, pengudaraan dan sistem pembaikan pilihan. Minta profesional menilai keadaan dan sahkan kerja serta tempoh.",
       },
     ],
     closing:
-      "Hantarkan gambar kesan itu bersama garis pensel dan tarikhnya, beritahu kami apa yang berada tepat di atas bilik tersebut, dan sama ada ia berubah dengan hujan atau apabila seseorang mandi. Itu biasanya memadai untuk kami menunjukkan punca berkemungkinan sebelum apa-apa kerja disebut harga.",
+      "Jika selamat, kongsikan gambar bertarikh yang diambil dari tempat selamat dan terangkan pemerhatian berkaitan. Penilaian tapak mungkin diperlukan sebelum punca atau sebut harga disahkan.",
   },
   zh: {
     title: "Renovix Home Services | 天花水渍还是活漏？分辨方法（吉隆坡与雪兰莪）",
     metaDescription:
-      "如何分辨马来西亚住宅天花上的陈旧水渍与仍在渗漏的活漏，各种成因的表现，以及该找哪一个工种处理。维修前先做诊断。",
-    h1: "天花水渍还是活漏？维修之前先做诊断",
+      "吉隆坡与雪兰莪天花水渍：安全观察、可能来源以及何时寻求专业评估。",
+    h1: "天花水渍还是活漏？安全观察与评估",
     excerpt:
-      "已修好的旧水渍与仍在渗漏的活漏，从地面看几乎一模一样。以下是分辨方法，以及为什么先修天花是错误的顺序。",
+      "天花水渍可能有多种原因。请在安全位置记录变化并安排评估；不要触摸或测试受损天花。",
     question: "我家天花的水渍是旧痕还是仍在漏水？",
     answer:
-      "用铅笔沿水渍边缘描一圈，写上日期，两三天后再看一次 —— 包括大雨过后，以及楼上有人洗澡之后。若水渍越过铅笔线、摸起来潮湿，或在封闭处理后又出现，就是活漏。若它位置不变、干硬、始终没有变化，那就是历史痕迹。在源头修好之前修补或粉刷天花，只是把问题盖住，直到它再次透出来。",
-    keyPoints: [
-      "描边并标注日期 —— 几天内是否扩大，是判断活漏最清楚的证据。",
-      "与下雨相关的水渍指向屋顶、外立面或楼上阳台；与洗澡相关的则指向楼上浴室。",
-      "没下雨、楼上也没有浴室却持续出现的水渍，通常代表暗管渗漏。",
-      "石膏板下垂、变软或鼓起，与平整的水渍是两回事，在检查前应视为不安全。",
-      "先止水，再让天花干透，最后才修补与重新粉刷。任何其他顺序都会白做。",
-    ],
+      "单凭水渍不能确定漏水是否持续或其来源。请在安全位置观察并拍照记录变化、降雨或用水时间。远离下垂、鼓起或掉落的材料及电气设备附近的水；安排适当专业评估，如有即时危险请联系紧急服务。",
+    keyPoints: ["照片及日期有助评估，但水渍没有变化不代表漏水已经停止。","下雨及楼上用水时间只是观察信息，不能证明来源。","水渍可能有多种原因；可能需要调查暗藏管线及其他位置。","请让人远离受损、下垂或鼓起的天花及电气设备附近的水。","请在书面报价中确认调查、维修、干燥及复原。"],
     sections: [
       {
-        heading: "任何人都能做的三天测试",
+        heading: "评估前的安全观察",
         blocks: [
           {
             type: "steps",
             items: [
               {
-                title: "描出轮廓",
+                title: "从安全位置观察",
                 description:
-                  "沿水渍边缘用铅笔轻描一圈，并在旁边写上日期。这是观察变化唯一可靠的方法，因为缓慢扩散在日常观察中根本看不出来。",
+                  "如安全，请在地面安全位置拍摄有日期的照片，不要站在受损材料下方。",
               },
               {
-                title: "记录周边情况",
+                title: "记录相关时间",
                 description:
-                  "记下大雨时间，也记下楼上浴室的使用时间。若水渍在其中之一发生后数小时内变深或扩大，相关性就成立了。",
+                  "记录变化、降雨或用水时间；单凭这些观察不能确定来源。",
               },
               {
-                title: "用手触摸",
+                title: "不要触摸天花",
                 description:
-                  "活漏会让表面偏凉、发软或略带海绵感。历史水渍则干硬，边缘常有粉化现象。",
+                  "不要触摸、按压或标记可能受损的天花。远离电气设备附近的水。",
               },
               {
-                title: "检查楼上，而不只是天花",
+                title: "讨论可能来源",
                 description:
-                  "查看楼上房间地面是否有潮湿的填缝线、松脱的踢脚线或潮湿的柜脚，也查看走廊或管道井是否有管线经过该位置上方。",
+                  "如知道受影响区域上方的情况，请告知专业人员。不要进入不安全或无法安全进入的区域。",
               },
             ],
           },
@@ -471,32 +381,13 @@ export const ceilingStainVsActiveLeak: ArticleDefinition = {
         blocks: [
           {
             type: "table",
-            columns: ["您观察到的现象", "最可能的来源", "由谁处理"],
-            rows: [
-              ["只在大雨期间或雨后变深", "屋顶、天沟、女儿墙或外墙渗水", "防水"],
-              [
-                "楼上浴室使用后加重",
-                "楼上浴室防水失效或洁具漏水",
-                "防水，有时是水管",
-              ],
-              [
-                "没下雨、楼上也无浴室却持续出现",
-                "楼板或天花夹层内的暗管",
-                "水管",
-              ],
-              ["环状痕迹，干燥，数月未变", "已修好的历史漏水", "天花修补与重新粉刷"],
-              [
-                "石膏板下垂、鼓起或掉落碎屑",
-                "板材受潮饱和或吊挂件失效",
-                "停止使用该区域并安排检查",
-              ],
-              ["水渍沿墙与天花交界处延伸", "外墙渗水沿结构向内渗透", "防水"],
-            ],
+            columns: ["观察","可能需要考虑的情况","下一步"],
+            rows: [["雨后变化","可能涉及屋顶、外墙或其他路径","安排评估"],["楼上用水时变化","可能涉及水管、湿区系统或其他来源","讨论调查及进入安排"],["水渍没有明显规律","可能需要调查暗藏管线或其他来源","安排适当评估"],["水渍没有变化","单凭外观不能证明来源已解决","饰面施工前讨论评估"],["材料下垂、鼓起或掉落","天花可能坠落","让人远离并寻求紧急帮助"],["水靠近电气设备","可能存在电气危险","远离并寻求合资格帮助；即时危险时联系紧急服务"]],
           },
           {
             type: "callout",
             title: "天花下垂不是外观问题",
-            text: "平整的水渍可以等预约上门。但明显下垂、鼓起或掉屑的石膏板已经失去强度，可能整片掉落。请让人远离下方并安排检查，不要用手去按压测试。",
+            text: "单凭水渍不能确定是否安全。让人远离下垂、鼓起或掉落的材料及电气设备附近的水。不要触摸天花或受影响的电气设备。请寻求适当专业帮助；如有即时危险请联系紧急服务。",
           },
         ],
       },
@@ -505,7 +396,7 @@ export const ceilingStainVsActiveLeak: ArticleDefinition = {
         blocks: [
           {
             type: "paragraph",
-            text: "最常见也最昂贵的错误，是在找到源头之前就先批灰重刷有水渍的天花。水会沿着楼板与天花骨架流动，因此可见的水渍可能离进水点有一段距离 —— 而在潮湿板材上刷新漆，会先起泡，然后再次泛渍，通常几周内就发生。",
+            text: "可见水渍不一定显示入水位置。调查、维修及干燥取决于检查结果；单靠粉刷不能解决持续的潮湿来源。",
           },
           {
             type: "steps",
@@ -513,22 +404,22 @@ export const ceilingStainVsActiveLeak: ArticleDefinition = {
               {
                 title: "1. 追查源头",
                 description:
-                  "把水渍与下雨、楼上用水情况对照，检查上方区域，必要时对可疑点位做测试，而不是靠猜。",
+                  "安全评估可见迹象及可能来源；可能需要进一步调查。",
               },
               {
                 title: "2. 止住水源",
                 description:
-                  "视检查结果而定：可能是管道维修、浴室防水工程、外墙或屋顶处理，或在进水点明确时做针对性 PU 灌注。",
+                  "请在书面报价中讨论拟议处理、进入、测试及许可。",
               },
               {
                 title: "3. 让它干透",
                 description:
-                  "受潮饱和的天花需要时间与通风才能封板。把潮湿材料封起来，等于保证发霉与二次失效。",
+                  "封闭或饰面施工前评估潮湿及干燥状况；潮湿材料可能导致霉菌或损坏。",
               },
               {
                 title: "4. 修补与收面",
                 description:
-                  "更换或修补受损板材，涂上封渍底漆使旧痕不会透出，然后重新粉刷天花。",
+                  "确认是否包含材料更换、准备、底漆及粉刷，并遵循所选产品要求。",
               },
             ],
           },
@@ -539,7 +430,7 @@ export const ceilingStainVsActiveLeak: ArticleDefinition = {
         blocks: [
           {
             type: "paragraph",
-            text: "诊断与维修是两个不同的工作范围，分开计价才诚实。以下是天花漏水通常会引出的工序的公开起价。",
+            text: "这些是不同目录服务的起价，并非组合套餐或原因确认。请在书面报价中确认调查、进入、处理及复原。",
           },
           {
             type: "pricing",
@@ -557,16 +448,11 @@ export const ceilingStainVsActiveLeak: ArticleDefinition = {
         blocks: [
           {
             type: "paragraph",
-            text: "在分层地契住宅 —— 吉隆坡与雪兰莪的公寓、组屋与服务式单位 —— 天花漏水往往源自楼上单位，或管道井、平台屋顶等共有产业。依马来西亚分层管理的惯例，这意味着除了与邻居沟通，也必须向管理机构反映，因为进入权与责任归属都要先厘清，施工才有可能开始。",
+            text: "对于分层物业，请通知楼宇管理方，并与有关各方讨论进入、记录及责任。来源和责任需要调查，取决于具体情况。",
           },
           {
             type: "list",
-            items: [
-              "拍下带有日期的水渍照片，并持续记录其变化。",
-              "以书面方式通知大楼管理处，并要求登记投诉。",
-              "请管理处协助安排适当的专业人员进入上方区域检查。查找漏水源头可能需要进一步调查。",
-              "在源头仍在楼上时不要先修自家天花；那只会让您付两次钱。",
-            ],
+            items: ["如安全，请从安全位置拍摄水渍并记录变化时间。","通知楼宇管理方并询问如何报告问题。","讨论适当专业人员调查所需的安全进入条件及任何许可。","在书面报价中分别确认调查、来源处理及复原。"],
           },
         ],
       },
@@ -575,30 +461,30 @@ export const ceilingStainVsActiveLeak: ArticleDefinition = {
       {
         question: "可以不拆开天花就找到漏水点吗？",
         answer:
-          "通常可以。把水渍与下雨、楼上用水情况对照，检查楼上地面并测试可疑洁具，就能找出多数源头。开孔检查是最后手段，只有在证据指向封闭夹层、别无他法看到管道时才使用。",
+          "某些来源可能无需打开天花即可调查，但方法取决于进入条件及检查结果。请在书面报价中确认开孔、测试及复原。",
       },
       {
         question: "水渍一年都没变化，还需要查吗？",
         answer:
-          "如果它干硬、经过一整个雨季都没有扩大，那很可能是历史痕迹。重新粉刷前先用封渍底漆封住，否则旧痕会透过新漆再次显现。",
+          "水渍没有变化不代表漏水已经停止。施工前请安排评估并讨论调查及饰面。",
       },
       {
         question: "为什么粉刷之后水渍又回来了？",
         answer:
-          "因为水源从未被止住。油漆无法阻挡从上方渗下来的水，它只是遮住了痕迹。当水渍在同一位置重现，就可以确认漏水仍在持续。",
+          "水渍再次出现可能有多种原因，包括持续潮湿或旧痕透出。选择处理方式前请安排评估。",
       },
       {
         question: "天花漏水危险吗？",
         answer:
-          "平整的水渍不危险，但吸饱水的石膏板很重，吊挂件也会松弛。如果天花下垂、鼓起或掉落碎屑，或水流靠近灯具，请让人远离下方、不要开启受影响的灯，并尽快安排检查。",
+          "单凭水渍不能确定是否安全。让人远离下垂、鼓起或掉落的材料及电气设备附近的水。不要触摸受影响设备；如有即时危险请联系紧急服务并寻求合资格帮助。",
       },
       {
         question: "天花要干多久才能维修？",
         answer:
-          "要真正干透为止，取决于板材受潮程度与空间通风状况。我们会在现场评估，而不是给一个固定天数，因为把潮湿材料封起来正是维修失败的原因。",
+          "干燥取决于材料、潮湿、通风及所选维修系统。请专业人员评估状况，并确认拟议工作及时间。",
       },
     ],
     closing:
-      "请把带铅笔描边与日期的水渍照片发给我们，告诉我们该房间正上方是什么，以及它是否随下雨或楼上洗澡而变化。通常这就足以让我们在报价前指出可能的源头。",
+      "如安全，请分享从安全位置拍摄的有日期照片并说明相关观察。确认原因或报价前可能需要现场评估。",
   },
 };
