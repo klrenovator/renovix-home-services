@@ -1,0 +1,31 @@
+{
+  "note": "Historical source expressions, not approved scope or professional guidance.",
+  "fields": {
+    "porcelain-tile-installation": {
+      "en.faqs.4.answer": "\"Allow for cuts and breakage beyond the measured area, and buy it all in one batch. Tile shades vary between production batches, so topping up later often gives a visible difference — and that matters more than the small saving from ordering exactly.\"",
+      "en.suitableFor.2": "\"Replacing tiling that has gone hollow or lifted.\"",
+      "ms.faqs.4.answer": "\"Sediakan untuk potongan dan pecah melebihi luas diukur, dan beli semua dalam satu batch. Warna jubin berbeza antara batch pengeluaran, jadi menambah kemudian selalunya memberi perbezaan ketara — dan itu lebih penting daripada penjimatan kecil daripada memesan tepat.\"",
+      "ms.suitableFor.2": "\"Menggantikan jubin yang menjadi kosong atau terangkat.\"",
+      "zh.faqs.4.answer": "\"除了实测面积外，要预留切割与破损的量，而且一次买齐同一批号。不同生产批次的色差是存在的，事后补货常常看得出差异——这比精算下单省下的那点钱重要得多。\"",
+      "zh.suitableFor.2": "\"更换已空鼓或翘起的旧砖面。\""
+    },
+    "tile-repair": {
+      "en.faqs.0.answer": "\"Sometimes, but be realistic: tile ranges change and shades vary between batches, so an exact match is not always possible. If it cannot be matched, the alternatives are taking tiles from a hidden area such as under a cabinet, or accepting a deliberate contrast.\"",
+      "en.faqs.3.answer": "\"A small chip in a floor tile can sometimes be filled to make it less visible, but it is a cosmetic improvement rather than a proper repair. If the tile is solid and the chip is minor, that is often the sensible choice. We will tell you honestly which one your tile is.\"",
+      "ms.faqs.0.answer": "\"Kadangkala, tetapi jadilah realistik: rangkaian jubin berubah dan warna berbeza antara batch, jadi padanan tepat tidak selalu mungkin. Jika tidak dapat dipadankan, alternatifnya ialah mengambil jubin dari kawasan tersembunyi seperti bawah kabinet, atau menerima kontras yang disengajakan.\"",
+      "ms.faqs.3.answer": "\"Kopekan kecil pada jubin lantai kadangkala boleh ditampal supaya kurang kelihatan, tetapi ia penambahbaikan kosmetik dan bukan pembaikan sebenar. Jika jubin kukuh dan kopekan kecil, itu selalunya pilihan berhemat. Kami akan memberitahu dengan jujur yang mana satu jubin anda.\"",
+      "zh.faqs.0.answer": "\"有时可以，但要有心理准备：瓷砖款式会停产、批次之间也有色差，完全一致并不总是做得到。若真的配不到，替代方案是从橱柜下方等隐蔽处取砖，或接受一种刻意的对比搭配。\"",
+      "zh.faqs.3.answer": "\"地砖上的小崩角有时可以填补到不明显，但那属于外观改善，不算真正的修复。若砖体牢固、崩角轻微，这往往是明智的选择。您那块属于哪一种，我们会照实告诉您。\""
+    },
+    "balcony-waterproofing": {
+      "en.faqs.2.answer": "\"Very. Waterproofing keeps water out of the structure, but water still has to leave the balcony. If it ponds against the door or in a corner, you are relying on the membrane permanently rather than occasionally, and that is when small defects turn into leaks.\"",
+      "ms.faqs.2.answer": "\"Sangat penting. Kalis air menghalang air daripada masuk ke struktur, tetapi air masih perlu meninggalkan balkoni. Jika ia bertakung pada pintu atau di sudut, anda bergantung pada membran secara kekal dan bukan sekali-sekala, dan ketika itulah kecacatan kecil menjadi kebocoran.\"",
+      "zh.faqs.2.answer": "\"非常重要。防水层挡住水进入结构，但水终究得离开阳台。若它积在门口或角落，您就是长期而非偶尔地依赖防水层，小缺陷正是在这种情况下变成渗漏。\""
+    },
+    "wall-seepage": {
+      "en.faqs.2.answer": "\"Not straight away. The wall needs to dry out fully first, and how long that takes depends on how wet it got and how well the room ventilates. Painting over a wall that is still damp is the most common reason the same patch reappears.\"",
+      "ms.faqs.2.answer": "\"Tidak serta-merta. Dinding perlu kering sepenuhnya dahulu, dan tempohnya bergantung pada tahap basahnya dan pengudaraan bilik. Mengecat dinding yang masih lembap ialah sebab paling biasa tompok sama muncul semula.\"",
+      "zh.faqs.2.answer": "\"不能马上。墙体得先彻底干透，需要多久取决于当初湿到什么程度以及房间的通风。在仍然潮湿的墙上刷漆，是同一处反覆再现最常见的原因。\""
+    }
+  }
+}

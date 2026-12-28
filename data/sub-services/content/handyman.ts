@@ -25,57 +25,11 @@ export const handymanSubServices: SubServiceDefinition[] = [
         "Rental or older homes with everyday wear and tear.",
         "Jobs too big for DIY but too small for a full contractor.",
       ],
-      includes: [
-        "General repair and maintenance tasks agreed before the visit",
-        "Basic hand and power tool use included",
-        "Advice on parts to buy and how to source them",
-        "One convenient visit to knock out several jobs",
-      ],
-      excludes: [
-        "Materials and replacement parts (billed as incurred)",
-        "Specialist trades such as full electrical wiring or concealed plumbing",
-      ],
-      costFactors: [
-        {
-          title: "Time on site",
-          description:
-            "Time on site is one factor. Confirm the hourly rate, minimum booking, billing basis and any additional charges in the written quotation.",
-        },
-        {
-          title: "Number of jobs",
-          description:
-            "Bundling several small tasks into one visit is usually more cost-effective than calling out for each.",
-        },
-        {
-          title: "Access and travel",
-          description:
-            "Location within KL & Selangor and building access can affect the practical call-out.",
-        },
-      ],
-      materials: [
-        {
-          title: "Your parts, or ours",
-          description:
-            "We can advise on the correct part and either fit what you supply or help you source it.",
-        },
-      ],
-      process: [
-        {
-          title: "Tell us the jobs",
-          description:
-            "Describe the tasks over WhatsApp so we arrive prepared with the right tools.",
-        },
-        {
-          title: "Agree the scope first",
-          description:
-            "We confirm what will and will not be done so there are no surprises on the hour.",
-        },
-        {
-          title: "Work and handover",
-          description:
-            "The handyman works through the list and talks you through what was fixed.",
-        },
-      ],
+      includes: ["Confirm task list, suitable personnel and estimated time","Confirm hourly rate, minimum booking, parts and labour","Confirm travel, call-out and other charges"],
+      excludes: ["Confirm which tasks and parts are included","Confirm specialist work and any separate charges"],
+      costFactors: [{"title":"Time and tasks","description":"Task type, duration and minimum booking can affect the quotation."},{"title":"Parts and labour","description":"Compatibility, supply and labour are confirmed for each job."},{"title":"Travel and access","description":"Location, parking, access and any call-out fees require confirmation."}],
+      materials: [{"title":"Parts and materials","description":"Discuss owner-supplied or contractor-supplied parts, suitability and any charges before work."}],
+      process: [{"title":"Assess","description":"Describe the tasks and discuss site conditions and suitable personnel."},{"title":"Agree the work","description":"Confirm the hourly rate, minimum booking, parts, travel and charges in the written quotation."},{"title":"Work and hand over","description":"Carry out agreed work and discuss checks and any remaining issues."}],
       faqs: [
         {
           question: "What is the minimum booking?",
@@ -107,45 +61,11 @@ export const handymanSubServices: SubServiceDefinition[] = [
         "Rumah sewa atau rumah lama yang mengalami haus dan lusuh harian.",
         "Kerja terlalu besar untuk DIY tetapi terlalu kecil untuk kontraktor penuh.",
       ],
-      includes: [
-        "Pembaikan dan penyelenggaraan am yang dipersetujui sebelum lawatan",
-        "Penggunaan alatan tangan dan kuasa asas disertakan",
-        "Nasihat tentang alat ganti yang perlu dibeli",
-        "Satu lawatan mudah untuk menyelesaikan beberapa kerja",
-      ],
-      excludes: [
-        "Bahan dan alat ganti (dibilkan mengikut kos sebenar)",
-        "Kerja kepakaran seperti pendawaian elektrik penuh atau paip tersembunyi",
-      ],
-      costFactors: [
-        {
-          title: "Masa di tapak",
-          description:
-            "Masa di tapak ialah salah satu faktor. Sahkan kadar sejam, tempahan minimum, asas bil dan caj tambahan dalam sebut harga bertulis.",
-        },
-        {
-          title: "Bilangan kerja",
-          description:
-            "Menggabungkan beberapa kerja kecil dalam satu lawatan biasanya lebih menjimatkan berbanding panggilan berasingan.",
-        },
-        {
-          title: "Akses dan perjalanan",
-          description:
-            "Lokasi dalam KL & Selangor dan akses ke bangunan boleh mempengaruhi panggilan praktikal.",
-        },
-      ],
-      materials: [
-        {
-          title: "Alat ganti anda atau kami",
-          description:
-            "Kami boleh menasihati alat ganti yang betul dan memasang apa yang anda sediakan atau membantu mencarinya.",
-        },
-      ],
-      process: [
-        { title: "Beritahu kerja yang perlu", description: "Huraikan tugas melalui WhatsApp supaya kami tiba dengan alatan yang sesuai." },
-        { title: "Persetujuan skop dahulu", description: "Kami sahkan apa yang akan dan tidak akan dilakukan supaya tiada kejutan." },
-        { title: "Kerja dan serahan", description: "Tukang menyelesaikan senarai dan menerangkan apa yang telah dibaiki." },
-      ],
+      includes: ["Sahkan senarai tugas, pekerja sesuai dan anggaran masa","Sahkan kadar sejam, tempahan minimum, alat ganti dan tenaga kerja","Sahkan perjalanan, panggilan dan caj lain"],
+      excludes: ["Sahkan tugas dan alat ganti yang termasuk","Sahkan kerja pakar dan caj berasingan"],
+      costFactors: [{"title":"Masa dan tugas","description":"Jenis tugas, tempoh dan tempahan minimum boleh mempengaruhi sebut harga."},{"title":"Alat ganti dan tenaga kerja","description":"Keserasian, bekalan dan tenaga kerja disahkan bagi setiap kerja."},{"title":"Perjalanan dan akses","description":"Lokasi, parkir, akses dan caj panggilan perlu disahkan."}],
+      materials: [{"title":"Alat ganti dan bahan","description":"Bincangkan alat ganti bekalan pemilik atau kontraktor, kesesuaian dan caj sebelum kerja."}],
+      process: [{"title":"Nilai","description":"Terangkan tugas dan bincangkan keadaan tapak serta pekerja sesuai."},{"title":"Persetujui kerja","description":"Sahkan kadar sejam, tempahan minimum, alat ganti, perjalanan dan caj dalam sebut harga bertulis."},{"title":"Jalankan dan serah","description":"Jalankan kerja dipersetujui dan bincangkan semakan serta isu yang masih ada."}],
       faqs: [
         { question: "Apakah tempahan minimum?", answer: "Harga bermula katalog ialah RM80 setiap jam. Tempahan minimum, perjalanan dan caj lain bergantung pada sebut harga; sahkan sebelum lawatan." },
         { question: "Bolehkah saya bekalkan alat ganti sendiri?", answer: "Bincangkan sama ada alat ganti yang dibekalkan pemilik sesuai dan diterima. Sahkan keserasian, tanggungjawab dan caj dalam sebut harga bertulis." },
@@ -165,29 +85,11 @@ export const handymanSubServices: SubServiceDefinition[] = [
         "出租或较旧房屋的日常磨损。",
         "自己动手太难、但找承包商又太大的工作。",
       ],
-      includes: [
-        "到访前约定的通用维修与保养工作",
-        "包括基本手动与电动工具的使用",
-        "就零件购买提供建议",
-        "一次上门轻松完成多项工作",
-      ],
-      excludes: [
-        "材料与替换零件（按实际费用收取）",
-        "专业工种，如全面电路布线或隐蔽水管工程",
-      ],
-      costFactors: [
-        { title: "现场时间", description: "现场时间是其中一个因素。请在书面报价中确认时薪、最低预订、计费方式及额外费用。" },
-        { title: "工作数量", description: "把多项小修并入一次上门通常比逐项叫人更划算。" },
-        { title: "进出与路程", description: "位于吉隆坡与雪兰莪的位置及建筑进出会影响实际出访。" },
-      ],
-      materials: [
-        { title: "您的零件或由我们提供", description: "我们可以建议正确零件，并为您提供或协助采购的零件进行安装。" },
-      ],
-      process: [
-        { title: "告知工作内容", description: "通过 WhatsApp 描述任务，让我们带齐合适的工具上门。" },
-        { title: "先确认范围", description: "我们确认哪些会做、哪些不做，避免计费有意外。" },
-        { title: "施工与交接", description: "师傅逐项完成并说明所修理的内容。" },
-      ],
+      includes: ["确认工作清单、合适人员及预计时间","确认时薪、最低预订、零件及人工","确认交通、上门及其他费用"],
+      excludes: ["确认包含哪些工作和零件","确认专业工程及任何单独费用"],
+      costFactors: [{"title":"时间与工作","description":"工作类型、时长及最低预订可能影响报价。"},{"title":"零件与人工","description":"每项工作的兼容性、供应和人工需确认。"},{"title":"交通与通道","description":"位置、停车、通道及上门费用需要确认。"}],
+      materials: [{"title":"零件及材料","description":"施工前请讨论屋主或承包商供应的零件、适用性及费用。"}],
+      process: [{"title":"评估","description":"说明工作，并讨论现场条件及合适人员。"},{"title":"确认工作","description":"在书面报价中确认时薪、最低预订、零件、交通及费用。"},{"title":"施工与交付","description":"进行约定工作，并讨论检查及任何尚存问题。"}],
       faqs: [
         { question: "最低预订多久？", answer: "目录起价为每小时 RM80。最低预订时间、交通及其他费用取决于报价；请在上门前确认。" },
         { question: "我可以自备零件吗？", answer: "请讨论是否接受屋主自备零件及其是否合适，并在书面报价中确认兼容性、责任及费用。" },
@@ -214,45 +116,11 @@ export const handymanSubServices: SubServiceDefinition[] = [
         "Squeaky or dropped hinges and misaligned strike plates.",
         "Faulty, stiff or broken locks, latches and handles.",
       ],
-      includes: [
-        "Diagnosing why the door does not align or close",
-        "Hinge adjustment or replacement",
-        "Lock, latch or handle replacement you supply (or we help source)",
-        "Re-alignment so the door closes and latches cleanly",
-      ],
-      excludes: [
-        "Supplying the lock or hardware itself",
-        "Full door frame replacement or new door hanging",
-      ],
-      costFactors: [
-        {
-          title: "Door condition",
-          description:
-            "A simple hinge adjustment is quick; a swollen frame or badly dropped door takes longer to realign.",
-        },
-        {
-          title: "Lock type",
-          description:
-            "Standard deadbolts and mortice locks are straightforward; digital or multi-point locks need more care.",
-        },
-        {
-          title: "Hardware cost",
-          description:
-            "Locks and handles are billed at cost — the service charge covers fitting and adjustment.",
-        },
-      ],
-      materials: [
-        {
-          title: "Standard or smart locks",
-          description:
-            "We can fit anything from a basic rim lock to a mortice, digital or multi-point system you supply.",
-        },
-      ],
-      process: [
-        { title: "Check the door", description: "We find out whether it is the hinge, frame, floor or lock causing the problem." },
-        { title: "Adjust or replace", description: "Hinges are adjusted or replaced and the lock fitted so everything lines up." },
-        { title: "Test and finish", description: "The door is opened and closed and the lock tested before we leave." },
-      ],
+      includes: ["Confirm door, frame and lock assessment","Confirm repair, replacement parts and compatibility","Confirm labour and charges"],
+      excludes: ["Confirm whether door, frame, hardware or smart-lock supply is included","Confirm any additional repair and charges"],
+      costFactors: [{"title":"Door and frame","description":"Condition, alignment and access affect the work."},{"title":"Hardware","description":"Lock type, compatibility, supply and available parts affect the quotation."},{"title":"Repair extent","description":"Repair or replacement depends on assessment and agreed scope."}],
+      materials: [{"title":"Parts and materials","description":"Discuss compatibility and availability of the selected lock or hardware; confirm who supplies it and all charges in writing."}],
+      process: [{"title":"Assess","description":"Assess the door, frame and hardware before selecting a repair."},{"title":"Agree the work","description":"Confirm repair, parts, compatibility, testing and charges in the written quotation."},{"title":"Repair and check","description":"Carry out agreed work and discuss operation and any remaining issues."}],
       faqs: [
         { question: "Do I need a new door, or can it be repaired?", answer: "Repair or replacement depends on the condition of the door and frame. Discuss the options and quotation after assessment." },
         { question: "Can you fit a lock I already bought?", answer: "Discuss whether the owner-supplied lock is compatible and suitable. Confirm installation, parts and charges in the written quotation." },
@@ -272,29 +140,11 @@ export const handymanSubServices: SubServiceDefinition[] = [
         "Engsel berdecit atau kendur dan plat kunci tidak sejajar.",
         "Kunci, selak atau pemegang yang rosak, keras atau patah.",
       ],
-      includes: [
-        "Diagnosis sebab pintu tidak sejajar atau tidak tertutup",
-        "Pelarasan atau penggantian engsel",
-        "Penggantian kunci, selak atau pemegang yang anda sediakan",
-        "Penjajaran semula supaya pintu tertutup dan terkunci dengan kemas",
-      ],
-      excludes: [
-        "Bekalan kunci atau perkakasan itu sendiri",
-        "Penggantian penuh bingkai pintu atau pemasangan pintu baharu",
-      ],
-      costFactors: [
-        { title: "Keadaan pintu", description: "Pelarasan engsel mudah adalah pantas; bingkai bengkak atau pintu kendur mengambil masa lebih lama." },
-        { title: "Jenis kunci", description: "Kunci biasa mudah; kunci digital atau multi-titik memerlukan lebih teliti." },
-        { title: "Kos perkakasan", description: "Kunci dan pemegang dibilkan mengikut kos — caj servis untuk pemasangan dan pelarasan." },
-      ],
-      materials: [
-        { title: "Kunci biasa atau pintar", description: "Kami boleh memasang daripada kunci rim asas hingga kunci mortice, digital atau multi-titik yang anda sediakan." },
-      ],
-      process: [
-        { title: "Periksa pintu", description: "Kami tentukan sama ada engsel, bingkai, lantai atau kunci yang menjadi punca." },
-        { title: "Laraskan atau ganti", description: "Engsel dilaraskan atau diganti dan kunci dipasang supaya semuanya sejajar." },
-        { title: "Uji dan kemas", description: "Pintu dibuka dan ditutup dan kunci diuji sebelum kami pergi." },
-      ],
+      includes: ["Sahkan penilaian pintu, bingkai dan kunci","Sahkan pembaikan, alat ganti dan keserasian","Sahkan tenaga kerja dan caj"],
+      excludes: ["Sahkan sama ada bekalan pintu, bingkai, kelengkapan atau kunci pintar termasuk","Sahkan pembaikan tambahan dan caj"],
+      costFactors: [{"title":"Pintu dan bingkai","description":"Keadaan, penjajaran dan akses mempengaruhi kerja."},{"title":"Kelengkapan","description":"Jenis kunci, keserasian, bekalan dan alat ganti mempengaruhi sebut harga."},{"title":"Tahap pembaikan","description":"Pembaikan atau penggantian bergantung pada penilaian dan skop dipersetujui."}],
+      materials: [{"title":"Alat ganti dan bahan","description":"Bincangkan keserasian dan ketersediaan kunci atau kelengkapan; sahkan pembekal dan semua caj secara bertulis."}],
+      process: [{"title":"Nilai","description":"Nilai pintu, bingkai dan kelengkapan sebelum memilih pembaikan."},{"title":"Persetujui kerja","description":"Sahkan pembaikan, alat ganti, keserasian, ujian dan caj dalam sebut harga bertulis."},{"title":"Baiki dan semak","description":"Jalankan kerja dipersetujui dan bincangkan operasi serta isu yang masih ada."}],
       faqs: [
         { question: "Perlukah pintu baharu atau boleh dibaiki?", answer: "Pembaikan atau penggantian bergantung pada keadaan pintu dan bingkai. Bincangkan pilihan dan sebut harga selepas penilaian." },
         { question: "Bolehkah anda pasang kunci yang saya beli?", answer: "Bincangkan sama ada kunci bekalan pemilik serasi dan sesuai. Sahkan pemasangan, alat ganti dan caj dalam sebut harga bertulis." },
@@ -314,29 +164,11 @@ export const handymanSubServices: SubServiceDefinition[] = [
         "铰链异响、下垂或锁舌片错位。",
         "故障、生硬或损坏的锁、插销与把手。",
       ],
-      includes: [
-        "诊断门为何无法对齐或关合",
-        "铰链调校或更换",
-        "更换您提供的锁、插销或把手",
-        "重新对位，使门关合顺畅",
-      ],
-      excludes: [
-        "提供锁具或五金件本身",
-        "整副门框更换或悬挂新门",
-      ],
-      costFactors: [
-        { title: "门的状态", description: "简单调校铰链很快；门框膨胀或门身严重下垂则需更长时间对位。" },
-        { title: "锁的类型", description: "标准门锁容易处理；电子或多点锁需更细心。" },
-        { title: "五金成本", description: "锁与把手按成本计费——服务费只含安装与调校。" },
-      ],
-      materials: [
-        { title: "标准或智能锁", description: "从基础锁到您提供的插芯锁、电子锁或多点锁均可安装。" },
-      ],
-      process: [
-        { title: "检查门", description: "查明问题是来自铰链、门框、地板还是锁具。" },
-        { title: "调校或更换", description: "调整或更换铰链，装好门锁使其对齐。" },
-        { title: "测试与完工", description: "离开前反复开关门并测试门锁。" },
-      ],
+      includes: ["确认门、门框及门锁评估","确认维修、替换零件及兼容性","确认人工及费用"],
+      excludes: ["确认是否包含门、门框、五金或智能锁供应","确认额外维修及费用"],
+      costFactors: [{"title":"门与门框","description":"状况、对位及通道影响工作。"},{"title":"五金","description":"锁具类型、兼容性、供应及零件影响报价。"},{"title":"维修范围","description":"维修或更换取决于评估及约定范围。"}],
+      materials: [{"title":"零件及材料","description":"请讨论所选锁具或五金的兼容性及供应情况，并书面确认供应方和所有费用。"}],
+      process: [{"title":"评估","description":"选择维修前评估门、门框及五金。"},{"title":"确认工作","description":"在书面报价中确认维修、零件、兼容性、测试及费用。"},{"title":"维修与检查","description":"进行约定工作，并讨论操作及任何尚存问题。"}],
       faqs: [
         { question: "需要换新门还是可以维修？", answer: "维修还是更换取决于门及门框的状况。请在评估后讨论方案和报价。" },
         { question: "可以安装我自己买的锁吗？", answer: "请讨论屋主自备门锁是否兼容及合适，并在书面报价中确认安装、零件及费用。" },
@@ -363,45 +195,11 @@ export const handymanSubServices: SubServiceDefinition[] = [
         "Fitting shelves, curtain tracks, mirrors and hooks securely.",
         "Plasterboard, brick or concrete walls where the correct anchor matters.",
       ],
-      includes: [
-        "Confirming the wall material and correct anchor type",
-        "TV bracket mounting and levelling",
-        "Shelf, track or item installation you supply",
-        "Basic cable tidying for TV mounts",
-      ],
-      excludes: [
-        "Supplying the TV bracket, shelf or hardware",
-        "Rewiring or relocating electrical points",
-      ],
-      costFactors: [
-        {
-          title: "Wall type",
-          description:
-            "Concrete and brick are straightforward; hollow plasterboard needs the right hollow-wall anchor to hold securely.",
-        },
-        {
-          title: "Item weight",
-            description:
-            "Heavier TVs and loaded shelves need larger brackets and more fixings.",
-        },
-        {
-          title: "Height and access",
-          description:
-            "High or awkward positions (above a staircase, on a tall wall) add time.",
-        },
-      ],
-      materials: [
-        {
-          title: "Bracket you supply or we source",
-          description:
-            "We recommend a bracket rated for your TV size and weight, and can fit one you already have.",
-        },
-      ],
-      process: [
-        { title: "Check the wall", description: "We identify the wall material so the right anchors are used." },
-        { title: "Mark and fix", description: "The bracket or shelf is levelled, drilled and fixed securely." },
-        { title: "Mount and check", description: "The TV or shelf is mounted and we confirm it is firm before leaving." },
-      ],
+      includes: ["Confirm wall, support, intended load and concealed services assessment","Confirm bracket, fixings, installation and testing","Confirm cable work, access and charges"],
+      excludes: ["Confirm who supplies the bracket and fixings","Confirm any qualified electrical work and separate charges"],
+      costFactors: [{"title":"Wall and support","description":"Wall material, support and concealed services require site assessment."},{"title":"Load and fixings","description":"The item, bracket and intended load affect the proposed fixing system."},{"title":"Access and cable work","description":"Height, access and any electrical work affect the quotation."}],
+      materials: [{"title":"Parts and materials","description":"A bracket or anchor rating alone does not establish wall suitability. Assess the complete support and confirm the chosen hardware and supply in the quotation."}],
+      process: [{"title":"Assess","description":"Assess the wall, supporting structure, intended load, concealed services and safe access before selecting fixings."},{"title":"Agree the work","description":"Confirm hardware, installation, cable arrangements and charges in the written quotation."},{"title":"Install and check","description":"Carry out agreed work and checks; electrical work must be performed by appropriately qualified personnel."}],
       faqs: [
         { question: "Can you mount on a plasterboard wall?", answer: "Not every plasterboard wall is suitable. Have the wall, supporting structure and intended load assessed before choosing fixings; do not rely on anchor ratings alone." },
         { question: "Do you supply the bracket?", answer: "Discuss bracket compatibility and supply after assessment. Confirm the bracket, installation and charges in the written quotation." },
@@ -421,29 +219,11 @@ export const handymanSubServices: SubServiceDefinition[] = [
         "Memasang rak, trek langsir, cermin dan cangkuk dengan kukuh.",
         "Dinding plaster, bata atau konkrit di mana jenis anchor yang betul penting.",
       ],
-      includes: [
-        "Sahkan jenis bahan dinding dan anchor yang sesuai",
-        "Pemasangan dan perataan pendakap TV",
-        "Pemasangan rak, trek atau item yang anda sediakan",
-        "Penyusunan kabel asas untuk pendakap TV",
-      ],
-      excludes: [
-        "Bekalan pendakap TV, rak atau perkakasan",
-        "Pendawaian semula atau pemindahan titik elektrik",
-      ],
-      costFactors: [
-        { title: "Jenis dinding", description: "Konkrit dan bata mudah; plasterboard berongga memerlukan anchor khas untuk kekal kukuh." },
-        { title: "Berat item", description: "TV lebih berat dan rak berisi perlu pendakap dan penambat yang lebih besar." },
-        { title: "Ketinggian dan akses", description: "Kedudukan tinggi atau sukar menambah masa kerja." },
-      ],
-      materials: [
-        { title: "Pendakap anda sediakan atau kami cari", description: "Kami cadangkan pendakap yang sesuai dengan saiz dan berat TV anda." },
-      ],
-      process: [
-        { title: "Periksa dinding", description: "Kami kenal pasti bahan dinding supaya anchor yang betul digunakan." },
-        { title: "Tanda dan pasang", description: "Pendakap atau rak diratakan, digerudi dan dipasang kukuh." },
-        { title: "Pasang dan semak", description: "TV atau rak dipasang dan kami sahkan ia kukuh sebelum pergi." },
-      ],
+      includes: ["Sahkan penilaian dinding, sokongan, beban dan servis tersembunyi","Sahkan pendakap, pengikat, pemasangan dan ujian","Sahkan kerja kabel, akses dan caj"],
+      excludes: ["Sahkan pembekal pendakap dan pengikat","Sahkan kerja elektrik berkelayakan dan caj berasingan"],
+      costFactors: [{"title":"Dinding dan sokongan","description":"Bahan dinding, sokongan dan servis tersembunyi memerlukan penilaian tapak."},{"title":"Beban dan pengikat","description":"Item, pendakap dan beban mempengaruhi sistem pengikat."},{"title":"Akses dan kerja kabel","description":"Ketinggian, akses dan kerja elektrik mempengaruhi sebut harga."}],
+      materials: [{"title":"Alat ganti dan bahan","description":"Kadar pendakap atau penambat sahaja tidak menentukan kesesuaian dinding. Nilai keseluruhan sokongan dan sahkan kelengkapan serta bekalan dalam sebut harga."}],
+      process: [{"title":"Nilai","description":"Nilai dinding, struktur sokongan, beban, servis tersembunyi dan akses selamat sebelum memilih pengikat."},{"title":"Persetujui kerja","description":"Sahkan kelengkapan, pemasangan, aturan kabel dan caj dalam sebut harga bertulis."},{"title":"Pasang dan semak","description":"Jalankan kerja dan semakan dipersetujui; kerja elektrik mesti dilakukan oleh orang berkelayakan yang sesuai."}],
       faqs: [
         { question: "Boleh pasang pada dinding plaster?", answer: "Tidak semua dinding plasterboard sesuai. Nilai dinding, struktur sokongan dan beban sebelum memilih pengikat; jangan bergantung pada kadar penambat sahaja." },
         { question: "Adakah anda bekalkan pendakap?", answer: "Bincangkan keserasian dan bekalan pendakap selepas penilaian. Sahkan pendakap, pemasangan dan caj dalam sebut harga bertulis." },
@@ -463,29 +243,11 @@ export const handymanSubServices: SubServiceDefinition[] = [
         "牢固安装层架、窗帘轨、镜子与挂钩。",
         "石膏板、砖墙或混凝土墙，正确锚固尤为关键。",
       ],
-      includes: [
-        "确认墙体材质与正确的膨胀螺丝类型",
-        "电视支架挂装与水平校正",
-        "安装您提供的层架、轨道或物品",
-        "电视挂架的简单理线",
-      ],
-      excludes: [
-        "提供电视支架、层架或五金件",
-        "重新布线或移动电源点",
-      ],
-      costFactors: [
-        { title: "墙体类型", description: "混凝土与砖墙容易处理；中空石膏板需用合适的中空锚栓才牢固。" },
-        { title: "物品重量", description: "较重的电视与满载的层架需要更大的支架与更多固定点。" },
-        { title: "高度与进出", description: "高处或不便的位置会增加工时。" },
-      ],
-      materials: [
-        { title: "您提供或由我们代购支架", description: "我们建议额定承重适合您电视尺寸与重量的支架，也可安装您已有的支架。" },
-      ],
-      process: [
-        { title: "检查墙体", description: "先辨别墙体材质，以便选用正确的膨胀螺丝。" },
-        { title: "标记并固定", description: "将支架或层架校平、钻孔并牢固固定。" },
-        { title: "挂装并检查", description: "装好电视或层架，离开前确认稳固。" },
-      ],
+      includes: ["确认墙体、支撑、预期荷载及暗藏管线评估","确认支架、固定件、安装及测试","确认线缆工作、施工通道及费用"],
+      excludes: ["确认支架和固定件供应方","确认合资格电气工程及单独费用"],
+      costFactors: [{"title":"墙体与支撑","description":"墙材、支撑和暗藏管线需要现场评估。"},{"title":"荷载与固定件","description":"物件、支架及预期荷载影响建议固定系统。"},{"title":"通道与线缆","description":"高度、通道及任何电气工程影响报价。"}],
+      materials: [{"title":"零件及材料","description":"支架或锚栓额定值本身不能确定墙体是否适合。请评估完整支撑，并在报价中确认所选五金及供应。"}],
+      process: [{"title":"评估","description":"选择固定件前评估墙体、支撑结构、预期荷载、暗藏管线及安全通道。"},{"title":"确认工作","description":"在书面报价中确认五金、安装、线缆安排及费用。"},{"title":"安装与检查","description":"进行约定工作及检查；电气工程须由适当合资格人员实施。"}],
       faqs: [
         { question: "可以在石膏板墙上挂装吗？", answer: "并非所有石膏板墙都适合挂装。选择固定件前应评估墙体、支撑结构及预期荷载；不要只依赖锚栓的额定值。" },
         { question: "你们提供支架吗？", answer: "评估后请讨论支架兼容性及供应，并在书面报价中确认支架、安装及费用。" },
@@ -512,45 +274,11 @@ export const handymanSubServices: SubServiceDefinition[] = [
         "Blackened or lifting silicone around baths, basins, sinks and showers.",
         "Preparing a bathroom or kitchen before listing or before a full re-tile.",
       ],
-      includes: [
-        "Removing old grout or silicone from the joints",
-        "Cleaning and drying the joint surface",
-        "Applying fresh grout or mould-resistant silicone",
-        "Neat, even finish that matches your tiles",
-      ],
-      excludes: [
-        "Replacing damaged or hollow tiles (see tile repair)",
-        "Addressing an underlying waterproofing failure",
-      ],
-      costFactors: [
-        {
-          title: "Area size",
-          description:
-            "A single shower or basin is quick; a full bathroom of walls and floor takes longer.",
-        },
-        {
-          title: "Existing joint condition",
-          description:
-            "Removing hard old silicone or thick crumbling grout takes more time than fresh joints.",
-        },
-        {
-          title: "Colour and finish",
-          description:
-            "Matching a specific grout colour or a fine anti-fungal finish can affect the job.",
-        },
-      ],
-      materials: [
-        {
-          title: "Grout and silicone type",
-          description:
-            "We use mould-resistant silicone for wet joints and recommend grout suited to your tile and usage.",
-        },
-      ],
-      process: [
-        { title: "Assess the joints", description: "We check the grout and silicone and whether any tiles are loose behind them." },
-        { title: "Remove the old joint", description: "Old grout or silicone is cut out cleanly without damaging the tiles." },
-        { title: "Apply fresh finish", description: "New grout or silicone is applied and tooled for a clean, sealed joint." },
-      ],
+      includes: ["Confirm joint, tile and moisture assessment","Confirm grout or sealant selection, preparation and curing","Confirm repairs, cleaning and charges"],
+      excludes: ["Confirm whether tile replacement, leak investigation or waterproofing is included","Confirm mould remediation and any additional charges"],
+      costFactors: [{"title":"Joint condition","description":"The area, existing joints and tile condition affect the proposed work."},{"title":"Moisture and mould","description":"Moisture sources or mould require assessment and suitable treatment."},{"title":"Product and access","description":"Selected product, curing requirements and access affect scope and timing."}],
+      materials: [{"title":"Parts and materials","description":"Discuss product compatibility, colour, moisture exposure and manufacturer curing instructions; confirm supply and charges in the quotation."}],
+      process: [{"title":"Assess","description":"Assess joints, tiles and possible moisture sources before selecting work."},{"title":"Agree the work","description":"Confirm preparation, grout or silicone, curing, any remediation and charges in the written quotation."},{"title":"Work and hand over","description":"Carry out agreed work and discuss curing and when the area can be used; removal can damage tiles or expose defects."}],
       faqs: [
         { question: "Do I need to re-tile instead of regrouting?", answer: "The appropriate repair depends on tile condition, substrate and moisture source. Have the area assessed before choosing regrouting or replacement." },
         { question: "Will the new silicone stay clean?", answer: "Cleanliness and mould growth depend on moisture, ventilation, product and maintenance. Discuss preparation and the selected product; mould resistance is not a guarantee." },
@@ -570,29 +298,11 @@ export const handymanSubServices: SubServiceDefinition[] = [
         "Silikon yang menghitam atau terangkat di sekeliling tab, besen, sinki dan pancuran.",
         "Menyediakan bilik air atau dapur sebelum disenaraikan atau sebelum jubin semula penuh.",
       ],
-      includes: [
-        "Mengeluarkan grout atau silikon lama daripada sendi",
-        "Membersih dan mengeringkan permukaan sendi",
-        "Sapuan grout baharu atau silikon anti-kulat",
-        "Kemasan kemas dan sekata yang sepadan dengan jubin anda",
-      ],
-      excludes: [
-        "Mengganti jubin yang rosak atau berongga",
-        "Menangani kegagalan kalis air yang mendasari",
-      ],
-      costFactors: [
-        { title: "Saiz kawasan", description: "Pancuran atau besin tunggal cepat; bilik air penuh mengambil masa lebih lama." },
-        { title: "Keadaan sendi sedia ada", description: "Mengeluarkan silikon lama yang keras mengambil masa lebih." },
-        { title: "Warna dan kemasan", description: "Memadankan warna grout tertentu boleh mempengaruhi kerja." },
-      ],
-      materials: [
-        { title: "Jenis grout dan silikon", description: "Kami guna silikon anti-kulat untuk sendi basah dan cadangkan grout sesuai." },
-      ],
-      process: [
-        { title: "Periksa sendi", description: "Kami semak grout, silikon dan sama ada jubin longgar di belakangnya." },
-        { title: "Keluarkan sendi lama", description: "Grout atau silikon lama dipotong bersih tanpa merosakkan jubin." },
-        { title: "Sapuan kemasan baharu", description: "Grout atau silikon baharu disapu dan dikemas untuk sendi yang bersih." },
-      ],
+      includes: ["Sahkan penilaian sambungan, jubin dan kelembapan","Sahkan grout atau pengedap, penyediaan dan pengerasan","Sahkan pembaikan, pembersihan dan caj"],
+      excludes: ["Sahkan sama ada penggantian jubin, siasatan kebocoran atau kalis air termasuk","Sahkan pemulihan kulat dan caj tambahan"],
+      costFactors: [{"title":"Keadaan sambungan","description":"Kawasan, sambungan dan keadaan jubin mempengaruhi kerja."},{"title":"Kelembapan dan kulat","description":"Punca kelembapan atau kulat memerlukan penilaian dan rawatan sesuai."},{"title":"Produk dan akses","description":"Produk, pengerasan dan akses mempengaruhi skop serta masa."}],
+      materials: [{"title":"Alat ganti dan bahan","description":"Bincangkan keserasian produk, warna, pendedahan lembapan dan arahan pengerasan pengilang; sahkan bekalan serta caj dalam sebut harga."}],
+      process: [{"title":"Nilai","description":"Nilai sambungan, jubin dan kemungkinan punca kelembapan sebelum memilih kerja."},{"title":"Persetujui kerja","description":"Sahkan penyediaan, grout atau silikon, pengerasan, pemulihan dan caj dalam sebut harga bertulis."},{"title":"Jalankan dan serah","description":"Jalankan kerja dipersetujui dan bincangkan pengerasan serta penggunaan kawasan; pembuangan boleh merosakkan jubin atau mendedahkan kecacatan."}],
       faqs: [
         { question: "Perlukah jubin semula?", answer: "Pembaikan sesuai bergantung pada keadaan jubin, substrat dan punca kelembapan. Nilai kawasan sebelum memilih grout semula atau penggantian." },
         { question: "Silikon baharu kekal bersih?", answer: "Kebersihan dan pertumbuhan kulat bergantung pada kelembapan, pengudaraan, produk dan penjagaan. Bincangkan penyediaan dan produk; ketahanan kulat bukan jaminan." },
@@ -612,29 +322,11 @@ export const handymanSubServices: SubServiceDefinition[] = [
         "浴缸、面盆、水槽与花洒周围发黑或翘起的硅胶。",
         "在挂牌出售或整体重铺瓷砖前整理浴室或厨房。",
       ],
-      includes: [
-        "清除接缝中的旧填缝剂或硅胶",
-        "清洁并干燥接缝表面",
-        "重填新的填缝剂或防霉硅胶",
-        "干净平整、与瓷砖相衬的收口",
-      ],
-      excludes: [
-        "更换破损或空鼓的瓷砖（见瓷砖维修）",
-        "处理潜在的防水失效",
-      ],
-      costFactors: [
-        { title: "面积大小", description: "单个花洒或面盆较快；整个浴室的墙面与地面需时更长。" },
-        { title: "旧接缝状况", description: "清除硬化的旧硅胶或厚实粉化填缝剂需更多时间。" },
-        { title: "颜色与收口", description: "匹配特定填缝颜色或细防霉收口会影响工程。" },
-      ],
-      materials: [
-        { title: "填缝剂与硅胶类型", description: "湿区接缝我们使用防霉硅胶，并按瓷砖与用途建议合适的填缝剂。" },
-      ],
-      process: [
-        { title: "评估接缝", description: "检查填缝剂与硅胶，以及接缝后方瓷砖是否松动。" },
-        { title: "清除旧接缝", description: "在不损伤瓷砖的前提下干净地剔除旧填缝剂或硅胶。" },
-        { title: "施作新收口", description: "抹上新的填缝剂或硅胶并修整，形成干净密封的接缝。" },
-      ],
+      includes: ["确认接缝、瓷砖及潮湿评估","确认填缝剂或密封胶、准备及固化","确认维修、清洁及费用"],
+      excludes: ["确认是否包含换砖、漏水调查或防水","确认霉菌处理及额外费用"],
+      costFactors: [{"title":"接缝状况","description":"面积、现有接缝及瓷砖状况影响拟议工作。"},{"title":"潮湿与霉菌","description":"潮湿来源或霉菌需要评估和适当处理。"},{"title":"产品及通道","description":"所选产品、固化要求及通道影响范围和时间。"}],
+      materials: [{"title":"零件及材料","description":"请讨论产品兼容性、颜色、潮湿环境及厂家固化说明，并在报价中确认供应和费用。"}],
+      process: [{"title":"评估","description":"选择工作前评估接缝、瓷砖及可能的潮湿来源。"},{"title":"确认工作","description":"在书面报价中确认准备、填缝剂或硅胶、固化、任何处理及费用。"},{"title":"施工与交付","description":"进行约定工作并讨论固化及何时可使用；拆除可能损坏瓷砖或暴露缺陷。"}],
       faqs: [
         { question: "需要重铺瓷砖而不是重新填缝吗？", answer: "合适维修取决于瓷砖、基层及潮湿来源。选择重新填缝或更换前请评估现场。" },
         { question: "新的硅胶能保持干净吗？", answer: "清洁程度及霉菌生长取决于潮湿、通风、产品和保养。请讨论准备工作及所选产品；防霉性能并非保证。" },
@@ -661,29 +353,11 @@ export const handymanSubServices: SubServiceDefinition[] = [
         "Rental homes where small faults need quick attention.",
         "Everyday wear-and-tear that DIY has not solved.",
       ],
-      includes: [
-        "A broad range of minor repair and maintenance tasks",
-        "Fixing loose fittings, seals, hooks and fixtures",
-        "Small plumbing and carpentry touch-ups",
-        "Honest advice on anything that needs a specialist",
-      ],
-      excludes: [
-        "Major renovation or structural work",
-        "Specialist electrical wiring or concealed plumbing",
-      ],
-      costFactors: [
-        { title: "Number of tasks", description: "Several small jobs in one visit are far more economical than separate call-outs." },
-        { title: "Parts needed", description: "Worn parts and fittings are billed at cost; we advise you before fitting." },
-        { title: "Access", description: "Location and building access influence the practical visit." },
-      ],
-      materials: [
-        { title: "Everyday fixings", description: "Washers, plugs, screws, silicone and adhesives are small costs billed as used." },
-      ],
-      process: [
-        { title: "List the jobs", description: "Send your list over WhatsApp so we bring the right tools and parts." },
-        { title: "Work through them", description: "The handyman fixes each task and lets you know what needs a specialist." },
-        { title: "Final check", description: "You review the completed work before we leave." },
-      ],
+      includes: ["Confirm each task, suitable personnel and assessment","Confirm parts, labour, testing and reinstatement","Confirm minimum booking, travel and charges"],
+      excludes: ["Confirm whether specialist, electrical or structural work is included","Confirm who supplies parts and any separate fees"],
+      costFactors: [{"title":"Task and time","description":"The nature and number of tasks and minimum booking affect the quotation."},{"title":"Parts and labour","description":"Availability, compatibility and supply need confirmation; charges are not assumed at cost."},{"title":"Travel and access","description":"Location, parking, access and any call-out fees affect arrangements."}],
+      materials: [{"title":"Parts and materials","description":"Confirm the parts required, who supplies them and all charges in the written quotation."}],
+      process: [{"title":"Assess","description":"Describe each task so scope and suitable personnel can be assessed."},{"title":"Agree the work","description":"Confirm tasks, parts, labour, travel and charges in the written quotation."},{"title":"Repair and hand over","description":"Carry out agreed work and discuss checks and outstanding issues; specialist work requires appropriately qualified personnel."}],
       faqs: [
         { question: "What counts as a minor repair?", answer: "The scope depends on the task and assessment. Describe each job; electrical and other specialist work require appropriately qualified personnel." },
         { question: "Do you carry parts with you?", answer: "Parts availability depends on the task. Confirm who supplies them, compatibility and charges in the written quotation." },
@@ -703,29 +377,11 @@ export const handymanSubServices: SubServiceDefinition[] = [
         "Rumah sewa dengan kerosakan kecil yang perlu perhatian segera.",
         "Haus dan lusuh harian yang belum diselesaikan sendiri.",
       ],
-      includes: [
-        "Pelbagai tugas pembaikan dan penyelenggaraan kecil",
-        "Membaiki kelengkapan, pengedap, cangkuk dan pemasangan longgar",
-        "Sentuhan kecil kerja paip dan pertukangan",
-        "Nasihat jujur tentang apa yang perlu pakar",
-      ],
-      excludes: [
-        "Renovasi utama atau kerja struktur",
-        "Pendawaian elektrik kepakaran atau paip tersembunyi",
-      ],
-      costFactors: [
-        { title: "Bilangan tugas", description: "Beberapa kerja kecil dalam satu lawatan lebih jimat daripada panggilan berasingan." },
-        { title: "Alat ganti", description: "Bahagian haus dibilkan mengikut kos; kami beritahu sebelum pasang." },
-        { title: "Akses", description: "Lokasi dan akses bangunan mempengaruhi lawatan praktikal." },
-      ],
-      materials: [
-        { title: "Kelengkapan harian", description: "Sesendal, plug, skru, silikon dan pelekat ialah kos kecil yang dibilkan mengikut penggunaan." },
-      ],
-      process: [
-        { title: "Senaraikan kerja", description: "Hantar senarai melalui WhatsApp supaya kami bawa alatan dan bahagian yang sesuai." },
-        { title: "Selesaikan satu per satu", description: "Tukang membaiki setiap tugas dan memaklumkan apa yang perlu pakar." },
-        { title: "Semakan akhir", description: "Anda menyemak kerja yang siap sebelum kami pergi." },
-      ],
+      includes: ["Sahkan setiap tugas, pekerja sesuai dan penilaian","Sahkan alat ganti, tenaga kerja, ujian dan pemulihan","Sahkan tempahan minimum, perjalanan dan caj"],
+      excludes: ["Sahkan sama ada kerja pakar, elektrik atau struktur termasuk","Sahkan pembekal alat ganti dan yuran berasingan"],
+      costFactors: [{"title":"Tugas dan masa","description":"Jenis dan bilangan tugas serta tempahan minimum mempengaruhi sebut harga."},{"title":"Alat ganti dan tenaga kerja","description":"Ketersediaan, keserasian dan bekalan perlu disahkan; caj tidak dianggap pada kos."},{"title":"Perjalanan dan akses","description":"Lokasi, parkir, akses dan caj panggilan mempengaruhi aturan."}],
+      materials: [{"title":"Alat ganti dan bahan","description":"Sahkan alat ganti diperlukan, pembekal dan semua caj dalam sebut harga bertulis."}],
+      process: [{"title":"Nilai","description":"Terangkan setiap tugas supaya skop dan pekerja sesuai dapat dinilai."},{"title":"Persetujui kerja","description":"Sahkan tugas, alat ganti, tenaga kerja, perjalanan dan caj dalam sebut harga bertulis."},{"title":"Baiki dan serah","description":"Jalankan kerja dipersetujui dan bincangkan semakan serta isu tertunggak; kerja pakar memerlukan orang berkelayakan yang sesuai."}],
       faqs: [
         { question: "Apa itu pembaikan kecil?", answer: "Skop bergantung pada tugas dan penilaian. Terangkan setiap kerja; kerja elektrik dan bidang khusus memerlukan orang berkelayakan yang sesuai." },
         { question: "Adakah anda bawa alat ganti?", answer: "Ketersediaan alat ganti bergantung pada tugas. Sahkan pembekal, keserasian dan caj dalam sebut harga bertulis." },
@@ -745,29 +401,11 @@ export const handymanSubServices: SubServiceDefinition[] = [
         "出租房屋需尽快处理的小故障。",
         "自己动手仍未解决的日常磨损。",
       ],
-      includes: [
-        "各类小修与保养工作",
-        "修固松动的五金、密封件、挂钩与固定件",
-        "小型水暖与木工修补",
-        "对需专业处理的问题提供诚实建议",
-      ],
-      excludes: [
-        "大型装修或结构性工程",
-        "专业电路布线或隐蔽水管工程",
-      ],
-      costFactors: [
-        { title: "任务数量", description: "多项小修一次上门远比分次叫人更划算。" },
-        { title: "所需零件", description: "磨损零件按成本计费；安装前我们会先告知。" },
-        { title: "进出", description: "位置与建筑进出会影响实际上门。" },
-      ],
-      materials: [
-        { title: "日常固定件", description: "垫圈、墙塞、螺丝、硅胶与胶水按实际用量计费，费用不高。" },
-      ],
-      process: [
-        { title: "列出工作", description: "通过 WhatsApp 发送清单，以便我们带齐合适的工具与零件。" },
-        { title: "逐项处理", description: "师傅逐项修复，并告知哪些需专业人员处理。" },
-        { title: "最后检查", description: "离开前请您验收完成的工作。" },
-      ],
+      includes: ["确认每项工作、合适人员及评估","确认零件、人工、测试及复原","确认最低预订、交通及费用"],
+      excludes: ["确认是否包含专业、电气或结构工程","确认零件供应方及单独费用"],
+      costFactors: [{"title":"工作与时间","description":"工作性质、数量及最低预订影响报价。"},{"title":"零件与人工","description":"供应情况、兼容性及供应方需要确认；不假定按成本收费。"},{"title":"交通与通道","description":"位置、停车、通道及上门费影响安排。"}],
+      materials: [{"title":"零件及材料","description":"请在书面报价中确认所需零件、供应方及所有费用。"}],
+      process: [{"title":"评估","description":"请说明每项工作，以便评估范围及合适人员。"},{"title":"确认工作","description":"在书面报价中确认工作、零件、人工、交通及费用。"},{"title":"维修与交付","description":"进行约定工作，并讨论检查及尚存问题；专业工程需要适当合资格人员。"}],
       faqs: [
         { question: "什么算小修？", answer: "范围取决于工作及评估。请说明每项工作；电气及其他专业工程需要适当合资格人员。" },
         { question: "你们随身带零件吗？", answer: "零件供应取决于工作。请在书面报价中确认供应方、兼容性及费用。" },
