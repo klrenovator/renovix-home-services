@@ -21,6 +21,7 @@ import { metalGrilleGateBuyingGuide } from "./content/metal-grille-gate-buying-g
 import { flooringSubfloorPreparation } from "./content/flooring-subfloor-preparation";
 import { plumbingWaterPressureDiagnosis } from "./content/plumbing-water-pressure-diagnosis";
 import { ceilingPartitionMaterialChoice } from "./content/ceiling-partition-material-choice";
+import { rentalPropertyMaintenanceChecklist } from "./content/rental-property-maintenance-checklist";
 
 /**
  * Phase 20 Knowledge Hub registry.
@@ -43,6 +44,7 @@ export const articles: ArticleDefinition[] = [
   flooringSubfloorPreparation,
   plumbingWaterPressureDiagnosis,
   ceilingPartitionMaterialChoice,
+  rentalPropertyMaintenanceChecklist,
 ];
 
 /** Category labels per language — used by the hub filter chips and the cards. */

@@ -27,6 +27,10 @@ Ask the contractor how investigation, removal, service work and finishes may be 
 
 Request a written breakdown of the agreed scope, measurements, materials and who supplies them, protection, removal and disposal, access, reinstatement and charges. Ask how variations and payment stages will be handled. The total depends on the assessed work and choices; a starting price is not a fixed package or a final quotation.
 
+## Keep one decision list
+
+Before requesting quotations, list each appliance and its dimensions if known, what is to be retained or removed, the proposed water and electrical changes, and who can authorize decisions. Ask each contractor to price the same written list so exclusions can be compared. After a site visit, record unanswered questions, the person responsible and the next decision; do not treat an indicative price as approval of the work.
+
 ## Questions to ask
 
 **Can the kitchen stay usable during work?** It depends on the work and access. Discuss a realistic plan for water, cooking and safe access before scheduling.

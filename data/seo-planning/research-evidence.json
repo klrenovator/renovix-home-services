@@ -134,5 +134,39 @@
     "periodStart": "2026-12-09",
     "periodEnd": "2026-12-09",
     "value": null
+  },
+  {
+    "id": "office-checklist-public-observation",
+    "opportunityId": "drywall-partition-office-planning",
+    "kind": "intent_observation",
+    "keyword": "Malaysia office renovation partition building management fire safety renovation checklist occupied office",
+    "language": "en",
+    "market": "MY",
+    "sourceName": "JOC office renovation checklist",
+    "sourceUrl": "https://www.joc.com.my/commercial/office-renovation-malaysia/",
+    "observedOn": "2026-12-09",
+    "observation": "A publicly accessible Malaysia-focused office renovation checklist addresses landlord and building coordination, building services, fire safety and whether work can occur while an office is occupied.",
+    "limitations": "One commercial publisher’s checklist is not user query data, search volume, proof of distinct demand or Renovix capability. Its broad office renovation scope overlaps the proposed partition checklist; independent review of applicability and competing local routes remains necessary.",
+    "methodology": "Public web search followed by direct reading of the linked checklist; one-day period is the source observation date, not an interval of measured search activity.",
+    "periodStart": "2026-12-09",
+    "periodEnd": "2026-12-09",
+    "value": null
+  },
+  {
+    "id": "rental-maintenance-malaysia-2026",
+    "opportunityId": "rental-property-maintenance-checklist",
+    "kind": "intent_observation",
+    "keyword": "Malaysia rental property maintenance checklist landlord tenant inspection handover maintenance checklist",
+    "language": "en",
+    "market": "MY",
+    "sourceName": "Malaysia Home rental pitfalls guide",
+    "sourceUrl": "https://malaysiahome.my/malaysia-rental-pitfalls-guide-2026/",
+    "observedOn": "2026-12-09",
+    "observation": "A Malaysia-focused rental guide includes a property inspection checklist, reporting defects and documenting the condition at handover.",
+    "limitations": "A single third-party tenant-oriented guide, not measured demand, proof of market search volume, legal advice, evidence of Renovix services, or an independent assessment of the new guide. The new guide focuses on maintenance coordination; overlap requires ongoing review.",
+    "methodology": "Public web search followed by reading the linked page; the one-day period records observation, not search traffic.",
+    "periodStart": "2026-12-09",
+    "periodEnd": "2026-12-09",
+    "value": null
   }
 ]

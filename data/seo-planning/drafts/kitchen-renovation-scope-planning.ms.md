@@ -27,6 +27,10 @@ Bincangkan susunan pemeriksaan, pembuangan, kerja utiliti dan kemasan bagi tapak
 
 Minta perincian bertulis tentang skop, ukuran, bahan dan pembekalnya, perlindungan, pembuangan, akses, pemulihan dan caj. Tanya cara perubahan kerja dan peringkat bayaran diurus. Jumlah bergantung pada kerja dan pilihan yang dinilai; harga permulaan bukan pakej tetap atau sebut harga akhir.
 
+## Simpan satu senarai keputusan
+
+Sebelum meminta sebut harga, senaraikan peralatan dan ukurannya jika diketahui, apa yang dikekalkan atau dibuang, perubahan air dan elektrik yang dicadangkan serta pihak yang boleh membuat keputusan. Minta setiap kontraktor menilai senarai bertulis yang sama supaya pengecualian dapat dibandingkan. Selepas lawatan, catat soalan yang belum dijawab, pihak bertanggungjawab dan keputusan seterusnya; harga indikatif bukan kelulusan kerja.
+
 ## Soalan lazim
 
 **Bolehkah dapur digunakan semasa kerja?** Bergantung pada kerja dan akses. Bincangkan pelan air, memasak dan akses selamat sebelum menjadualkan kerja.
