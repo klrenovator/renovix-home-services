@@ -54,7 +54,7 @@ export const oldHouseWiringWarningSigns: ArticleDefinition = {
       "Repeated tripping, warm switch plates, browning sockets and an old DB board are not quirks of an older house. Here is how to read them and what to do in what order.",
     question: "How do I know if my house wiring needs to be replaced?",
     answer:
-      "Electrical faults can arise with or without obvious warning. Repeated tripping on the same circuit, sockets or switch plates that feel warm, scorch marks or browning around a point, a burning smell, lights that dim when an appliance starts, and a fuse-type or heavily modified distribution board are all signs that the installation should be inspected by a competent electrician. Some of these are fixable at one point; others mean the circuit or the installation is past its useful life. A burning smell or visible scorching warrants prompt attention: avoid the affected area, do not touch damaged equipment and contact a registered electrical contractor. For immediate danger, move away and contact emergency services.",
+      "Electrical faults can arise with or without obvious warning. Repeated tripping on the same circuit, sockets or switch plates that feel warm, scorch marks or browning around a point, a burning smell, lights that dim when an appliance starts, and a fuse-type or heavily modified distribution board are all signs that the installation should be inspected by a competent electrician. The cause and extent of any repair or replacement require assessment; the warning signs alone do not establish the installation’s remaining life. A burning smell or visible scorching warrants prompt attention: avoid the affected area, do not touch damaged equipment and contact a registered electrical contractor. For immediate danger, move away and contact emergency services.",
     keyPoints: [
       "Repeated tripping is the system doing its job. Do not keep resetting it without finding out why.",
       "Warmth, browning or scorch marks at a socket or switch may have several causes and require assessment; do not touch damaged or hot equipment.",
@@ -242,7 +242,7 @@ export const oldHouseWiringWarningSigns: ArticleDefinition = {
       "Kerap trip, penutup suis terasa panas, soket bertukar perang dan papan DB lama bukan perkara biasa bagi rumah lama. Inilah cara membacanya dan apa yang perlu dibuat mengikut urutan.",
     question: "Bagaimana saya tahu pendawaian rumah saya perlu diganti?",
     answer:
-      "Kerosakan elektrik boleh berlaku dengan atau tanpa tanda amaran yang jelas. Kerap trip pada litar yang sama, soket atau penutup suis yang terasa panas, kesan hangus atau perang di sekeliling titik, bau terbakar, lampu malap apabila peralatan dihidupkan, serta papan agihan jenis fius atau yang banyak diubah suai — semuanya tanda pemasangan itu patut diperiksa oleh juruelektrik yang kompeten. Sesetengahnya boleh dibaiki pada satu titik; yang lain bermakna litar atau pemasangan itu sudah tamat jangka hayat. Bau terbakar atau kesan hangus memerlukan perhatian segera: jauhi kawasan terjejas, jangan sentuh peralatan rosak dan hubungi kontraktor elektrik berdaftar. Jika ada bahaya segera, jauhi kawasan itu dan hubungi perkhidmatan kecemasan.",
+      "Kerosakan elektrik boleh berlaku dengan atau tanpa tanda amaran yang jelas. Kerap trip pada litar yang sama, soket atau penutup suis yang terasa panas, kesan hangus atau perang di sekeliling titik, bau terbakar, lampu malap apabila peralatan dihidupkan, serta papan agihan jenis fius atau yang banyak diubah suai — semuanya tanda pemasangan itu patut diperiksa oleh juruelektrik yang kompeten. Punca dan skop pembaikan atau penggantian memerlukan penilaian; tanda amaran sahaja tidak menentukan baki hayat pemasangan. Bau terbakar atau kesan hangus memerlukan perhatian segera: jauhi kawasan terjejas, jangan sentuh peralatan rosak dan hubungi kontraktor elektrik berdaftar. Jika ada bahaya segera, jauhi kawasan itu dan hubungi perkhidmatan kecemasan.",
     keyPoints: [
       "Kerap trip bermakna sistem sedang melakukan tugasnya. Jangan asyik reset tanpa mengetahui puncanya.",
       "Kepanasan, warna perang atau kesan hangus pada soket atau suis boleh mempunyai beberapa punca dan memerlukan penilaian; jangan sentuh peralatan panas atau rosak.",
@@ -430,7 +430,7 @@ export const oldHouseWiringWarningSigns: ArticleDefinition = {
       "反复跳闸、开关面板发热、插座变褐与老旧配电箱，并不是老屋的「正常现象」。以下说明如何解读，以及按什么顺序处理。",
     question: "怎么知道我家电线需要更换？",
     answer:
-      "电气故障可能有明显警示，也可能没有。同一回路反复跳闸、插座或开关面板发热、插座周围出现焦痕或变褐、闻到焦味、启动电器时灯光变暗，以及仍是保险丝式或被大量加装改动过的配电箱，都是应请有资格的电工检查的迹象。其中有些只需处理单个点位；有些则代表该回路或整套电气装置已到使用年限。闻到焦味或看到焦痕应及时处理：避开受影响区域，不要触碰损坏设备，并联系注册电气承包商。如有即时危险，请远离现场并联系紧急服务。",
+      "电气故障可能有明显警示，也可能没有。同一回路反复跳闸、插座或开关面板发热、插座周围出现焦痕或变褐、闻到焦味、启动电器时灯光变暗，以及仍是保险丝式或被大量加装改动过的配电箱，都是应请有资格的电工检查的迹象。原因以及维修或更换的范围须经评估；单凭这些警示不能确定电气装置的剩余使用寿命。闻到焦味或看到焦痕应及时处理：避开受影响区域，不要触碰损坏设备，并联系注册电气承包商。如有即时危险，请远离现场并联系紧急服务。",
     keyPoints: [
       "反复跳闸代表保护装置正在起作用。不要在不查明原因的情况下一再复位。",
       "插座或开关处发热、变褐或有焦痕可能有多种原因，需要评估；不要触碰发烫或损坏的设备。",

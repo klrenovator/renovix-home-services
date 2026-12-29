@@ -289,15 +289,28 @@
     "existingTarget": "/en/services/ceiling-partition/drywall-partition/",
     "distinctValue": null,
     "intentEvidence": null,
-    "status": "planned",
+    "status": "draft",
     "indexingStatus": "unknown",
     "research": {
       "searchVolume": null,
       "keywordDifficulty": null,
       "competition": null
     },
-    "locales": {},
-    "notes": "Check separate office intent and business capability; review existing service first."
+    "locales": {
+      "en": {
+        "contentRef": "data/seo-planning/drafts/office-partition-planning.en.md",
+        "reviewed": false
+      },
+      "ms": {
+        "contentRef": "data/seo-planning/drafts/office-partition-planning.ms.md",
+        "reviewed": false
+      },
+      "zh": {
+        "contentRef": "data/seo-planning/drafts/office-partition-planning.zh.md",
+        "reviewed": false
+      }
+    },
+    "notes": "EN/MS/ZH working drafts only; compare existing content and establish distinct intent, business scope and independent technical and professional language review before any publication."
   },
   {
     "id": "concealed-pipe-leak-investigation",
@@ -413,15 +426,28 @@
     "existingTarget": "/en/services/general-renovation/kitchen-renovation/",
     "distinctValue": null,
     "intentEvidence": null,
-    "status": "planned",
+    "status": "draft",
     "indexingStatus": "unknown",
     "research": {
       "searchVolume": null,
       "keywordDifficulty": null,
       "competition": null
     },
-    "locales": {},
-    "notes": "Review existing service and cost content; establish unique value before a new page."
+    "locales": {
+      "en": {
+        "contentRef": "data/seo-planning/drafts/kitchen-renovation-scope-planning.en.md",
+        "reviewed": false
+      },
+      "ms": {
+        "contentRef": "data/seo-planning/drafts/kitchen-renovation-scope-planning.ms.md",
+        "reviewed": false
+      },
+      "zh": {
+        "contentRef": "data/seo-planning/drafts/kitchen-renovation-scope-planning.zh.md",
+        "reviewed": false
+      }
+    },
+    "notes": "EN/MS/ZH working drafts only; compare existing content and establish distinct intent, business scope and independent technical and professional language review before any publication."
   },
   {
     "id": "condo-renovation-approvals",
