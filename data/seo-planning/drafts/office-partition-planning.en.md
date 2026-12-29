@@ -29,6 +29,10 @@ Photographs and a simple annotated layout may help explain the request if taken 
 
 Ask what the proposed work includes, the dimensions and specification, site protection, materials, doors and finishes, electrical or other specialist work, disposal, reinstatement, access arrangements and any charges. Confirm how changes and unexpected findings will be approved. A starting price is not a complete fixed package, and the assessed scope determines the final quotation.
 
+## Coordinate the handover between parties
+
+Identify the person who can approve the layout and the contacts for building management and affected service specialists. Before work, ask who checks the proposed partition against existing services and who obtains any required permissions. At handover, compare the agreed scope with the completed work and record outstanding items and responsible contacts. Do not assume inspection, testing or any certificate is included: confirm it in writing.
+
 ## Frequently asked questions
 
 **Does a partition automatically soundproof an office?** No. Sound transfer depends on the whole assembly and surrounding paths, including doors and adjacent construction. Discuss the required performance and assessment with a suitable professional.

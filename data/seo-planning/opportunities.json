@@ -310,7 +310,7 @@
         "reviewed": false
       }
     },
-    "notes": "EN/MS/ZH working drafts only; compare existing content and establish distinct intent, business scope and independent technical and professional language review before any publication."
+    "notes": "Internal editorial decision: improve the existing service page with useful checklist content first; no new route is proposed. Draft remains for reference; evidence and specialist/language review remain outstanding."
   },
   {
     "id": "concealed-pipe-leak-investigation",
@@ -413,9 +413,17 @@
       "en": {
         "contentRef": "data/seo-planning/drafts/rental-property-maintenance-checklist.en.md",
         "reviewed": false
+      },
+      "ms": {
+        "contentRef": "data/seo-planning/drafts/rental-property-maintenance-checklist.ms.md",
+        "reviewed": false
+      },
+      "zh": {
+        "contentRef": "data/seo-planning/drafts/rental-property-maintenance-checklist.zh.md",
+        "reviewed": false
       }
     },
-    "notes": "English draft only. Verify existing-page overlap, technical claims, business capability and professional translations before considering publication."
+    "notes": "EN/MS/ZH working drafts; distinct search intent, scope, independent technical and professional language review remain outstanding."
   },
   {
     "id": "kitchen-renovation-scope-planning",
@@ -447,7 +455,7 @@
         "reviewed": false
       }
     },
-    "notes": "EN/MS/ZH working drafts only; compare existing content and establish distinct intent, business scope and independent technical and professional language review before any publication."
+    "notes": "Internal editorial decision: improve the existing service page with useful checklist content first; no new route is proposed. Draft remains for reference; evidence and specialist/language review remain outstanding."
   },
   {
     "id": "condo-renovation-approvals",

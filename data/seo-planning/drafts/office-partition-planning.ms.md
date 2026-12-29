@@ -25,6 +25,10 @@ Bincangkan pemisahan kawasan kerja, kawalan bunyi dan habuk, penghantaran, sisa 
 
 Gambar dan pelan ringkas boleh membantu jika diambil dari tempat selamat dengan kebenaran. Elakkan berkongsi maklumat keselamatan atau tempat kerja yang sensitif tanpa keperluan. Lawatan tapak mungkin masih diperlukan.
 
+## Selaraskan penyerahan antara pihak
+
+Kenal pasti pihak yang meluluskan susun atur serta kenalan pengurusan bangunan dan pakar utiliti terlibat. Sebelum kerja, tanya siapa menyemak cadangan terhadap utiliti sedia ada dan siapa mendapatkan kelulusan yang diperlukan. Semasa penyerahan, bandingkan skop dipersetujui dengan kerja siap dan catat perkara tertunggak serta pihak bertanggungjawab. Jangan anggap pemeriksaan, ujian atau sijil termasuk; sahkan secara bertulis.
+
 ## Sebut harga dan soalan lazim
 
 Minta butiran bertulis tentang ukuran, sistem, perlindungan, bahan, pintu, kemasan, kerja pakar, pelupusan, pemulihan, akses dan caj. Sahkan cara perubahan diluluskan. Harga permulaan bukan pakej lengkap atau harga akhir.
