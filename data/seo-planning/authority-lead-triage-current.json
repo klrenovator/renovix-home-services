@@ -1,741 +1,836 @@
 {
   "branch": "arena/1d270633-renovix-home-services",
   "baseCommit": "f46eedbba637e8edc55e5a550905929145eed667",
-  "scope": "Snapshot of authority textual leads, not professional sign-off or audit exemptions. Exact source lines can change; rerun audit before relying on line numbers.",
+  "scope": "Historical 92-lead snapshot with internal contextual triage; sourceLine is pre-edit and is not independent sign-off or an audit exemption. Re-run the audit after edits.",
   "findings": [
     {
+      "snapshotNumber": 1,
       "file": "data/problem-content/ceiling.ts",
       "lineAtSnapshot": 146,
       "auditCategory": "guaranteed outcome",
       "sourceLine": "\"Paint may conceal a crack without addressing its cause. Assess the condition and discuss repair, finish and limitations before agreeing to work; no permanent result is guaranteed.\",",
-      "internalAssessment": "negated guarantee or not-guaranteed qualification; retain and seek review",
+      "internalAssessment": "negated or qualified guarantee; retain wording",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 2,
       "file": "data/problem-content/ceiling.ts",
       "lineAtSnapshot": 488,
       "auditCategory": "guaranteed outcome",
       "sourceLine": "\"Paint can conceal a symptom without addressing its cause. Discuss assessment, drying and product requirements before restoration; no lasting result is guaranteed.\",",
-      "internalAssessment": "negated guarantee or not-guaranteed qualification; retain and seek review",
+      "internalAssessment": "negated or qualified guarantee; retain wording",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 3,
       "file": "data/problem-content/ceiling.ts",
       "lineAtSnapshot": 508,
       "auditCategory": "guaranteed outcome",
       "sourceLine": "\"No result can be guaranteed. Discuss the findings, suitable treatment, drying and follow-up with a qualified professional.\",",
-      "internalAssessment": "negated guarantee or not-guaranteed qualification; retain and seek review",
+      "internalAssessment": "negated or qualified guarantee; retain wording",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 4,
       "file": "data/problem-content/painting.ts",
       "lineAtSnapshot": 292,
       "auditCategory": "guaranteed outcome",
       "sourceLine": "\"Moisture and mould concerns should be assessed, not simply covered with paint. The appropriate response depends on the conditions and extent; a coating alone does not address the moisture source and no permanent result can be guaranteed.\",",
-      "internalAssessment": "negated guarantee or not-guaranteed qualification; retain and seek review",
+      "internalAssessment": "negated or qualified guarantee; retain wording",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 5,
       "file": "data/problem-content/painting.ts",
       "lineAtSnapshot": 369,
       "auditCategory": "guaranteed outcome",
       "sourceLine": "\"Bleach or a coating alone does not resolve the underlying moisture issue and no permanent result is guaranteed. Avoid disturbing affected materials; discuss appropriate assessment and remediation with a suitable professional.\",",
-      "internalAssessment": "negated guarantee or not-guaranteed qualification; retain and seek review",
+      "internalAssessment": "negated or qualified guarantee; retain wording",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 6,
       "file": "data/problem-content/tiling.ts",
       "lineAtSnapshot": 70,
       "auditCategory": "guaranteed outcome",
       "sourceLine": "\"Replacement availability, shade, size and finish vary; an exact match is not guaranteed.\",",
-      "internalAssessment": "negated guarantee or not-guaranteed qualification; retain and seek review",
+      "internalAssessment": "negated or qualified guarantee; retain wording",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 7,
       "file": "data/problem-content/tiling.ts",
       "lineAtSnapshot": 103,
       "auditCategory": "guaranteed outcome",
       "sourceLine": "\"Confirm joint treatment, curing, cleaning, disposal and charges; no permanent result is guaranteed.\",",
-      "internalAssessment": "negated guarantee or not-guaranteed qualification; retain and seek review",
+      "internalAssessment": "negated or qualified guarantee; retain wording",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 8,
       "file": "data/problem-content/tiling.ts",
       "lineAtSnapshot": 203,
       "auditCategory": "guaranteed outcome",
       "sourceLine": "\"Discuss curing, finish, limitations and any further monitoring; no permanent result is guaranteed.\",",
-      "internalAssessment": "negated guarantee or not-guaranteed qualification; retain and seek review",
+      "internalAssessment": "negated or qualified guarantee; retain wording",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 9,
       "file": "data/problem-content/tiling.ts",
       "lineAtSnapshot": 270,
       "auditCategory": "guaranteed outcome",
       "sourceLine": "\"Replacement availability, shade, size and finish vary; an exact match is not guaranteed.\",",
-      "internalAssessment": "negated guarantee or not-guaranteed qualification; retain and seek review",
+      "internalAssessment": "negated or qualified guarantee; retain wording",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 10,
       "file": "data/problem-content/tiling.ts",
       "lineAtSnapshot": 303,
       "auditCategory": "guaranteed outcome",
       "sourceLine": "\"Confirm joint treatment, curing, cleaning, disposal and charges; no permanent result is guaranteed.\",",
-      "internalAssessment": "negated guarantee or not-guaranteed qualification; retain and seek review",
+      "internalAssessment": "negated or qualified guarantee; retain wording",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 11,
       "file": "data/problem-content/tiling.ts",
       "lineAtSnapshot": 635,
       "auditCategory": "guaranteed outcome",
       "sourceLine": "\"Performance varies with product, use, substrate and exposure. No particular lifespan or permanent result is guaranteed.\",",
-      "internalAssessment": "negated guarantee or not-guaranteed qualification; retain and seek review",
+      "internalAssessment": "negated or qualified guarantee; retain wording",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 12,
       "file": "data/problem-content/tiling.ts",
       "lineAtSnapshot": 916,
       "auditCategory": "guaranteed outcome",
       "sourceLine": "\"Confirm curing, finishes, disposal and follow-up; no permanent result is guaranteed.\",",
-      "internalAssessment": "negated guarantee or not-guaranteed qualification; retain and seek review",
+      "internalAssessment": "negated or qualified guarantee; retain wording",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 13,
       "file": "data/problem-content/waterproofing.ts",
       "lineAtSnapshot": 622,
       "auditCategory": "guaranteed outcome",
       "sourceLine": "\"No permanent result can be guaranteed. Investigate the source and discuss suitable treatment, limitations and follow-up with a qualified professional.\",",
-      "internalAssessment": "negated guarantee or not-guaranteed qualification; retain and seek review",
+      "internalAssessment": "negated or qualified guarantee; retain wording",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 14,
       "file": "data/problem-content/waterproofing.ts",
       "lineAtSnapshot": 726,
       "auditCategory": "guaranteed outcome",
       "sourceLine": "\"Paint can conceal symptoms without addressing moisture. Discuss the source, drying conditions and product requirements before restoration; no lasting result is guaranteed.\",",
-      "internalAssessment": "negated guarantee or not-guaranteed qualification; retain and seek review",
+      "internalAssessment": "negated or qualified guarantee; retain wording",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 15,
       "file": "data/blog/content/flooring-subfloor-preparation.ts",
       "lineAtSnapshot": 131,
       "auditCategory": "guaranteed outcome",
       "sourceLine": "text: \"An appropriate professional can assess the condition, investigate possible causes and discuss preparation; no particular result is guaranteed.\",",
-      "internalAssessment": "negated guarantee or not-guaranteed qualification; retain and seek review",
+      "internalAssessment": "negated or qualified guarantee; retain wording",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 16,
       "file": "data/blog/content/house-painting-cost-by-property-type.ts",
       "lineAtSnapshot": 78,
       "auditCategory": "guaranteed outcome",
       "sourceLine": "text: \"Preparation depends on the assessed surface and selected coating. The steps below are examples to discuss, not a guaranteed sequence or included package.\",",
-      "internalAssessment": "negated guarantee or not-guaranteed qualification; retain and seek review",
+      "internalAssessment": "negated or qualified guarantee; retain wording",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 17,
       "file": "data/blog/content/regrout-silicone-maintenance.ts",
       "lineAtSnapshot": 154,
       "auditCategory": "guaranteed outcome",
       "sourceLine": "text: \"Water may follow several routes. Assess the source, substrate, drainage and waterproofing system before selecting a repair; no permanent result is guaranteed.\",",
-      "internalAssessment": "negated guarantee or not-guaranteed qualification; retain and seek review",
+      "internalAssessment": "negated or qualified guarantee; retain wording",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 18,
       "file": "data/blog/content/regrout-silicone-maintenance.ts",
       "lineAtSnapshot": 192,
       "auditCategory": "guaranteed outcome",
       "sourceLine": "\"That depends on the condition, moisture source, planned work and timing. Discuss options and written quotations; maintenance is not a guaranteed temporary waterproofing solution.\",",
-      "internalAssessment": "negated guarantee or not-guaranteed qualification; retain and seek review",
+      "internalAssessment": "negated or qualified guarantee; retain wording",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 19,
       "file": "data/blog/content/waterproofing-systems-compared.ts",
       "lineAtSnapshot": 49,
       "auditCategory": "guaranteed outcome",
       "sourceLine": "keyPoints: [\"System compatibility depends on the specific product, substrate, exposure and installation instructions.\",\"Tiles and grout alone do not replace a suitable wet-area waterproofing system.\",\"PU injection may address an assessed path; it is not a whole-surface membrane or a guaranteed permanent cure.\",\"Torch-on work involves open flame and requires appropriate trained personnel, fire precautions and site permissions.\",\"Catalogue prices below are starting prices for separate services, not prices or guaranteed availability for each system.\"],",
-      "internalAssessment": "negated guarantee or not-guaranteed qualification; retain and seek review",
+      "internalAssessment": "negated or qualified guarantee; retain wording",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 20,
       "file": "data/blog/content/waterproofing-systems-compared.ts",
       "lineAtSnapshot": 57,
       "auditCategory": "guaranteed outcome",
       "sourceLine": "rows: [[\"Cementitious system\",\"Product type, substrate and tile-system compatibility\",\"Some wet areas, subject to assessment\",\"Movement, exposure, curing and manufacturer requirements vary by product\"],[\"Liquid-applied membrane\",\"Product formulation, substrate, preparation and exposure\",\"Some balconies, roofs or other surfaces, subject to assessment\",\"Compatibility, application and UV or traffic resistance vary by product\"],[\"Torch-on sheet\",\"Access, fire precautions, substrate and sheet compatibility\",\"Some roof applications after assessment\",\"Open flame needs appropriate trained personnel, fire precautions and permissions\"],[\"PU injection\",\"Source investigation, injection location and proposed repair\",\"Some identified leakage paths\",\"May treat a path, not the whole surface; results cannot be guaranteed\"],[\"External wall treatment\",\"Moisture source, substrate and proposed coating\",\"Some rain-exposed walls after assessment\",\"A coating is not suitable for every cause, including concealed leaks\"]],",
-      "internalAssessment": "negated guarantee or not-guaranteed qualification; retain and seek review",
+      "internalAssessment": "negated or qualified guarantee; retain wording",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 21,
       "file": "data/blog/content/waterproofing-systems-compared.ts",
       "lineAtSnapshot": 139,
       "auditCategory": "guaranteed outcome",
       "sourceLine": "text: \"Performance varies with product, substrate, exposure, application, drainage and maintenance. No permanent result or universal lifespan can be guaranteed. Ask about product instructions, any written warranty terms and their limitations for the proposed work.\",",
-      "internalAssessment": "negated guarantee or not-guaranteed qualification; retain and seek review",
+      "internalAssessment": "negated or qualified guarantee; retain wording",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 22,
       "file": "data/service-content/handyman.ts",
       "lineAtSnapshot": 364,
       "auditCategory": "urgency",
       "sourceLine": "answer: \"Ask about availability for your location and scope, including any necessary parts or specialist work. If the issue is urgent, explain this when enquiring; immediate danger requires appropriate emergency help rather than a routine quotation. Photos can help describe the work, but inspection may still be needed.\",",
-      "internalAssessment": "safety-context lead; retain and seek professional review",
+      "internalAssessment": "safety referral or urgency in customer enquiry; not an availability promise",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 23,
       "file": "data/service-content/translations/ms/handyman.ts",
       "lineAtSnapshot": 89,
       "auditCategory": "urgency",
       "sourceLine": "{ question: \"Bagaimana merancang penyelenggaraan di pejabat yang sedang digunakan?\", answer: \"Bincangkan akses, kawasan kerja, keperluan pengurusan dan masa dengan pihak yang bertanggungjawab. Pastikan laluan keluar tidak terhalang dan jangan ubah sistem keselamatan kebakaran sebagai pembaikan tidak formal. Bahaya segera memerlukan bantuan kecemasan yang sesuai, bukan sebut harga biasa.\" },",
-      "internalAssessment": "safety-context lead; retain and seek professional review",
+      "internalAssessment": "safety referral or urgency in customer enquiry; not an availability promise",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 24,
       "file": "data/service-content/translations/ms/handyman.ts",
       "lineAtSnapshot": 195,
       "auditCategory": "urgency",
       "sourceLine": "\"Tanya tentang ketersediaan untuk lokasi dan skop anda, termasuk alat ganti atau kerja pakar yang diperlukan. Jika masalah mendesak, maklumkan semasa bertanya; bahaya segera memerlukan bantuan kecemasan yang sesuai, bukan sebut harga biasa. Gambar membantu menerangkan kerja tetapi pemeriksaan mungkin masih diperlukan.\",",
-      "internalAssessment": "safety-context lead; retain and seek professional review",
+      "internalAssessment": "safety referral or urgency in customer enquiry; not an availability promise",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 25,
       "file": "data/service-content/translations/zh/handyman.ts",
       "lineAtSnapshot": 87,
       "auditCategory": "urgency",
       "sourceLine": "{ question: \"如何安排仍在使用中的办公室维修？\", answer: \"与负责联系人讨论出入、工作区域、管理要求和时间安排。保持出口畅通，不要把消防系统改动当作一般小修。如有即时危险，应寻求适当的紧急援助，而不是等待一般报价。\" },",
-      "internalAssessment": "safety-context lead; retain and seek professional review",
+      "internalAssessment": "safety referral or urgency in customer enquiry; not an availability promise",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 26,
       "file": "data/service-content/translations/zh/handyman.ts",
       "lineAtSnapshot": 193,
       "auditCategory": "urgency",
       "sourceLine": "\"请询问您所在地点及所需工作的安排，包括所需配件或专业人员。如果问题紧急，请在询问时说明；如有即时危险，应寻求适当的紧急援助，而不是等待一般报价。照片有助于说明情况，但仍可能需要现场检查。\",",
-      "internalAssessment": "safety-context lead; retain and seek professional review",
+      "internalAssessment": "safety referral or urgency in customer enquiry; not an availability promise",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 27,
       "file": "data/problem-content/painting.ts",
       "lineAtSnapshot": 379,
       "auditCategory": "urgency",
       "sourceLine": "\"Mould exposure can cause or worsen allergic and respiratory symptoms, particularly in sensitive people. For health concerns, speak to a healthcare professional; seek emergency care for severe symptoms.\",",
-      "internalAssessment": "safety-context lead; retain and seek professional review",
+      "internalAssessment": "safety or healthcare referral; retain, no availability promise",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 28,
       "file": "data/problem-content/translations/ms/electrical.ts",
       "lineAtSnapshot": 75,
       "auditCategory": "urgency",
       "sourceLine": "{ question: \"Apa yang patut saya buat sementara menunggu juruelektrik?\", answer: \"Elakkan menggunakan litar yang terlibat dan jangan set semula breaker berulang kali. Jangan sentuh peralatan yang panas, rosak atau basah. Hubungi kontraktor elektrik berdaftar untuk pemeriksaan; jika ada bahaya segera, jauhi kawasan itu dan hubungi perkhidmatan kecemasan.\" },",
-      "internalAssessment": "safety-context lead; retain and seek professional review",
+      "internalAssessment": "safety or healthcare referral; retain, no availability promise",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 29,
       "file": "data/problem-content/translations/ms/electrical.ts",
       "lineAtSnapshot": 129,
       "auditCategory": "urgency",
       "sourceLine": "{ question: \"Kenapa soket saya berpercikan apabila plug dimasukkan?\", answer: \"Percikan atau bunyi berdetik boleh mempunyai beberapa punca. Jangan gunakan titik terjejas atau sentuh peralatan rosak, panas atau basah. Hubungi kontraktor elektrik berdaftar; jika ada bahaya segera, jauhi kawasan itu dan hubungi perkhidmatan kecemasan.\" },",
-      "internalAssessment": "safety-context lead; retain and seek professional review",
+      "internalAssessment": "safety or healthcare referral; retain, no availability promise",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 30,
       "file": "data/problem-content/translations/ms/electrical.ts",
       "lineAtSnapshot": 130,
       "auditCategory": "urgency",
       "sourceLine": "{ question: \"Adakah soket yang panas berbahaya?\", answer: \"Kepanasan melampau boleh menyebabkan risiko kebakaran dan mempunyai beberapa punca. Jangan sentuh atau gunakan titik terjejas; segera hubungi kontraktor elektrik berdaftar. Jika ada bahaya segera, jauhi kawasan itu dan hubungi perkhidmatan kecemasan.\" },",
-      "internalAssessment": "safety-context lead; retain and seek professional review",
+      "internalAssessment": "safety or healthcare referral; retain, no availability promise",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 31,
       "file": "data/problem-content/translations/ms/electrical.ts",
       "lineAtSnapshot": 184,
       "auditCategory": "urgency",
       "sourceLine": "{ question: \"Kenapa suis saya terasa panas?\", answer: \"Kepanasan melampau boleh mempunyai beberapa punca dan berbahaya. Jangan sentuh atau gunakan titik terjejas; hubungi kontraktor elektrik berdaftar. Jika ada bahaya segera, jauhi kawasan itu dan hubungi perkhidmatan kecemasan.\" },",
-      "internalAssessment": "safety-context lead; retain and seek professional review",
+      "internalAssessment": "safety or healthcare referral; retain, no availability promise",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 32,
       "file": "data/problem-content/translations/ms/electrical.ts",
       "lineAtSnapshot": 240,
       "auditCategory": "urgency",
       "sourceLine": "{ question: \"Adakah lampu berkelip berbahaya?\", answer: \"Kelipan sahaja tidak menentukan risiko atau punca. Dapatkan penilaian; jika ada kepanasan, percikan atau bau hangus, jauhi kawasan itu. Jika ada bahaya segera, hubungi perkhidmatan kecemasan.\" },",
-      "internalAssessment": "safety-context lead; retain and seek professional review",
+      "internalAssessment": "safety or healthcare referral; retain, no availability promise",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 33,
       "file": "data/problem-content/translations/ms/electrical.ts",
       "lineAtSnapshot": 296,
       "auditCategory": "urgency",
       "sourceLine": "{ question: \"Apa patut saya buat jika saya mengesyaki litar pintas?\", answer: \"Elakkan litar terjejas dan jangan reset breaker berulang kali. Jangan sentuh peralatan panas, rosak atau basah. Hubungi kontraktor elektrik berdaftar untuk penilaian; jika ada bahaya segera, jauhi kawasan itu dan hubungi perkhidmatan kecemasan.\" },",
-      "internalAssessment": "safety-context lead; retain and seek professional review",
+      "internalAssessment": "safety or healthcare referral; retain, no availability promise",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 34,
       "file": "data/problem-content/translations/ms/painting.ts",
       "lineAtSnapshot": 186,
       "auditCategory": "urgency",
       "sourceLine": "{ question: \"Adakah kulat berbahaya kepada kesihatan?\", answer: \"Pendedahan kepada kulat boleh menyebabkan atau memburukkan gejala alahan dan pernafasan, terutama bagi individu sensitif. Jika bimbang tentang kesihatan, hubungi profesional kesihatan; dapatkan rawatan kecemasan jika gejala teruk.\" },",
-      "internalAssessment": "safety-context lead; retain and seek professional review",
+      "internalAssessment": "safety or healthcare referral; retain, no availability promise",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 35,
       "file": "data/problem-content/translations/ms/tiling.ts",
       "lineAtSnapshot": 98,
       "auditCategory": "urgency",
       "sourceLine": "{ question: \"Perlukah jubin balkoni yang retak dibaiki segera?\", answer: \"Pendedahan luar mungkin berkaitan, tetapi retak sahaja tidak membuktikan kebocoran atau tahap kecemasan. Jauhi kawasan tidak selamat dan aturkan penilaian sesuai.\" },",
-      "internalAssessment": "urgency question and qualified assessment; retain and seek professional review",
+      "internalAssessment": "safety or healthcare referral; retain, no availability promise",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 36,
       "file": "data/problem-content/translations/ms/waterproofing.ts",
       "lineAtSnapshot": 311,
       "auditCategory": "urgency",
       "sourceLine": "\"Tompok boleh mempunyai beberapa punca dan mungkin perlu disiasat sebelum kerja kemasan. Jauhi siling melendut dan air berhampiran peralatan elektrik; dapatkan bantuan profesional, atau hubungi perkhidmatan kecemasan jika ada bahaya segera.\",",
-      "internalAssessment": "safety-context lead; retain and seek professional review",
+      "internalAssessment": "safety or healthcare referral; retain, no availability promise",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 37,
       "file": "data/problem-content/translations/zh/electrical.ts",
       "lineAtSnapshot": 74,
       "auditCategory": "urgency",
       "sourceLine": "{ question: \"等电工来之前我该怎么做？\", answer: \"不要使用受影响的回路，也不要反复复位断路器。不要触碰发烫、损坏或潮湿的设备。联系注册电气承包商检查；如有即时危险，请远离现场并联系紧急服务。\" },",
-      "internalAssessment": "safety-context lead; retain and seek professional review",
+      "internalAssessment": "safety or healthcare referral; retain, no availability promise",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 38,
       "file": "data/problem-content/translations/zh/electrical.ts",
       "lineAtSnapshot": 127,
       "auditCategory": "urgency",
       "sourceLine": "{ question: \"插插头时为什么会打火？\", answer: \"打火或噼啪声可能有多种原因。不要使用受影响点位，也不要触碰损坏、发烫或潮湿的设备。请联系注册电气承包商；如有即时危险，请远离现场并联系紧急服务。\" },",
-      "internalAssessment": "safety-context lead; retain and seek professional review",
+      "internalAssessment": "safety or healthcare referral; retain, no availability promise",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 39,
       "file": "data/problem-content/translations/zh/electrical.ts",
       "lineAtSnapshot": 128,
       "auditCategory": "urgency",
       "sourceLine": "{ question: \"插座发烫危险吗？\", answer: \"过热可能带来火灾风险，且可能有多种原因。不要触碰或使用受影响点位；请及时联系注册电气承包商。如有即时危险，请远离现场并联系紧急服务。\" },",
-      "internalAssessment": "safety-context lead; retain and seek professional review",
+      "internalAssessment": "safety or healthcare referral; retain, no availability promise",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 40,
       "file": "data/problem-content/translations/zh/electrical.ts",
       "lineAtSnapshot": 181,
       "auditCategory": "urgency",
       "sourceLine": "{ question: \"开关为什么会发烫？\", answer: \"过热可能有多种原因，也可能有危险。不要触碰或使用受影响点位；请联系注册电气承包商。如有即时危险，请远离现场并联系紧急服务。\" },",
-      "internalAssessment": "safety-context lead; retain and seek professional review",
+      "internalAssessment": "safety or healthcare referral; retain, no availability promise",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 41,
       "file": "data/problem-content/translations/zh/electrical.ts",
       "lineAtSnapshot": 224,
       "auditCategory": "urgency",
       "sourceLine": "\"电气设备附近出现火花、过热或焦味；请远离并紧急求助。\",",
-      "internalAssessment": "safety-context lead; retain and seek professional review",
+      "internalAssessment": "safety or healthcare referral; retain, no availability promise",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 42,
       "file": "data/problem-content/translations/zh/electrical.ts",
       "lineAtSnapshot": 236,
       "auditCategory": "urgency",
       "sourceLine": "{ question: \"灯光闪烁危险吗？\", answer: \"单凭闪烁无法确定风险或原因，请安排评估。如伴有过热、火花或焦味，应避开该区域；如有即时危险，请联系紧急服务。\" },",
-      "internalAssessment": "safety-context lead; retain and seek professional review",
+      "internalAssessment": "safety or healthcare referral; retain, no availability promise",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 43,
       "file": "data/problem-content/translations/zh/electrical.ts",
       "lineAtSnapshot": 291,
       "auditCategory": "urgency",
       "sourceLine": "{ question: \"怀疑短路时该怎么做？\", answer: \"避免使用受影响回路，也不要反复复位断路器。不要触碰发烫、损坏或潮湿的设备。联系注册电气承包商评估；如有即时危险，请远离现场并联系紧急服务。\" },",
-      "internalAssessment": "safety-context lead; retain and seek professional review",
+      "internalAssessment": "safety or healthcare referral; retain, no availability promise",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 44,
       "file": "data/problem-content/translations/zh/painting.ts",
       "lineAtSnapshot": 182,
       "auditCategory": "urgency",
       "sourceLine": "{ question: \"霉菌对健康有害吗？\", answer: \"霉菌暴露可能引起或加重过敏和呼吸道症状，敏感人群尤其如此。如有健康顾虑，请咨询医疗专业人员；症状严重时请寻求紧急医疗救助。\" },",
-      "internalAssessment": "safety-context lead; retain and seek professional review",
+      "internalAssessment": "safety or healthcare referral; retain, no availability promise",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 45,
       "file": "data/problem-content/translations/zh/tiling.ts",
       "lineAtSnapshot": 96,
       "auditCategory": "urgency",
       "sourceLine": "{ question: \"阳台瓷砖裂了要马上处理吗？\", answer: \"室外环境可能有关，但单凭裂纹不能证明渗漏或紧急程度。请远离不安全区域并安排适当评估。\" },",
-      "internalAssessment": "urgency question and qualified assessment; retain and seek professional review",
+      "internalAssessment": "safety or healthcare referral; retain, no availability promise",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 46,
       "file": "data/problem-content/translations/zh/waterproofing.ts",
       "lineAtSnapshot": 304,
       "auditCategory": "urgency",
       "sourceLine": "\"污渍可能有多种原因，翻新前可能需要调查。请远离下垂的天花板及电气设备附近的水，并寻求专业帮助；如有即时危险，请联系紧急服务。\",",
-      "internalAssessment": "safety-context lead; retain and seek professional review",
+      "internalAssessment": "safety or healthcare referral; retain, no availability promise",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 47,
       "file": "data/problem-content/waterproofing.ts",
       "lineAtSnapshot": 646,
       "auditCategory": "urgency",
       "sourceLine": "\"A stain may have several causes and can need investigation before refinishing. Keep clear of sagging ceilings and water near electrical equipment; seek professional help, or contact emergency services if there is immediate danger.\",",
-      "internalAssessment": "safety-context lead; retain and seek professional review",
+      "internalAssessment": "safety or healthcare referral; retain, no availability promise",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 48,
       "file": "data/blog/content/bathroom-rebuild-cost-guide.ts",
       "lineAtSnapshot": 146,
       "auditCategory": "urgency",
       "sourceLine": "text: \"A ceiling stain may have multiple causes. Keep away from damaged or sagging material and water near electrical fittings; arrange appropriate assessment and seek emergency help for immediate danger.\",",
-      "internalAssessment": "safety-context lead; retain and seek professional review",
+      "internalAssessment": "safety or healthcare referral; retain, no availability promise",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 49,
       "file": "data/blog/content/bathroom-rebuild-cost-guide.ts",
       "lineAtSnapshot": 302,
       "auditCategory": "urgency",
       "sourceLine": "text: \"Kesan pada siling boleh mempunyai pelbagai punca. Jauhi bahan rosak atau melendut dan air berhampiran kelengkapan elektrik; aturkan penilaian sesuai dan dapatkan bantuan kecemasan jika ada bahaya segera.\",",
-      "internalAssessment": "safety-context lead; retain and seek professional review",
+      "internalAssessment": "safety or healthcare referral; retain, no availability promise",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 50,
       "file": "data/blog/content/bathroom-rebuild-cost-guide.ts",
       "lineAtSnapshot": 458,
       "auditCategory": "urgency",
       "sourceLine": "text: \"天花水渍可能有多种原因。远离损坏或下垂材料及电气设备附近的水；安排适当评估，即时危险时寻求紧急帮助。\",",
-      "internalAssessment": "safety-context lead; retain and seek professional review",
+      "internalAssessment": "safety or healthcare referral; retain, no availability promise",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 51,
       "file": "data/blog/content/ceiling-stain-vs-active-leak.ts",
       "lineAtSnapshot": 40,
       "auditCategory": "urgency",
       "sourceLine": "\"A stain alone cannot confirm whether a leak is active or identify its source. Observe and photograph changes from a safe position, noting rain or water use. Keep away from sagging, bulging or shedding material and water near electrical fittings; arrange an appropriate professional assessment and contact emergency services if there is immediate danger.\",",
-      "internalAssessment": "safety-context lead; retain and seek professional review",
+      "internalAssessment": "safety or healthcare referral; retain, no availability promise",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 52,
       "file": "data/blog/content/ceiling-stain-vs-active-leak.ts",
       "lineAtSnapshot": 79,
       "auditCategory": "urgency",
       "sourceLine": "rows: [[\"Changes after rain\",\"Roof, external wall or another route may be involved\",\"Arrange an assessment\"],[\"Changes with upstairs water use\",\"Plumbing, wet-area system or another source may be involved\",\"Discuss investigation and access\"],[\"Stain with no obvious pattern\",\"Concealed services or other sources may require investigation\",\"Arrange appropriate assessment\"],[\"Unchanged stain\",\"Appearance alone does not establish whether the source is resolved\",\"Discuss assessment before finishing\"],[\"Sagging, bulging or falling material\",\"Potential ceiling failure\",\"Keep people away and seek urgent help\"],[\"Water near electrical fittings\",\"Possible electrical hazard\",\"Keep away and seek qualified help; contact emergency services if there is immediate danger\"]],",
-      "internalAssessment": "safety-context lead; retain and seek professional review",
+      "internalAssessment": "safety or healthcare referral; retain, no availability promise",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 53,
       "file": "data/blog/content/ceiling-stain-vs-active-leak.ts",
       "lineAtSnapshot": 84,
       "auditCategory": "urgency",
       "sourceLine": "text: \"A stain alone does not establish safety. Keep people away from sagging, bulging or shedding material and water near electrical fittings. Do not touch the ceiling or affected electrical equipment. Seek appropriate professional help; contact emergency services if there is immediate danger.\",",
-      "internalAssessment": "safety-context lead; retain and seek professional review",
+      "internalAssessment": "safety or healthcare referral; retain, no availability promise",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 54,
       "file": "data/blog/content/ceiling-stain-vs-active-leak.ts",
       "lineAtSnapshot": 173,
       "auditCategory": "urgency",
       "sourceLine": "\"A stain alone cannot establish safety. Keep people away from sagging, bulging or falling material and water near electrical fittings. Do not touch affected equipment; contact emergency services if there is immediate danger and seek qualified help.\",",
-      "internalAssessment": "safety-context lead; retain and seek professional review",
+      "internalAssessment": "safety or healthcare referral; retain, no availability promise",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 55,
       "file": "data/blog/content/ceiling-stain-vs-active-leak.ts",
       "lineAtSnapshot": 193,
       "auditCategory": "urgency",
       "sourceLine": "\"Kesan sahaja tidak dapat mengesahkan kebocoran aktif atau puncanya. Perhatikan dan ambil gambar perubahan dari tempat selamat, serta catat hujan atau penggunaan air. Jauhi bahan melendut, membonjol atau gugur dan air berhampiran kelengkapan elektrik; aturkan penilaian profesional yang sesuai dan hubungi perkhidmatan kecemasan jika ada bahaya segera.\",",
-      "internalAssessment": "safety-context lead; retain and seek professional review",
+      "internalAssessment": "safety or healthcare referral; retain, no availability promise",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 56,
       "file": "data/blog/content/ceiling-stain-vs-active-leak.ts",
       "lineAtSnapshot": 232,
       "auditCategory": "urgency",
       "sourceLine": "rows: [[\"Berubah selepas hujan\",\"Bumbung, dinding luar atau laluan lain mungkin terlibat\",\"Aturkan penilaian\"],[\"Berubah ketika air digunakan di atas\",\"Paip, sistem kawasan basah atau punca lain mungkin terlibat\",\"Bincangkan siasatan dan akses\"],[\"Kesan tanpa corak jelas\",\"Saluran tersembunyi atau punca lain mungkin perlu disiasat\",\"Aturkan penilaian sesuai\"],[\"Kesan tidak berubah\",\"Rupa sahaja tidak membuktikan punca sudah selesai\",\"Bincangkan penilaian sebelum kemasan\"],[\"Bahan melendut, membonjol atau gugur\",\"Kemungkinan kegagalan siling\",\"Jauhkan orang dan dapatkan bantuan segera\"],[\"Air berhampiran kelengkapan elektrik\",\"Kemungkinan bahaya elektrik\",\"Jauhi dan dapatkan bantuan berkelayakan; hubungi kecemasan jika bahaya segera\"]],",
-      "internalAssessment": "safety-context lead; retain and seek professional review",
+      "internalAssessment": "safety or healthcare referral; retain, no availability promise",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 57,
       "file": "data/blog/content/ceiling-stain-vs-active-leak.ts",
       "lineAtSnapshot": 237,
       "auditCategory": "urgency",
       "sourceLine": "text: \"Kesan sahaja tidak menentukan keselamatan. Jauhkan orang daripada bahan melendut, membonjol atau gugur dan air berhampiran kelengkapan elektrik. Jangan sentuh siling atau peralatan terjejas. Dapatkan bantuan profesional; hubungi perkhidmatan kecemasan jika ada bahaya segera.\",",
-      "internalAssessment": "safety-context lead; retain and seek professional review",
+      "internalAssessment": "safety or healthcare referral; retain, no availability promise",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 58,
       "file": "data/blog/content/ceiling-stain-vs-active-leak.ts",
       "lineAtSnapshot": 326,
       "auditCategory": "urgency",
       "sourceLine": "\"Kesan sahaja tidak menentukan keselamatan. Jauhkan orang daripada bahan melendut, membonjol atau gugur dan air berhampiran kelengkapan elektrik. Jangan sentuh peralatan terjejas; hubungi perkhidmatan kecemasan jika ada bahaya segera dan dapatkan bantuan berkelayakan.\",",
-      "internalAssessment": "safety-context lead; retain and seek professional review",
+      "internalAssessment": "safety or healthcare referral; retain, no availability promise",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 59,
       "file": "data/blog/content/ceiling-stain-vs-active-leak.ts",
       "lineAtSnapshot": 346,
       "auditCategory": "urgency",
       "sourceLine": "\"单凭水渍不能确定漏水是否持续或其来源。请在安全位置观察并拍照记录变化、降雨或用水时间。远离下垂、鼓起或掉落的材料及电气设备附近的水；安排适当专业评估，如有即时危险请联系紧急服务。\",",
-      "internalAssessment": "safety-context lead; retain and seek professional review",
+      "internalAssessment": "safety or healthcare referral; retain, no availability promise",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 60,
       "file": "data/blog/content/ceiling-stain-vs-active-leak.ts",
       "lineAtSnapshot": 385,
       "auditCategory": "urgency",
       "sourceLine": "rows: [[\"雨后变化\",\"可能涉及屋顶、外墙或其他路径\",\"安排评估\"],[\"楼上用水时变化\",\"可能涉及水管、湿区系统或其他来源\",\"讨论调查及进入安排\"],[\"水渍没有明显规律\",\"可能需要调查暗藏管线或其他来源\",\"安排适当评估\"],[\"水渍没有变化\",\"单凭外观不能证明来源已解决\",\"饰面施工前讨论评估\"],[\"材料下垂、鼓起或掉落\",\"天花可能坠落\",\"让人远离并寻求紧急帮助\"],[\"水靠近电气设备\",\"可能存在电气危险\",\"远离并寻求合资格帮助；即时危险时联系紧急服务\"]],",
-      "internalAssessment": "safety-context lead; retain and seek professional review",
+      "internalAssessment": "safety or healthcare referral; retain, no availability promise",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 61,
       "file": "data/blog/content/ceiling-stain-vs-active-leak.ts",
       "lineAtSnapshot": 390,
       "auditCategory": "urgency",
       "sourceLine": "text: \"单凭水渍不能确定是否安全。让人远离下垂、鼓起或掉落的材料及电气设备附近的水。不要触摸天花或受影响的电气设备。请寻求适当专业帮助；如有即时危险请联系紧急服务。\",",
-      "internalAssessment": "safety-context lead; retain and seek professional review",
+      "internalAssessment": "safety or healthcare referral; retain, no availability promise",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 62,
       "file": "data/blog/content/ceiling-stain-vs-active-leak.ts",
       "lineAtSnapshot": 479,
       "auditCategory": "urgency",
       "sourceLine": "\"单凭水渍不能确定是否安全。让人远离下垂、鼓起或掉落的材料及电气设备附近的水。不要触摸受影响设备；如有即时危险请联系紧急服务并寻求合资格帮助。\",",
-      "internalAssessment": "safety-context lead; retain and seek professional review",
+      "internalAssessment": "safety or healthcare referral; retain, no availability promise",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 63,
       "file": "data/blog/content/old-house-wiring-warning-signs.ts",
       "lineAtSnapshot": 57,
       "auditCategory": "urgency",
       "sourceLine": "\"Electrical faults can arise with or without obvious warning. Repeated tripping on the same circuit, sockets or switch plates that feel warm, scorch marks or browning around a point, a burning smell, lights that dim when an appliance starts, and a fuse-type or heavily modified distribution board are all signs that the installation should be inspected by a competent electrician. Some of these are fixable at one point; others mean the circuit or the installation is past its useful life. A burning smell or visible scorching warrants prompt attention: avoid the affected area, do not touch damaged equipment and contact a registered electrical contractor. For immediate danger, move away and contact emergency services.\",",
-      "internalAssessment": "safety-context lead; retain and seek professional review",
-      "status": "pending independent review"
+      "internalAssessment": "safety or healthcare referral; retain, no availability promise",
+      "status": "pending independent review",
+      "followUp": "Surrounding wiring-lifespan inference revised in EN/MS/ZH; emergency safety wording retained. sourceLine is pre-edit snapshot."
     },
     {
+      "snapshotNumber": 64,
       "file": "data/blog/content/old-house-wiring-warning-signs.ts",
       "lineAtSnapshot": 61,
       "auditCategory": "urgency",
       "sourceLine": "\"A burning smell, sparking or overheating requires prompt attention. Avoid the affected area and contact a registered electrical contractor; for immediate danger, move away and contact emergency services.\",",
-      "internalAssessment": "safety-context lead; retain and seek professional review",
+      "internalAssessment": "safety or healthcare referral; retain, no availability promise",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 65,
       "file": "data/blog/content/old-house-wiring-warning-signs.ts",
       "lineAtSnapshot": 86,
       "auditCategory": "urgency",
       "sourceLine": "\"Avoid the affected area, do not touch damaged equipment, and contact a registered electrical contractor; for immediate danger, move away and contact emergency services\",",
-      "internalAssessment": "safety-context lead; retain and seek professional review",
+      "internalAssessment": "safety or healthcare referral; retain, no availability promise",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 66,
       "file": "data/blog/content/old-house-wiring-warning-signs.ts",
       "lineAtSnapshot": 167,
       "auditCategory": "urgency",
       "sourceLine": "\"Do not attempt to diagnose the fault or repeatedly reset the breaker. Do not touch hot, damaged or wet equipment. Contact a registered electrical contractor; if there is immediate danger, move away and contact emergency services.\",",
-      "internalAssessment": "safety-context lead; retain and seek professional review",
+      "internalAssessment": "safety or healthcare referral; retain, no availability promise",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 67,
       "file": "data/blog/content/old-house-wiring-warning-signs.ts",
       "lineAtSnapshot": 245,
       "auditCategory": "urgency",
       "sourceLine": "\"Kerosakan elektrik boleh berlaku dengan atau tanpa tanda amaran yang jelas. Kerap trip pada litar yang sama, soket atau penutup suis yang terasa panas, kesan hangus atau perang di sekeliling titik, bau terbakar, lampu malap apabila peralatan dihidupkan, serta papan agihan jenis fius atau yang banyak diubah suai — semuanya tanda pemasangan itu patut diperiksa oleh juruelektrik yang kompeten. Sesetengahnya boleh dibaiki pada satu titik; yang lain bermakna litar atau pemasangan itu sudah tamat jangka hayat. Bau terbakar atau kesan hangus memerlukan perhatian segera: jauhi kawasan terjejas, jangan sentuh peralatan rosak dan hubungi kontraktor elektrik berdaftar. Jika ada bahaya segera, jauhi kawasan itu dan hubungi perkhidmatan kecemasan.\",",
-      "internalAssessment": "safety-context lead; retain and seek professional review",
-      "status": "pending independent review"
+      "internalAssessment": "safety or healthcare referral; retain, no availability promise",
+      "status": "pending independent review",
+      "followUp": "Surrounding wiring-lifespan inference revised in EN/MS/ZH; emergency safety wording retained. sourceLine is pre-edit snapshot."
     },
     {
+      "snapshotNumber": 68,
       "file": "data/blog/content/old-house-wiring-warning-signs.ts",
       "lineAtSnapshot": 249,
       "auditCategory": "urgency",
       "sourceLine": "\"Bau terbakar, percikan api atau kepanasan melampau memerlukan perhatian segera. Jauhi kawasan terjejas dan hubungi kontraktor elektrik berdaftar; jika ada bahaya segera, jauhi kawasan itu dan hubungi perkhidmatan kecemasan.\",",
-      "internalAssessment": "safety-context lead; retain and seek professional review",
+      "internalAssessment": "safety or healthcare referral; retain, no availability promise",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 69,
       "file": "data/blog/content/old-house-wiring-warning-signs.ts",
       "lineAtSnapshot": 274,
       "auditCategory": "urgency",
       "sourceLine": "\"Jauhi kawasan terjejas, jangan sentuh peralatan rosak, dan hubungi kontraktor elektrik berdaftar; jika ada bahaya segera, jauhi kawasan itu dan hubungi perkhidmatan kecemasan\",",
-      "internalAssessment": "safety-context lead; retain and seek professional review",
+      "internalAssessment": "safety or healthcare referral; retain, no availability promise",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 70,
       "file": "data/blog/content/old-house-wiring-warning-signs.ts",
       "lineAtSnapshot": 355,
       "auditCategory": "urgency",
       "sourceLine": "\"Jangan cuba mendiagnosis kerosakan atau reset breaker berulang kali. Jangan sentuh peralatan panas, rosak atau basah. Hubungi kontraktor elektrik berdaftar; jika ada bahaya segera, jauhi kawasan itu dan hubungi perkhidmatan kecemasan.\",",
-      "internalAssessment": "safety-context lead; retain and seek professional review",
+      "internalAssessment": "safety or healthcare referral; retain, no availability promise",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 71,
       "file": "data/blog/content/old-house-wiring-warning-signs.ts",
       "lineAtSnapshot": 433,
       "auditCategory": "urgency",
       "sourceLine": "\"电气故障可能有明显警示，也可能没有。同一回路反复跳闸、插座或开关面板发热、插座周围出现焦痕或变褐、闻到焦味、启动电器时灯光变暗，以及仍是保险丝式或被大量加装改动过的配电箱，都是应请有资格的电工检查的迹象。其中有些只需处理单个点位；有些则代表该回路或整套电气装置已到使用年限。闻到焦味或看到焦痕应及时处理：避开受影响区域，不要触碰损坏设备，并联系注册电气承包商。如有即时危险，请远离现场并联系紧急服务。\",",
-      "internalAssessment": "safety-context lead; retain and seek professional review",
-      "status": "pending independent review"
+      "internalAssessment": "safety or healthcare referral; retain, no availability promise",
+      "status": "pending independent review",
+      "followUp": "Surrounding wiring-lifespan inference revised in EN/MS/ZH; emergency safety wording retained. sourceLine is pre-edit snapshot."
     },
     {
+      "snapshotNumber": 72,
       "file": "data/blog/content/old-house-wiring-warning-signs.ts",
       "lineAtSnapshot": 437,
       "auditCategory": "urgency",
       "sourceLine": "\"焦味、打火花或过热需要及时处理。避开受影响区域并联系注册电气承包商；如有即时危险，请远离现场并联系紧急服务。\",",
-      "internalAssessment": "safety-context lead; retain and seek professional review",
+      "internalAssessment": "safety or healthcare referral; retain, no availability promise",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 73,
       "file": "data/blog/content/old-house-wiring-warning-signs.ts",
       "lineAtSnapshot": 462,
       "auditCategory": "urgency",
       "sourceLine": "\"避开受影响区域，不要触碰损坏设备，并联系注册电气承包商；如有即时危险，请远离现场并联系紧急服务\",",
-      "internalAssessment": "safety-context lead; retain and seek professional review",
+      "internalAssessment": "safety or healthcare referral; retain, no availability promise",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 74,
       "file": "data/blog/content/old-house-wiring-warning-signs.ts",
       "lineAtSnapshot": 539,
       "auditCategory": "urgency",
       "sourceLine": "\"不要自行诊断故障或反复复位断路器。不要触碰发烫、损坏或潮湿的设备。联系注册电气承包商；如有即时危险，请远离现场并联系紧急服务。\",",
-      "internalAssessment": "safety-context lead; retain and seek professional review",
+      "internalAssessment": "safety or healthcare referral; retain, no availability promise",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 75,
       "file": "data/blog/content/regrout-silicone-maintenance.ts",
       "lineAtSnapshot": 422,
       "auditCategory": "urgency",
       "sourceLine": "\"如可从安全位置看见，请记录潮湿或污渍；远离下垂天花及电气设备附近的水。即时危险时寻求紧急帮助。\",",
-      "internalAssessment": "safety-context lead; retain and seek professional review",
+      "internalAssessment": "safety or healthcare referral; retain, no availability promise",
       "status": "pending independent review"
     },
     {
+      "snapshotNumber": 76,
       "file": "data/emergency-service.ts",
       "auditCategory": "urgency",
       "sourceLine": "electricalPersonnel: \"An appropriately qualified electrician is arranged for emergency electrical work; confirm availability for the job.\",",
-      "internalAssessment": "Textual lead; emergency terms and personnel owner-attested, not independent verification. Identifier matches and visible statements need context-specific review.",
+      "internalAssessment": "owner-confirmed emergency service terms or safety referral; operational verification still outstanding",
       "status": "pending independent review",
       "lineAtSnapshot": 11
     },
     {
+      "snapshotNumber": 77,
       "file": "data/emergency-service.ts",
       "auditCategory": "urgency",
       "sourceLine": "title: \"Pembaikan kecemasan paip dan elektrik\",",
-      "internalAssessment": "New textual lead; emergency plumbing/electrical service owner-attested, but each source context and operational claims require review. Some matches may be identifiers rather than visible text.",
+      "internalAssessment": "owner-confirmed emergency service terms or safety referral; operational verification still outstanding",
       "status": "pending independent review",
       "lineAtSnapshot": 21
     },
     {
+      "snapshotNumber": 78,
       "file": "data/emergency-service.ts",
       "auditCategory": "urgency",
       "sourceLine": "availability: `Pembaikan kecemasan paip dan elektrik tersedia ${emergencyService.availability}. Ketersediaan di Kuala Lumpur dan Selangor disahkan mengikut kes; masa respons bergantung pada lokasi dan keadaan.`,",
-      "internalAssessment": "New textual lead; emergency plumbing/electrical service owner-attested, but each source context and operational claims require review. Some matches may be identifiers rather than visible text.",
+      "internalAssessment": "owner-confirmed emergency service terms or safety referral; operational verification still outstanding",
       "status": "pending independent review",
       "lineAtSnapshot": 22
     },
     {
+      "snapshotNumber": 79,
       "file": "data/emergency-service.ts",
       "auditCategory": "urgency",
       "sourceLine": "fees: `Pemeriksaan kecemasan ${fee} termasuk perjalanan. Jika anda meneruskan kerja, ${fee} itu termasuk dalam jumlah keseluruhan; jika tidak, ${fee} perlu dibayar. Caj lain bergantung pada kerja dan disahkan dalam sebut harga.`,",
-      "internalAssessment": "New textual lead; emergency plumbing/electrical service owner-attested, but each source context and operational claims require review. Some matches may be identifiers rather than visible text.",
+      "internalAssessment": "owner-confirmed emergency service terms or safety referral; operational verification still outstanding",
       "status": "pending independent review",
       "lineAtSnapshot": 23
     },
     {
+      "snapshotNumber": 80,
       "file": "data/emergency-service.ts",
       "auditCategory": "urgency",
       "sourceLine": "electrical: \"Untuk kerja elektrik kecemasan, juruelektrik yang berkelayakan akan diatur; sahkan ketersediaan untuk kerja anda.\",",
-      "internalAssessment": "Textual lead; emergency terms and personnel owner-attested, not independent verification. Identifier matches and visible statements need context-specific review.",
+      "internalAssessment": "owner-confirmed emergency service terms or safety referral; operational verification still outstanding",
       "status": "pending independent review",
       "lineAtSnapshot": 24
     },
     {
+      "snapshotNumber": 81,
       "file": "data/emergency-service.ts",
       "auditCategory": "urgency",
       "sourceLine": "safety: \"Jika ada bahaya segera, jauhi kawasan itu dan hubungi perkhidmatan kecemasan yang sesuai.\",",
-      "internalAssessment": "New textual lead; emergency plumbing/electrical service owner-attested, but each source context and operational claims require review. Some matches may be identifiers rather than visible text.",
+      "internalAssessment": "owner-confirmed emergency service terms or safety referral; operational verification still outstanding",
       "status": "pending independent review",
       "lineAtSnapshot": 25
     },
     {
+      "snapshotNumber": 82,
       "file": "data/emergency-service.ts",
       "auditCategory": "urgency",
       "sourceLine": "title: \"紧急水管及电气维修\",",
-      "internalAssessment": "New textual lead; emergency plumbing/electrical service owner-attested, but each source context and operational claims require review. Some matches may be identifiers rather than visible text.",
+      "internalAssessment": "owner-confirmed emergency service terms or safety referral; operational verification still outstanding",
       "status": "pending independent review",
       "lineAtSnapshot": 28
     },
     {
+      "snapshotNumber": 83,
       "file": "data/emergency-service.ts",
       "auditCategory": "urgency",
       "sourceLine": "availability: `紧急水管及电气维修 ${emergencyService.availability} 提供。吉隆坡及雪兰莪的服务按个案确认；响应时间取决于地点及情况。`,",
-      "internalAssessment": "New textual lead; emergency plumbing/electrical service owner-attested, but each source context and operational claims require review. Some matches may be identifiers rather than visible text.",
+      "internalAssessment": "owner-confirmed emergency service terms or safety referral; operational verification still outstanding",
       "status": "pending independent review",
       "lineAtSnapshot": 29
     },
     {
+      "snapshotNumber": 84,
       "file": "data/emergency-service.ts",
       "auditCategory": "urgency",
       "sourceLine": "fees: `紧急检查费 ${fee} 包含交通费。如继续进行维修，该 ${fee} 包含在总费用内；如不继续，须支付 ${fee} 检查费。其他费用取决于工作，并在报价中确认。`,",
-      "internalAssessment": "New textual lead; emergency plumbing/electrical service owner-attested, but each source context and operational claims require review. Some matches may be identifiers rather than visible text.",
+      "internalAssessment": "owner-confirmed emergency service terms or safety referral; operational verification still outstanding",
       "status": "pending independent review",
       "lineAtSnapshot": 30
     },
     {
+      "snapshotNumber": 85,
       "file": "data/emergency-service.ts",
       "auditCategory": "urgency",
       "sourceLine": "electrical: \"紧急电气工作将安排具备适当资格的电工；请确认具体工作的可安排情况。\",",
-      "internalAssessment": "Textual lead; emergency terms and personnel owner-attested, not independent verification. Identifier matches and visible statements need context-specific review.",
+      "internalAssessment": "owner-confirmed emergency service terms or safety referral; operational verification still outstanding",
       "status": "pending independent review",
       "lineAtSnapshot": 31
     },
     {
+      "snapshotNumber": 86,
       "file": "data/emergency-service.ts",
       "auditCategory": "urgency",
       "sourceLine": "safety: \"如有即时危险，请远离现场并联系适当的公共紧急服务。\",",
-      "internalAssessment": "New textual lead; emergency plumbing/electrical service owner-attested, but each source context and operational claims require review. Some matches may be identifiers rather than visible text.",
+      "internalAssessment": "owner-confirmed emergency service terms or safety referral; operational verification still outstanding",
       "status": "pending independent review",
       "lineAtSnapshot": 32
     },
     {
+      "snapshotNumber": 87,
       "file": "data/emergency-service.ts",
       "auditCategory": "urgency",
       "sourceLine": "title: \"Emergency plumbing and electrical repairs\",",
-      "internalAssessment": "New textual lead; emergency plumbing/electrical service owner-attested, but each source context and operational claims require review. Some matches may be identifiers rather than visible text.",
+      "internalAssessment": "owner-confirmed emergency service terms or safety referral; operational verification still outstanding",
       "status": "pending independent review",
       "lineAtSnapshot": 35
     },
     {
+      "snapshotNumber": 88,
       "file": "data/emergency-service.ts",
       "auditCategory": "urgency",
       "sourceLine": "availability: `${emergencyService.availability} emergency plumbing and electrical repairs are available. Kuala Lumpur and Selangor availability is confirmed case by case; response time depends on location and circumstances.`,",
-      "internalAssessment": "New textual lead; emergency plumbing/electrical service owner-attested, but each source context and operational claims require review. Some matches may be identifiers rather than visible text.",
+      "internalAssessment": "owner-confirmed emergency service terms or safety referral; operational verification still outstanding",
       "status": "pending independent review",
       "lineAtSnapshot": 36
     },
     {
+      "snapshotNumber": 89,
       "file": "data/emergency-service.ts",
       "auditCategory": "urgency",
       "sourceLine": "fees: `The ${fee} emergency inspection fee includes travel. If you proceed with the work, the ${fee} is included in the total; otherwise, ${fee} is payable for the inspection. Other charges depend on the job and are confirmed in the quotation.`,",
-      "internalAssessment": "New textual lead; emergency plumbing/electrical service owner-attested, but each source context and operational claims require review. Some matches may be identifiers rather than visible text.",
+      "internalAssessment": "owner-confirmed emergency service terms or safety referral; operational verification still outstanding",
       "status": "pending independent review",
       "lineAtSnapshot": 37
     },
     {
+      "snapshotNumber": 90,
       "file": "data/emergency-service.ts",
       "auditCategory": "urgency",
       "sourceLine": "safety: \"If there is immediate danger, move away and contact the appropriate emergency services.\",",
-      "internalAssessment": "New textual lead; emergency plumbing/electrical service owner-attested, but each source context and operational claims require review. Some matches may be identifiers rather than visible text.",
+      "internalAssessment": "owner-confirmed emergency service terms or safety referral; operational verification still outstanding",
       "status": "pending independent review",
       "lineAtSnapshot": 39
     },
     {
+      "snapshotNumber": 91,
       "file": "components/service/EmergencyServiceSection.tsx",
       "auditCategory": "urgency",
       "sourceLine": "<section className=\"section section-surface\" aria-labelledby=\"emergency-service-title\">",
-      "internalAssessment": "New textual lead; emergency plumbing/electrical service owner-attested, but each source context and operational claims require review. Some matches may be identifiers rather than visible text.",
+      "internalAssessment": "markup identifier, not published urgency claim",
       "status": "pending independent review",
       "lineAtSnapshot": 7
     },
     {
+      "snapshotNumber": 92,
       "file": "components/service/EmergencyServiceSection.tsx",
       "auditCategory": "urgency",
       "sourceLine": "<h2 id=\"emergency-service-title\" className=\"text-xl font-bold text-navy\">{copy.title}</h2>",
-      "internalAssessment": "New textual lead; emergency plumbing/electrical service owner-attested, but each source context and operational claims require review. Some matches may be identifiers rather than visible text.",
+      "internalAssessment": "markup identifier, not published urgency claim",
       "status": "pending independent review",
       "lineAtSnapshot": 10
     }
