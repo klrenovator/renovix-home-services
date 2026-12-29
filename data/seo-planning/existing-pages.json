@@ -1,7 +1,7 @@
 {
   "source": "Local Next.js build sitemap; not a live-site or indexing check",
-  "urlCount": 693,
-  "masterGroups": 231,
+  "urlCount": 699,
+  "masterGroups": 233,
   "records": [
     {
       "category": "site",
@@ -518,6 +518,14 @@
     {
       "category": "article",
       "paths": {
+        "en": "/en/blog/condo-bathroom-renovation-planning/",
+        "ms": "/ms/blog/condo-bathroom-renovation-planning/",
+        "zh": "/zh/blog/condo-bathroom-renovation-planning/"
+      }
+    },
+    {
+      "category": "article",
+      "paths": {
         "en": "/en/blog/condo-renovation-approval-checklist/",
         "ms": "/ms/blog/condo-renovation-approval-checklist/",
         "zh": "/zh/blog/condo-renovation-approval-checklist/"
@@ -561,6 +569,14 @@
         "en": "/en/blog/metal-grille-gate-buying-guide/",
         "ms": "/ms/blog/metal-grille-gate-buying-guide/",
         "zh": "/zh/blog/metal-grille-gate-buying-guide/"
+      }
+    },
+    {
+      "category": "article",
+      "paths": {
+        "en": "/en/blog/occupied-office-maintenance-planning/",
+        "ms": "/ms/blog/occupied-office-maintenance-planning/",
+        "zh": "/zh/blog/occupied-office-maintenance-planning/"
       }
     },
     {
