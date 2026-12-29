@@ -1,7 +1,7 @@
 {
   "source": "Local Next.js build sitemap; not a live-site or indexing check",
-  "urlCount": 699,
-  "masterGroups": 233,
+  "urlCount": 702,
+  "masterGroups": 234,
   "records": [
     {
       "category": "site",
@@ -601,6 +601,14 @@
         "en": "/en/blog/regrout-silicone-maintenance/",
         "ms": "/ms/blog/regrout-silicone-maintenance/",
         "zh": "/zh/blog/regrout-silicone-maintenance/"
+      }
+    },
+    {
+      "category": "article",
+      "paths": {
+        "en": "/en/blog/renovation-handover-checklist/",
+        "ms": "/ms/blog/renovation-handover-checklist/",
+        "zh": "/zh/blog/renovation-handover-checklist/"
       }
     },
     {

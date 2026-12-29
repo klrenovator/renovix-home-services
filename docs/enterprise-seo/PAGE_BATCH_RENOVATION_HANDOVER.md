@@ -1,0 +1,5 @@
+# Renovation handover guide
+
+Added `renovation-handover-checklist` in English, Malay and Chinese. The existing renovation cost guide mentions handover briefly while focusing on quotations and scope before work; this page instead addresses the end-of-work walkthrough, records, outstanding items and follow-up. It links to existing related services and problem pages rather than adding locality copies or duplicating the quotation guide.
+
+The content avoids promising a result, a warranty, or a specific legal entitlement. It says a visible finish cannot prove concealed work and leaves electrical and other specialist testing to appropriately qualified personnel. No new pricing, invented capability or project is asserted. Owner directed progressive publishing without waiting for external review. This is a self-check, not independent technical or professional language approval. Offline preflight remains blocked and is not a production gate; publication and sitemap inclusion do not establish Google indexing.
