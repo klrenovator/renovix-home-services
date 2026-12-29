@@ -15,6 +15,7 @@ import { runSearchAudits } from "@/data/search/audit-data";
 import { runKeywordResearchAudits } from "@/data/keywords";
 import { getAllSubServices, subServiceLanguages } from "@/data/sub-services";
 import { articleLanguages, getArticles } from "@/data/blog";
+import { articleStructureIssues } from "@/lib/qa/article-structure.mjs";
 
 /** True when `lang` publishes a given sub-service (route path). */
 function isSubServicePublished(serviceSlug: string, slug: string, lang: LanguageCode): boolean {
@@ -27,6 +28,11 @@ function isSubServicePublished(serviceSlug: string, slug: string, lang: Language
 // this fails the build the moment the coverage lists drift from the content
 // registries.
 assertCoverageInSync();
+
+// Fail builds on incomplete registered article variants rather than listing them.
+// This mechanical check does not replace factual, safety or language review.
+const articleIssues = articleStructureIssues(getArticles());
+if (articleIssues.length) throw new Error(`[article structure]\n${articleIssues.join("\n")}`);
 
 // Same build-time guard for the Smart Service Finder: index integrity,
 // synonym resolution and the query fixtures. A stale registry
@@ -51,26 +57,10 @@ if (keywordIssues.length > 0) {
 }
 
 /**
- * Serves `https://renovixhomeservices.my/sitemap.xml` — the site's single,
- * canonical sitemap, referenced from robots.txt and the only sitemap URL that
- * ever needs to be submitted to Google Search Console.
- *
- * Every entry is derived from the content registries that also generate the
- * pages themselves (services, problems, areas, projects and their
- * translations), so adding a page to the data automatically adds it here on
- * the next deploy. A language's URLs are only listed when that language
- * actually publishes them, so a URL is never submitted for a locale that
- * would serve it in the wrong language — the same rule the pages' own
- * hreflang sets follow.
- *
- * Scale: one file comfortably holds the whole site today (Google's limit is
- * 50,000 URLs / 50 MB uncompressed per sitemap). If the URL count ever
- * approaches that limit, split into per-language child sitemaps with
- * `generateSitemaps()` (served at `/sitemap/{lang}.xml`) plus a sitemap-index
- * route for `/sitemap.xml`. Note Next.js registers `app/sitemap.ts` at
- * `/sitemap.xml` itself, so that split requires replacing this file with
- * custom route handlers rather than adding `app/sitemap.xml/route.ts`
- * alongside it (the build fails with a route/metadata conflict).
+ * Builds the backwards-compatible `/sitemap.xml` URL set and serves as the
+ * registry-derived source for the category/language sitemap index children.
+ * The old endpoint and historic redirects remain valid; robots points at the
+ * index. Local parity QA compares all metadata against this baseline.
  */
 
 type SitemapEntry = {
@@ -267,8 +257,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
         }
       }
 
-      // `x-default` points at the English version, the site's default locale.
-      alternates["x-default"] = absoluteUrl("en", entry.path);
+      // Only point to English when that equivalent is actually published.
+      if (isPublished(entry.path, "en")) alternates["x-default"] = absoluteUrl("en", entry.path);
 
       byUrl.set(url, {
         url,

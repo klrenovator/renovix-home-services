@@ -37,7 +37,7 @@ export function brandTitle(siteName: string, page: string): string {
  * Builds page metadata with the multilingual SEO requirements applied:
  * unique localized title + description, a self-referencing canonical,
  * `hreflang` alternates for every language that actually publishes the page,
- * an `x-default` pointing at English, and a localized `og:locale` plus the
+ * an `x-default` pointing at English only when published, and a localized `og:locale` plus the
  * `og:locale:alternate` set for the same published languages.
  *
  * `path` is the language-agnostic path with a trailing slash, e.g. `/quote/`.
@@ -75,9 +75,8 @@ export function buildPageMetadata({
   noIndex?: boolean;
 }): Metadata {
   const canonical = absoluteUrl(lang, path);
-  const languageSet = new Set<LanguageCode>(
-    availableLanguages.length > 0 ? availableLanguages : ["en"],
-  );
+  // Never invent a published variant when the caller provides no coverage.
+  const languageSet = new Set<LanguageCode>(availableLanguages);
 
   const alternates: Record<string, string> = {};
 
@@ -87,7 +86,7 @@ export function buildPageMetadata({
     }
   }
 
-  alternates["x-default"] = absoluteUrl("en", path);
+  if (languageSet.has("en")) alternates["x-default"] = absoluteUrl("en", path);
 
   const resolvedOgImage = ogImage
     ? {

@@ -1,0 +1,212 @@
+{
+  "source": "Owner-provided Renovix Price Review sheet, rows 2–52, columns D and H. Point-in-time observation; refresh against the live sheet before use.",
+  "spreadsheet": "1pQdPL1YoLRjPk0cl2-anqZJodHwUs-80496jwVOXJS4",
+  "tab": "Renovix Price Review",
+  "unitNote": "PU injection per injection point confirmed separately by owner. Other scope and inclusions require quotation confirmation; sheet decision fields are blank.",
+  "rows": [
+    {
+      "id": "plumbing-callout",
+      "startingPrice": 120
+    },
+    {
+      "id": "plumbing-pipe-leak-visible",
+      "startingPrice": 280
+    },
+    {
+      "id": "plumbing-hidden-leak",
+      "startingPrice": 550
+    },
+    {
+      "id": "plumbing-tap-replacement",
+      "startingPrice": 250
+    },
+    {
+      "id": "plumbing-toilet-repair",
+      "startingPrice": 350
+    },
+    {
+      "id": "plumbing-drain-unblock",
+      "startingPrice": 750
+    },
+    {
+      "id": "plumbing-water-heater-install",
+      "startingPrice": 220
+    },
+    {
+      "id": "waterproofing-bathroom-hack",
+      "startingPrice": 2200
+    },
+    {
+      "id": "waterproofing-pu-injection",
+      "startingPrice": 250
+    },
+    {
+      "id": "waterproofing-flat-roof",
+      "startingPrice": 9
+    },
+    {
+      "id": "waterproofing-balcony",
+      "startingPrice": 1200
+    },
+    {
+      "id": "waterproofing-wall-seepage",
+      "startingPrice": 8
+    },
+    {
+      "id": "tiling-floor-ceramic",
+      "startingPrice": 12
+    },
+    {
+      "id": "tiling-porcelain",
+      "startingPrice": 14
+    },
+    {
+      "id": "tiling-bathroom-complete",
+      "startingPrice": 2700
+    },
+    {
+      "id": "tiling-repair",
+      "startingPrice": 280
+    },
+    {
+      "id": "tiling-hacking",
+      "startingPrice": 5
+    },
+    {
+      "id": "painting-interior",
+      "startingPrice": 2
+    },
+    {
+      "id": "painting-exterior",
+      "startingPrice": 3
+    },
+    {
+      "id": "painting-full-house",
+      "startingPrice": 2500
+    },
+    {
+      "id": "painting-touchup-repair",
+      "startingPrice": 350
+    },
+    {
+      "id": "electrical-socket-add",
+      "startingPrice": 120
+    },
+    {
+      "id": "electrical-light-point",
+      "startingPrice": 120
+    },
+    {
+      "id": "electrical-fan-install",
+      "startingPrice": 120
+    },
+    {
+      "id": "electrical-db-box",
+      "startingPrice": 1200
+    },
+    {
+      "id": "electrical-full-wiring",
+      "startingPrice": 20000
+    },
+    {
+      "id": "electrical-troubleshoot",
+      "startingPrice": 450
+    },
+    {
+      "id": "flooring-spc",
+      "startingPrice": 8
+    },
+    {
+      "id": "flooring-vinyl",
+      "startingPrice": 7
+    },
+    {
+      "id": "flooring-laminate",
+      "startingPrice": 10
+    },
+    {
+      "id": "flooring-hacking",
+      "startingPrice": 7
+    },
+    {
+      "id": "flooring-repair",
+      "startingPrice": 280
+    },
+    {
+      "id": "ceiling-flat",
+      "startingPrice": 5
+    },
+    {
+      "id": "ceiling-lbox",
+      "startingPrice": 17
+    },
+    {
+      "id": "partition-drywall",
+      "startingPrice": 8
+    },
+    {
+      "id": "ceiling-repair",
+      "startingPrice": 800
+    },
+    {
+      "id": "welding-grille-window",
+      "startingPrice": 12
+    },
+    {
+      "id": "welding-gate",
+      "startingPrice": 18
+    },
+    {
+      "id": "welding-repair",
+      "startingPrice": 350
+    },
+    {
+      "id": "welding-railing",
+      "startingPrice": 80
+    },
+    {
+      "id": "welding-awning",
+      "startingPrice": 20
+    },
+    {
+      "id": "renovation-minor",
+      "startingPrice": 20
+    },
+    {
+      "id": "renovation-mid",
+      "startingPrice": 70
+    },
+    {
+      "id": "renovation-kitchen",
+      "startingPrice": 9000
+    },
+    {
+      "id": "renovation-bathroom-full",
+      "startingPrice": 9000
+    },
+    {
+      "id": "renovation-extension",
+      "startingPrice": 180
+    },
+    {
+      "id": "handyman-hourly",
+      "startingPrice": 80
+    },
+    {
+      "id": "handyman-door",
+      "startingPrice": 280
+    },
+    {
+      "id": "handyman-mounting",
+      "startingPrice": 380
+    },
+    {
+      "id": "handyman-grout-silicone",
+      "startingPrice": 280
+    },
+    {
+      "id": "handyman-small-repair",
+      "startingPrice": 280
+    }
+  ]
+}

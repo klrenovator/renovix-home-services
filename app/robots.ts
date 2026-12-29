@@ -8,12 +8,9 @@ import { mainSitemapUrl } from "@/lib/sitemap";
  * search engines need CSS, JavaScript and optimized-image responses to render
  * and evaluate the same experience users receive.
  *
- * `Sitemap:` points at the site's single canonical sitemap, generated natively
- * by `app/sitemap.ts` from the content registries (all languages, with
- * hreflang alternates). Referencing that one URL here — instead of listing
- * per-language child sitemaps — means Search Console and every crawler only
- * ever need this single entry point, and pages added to the registries are
- * discovered through it automatically on the next deploy.
+ * `Sitemap:` points to the category/language sitemap index. The legacy
+ * `/sitemap.xml` remains available for previously submitted references.
+ * Both derive entries from the same registry and retain canonical hreflang.
  *
  * No `Host:` directive: RFC 9309 (robots.txt) defines no such field. It was
  * historically read only by Yandex and is ignored by Google, so the line was

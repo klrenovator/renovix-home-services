@@ -5,7 +5,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "node scripts/audit-blog.mjs && next build",
     "start": "next start",
     "lint": "eslint",
     "type-check": "next typegen && tsc --noEmit",
@@ -86,7 +86,13 @@
     "test:seo-metadata-price-review": "node --test tests/seo-metadata-price-review.test.mjs",
     "seo:release-preflight": "node scripts/seo-release-preflight.mjs",
     "test:seo-release-preflight": "node --test tests/seo-release-preflight.test.mjs",
-    "test:business-hours-claims": "node --test tests/business-hours-claims.test.mjs"
+    "test:business-hours-claims": "node --test tests/business-hours-claims.test.mjs",
+    "audit:rendered-indexability": "node scripts/audit-rendered-indexability.mjs",
+    "seo:opportunity-routes": "node scripts/seo-opportunity-routes.mjs",
+    "audit:owner-price-snapshot": "node scripts/audit-owner-price-snapshot.mjs",
+    "seo:sitemap-partition": "node scripts/seo-sitemap-partition.mjs",
+    "audit:sitemap-preview": "node scripts/audit-sitemap-preview.mjs",
+    "audit:sitemap-index": "node scripts/audit-sitemap-index.mjs"
   },
   "dependencies": {
     "next": "16.5.1",

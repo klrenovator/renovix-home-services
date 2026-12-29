@@ -1,0 +1,152 @@
+[
+  {
+    "id": "bathroom-leakage-triage",
+    "decision": "existing",
+    "target": "/en/problems/bathroom-leakage/",
+    "rationale": "Existing guide covers leak assessment and safety; retain and improve instead of competing."
+  },
+  {
+    "id": "terrace-house-rewiring-planning",
+    "decision": "existing",
+    "target": "/en/problems/old-house-wiring/",
+    "rationale": "Old-house wiring problem and warning-sign article already cover home electrical inspection and renovation planning. Use those routes rather than a separate terrace-only page without additional distinct value."
+  },
+  {
+    "id": "condo-bathroom-renovation-planning",
+    "decision": "published",
+    "target": "/en/blog/condo-bathroom-renovation-planning/",
+    "rationale": "The condo-specific bathroom planning guide is registered; draft record is historical."
+  },
+  {
+    "id": "epoxy-vs-cement-grout",
+    "decision": "published",
+    "target": "/en/blog/epoxy-vs-cement-grout/",
+    "rationale": "The comparison is registered in the blog; old English draft is historical."
+  },
+  {
+    "id": "hollow-tiles-repair-options",
+    "decision": "existing",
+    "target": "/en/problems/hollow-tile-problems/",
+    "rationale": "Use the existing tile problem guide as the primary route; avoid splitting repair assessment without a distinct angle."
+  },
+  {
+    "id": "tile-grout-damage-maintenance",
+    "decision": "existing",
+    "target": "/en/problems/tile-grout-problems/",
+    "rationale": "Problem guide plus existing grout-maintenance article cover this topic."
+  },
+  {
+    "id": "ceramic-versus-porcelain-selection",
+    "decision": "published",
+    "target": "/en/blog/ceramic-vs-porcelain-tiles/",
+    "rationale": "The tile comparison guide is registered; draft is historical."
+  },
+  {
+    "id": "metal-gate-rust-prevention",
+    "decision": "existing",
+    "target": "/en/problems/rusted-gate-repair/",
+    "rationale": "Improve the existing rusted-gate guide; avoid a competing maintenance duplicate."
+  },
+  {
+    "id": "staircase-railing-repair-safety",
+    "decision": "existing",
+    "target": "/en/problems/railing-repair/",
+    "rationale": "The existing railing problem guide is primary; review safety before any future expansion."
+  },
+  {
+    "id": "rewiring-safety-warning-signs",
+    "decision": "existing",
+    "target": "/en/blog/old-house-wiring-warning-signs/",
+    "rationale": "Existing guide is primary; qualified electrical assessment remains essential."
+  },
+  {
+    "id": "power-trip-assessment",
+    "decision": "existing",
+    "target": "/en/problems/power-tripping/",
+    "rationale": "Existing problem route covers the issue; avoid unsafe DIY directions and competing pages."
+  },
+  {
+    "id": "paint-peeling-and-damp",
+    "decision": "existing",
+    "target": "/en/problems/peeling-paint/",
+    "rationale": "Start with existing peeling-paint and damp guides; assess sources before repainting."
+  },
+  {
+    "id": "interior-paint-choice",
+    "decision": "existing",
+    "target": "/en/services/painting/interior-painting/",
+    "rationale": "The interior-paint service discusses product, preparation, moisture and mould; improve that existing route first rather than create a near-duplicate selection page."
+  },
+  {
+    "id": "sagging-ceiling-assessment",
+    "decision": "existing",
+    "target": "/en/problems/sagging-ceiling/",
+    "rationale": "The existing ceiling problem guide is the first route; safety remains a priority."
+  },
+  {
+    "id": "drywall-partition-office-planning",
+    "decision": "existing",
+    "target": "/en/services/ceiling-partition/drywall-partition/",
+    "rationale": "Office-planning details were added to the existing service FAQ; draft remains historical."
+  },
+  {
+    "id": "concealed-pipe-leak-investigation",
+    "decision": "existing",
+    "target": "/en/services/plumbing/concealed-leak-repair/",
+    "rationale": "The concealed-leak service already covers assessment, openings, water bills, reinstatement and quotation; improve it first rather than duplicate investigation content."
+  },
+  {
+    "id": "water-pressure-diagnosis",
+    "decision": "existing",
+    "target": "/en/blog/plumbing-water-pressure-diagnosis/",
+    "rationale": "Existing diagnostic guide is primary."
+  },
+  {
+    "id": "balcony-waterproofing-assessment",
+    "decision": "published",
+    "target": "/en/blog/balcony-leak-assessment-before-refinishing/",
+    "rationale": "Assessment guide registered in three languages; English planning draft remains historical."
+  },
+  {
+    "id": "floor-preparation-before-spc",
+    "decision": "existing",
+    "target": "/en/blog/flooring-subfloor-preparation/",
+    "rationale": "Existing floor-preparation guide is primary."
+  },
+  {
+    "id": "rental-property-maintenance-checklist",
+    "decision": "published",
+    "target": "/en/blog/rental-property-maintenance-checklist/",
+    "rationale": "Rental checklist is registered in the blog; draft records are historical."
+  },
+  {
+    "id": "kitchen-renovation-scope-planning",
+    "decision": "existing",
+    "target": "/en/services/general-renovation/kitchen-renovation/",
+    "rationale": "Planning detail was added to existing kitchen service FAQ; draft remains historical."
+  },
+  {
+    "id": "condo-renovation-approvals",
+    "decision": "existing",
+    "target": "/en/blog/condo-renovation-approval-checklist/",
+    "rationale": "Existing guide is primary; current requirements vary by management and authorities."
+  },
+  {
+    "id": "gate-hinge-assessment",
+    "decision": "existing",
+    "target": "/en/problems/gate-alignment-problems/",
+    "rationale": "Existing page covers hinge, frame and support assessment; avoid near-duplicate."
+  },
+  {
+    "id": "house-renovation-cost-planning",
+    "decision": "published",
+    "target": "/en/blog/house-renovation-cost-planning/",
+    "rationale": "Quotation planning guide is registered in three languages; old draft remains historical."
+  },
+  {
+    "id": "occupied-office-maintenance-planning",
+    "decision": "published",
+    "target": "/en/blog/occupied-office-maintenance-planning/",
+    "rationale": "Occupied-office maintenance guide is registered in three languages; old draft remains historical."
+  }
+]
