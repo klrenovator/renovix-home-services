@@ -1,7 +1,7 @@
 {
   "source": "Local Next.js build sitemap; not a live-site or indexing check",
-  "urlCount": 681,
-  "masterGroups": 227,
+  "urlCount": 687,
+  "masterGroups": 229,
   "records": [
     {
       "category": "site",
@@ -502,9 +502,25 @@
     {
       "category": "article",
       "paths": {
+        "en": "/en/blog/ceramic-vs-porcelain-tiles/",
+        "ms": "/ms/blog/ceramic-vs-porcelain-tiles/",
+        "zh": "/zh/blog/ceramic-vs-porcelain-tiles/"
+      }
+    },
+    {
+      "category": "article",
+      "paths": {
         "en": "/en/blog/condo-renovation-approval-checklist/",
         "ms": "/ms/blog/condo-renovation-approval-checklist/",
         "zh": "/zh/blog/condo-renovation-approval-checklist/"
+      }
+    },
+    {
+      "category": "article",
+      "paths": {
+        "en": "/en/blog/epoxy-vs-cement-grout/",
+        "ms": "/ms/blog/epoxy-vs-cement-grout/",
+        "zh": "/zh/blog/epoxy-vs-cement-grout/"
       }
     },
     {

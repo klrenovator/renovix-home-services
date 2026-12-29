@@ -22,6 +22,8 @@ import { flooringSubfloorPreparation } from "./content/flooring-subfloor-prepara
 import { plumbingWaterPressureDiagnosis } from "./content/plumbing-water-pressure-diagnosis";
 import { ceilingPartitionMaterialChoice } from "./content/ceiling-partition-material-choice";
 import { rentalPropertyMaintenanceChecklist } from "./content/rental-property-maintenance-checklist";
+import { ceramicPorcelainTileComparison } from "./content/ceramic-vs-porcelain-tiles";
+import { epoxyCementGroutComparison } from "./content/epoxy-vs-cement-grout";
 
 /**
  * Phase 20 Knowledge Hub registry.
@@ -45,6 +47,8 @@ export const articles: ArticleDefinition[] = [
   plumbingWaterPressureDiagnosis,
   ceilingPartitionMaterialChoice,
   rentalPropertyMaintenanceChecklist,
+  ceramicPorcelainTileComparison,
+  epoxyCementGroutComparison,
 ];
 
 /** Category labels per language — used by the hub filter chips and the cards. */
