@@ -2,7 +2,7 @@
 /**
  * Sitemap / robots audit against the content registries (no running server).
  * Expected public URL count = 3 languages × (13 chrome pages + 10 services +
- * 51 sub-services + 17 articles + 57 problems + 2 regions + 53 areas + 28 projects).
+ * 51 sub-services + 19 articles + 57 problems + 2 regions + 53 areas + 28 projects).
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -55,16 +55,16 @@ pass(`areas ${areas.length}`);
 pass(`projects ${projects.length}`);
 if (services.length !== 10) fail("expected 10 services");
 if (subSlugs.length !== 51) fail("expected 51 sub-services");
-if (articles.length !== 17) fail("expected 17 blog articles");
+if (articles.length !== 19) fail("expected 19 blog articles");
 if (problems.length !== 57) fail("expected 57 problems");
 if (regions.length !== 2) fail("expected 2 area regions");
 if (areas.length !== 53) fail("expected 53 areas");
 if (projects.length !== 28) fail("expected 28 projects");
 if (new Set(subSlugs).size !== subSlugs.length) fail("duplicate sub-service slugs");
 
-if (perLang !== 231) fail(`per-language page count ${perLang} expected 231`);
+if (perLang !== 233) fail(`per-language page count ${perLang} expected 233`);
 else pass(`per-language canonical pages ${perLang}`);
-if (total !== 693) fail(`sitemap expectation ${total} expected 693`);
+if (total !== 699) fail(`sitemap expectation ${total} expected 699`);
 else pass(`expected sitemap <loc> count ${total}`);
 
 const sitemapSrc = read("app/sitemap.ts");
@@ -156,4 +156,4 @@ if (failures.length) {
   console.log(`\nFAIL — ${failures.length} issue(s)`);
   process.exit(1);
 }
-console.log("\nPASS — sitemap/robots source of truth matches the registries (693 URLs).");
+console.log("\nPASS — sitemap/robots source of truth matches the registries (699 URLs).");

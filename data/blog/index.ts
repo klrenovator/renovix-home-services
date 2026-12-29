@@ -26,6 +26,8 @@ import { ceramicPorcelainTileComparison } from "./content/ceramic-vs-porcelain-t
 import { epoxyCementGroutComparison } from "./content/epoxy-vs-cement-grout";
 import { houseRenovationCostPlanning } from "./content/house-renovation-cost-planning";
 import { balconyLeakAssessmentBeforeRefinishing } from "./content/balcony-leak-assessment-before-refinishing";
+import { condoBathroomRenovationPlanning } from "./content/condo-bathroom-renovation-planning";
+import { occupiedOfficeMaintenancePlanning } from "./content/occupied-office-maintenance-planning";
 
 /**
  * Phase 20 Knowledge Hub registry.
@@ -53,6 +55,8 @@ export const articles: ArticleDefinition[] = [
   epoxyCementGroutComparison,
   houseRenovationCostPlanning,
   balconyLeakAssessmentBeforeRefinishing,
+  condoBathroomRenovationPlanning,
+  occupiedOfficeMaintenancePlanning,
 ];
 
 /** Category labels per language — used by the hub filter chips and the cards. */
