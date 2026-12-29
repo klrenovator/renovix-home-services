@@ -140,16 +140,16 @@ export const siteConfig: SiteConfig = {
   /**
    * OWNER-SUPPLIED 2026-10-09: the owner's own Google Business Profile share
    * link (https://share.google/… is Google's current profile-share format).
-   * Renders the footer Google icon beside Facebook and Instagram. The profile
-   * currently has no Google reviews; the homepage reviews block's cards are
-   * the owner-approved presentation and are deliberately untouched.
+   * Renders the footer Google icon beside Facebook and Instagram. An earlier owner note recorded no Google reviews at that time. The owner later
+   * stated the testimonials had appeared on the profile; current profile
+   * status has not been independently verified. The cards remain untouched.
    */
   googleBusinessProfileUrl: "https://share.google/FxD6lF5xTiX9sNCcu",
   /**
    * OWNER DECISION 2026-10-09 (later the same day): the homepage reviews-block
    * link ("Read the reviews on Google") is **intentionally unarmed** — the
-   * owner wants the reviews block to stay exactly as it is while the profile
-   * has no Google reviews. The owner-supplied profile link is still published
+   * owner wanted the reviews block to stay exactly as it was. An earlier note
+   * recorded no Google reviews at that time; current status is unverified. The owner-supplied profile link is still published
    * where the owner asked for it: the footer social icon
    * (`googleBusinessProfileUrl`). Owner confirms the profile is verified and
    * shows on Google Maps (2026-10-09). If the owner ever wants the reviews

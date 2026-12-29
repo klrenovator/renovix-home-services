@@ -16,3 +16,11 @@ test('rejects missing, generic and empty labels', () => {
 test('does not confuse a whole card containing its own title with a standalone action', () => {
   assert.equal(checkCardLinks('<a href="/"><h3>Painting</h3><span>View Service</span></a>', 'en', 'service').count, 0);
 });
+test('recognizes visible target-specific links without letting generic aria labels mask them', () => {
+  const valid=checkCardLinks('<a href="/">View pricing details : Painting</a>','en','pricing');
+  assert.deepEqual(valid,{count:1,failures:[]});
+  const bad=checkCardLinks('<a aria-label="View pricing details" href="/">View pricing details: Painting</a>','en','pricing');
+  assert.equal(bad.count,1); assert.equal(bad.failures.length,1);
+  const empty=checkCardLinks('<a href="/">View pricing details:</a>','en','pricing');
+  assert.equal(empty.failures.length,1);
+});

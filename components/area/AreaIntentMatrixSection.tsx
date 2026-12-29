@@ -169,7 +169,7 @@ export function AreaIntentMatrixSection({
                 href={contentHref("service", "general-renovation", lang) ?? `/services/general-renovation`}
                 className="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-brand transition-colors hover:text-brand-dark"
               >
-                {t.cta.viewService}
+                {t.cta.viewService}: {serviceNames.get("general-renovation") ?? t.areaPage.matrixFullReno}
                 <IconArrowRight className="h-3.5 w-3.5" />
               </Link>
             </div>

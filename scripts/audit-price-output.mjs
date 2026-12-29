@@ -2,19 +2,16 @@
 // Run against a locally started build: node scripts/audit-price-output.mjs
 // This is an output regression check, not a semantic or site-wide price audit.
 import assert from 'node:assert/strict';
-const base = 'http://127.0.0.1:3000';
+import { readFileSync } from 'node:fs';
+import { cataloguePrices } from '../lib/seo-planning/metadata-price-review.mjs';
+import { checkPriceFeed } from '../lib/qa/price-feed-check.mjs';
+const base = process.env.QA_BASE || 'http://127.0.0.1:3000';
 const response = await fetch(`${base}/ai/pricing.json`);
 assert.equal(response.status, 200);
 const feed = await response.json();
-assert.equal(feed.services.length, 51);
-assert.equal(feed.lastReviewed, undefined, 'historical review date must not be presented as the new price review');
-for (const row of feed.services) {
-  assert.equal(row.pricingType, 'starting_from', row.id);
-  assert.equal(row.priceRange, undefined, row.id);
-  assert.equal(row.lastReviewed, undefined, row.id);
-  assert.equal(row.materials, undefined, row.id);
-  assert.match(row.scope, /confirmed in the quotation/i, row.id);
-}
+const catalogue = cataloguePrices(readFileSync('data/pricing/pricing.ts', 'utf8'));
+assert.equal(catalogue.size, 51, 'expected current catalogue row count');
+checkPriceFeed(feed, catalogue);
 const pu = feed.services.find((row) => row.id === 'waterproofing-pu-injection');
 assert.equal(pu.startingPrice, 250);
 assert.equal(pu.unit, 'per_injection');
@@ -46,4 +43,4 @@ for (const [lang, unit] of Object.entries({ en: 'per injection point', ms: 'per 
   const guideHtml = await guide.text();
   for (const claim of ['full-rebuild row covers the whole sequence', 'merangkumi keseluruhan urutan di atas', '涵盖上述全部流程']) assert.ok(!guideHtml.includes(claim), `${lang} old package claim`);
 }
-console.log('PASS: 51 AI price rows checked; PU injection schema, bathroom, call-out and guide spot-checked in EN/MS/ZH. This does not validate all page copy, claims or production.');
+console.log('PASS: 51 AI price rows and units compared to the local catalogue; PU injection schema, bathroom, call-out and guide spot-checked in EN/MS/ZH. This does not validate all page copy, claims or production.');

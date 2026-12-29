@@ -328,7 +328,7 @@ export const electrical: ServiceDetail = {
   faqs: [
     {
       question: "How much does electrical wiring cost in Malaysia?",
-      answer: "Electrical additions are priced per point — sockets, switches, lights and fans each carry their own starting rate — so a single extra socket is a small, transparent number rather than an open-ended labour bill. Whole-house rewiring and DB box work price the other way: per property and per board, where run lengths and routing dominate, and concealed chasing costs 30–50% more than exposed trunking for that reason. Anything touching the supply itself, such as a board upgrade with a TNB application, is scoped and priced separately from the wiring inside the home.",
+      answer: "Starting prices vary by service and unit. The actual cost depends on the assessed wiring, circuit, route, access and scope. Confirm materials, qualified personnel, testing, reinstatement, any applications and charges in the written quotation.",
     },
 
     {
@@ -387,14 +387,14 @@ export const electrical: ServiceDetail = {
     },
     {
       title: "Trunking & Conduit",
-      description: "PVC casing, conduit for exposed vs concealed wiring — concealed costs more due to hacking.",
+      description: "Casing and conduit depend on the assessed routing, installation and applicable requirements. Confirm product, supply and charges in the quotation.",
     },
   ],
   costFactorsIntro: "Electrical cost depends on wiring method, distance, wall type and number of points.",
   costFactors: [
     {
       title: "Concealed vs Exposed",
-      description: "Exposed casing cheaper; concealed needs wall hacking and patching, 30–50% more.",
+      description: "Exposed and concealed routes have different access, preparation and reinstatement requirements. Confirm the proposed method and charges in the quotation.",
     },
     {
       title: "Number of Points",
@@ -414,7 +414,7 @@ export const electrical: ServiceDetail = {
     },
     {
       title: "Emergency & Height",
-      description: "Fault assessment, working height and access affect the quotation. Do not assume emergency or after-hours availability.",
+      description: "Fault assessment, working height and access affect the quotation. Confirm emergency location availability and response time for your situation.",
     },
   ],
   duration: {
@@ -451,7 +451,7 @@ export const electrical: ServiceDetail = {
     },
     {
       question: "What does electrical installation include?",
-      answer: "It includes cable laying, socket and switch points, light fitting installation, fan hook and balancing, DB box replacement with MCB/RCCB and testing. Light fittings, fans and appliances themselves are excluded if client-supplied. Major hacking, plaster and TNB application are quoted separately.",
+      answer: "The scope depends on the assessed job. Confirm wiring, fittings, protection, testing, making good, any applications, supply and charges in the written quotation. Electrical work must be performed by appropriately qualified personnel.",
     },
     {
       question: "How long does full house wiring take?",

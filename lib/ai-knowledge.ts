@@ -1,4 +1,5 @@
 import { siteConfig, getWhatsAppHref, getPhoneHref } from "@/data/site";
+import { emergencyService } from "@/data/emergency-service";
 import { serviceDetails } from "@/data/service-content";
 import { getAllSubServices, formatSubServicePrice } from "@/data/sub-services";
 import { getProblemCategory, problemDetails } from "@/data/problem-content";
@@ -8,7 +9,6 @@ import { getProjectContent, getPublishedProjects } from "@/data/project-content"
 import { getArticleText, getArticles } from "@/data/blog";
 import {
   getServicePricingHeadline,
-  LAST_REVIEWED as PRICING_LAST_REVIEWED,
   PRICING_DISCLAIMER_EN,
 } from "@/data/pricing";
 import { languages } from "@/data/languages";
@@ -53,7 +53,7 @@ function localizedUrls(path: string): Record<string, string> {
  * - Only verified business facts. No invented reviews, ratings, coordinates,
  *   licences, awards, project locations or team claims.
  * - Prices are indicative *starting* prices from `data/pricing/pricing.ts`,
- *   always paired with their unit, disclaimer and review date.
+ *   always paired with their unit and disclaimer; historical review dates are not evidence of current-price review.
  * - English is the canonical source; the site also publishes Malay and
  *   Simplified Chinese.
  */
@@ -80,6 +80,7 @@ export function getAiKnowledge() {
       address: siteConfig.address.full,
       businessHours: siteConfig.businessHours.display,
     },
+    emergencyService,
     languages: languages.map((language) => ({
       code: language.code,
       label: language.label,
@@ -132,7 +133,6 @@ export function getAiKnowledge() {
         getServicePricingHeadline(service.slug, "en") ??
         "Quoted per job after assessment.",
       pricingDisclaimer: PRICING_DISCLAIMER_EN,
-      pricingLastReviewed: PRICING_LAST_REVIEWED,
     })),
     // The sub-service layer is the most specific commercial surface the site
     // publishes (one page per bookable scope), so an answer engine asked
@@ -191,7 +191,6 @@ export function getAiKnowledge() {
     },
     pricing: {
       feed: `${siteConfig.url}/ai/pricing.json`,
-      lastReviewed: PRICING_LAST_REVIEWED,
       disclaimer: PRICING_DISCLAIMER_EN,
     },
     process: [

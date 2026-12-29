@@ -72,7 +72,7 @@ export function ProjectProblemsSection({
                       href={href}
                       className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-brand transition-colors hover:text-navy focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
                     >
-                      {t.cta.viewProblem}
+                      {t.cta.viewProblem}: {problem.name}
                       <IconArrowRight className="h-4 w-4" aria-hidden="true" />
                     </Link>
                   ) : null}

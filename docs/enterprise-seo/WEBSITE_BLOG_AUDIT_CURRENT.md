@@ -47,3 +47,11 @@ See `INTERNAL_REVIEW_UNEVEN_KITCHEN_TILES_01.md` for EN/MS/ZH revisions and revi
 ## Shared tile property and coverage follow-up
 
 See `INTERNAL_REVIEW_TILING_SHARED_01.md`: the nine tile problem pages share qualified property-type cards, while the shared service/problem areas-block footer now states KL/Selangor availability is case-by-case. Individual area pages and other service categories remain outside this batch.
+
+## Consolidated prior-pending review (2026-12-09)
+
+For current branch-local checks, scanner-report correction, full 51-row feed and 153 localized schema consistency checks, and remaining blockers, see `PENDING_REVIEW_2026-12-09.md`. Earlier counts and branch references above are historical snapshots, not current approval or production verification.
+
+## Consolidated review follow-up
+
+See `PENDING_REVIEW_2026-12-09.md`, `OWNER_EMERGENCY_SERVICE_01.md` and `INTERNAL_REVIEW_ELECTRICAL_PILLAR_FOLLOWUP_01.md` for the current branch changes, owner attestations, local crawl results and unresolved independent checks. Earlier branch references, tests and warning totals above are historical.

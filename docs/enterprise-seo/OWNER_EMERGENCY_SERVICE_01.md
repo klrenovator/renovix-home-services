@@ -1,0 +1,14 @@
+# Owner-confirmed emergency repair terms — internal implementation record
+
+On 2026-12-09 the owner stated in this conversation:
+
+- Emergency repairs are available 24/7 **only for plumbing and electrical**; location availability in KL/Selangor is case by case.
+- Response time depends on location and situation; no fixed time was supplied.
+- The owner confirmed that an appropriately qualified electrician is arranged for emergency electrical work. Individual credentials, registration and actual availability have not been independently verified.
+- Emergency inspection is RM150, including travel. If the customer proceeds with the work, RM150 is covered in the total; otherwise the customer pays RM150. Other charges depend on the job.
+
+These are owner attestations, not independent operational verification, a guaranteed response time or evidence that every individual sub-service can be dispatched as an emergency. Applicable taxes, extraordinary access and other unmentioned details must not be invented. The ordinary RM120 plumbing call-out starting price remains separate. Appropriate public emergency services remain the right contact for immediate danger; Renovix repair service is not a substitute.
+
+The branch adds one source of emergency terms, EN/MS/ZH panels on the plumbing/electrical pillar and sub-service pages, and separate emergency fields in AI business and pricing feeds plus llms.txt. The selected emergency terms were checked on all 45 built EN/MS/ZH plumbing/electrical pillar and sub-service pages; the three machine outputs were also spot-checked locally. Build, lint, type-check, 213 tests and the pricing, blog, sub-service, search, routes, multilingual, metadata-price and claim-review audits passed. The conflicting electrical sentence that discouraged assuming emergency availability was changed to require confirmation of location and response time; historical wording is retained in `data/seo-planning/price-history/internal-review-emergency-terms-01.json`. The old price-review date was also removed from AI business knowledge and llms output; the date remains in historical/internal source and is not evidence the newer prices were reviewed then.
+
+The business-information and authority audits recognize only the exact 24/7 literal in the owner-attested plumbing/electrical configuration; scope changes fail closed, and other claims are still scanned. The business audit passes; the authority audit remains nonzero with 92 urgency/guarantee textual leads requiring review. The urgency scanner avoids matching English within identifiers and import paths, without removing safety wording or authorizing unrelated service categories. Independent specialist, professional language, operational and production reviews are pending. Normal business hours remain distinct from emergency service availability.

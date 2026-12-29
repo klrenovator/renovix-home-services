@@ -3,6 +3,7 @@ import { getPricingTranslation } from "./translations";
 import type { PricingEntry, ServicePricingSummary } from "./types";
 import { getServiceName } from "@/data/i18n";
 import { siteConfig } from "@/data/site";
+import { emergencyService } from "@/data/emergency-service";
 
 export const LAST_REVIEWED = "2026-09-03";
 export const PRICING_CURRENCY = "MYR";
@@ -244,6 +245,7 @@ export function getAiReadablePricing() {
     currency: PRICING_CURRENCY,
     disclaimer: PRICING_DISCLAIMER_EN,
     market: "Kuala Lumpur, Selangor, Klang Valley, Malaysia",
+    emergencyService,
     services: getAllPricing("en").map((entry) => ({
       id: entry.id,
       service: entry.serviceSlug,

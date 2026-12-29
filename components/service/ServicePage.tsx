@@ -1,3 +1,4 @@
+import { EmergencyServiceSection } from "@/components/service/EmergencyServiceSection";
 import { ServiceHero } from "@/components/service/ServiceHero";
 import { ServiceWorkShowcase } from "@/components/service/ServiceWorkShowcase";
 import { StartingPricesSection } from "@/components/service/StartingPricesSection";
@@ -45,6 +46,7 @@ export function ServicePage({ detail, related, relatedProblems, lang }: ServiceP
           starting prices for this service and related services. */}
       <ServiceWorkShowcase detail={detail} lang={lang} />
       <StartingPricesSection detail={detail} related={related} lang={lang} />
+      <EmergencyServiceSection service={detail.slug} lang={lang} />
       <AnswerFirstSection detail={detail} lang={lang} />
       <OverviewSection detail={detail} lang={lang} />
       {/* Phase 28 — the same section now also links down to every published

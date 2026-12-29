@@ -70,7 +70,7 @@ export function StartingPricesSection({
                 aria-label={`${t.servicePage.startingPricesViewDetails}: ${detail.name}`}
                 className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-brand px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-navy"
               >
-                {t.servicePage.startingPricesViewDetails}
+                {t.servicePage.startingPricesViewDetails}: {detail.name}
                 <IconArrowRight className="h-4 w-4" />
               </Link>
             ) : null}

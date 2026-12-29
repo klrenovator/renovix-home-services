@@ -108,7 +108,7 @@ export const translation: ServiceTranslation = {
     { question: "Boleh tambah titik kuasa pada bilik sedia ada?", answer: "Boleh. Titik kuasa tambahan boleh disambungkan daripada litar berdekatan jika bebannya masih sesuai, atau daripada litar baharu jika perlu. Kami akan cadangkan pilihan yang paling kemas untuk bilik anda." },
     { question: "Apa patut saya buat jika breaker kerap trip?", answer: "Elakkan menggunakan litar yang terlibat dan jangan set semula breaker berulang kali. Jangan sentuh peralatan yang panas, rosak atau basah. Hubungi kontraktor elektrik berdaftar untuk pemeriksaan; jika ada bahaya segera, jauhi kawasan itu dan hubungi perkhidmatan kecemasan." },
     { question: "Adakah water heater dan aircond perlu pendawaian khas?", answer: "Ya. Kedua-duanya menarik beban tinggi dan sepatutnya mempunyai litar sendiri dengan kabel bersaiz betul, isolator dan perlindungan yang sesuai." },
-    { question: "Pendawaian tersembunyi atau pendawaian permukaan lebih baik?", answer: "Pendawaian tersembunyi lebih kemas dan sesuai semasa renovasi kerana dinding memang akan dihack. Pendawaian permukaan menggunakan trunking lebih cepat, lebih murah dan lebih mudah diselenggara untuk kerja tambahan." },
+    { question: "Pendawaian tersembunyi atau pendawaian permukaan lebih baik?", answer: "Pilihan laluan bergantung pada keadaan tapak, akses, keperluan pemasangan dan kemasan yang dikehendaki. Bincangkan pilihan, pemulihan dan caj selepas penilaian." },
   ],
 
   materialsIntro:
@@ -142,7 +142,7 @@ export const translation: ServiceTranslation = {
     {
       title: "Trunking & Konduit",
       description:
-        "Casing PVC dan konduit untuk pendawaian luaran atau tersembunyi — tersembunyi lebih mahal kerana kerja hacking.",
+        "Casing dan konduit bergantung pada laluan, pemasangan dan keperluan yang dinilai. Sahkan produk, bekalan dan caj dalam sebut harga.",
     },
   ],
   costFactorsIntro:
@@ -151,7 +151,7 @@ export const translation: ServiceTranslation = {
     {
       title: "Tersembunyi vs Luaran",
       description:
-        "Casing luaran lebih murah; pendawaian tersembunyi perlu hacking dan tampalan dinding, 30–50% lebih mahal.",
+        "Laluan luaran dan tersembunyi mempunyai keperluan akses, persediaan dan pemulihan yang berbeza. Sahkan kaedah dan caj dalam sebut harga.",
     },
     {
       title: "Bilangan Titik",
@@ -176,7 +176,7 @@ export const translation: ServiceTranslation = {
     {
       title: "Kecemasan & Ketinggian",
       description:
-        "Penilaian kerosakan, ketinggian dan akses mempengaruhi sebut harga. Jangan andaikan perkhidmatan kecemasan atau luar waktu tersedia.",
+        "Penilaian kerosakan, ketinggian dan akses mempengaruhi sebut harga. Sahkan ketersediaan kecemasan di lokasi anda dan masa respons mengikut keadaan.",
     },
   ],
   duration: {
@@ -215,7 +215,7 @@ export const translation: ServiceTranslation = {
     {
       question: "Apa yang termasuk dalam pemasangan elektrik?",
       answer:
-        "Ia termasuk pemasangan kabel, titik soket dan suis, pemasangan lampu, cangkuk kipas dan pengimbangan, penggantian kotak DB dengan MCB/RCCB serta ujian. Lampu, kipas dan peralatan itu sendiri tidak termasuk jika dibekalkan pelanggan. Hacking besar, plaster dan permohonan TNB disebut harga berasingan.",
+        "Skop bergantung pada kerja yang dinilai. Sahkan pendawaian, kelengkapan, perlindungan, ujian, pemulihan, sebarang permohonan, bekalan dan caj dalam sebut harga bertulis. Kerja elektrik mesti dilakukan oleh personel yang berkelayakan.",
     },
     {
       question: "Berapa lama pendawaian rumah penuh mengambil masa?",

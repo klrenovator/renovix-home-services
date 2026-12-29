@@ -1,6 +1,6 @@
 {
-  "branch": "arena/2eba5d7d-renovix-home-services",
-  "baseCommit": "8ad9e11b41e025374c31771ca7b6cae67be82651",
+  "branch": "arena/1d270633-renovix-home-services",
+  "baseCommit": "f46eedbba637e8edc55e5a550905929145eed667",
   "scope": "Snapshot of authority textual leads, not professional sign-off or audit exemptions. Exact source lines can change; rerun audit before relying on line numbers.",
   "findings": [
     {
@@ -602,6 +602,142 @@
       "sourceLine": "\"如可从安全位置看见，请记录潮湿或污渍；远离下垂天花及电气设备附近的水。即时危险时寻求紧急帮助。\",",
       "internalAssessment": "safety-context lead; retain and seek professional review",
       "status": "pending independent review"
+    },
+    {
+      "file": "data/emergency-service.ts",
+      "auditCategory": "urgency",
+      "sourceLine": "electricalPersonnel: \"An appropriately qualified electrician is arranged for emergency electrical work; confirm availability for the job.\",",
+      "internalAssessment": "Textual lead; emergency terms and personnel owner-attested, not independent verification. Identifier matches and visible statements need context-specific review.",
+      "status": "pending independent review",
+      "lineAtSnapshot": 11
+    },
+    {
+      "file": "data/emergency-service.ts",
+      "auditCategory": "urgency",
+      "sourceLine": "title: \"Pembaikan kecemasan paip dan elektrik\",",
+      "internalAssessment": "New textual lead; emergency plumbing/electrical service owner-attested, but each source context and operational claims require review. Some matches may be identifiers rather than visible text.",
+      "status": "pending independent review",
+      "lineAtSnapshot": 21
+    },
+    {
+      "file": "data/emergency-service.ts",
+      "auditCategory": "urgency",
+      "sourceLine": "availability: `Pembaikan kecemasan paip dan elektrik tersedia ${emergencyService.availability}. Ketersediaan di Kuala Lumpur dan Selangor disahkan mengikut kes; masa respons bergantung pada lokasi dan keadaan.`,",
+      "internalAssessment": "New textual lead; emergency plumbing/electrical service owner-attested, but each source context and operational claims require review. Some matches may be identifiers rather than visible text.",
+      "status": "pending independent review",
+      "lineAtSnapshot": 22
+    },
+    {
+      "file": "data/emergency-service.ts",
+      "auditCategory": "urgency",
+      "sourceLine": "fees: `Pemeriksaan kecemasan ${fee} termasuk perjalanan. Jika anda meneruskan kerja, ${fee} itu termasuk dalam jumlah keseluruhan; jika tidak, ${fee} perlu dibayar. Caj lain bergantung pada kerja dan disahkan dalam sebut harga.`,",
+      "internalAssessment": "New textual lead; emergency plumbing/electrical service owner-attested, but each source context and operational claims require review. Some matches may be identifiers rather than visible text.",
+      "status": "pending independent review",
+      "lineAtSnapshot": 23
+    },
+    {
+      "file": "data/emergency-service.ts",
+      "auditCategory": "urgency",
+      "sourceLine": "electrical: \"Untuk kerja elektrik kecemasan, juruelektrik yang berkelayakan akan diatur; sahkan ketersediaan untuk kerja anda.\",",
+      "internalAssessment": "Textual lead; emergency terms and personnel owner-attested, not independent verification. Identifier matches and visible statements need context-specific review.",
+      "status": "pending independent review",
+      "lineAtSnapshot": 24
+    },
+    {
+      "file": "data/emergency-service.ts",
+      "auditCategory": "urgency",
+      "sourceLine": "safety: \"Jika ada bahaya segera, jauhi kawasan itu dan hubungi perkhidmatan kecemasan yang sesuai.\",",
+      "internalAssessment": "New textual lead; emergency plumbing/electrical service owner-attested, but each source context and operational claims require review. Some matches may be identifiers rather than visible text.",
+      "status": "pending independent review",
+      "lineAtSnapshot": 25
+    },
+    {
+      "file": "data/emergency-service.ts",
+      "auditCategory": "urgency",
+      "sourceLine": "title: \"紧急水管及电气维修\",",
+      "internalAssessment": "New textual lead; emergency plumbing/electrical service owner-attested, but each source context and operational claims require review. Some matches may be identifiers rather than visible text.",
+      "status": "pending independent review",
+      "lineAtSnapshot": 28
+    },
+    {
+      "file": "data/emergency-service.ts",
+      "auditCategory": "urgency",
+      "sourceLine": "availability: `紧急水管及电气维修 ${emergencyService.availability} 提供。吉隆坡及雪兰莪的服务按个案确认；响应时间取决于地点及情况。`,",
+      "internalAssessment": "New textual lead; emergency plumbing/electrical service owner-attested, but each source context and operational claims require review. Some matches may be identifiers rather than visible text.",
+      "status": "pending independent review",
+      "lineAtSnapshot": 29
+    },
+    {
+      "file": "data/emergency-service.ts",
+      "auditCategory": "urgency",
+      "sourceLine": "fees: `紧急检查费 ${fee} 包含交通费。如继续进行维修，该 ${fee} 包含在总费用内；如不继续，须支付 ${fee} 检查费。其他费用取决于工作，并在报价中确认。`,",
+      "internalAssessment": "New textual lead; emergency plumbing/electrical service owner-attested, but each source context and operational claims require review. Some matches may be identifiers rather than visible text.",
+      "status": "pending independent review",
+      "lineAtSnapshot": 30
+    },
+    {
+      "file": "data/emergency-service.ts",
+      "auditCategory": "urgency",
+      "sourceLine": "electrical: \"紧急电气工作将安排具备适当资格的电工；请确认具体工作的可安排情况。\",",
+      "internalAssessment": "Textual lead; emergency terms and personnel owner-attested, not independent verification. Identifier matches and visible statements need context-specific review.",
+      "status": "pending independent review",
+      "lineAtSnapshot": 31
+    },
+    {
+      "file": "data/emergency-service.ts",
+      "auditCategory": "urgency",
+      "sourceLine": "safety: \"如有即时危险，请远离现场并联系适当的公共紧急服务。\",",
+      "internalAssessment": "New textual lead; emergency plumbing/electrical service owner-attested, but each source context and operational claims require review. Some matches may be identifiers rather than visible text.",
+      "status": "pending independent review",
+      "lineAtSnapshot": 32
+    },
+    {
+      "file": "data/emergency-service.ts",
+      "auditCategory": "urgency",
+      "sourceLine": "title: \"Emergency plumbing and electrical repairs\",",
+      "internalAssessment": "New textual lead; emergency plumbing/electrical service owner-attested, but each source context and operational claims require review. Some matches may be identifiers rather than visible text.",
+      "status": "pending independent review",
+      "lineAtSnapshot": 35
+    },
+    {
+      "file": "data/emergency-service.ts",
+      "auditCategory": "urgency",
+      "sourceLine": "availability: `${emergencyService.availability} emergency plumbing and electrical repairs are available. Kuala Lumpur and Selangor availability is confirmed case by case; response time depends on location and circumstances.`,",
+      "internalAssessment": "New textual lead; emergency plumbing/electrical service owner-attested, but each source context and operational claims require review. Some matches may be identifiers rather than visible text.",
+      "status": "pending independent review",
+      "lineAtSnapshot": 36
+    },
+    {
+      "file": "data/emergency-service.ts",
+      "auditCategory": "urgency",
+      "sourceLine": "fees: `The ${fee} emergency inspection fee includes travel. If you proceed with the work, the ${fee} is included in the total; otherwise, ${fee} is payable for the inspection. Other charges depend on the job and are confirmed in the quotation.`,",
+      "internalAssessment": "New textual lead; emergency plumbing/electrical service owner-attested, but each source context and operational claims require review. Some matches may be identifiers rather than visible text.",
+      "status": "pending independent review",
+      "lineAtSnapshot": 37
+    },
+    {
+      "file": "data/emergency-service.ts",
+      "auditCategory": "urgency",
+      "sourceLine": "safety: \"If there is immediate danger, move away and contact the appropriate emergency services.\",",
+      "internalAssessment": "New textual lead; emergency plumbing/electrical service owner-attested, but each source context and operational claims require review. Some matches may be identifiers rather than visible text.",
+      "status": "pending independent review",
+      "lineAtSnapshot": 39
+    },
+    {
+      "file": "components/service/EmergencyServiceSection.tsx",
+      "auditCategory": "urgency",
+      "sourceLine": "<section className=\"section section-surface\" aria-labelledby=\"emergency-service-title\">",
+      "internalAssessment": "New textual lead; emergency plumbing/electrical service owner-attested, but each source context and operational claims require review. Some matches may be identifiers rather than visible text.",
+      "status": "pending independent review",
+      "lineAtSnapshot": 7
+    },
+    {
+      "file": "components/service/EmergencyServiceSection.tsx",
+      "auditCategory": "urgency",
+      "sourceLine": "<h2 id=\"emergency-service-title\" className=\"text-xl font-bold text-navy\">{copy.title}</h2>",
+      "internalAssessment": "New textual lead; emergency plumbing/electrical service owner-attested, but each source context and operational claims require review. Some matches may be identifiers rather than visible text.",
+      "status": "pending independent review",
+      "lineAtSnapshot": 10
     }
   ]
 }

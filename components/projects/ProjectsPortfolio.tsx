@@ -164,7 +164,7 @@ export function ProjectsPortfolio({
                           href={item.href}
                           className="inline-flex items-center gap-1.5 text-sm font-semibold text-brand transition-colors hover:text-navy focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
                         >
-                          {labels.viewProject}
+                          {labels.viewProject}: {item.heading}
                           <IconArrowRight className="h-4 w-4" aria-hidden="true" />
                         </Link>
                       ) : null}
