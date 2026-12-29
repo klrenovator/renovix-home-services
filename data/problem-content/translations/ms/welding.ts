@@ -26,10 +26,10 @@ export const translations: ProblemTranslations = {
       "Pagar, gril dan susur tangan berkarat di Kuala Lumpur & Selangor. Ketahui punca karat dalam iklim tropika, karat mana boleh dirawat, bila bahagian perlu diganti dan bila perlu panggil tukang kimpal.",
     h1: "Pagar & Gril Berkarat",
     subtitle:
-      "Karat pada pagar besi mild steel adalah perkara biasa dalam iklim Malaysia — yang penting ialah sama ada ia karat permukaan atau karat yang sudah makan tembus.",
+      "Karat, logam mengelupas atau pagar melendut memerlukan penilaian. Jauhkan orang daripada pagar yang kelihatan tidak stabil; jangan paksa atau uji kekuatannya.",
     whatItMeans: [
-      "Karat berlaku apabila lapisan pelindung pada keluli mild steel pecah dan logam terdedah kepada lembapan serta udara. Di Malaysia, gabungan kelembapan harian, hujan lebat dan panas terik menembusi cat lebih cepat berbanding iklim sederhana, jadi pagar yang disalut lima atau enam tahun lalu biasanya mula menunjukkan karat di kimpalan, palang bawah dan tempat air bertakung.",
-      "Perbezaan yang menentukan kos ialah kedalaman. Karat permukaan bersifat kosmetik: keluli di bawahnya masih kukuh, dan penyelesaiannya ialah pembuangan secara mekanikal, rawatan dan penyalutan semula. Karat struktur pula sudah menipiskan atau menembusi logam, selalunya di bahagian bawah tiang tempat air berkumpul, dan tiada cat yang mampu memulihkan kekuatan itu — bahagian terlibat mesti dipotong dan kepingan baharu dikimpal masuk.",
+      "Salutan rosak dan pendedahan kepada lembapan boleh menyebabkan kakisan. Nyatakan sambungan, palang bawah dan tempat air bertakung semasa meminta penilaian. Karat yang kelihatan sahaja tidak memastikan keadaan logam di bawahnya.",
+      "Tahap kakisan, tiang sokongan, sambungan, berat pagar dan akses mempengaruhi skop. Cat tidak dapat memulihkan logam yang hilang akibat kakisan. Dapatkan penilaian profesional untuk menentukan rawatan, pembaikan atau penggantian yang sesuai dan sahkan skop serta caj secara bertulis.",
     ],
     commonCauses: [
       "Cat atau primer asal yang rosak selepas bertahun-tahun panas dan hujan.",
@@ -42,18 +42,18 @@ export const translations: ProblemTranslations = {
     warningSigns: [
       "Kesan perang mengalir turun daripada kimpalan atau sambungan.",
       "Cat menggelembung atau mengelupas, yang biasanya bermakna karat sudah aktif di bawahnya.",
-      "Lapisan logam mengelupas, atau bahagian yang berbunyi pekak dan lembut apabila diketuk.",
-      "Lubang, atau logam yang melekuk apabila ditekan di dasar tiang.",
+      "Logam mengelupas atau bahagian yang kelihatan rosak.",
+      "Lubang atau kerosakan yang kelihatan di dasar tiang.",
       "Pagar yang mula melendut atau menyeret, tanda tiang engsel mungkin sudah terhakis.",
     ],
     solutions: [
       { title: "Nilai karat permukaan berbanding karat struktur", description: "Kami memeriksa kedalaman di setiap titik terjejas — terutamanya palang bawah dan tiang engsel — supaya anda diberitahu dengan jujur bahagian mana perlu dirawat dan mana perlu diganti." },
       { title: "Buang karat secara mekanikal dan rawat", description: "Keluli yang masih kukuh diberus atau dicanai sehingga logam bersih, kemudian dirawat dan disapu primer sebelum lapisan akhir. Mengecat atas karat hidup hanya menyembunyikannya." },
       { title: "Potong dan kimpal bahagian baharu", description: "Jika logam sudah tembus atau menipis, bahagian terlibat dipotong dan kepingan baharu dikimpal masuk serta dikemas supaya sepadan dengan bahagian lain." },
-      { title: "Salut semula dan tutup takungan air", description: "Hujung berongga yang terbuka ditutup atau ditebuk saliran supaya air tidak bertakung di dalam, kerana itulah punca tempat yang sama berkarat semula." },
+      { title: "Salut semula dan tutup takungan air", description: "Bincangkan perincian dan salutan yang sesuai dengan profesional; lembapan terperangkap ialah satu kemungkinan punca kakisan." },
     ],
     whenToCall: [
-      "Anda nampak lubang, atau logam melentur apabila ditekan.",
+      "Anda nampak lubang atau logam yang kelihatan rosak; jangan tekan atau uji.",
       "Pagar sudah melendut, menyeret di lantai atau tersekat pada selak.",
       "Karat kembali ke tempat sama selepas dicat semula.",
       "Susur tangan atau pagar keselamatan terasa longgar — itu isu keselamatan, bukan kosmetik.",
@@ -62,17 +62,17 @@ export const translations: ProblemTranslations = {
       "Rawatan karat dan penggantian bahagian dikendalikan oleh pasukan kimpalan dan kerja logam kami. Jika anda mahu pagar dicat semula sepenuhnya selepas itu, kami selaraskan dengan pasukan cat.",
     processTitle: "Bagaimana Kami Membaiki Pagar atau Gril Berkarat",
     processIntro:
-      "Matlamatnya ialah menangani punca, bukan menutup simptom, supaya tempat yang sama tidak berkarat tembus tahun depan.",
+      "Kaedah bergantung pada keadaan pagar, sokongan dan hasil penilaian. Bincangkan persediaan, pembaikan, salutan dan penyelenggaraan sebelum bersetuju dengan skop.",
     processSteps: [
-      { title: "Periksa dan ketuk logam", description: "Kami memeriksa setiap kawasan berkarat untuk kedalaman, mengetuk dan menekan bagi mencari di mana keluli sudah menipis." },
+      { title: "Periksa dan ketuk logam", description: "Profesional menilai kakisan yang kelihatan serta keadaan pagar dan sokongan menggunakan kaedah yang sesuai." },
       { title: "Buang karat sehingga keluli bersih", description: "Kawasan terjejas diberus atau dicanai sehingga hanya logam kukuh yang tinggal." },
       { title: "Baiki atau ganti bahagian", description: "Keluli kukuh dirawat dan disapu primer; keluli tembus dipotong dan bahagian baharu dikimpal masuk." },
       { title: "Primer, salut dan tutup", description: "Primer dan lapisan akhir disapu, dan hujung berongga yang terbuka ditutup daripada air bertakung." },
     ],
     faqs: [
-      { question: "Bolehkah pagar berkarat dibaiki, atau perlu diganti terus?", answer: "Ia bergantung sepenuhnya pada kedalaman. Karat permukaan pada keluli kukuh dirawat dan disalut semula, dan pagar kekal jangka hayat penuhnya. Jika logam sudah menipis atau tembus — biasanya di dasar tiang — bahagian itu dipotong dan kepingan baharu dikimpal masuk. Penggantian penuh hanya perlu apabila kebanyakan rangka sudah rosak, dan itu jarang berlaku." },
-      { question: "Kenapa karat asyik kembali di tempat yang sama?", answer: "Hampir selalu kerana karat dicat semula dan bukan dibuang, atau kerana air bertakung di tempat yang tidak boleh mengalir — dalam bahagian berongga yang tidak ditutup, atau pada plat dasar yang menakung air. Karat terus berjalan di bawah cat baharu. Penyelesaiannya ialah canai sehingga keluli bersih dan tutup atau salurkan takungan air itu." },
-      { question: "Lebih jimatkah jika saya cat sendiri pagar itu?", answer: "Mengecat semula hanya berbaloi jika keluli di bawahnya masih kukuh dan anda membuang karat dengan betul dahulu. Jika anda mengecat atas karat hidup, anda akan mengulanginya dalam setahun. Jika sesuatu bahagian sudah terhakis tembus, mengecat tidak memberi apa-apa dari segi struktur — ia perlu dikimpal." },
+      { question: "Bolehkah pagar berkarat dibaiki, atau perlu diganti terus?", answer: "Ia bergantung pada keadaan pagar, sambungan dan sokongan, akses serta tahap kakisan. Profesional boleh menilai sama ada rawatan, pembaikan setempat atau penggantian sesuai; baki jangka hayat tidak dijamin." },
+      { question: "Kenapa karat asyik kembali di tempat yang sama?", answer: "Antara kemungkinan ialah persediaan permukaan yang tidak mencukupi, salutan rosak atau lembapan terperangkap. Punca dan rawatan sesuai perlu dinilai; butiran salutan dan saliran bergantung pada pagar dan tapak." },
+      { question: "Lebih jimatkah jika saya cat sendiri pagar itu?", answer: "Kos bergantung pada keadaan dan skop. Cat tidak memulihkan logam yang hilang akibat kakisan. Jangan paksa atau uji pagar tidak stabil; dapatkan penilaian sebelum memilih pembaikan atau salutan." },
       { question: "Adakah keluli tahan karat mengelak masalah ini sepenuhnya?", answer: "Keluli tahan karat jauh lebih tahan kakisan berbanding mild steel dan wajar dipertimbangkan di kawasan pantai atau sentiasa lembap, tetapi kosnya jauh lebih tinggi. Kebanyakan rumah di Lembah Klang memadai dengan mild steel yang disapu primer dengan betul dan diselenggara." },
       { question: "Berapa lama pagar sepatutnya bertahan sebelum berkarat?", answer: "Ia bergantung pada salutan asal, pendedahan dan sama ada ia diselenggara. Kami tidak menerbitkan angka jangka hayat kerana ia terlalu berbeza-beza untuk dinyatakan dengan jujur. Apa yang boleh kami katakan ialah menangkap karat permukaan awal dan menyalut semula jauh lebih murah berbanding menunggu sesuatu bahagian tembus." },
     ],
