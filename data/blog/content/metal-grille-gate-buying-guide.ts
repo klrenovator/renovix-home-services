@@ -57,7 +57,7 @@ export const metalGrilleGateBuyingGuide: ArticleDefinition = {
         blocks: [
           {
             type: "table",
-            columns: ["", "Mild steel", "Stainless steel", "Aluminium"],
+            columns: ["Comparison", "Mild steel", "Stainless steel", "Aluminium"],
             rows: [
               [
                 "Relative cost",
@@ -251,7 +251,7 @@ export const metalGrilleGateBuyingGuide: ArticleDefinition = {
         blocks: [
           {
             type: "table",
-            columns: ["", "Besi lembut", "Keluli tahan karat", "Aluminium"],
+            columns: ["Aspek perbandingan", "Besi lembut", "Keluli tahan karat", "Aluminium"],
             rows: [
               [
                 "Kos relatif",
@@ -445,7 +445,7 @@ export const metalGrilleGateBuyingGuide: ArticleDefinition = {
         blocks: [
           {
             type: "table",
-            columns: ["", "低碳钢", "不锈钢", "铝材"],
+            columns: ["比较项目", "低碳钢", "不锈钢", "铝材"],
             rows: [
               ["相对成本", "最低", "多数型材中三者最高", "介于两者之间，视型材而定"],
               [

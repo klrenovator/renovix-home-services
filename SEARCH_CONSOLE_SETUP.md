@@ -1,5 +1,7 @@
 # Google Search Console Setup — Sitemap Submission & Indexing (KL & Selangor)
 
+> **Working-branch migration note:** This branch configures `robots.txt` to point to `/sitemap-index.xml`, with category/language child sitemaps under `/sitemaps/`. The existing `/sitemap.xml` remains supported. This change is **not deployed or verified in Google Search Console** until production checks are completed. Historical live observations and prior sitemap submission records below remain historical; they do not prove this index was submitted or indexed. Run `npm run audit:sitemap-index` against the local production build, then repeat with `QA_BASE=https://renovixhomeservices.my` only after release.
+
 > **Lead-generation Task 3.2 — canonical owner guide.**
 > Follow this file to verify the property, get `/sitemap.xml` processed, and
 > read the queries that actually bring visitors. No step here requires a code
@@ -92,9 +94,7 @@ Search Console dashboard. Settle it in the owner's account before acting:
 3. Then update Task 3.2 in `LEAD_GENERATION_PLAN.md` with what you saw —
    the same reconciliation Task 3.1 did for the Business Profile record.
 
-**Do not create a second property or a second sitemap.** The site publishes one
-canonical sitemap URL, and the apex (not `www`) is the canonical host the
-sitemap and every canonical tag use.
+**Do not create a duplicate property.** The site retains the legacy URL set and introduces an index pointing to category/language child sitemaps; all use the same apex canonical URLs. Search Console status for the new index is unverified.
 
 ### 2.2 Duplicate host found and closed (2026-10-14)
 
@@ -188,8 +188,7 @@ serving, so Google's check passes immediately.
 
 ### Step 3 — Submit the sitemap (once)
 
-Indexing → Sitemaps → enter `sitemap.xml` → **Submit** (the full URL is
-`https://renovixhomeservices.my/sitemap.xml`; the field wants the path only).
+After deployment and live verification, check whether `sitemap-index.xml` is already listed. If absent, use Indexing → Sitemaps to submit `sitemap-index.xml` once. The full URL is `https://renovixhomeservices.my/sitemap-index.xml`. The historical `sitemap.xml` remains available; its presence alone does not prove the index has been submitted or processed.
 
 Submit it **once**. Repeated submission does not speed anything up and makes
 the status history harder to read. Google re-reads a submitted sitemap on its

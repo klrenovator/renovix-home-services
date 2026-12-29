@@ -20,16 +20,15 @@
  *     from `lib/sitemap.ts` (no hand-written URL that can drift);
  *   - `lib/sitemap.ts` builds that URL from the single business source
  *     (`data/site.ts`), so the submitted URL and the served file agree;
- *   - `app/sitemap.ts` is the site's only sitemap route, with hreflang
+ *   - `app/sitemap.ts` retains the legacy sitemap route, with hreflang
  *     alternates and the build-time coverage/search guards;
  *   - the retired per-language sitemap URLs still redirect (crawlers that
  *     learned them before the consolidation never see a 404);
  *   - the owner runbook exists.
  *
  * `--live` additionally fetches the deployed site (read-only, no credentials)
- * to prove the three things Google itself fetches: `/robots.txt` names the
- * sitemap, `/sitemap.xml` returns 200 `application/xml` with the expected
- * URL set, and the verification file serves its token.
+ * to check `/robots.txt`, the sitemap index, its children and legacy URL set,
+ * and the verification file. Google processing and indexing remain unknown.
  *
  * Honesty rules:
  *   - Whether the sitemap is *submitted* and *processed* in Search Console is
@@ -42,6 +41,7 @@
  */
 
 import { existsSync, readFileSync, readdirSync } from "node:fs";
+import { parseSitemap, compareSitemapEntries } from "../lib/qa/sitemap-parity.mjs";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -148,13 +148,13 @@ line("");
 line("3. Sitemap URL and generator");
 
 const sitemapLib = read("lib/sitemap.ts");
-if (/return `\$\{siteConfig\.url\}\/sitemap\.xml`;/.test(sitemapLib)) {
+if (/return `\$\{siteConfig\.url\}\/sitemap-index\.xml`;/.test(sitemapLib)) {
   ok("lib/sitemap.ts builds the sitemap URL from data/site.ts (the single business source)");
 } else {
   bad("lib/sitemap.ts no longer builds mainSitemapUrl() from siteConfig.url");
 }
 if (siteUrl) {
-  ok(`sitemap submitted to Search Console: ${siteUrl}/sitemap.xml`);
+  ok(`robots sitemap index URL: ${siteUrl}/sitemap-index.xml (Search Console submission unverified)`);
 }
 
 const sitemapRoute = readIfExists("app/sitemap.ts");
@@ -237,7 +237,7 @@ async function get(url) {
           "renovix-search-console-check/1.0 (+https://renovixhomeservices.my/; read-only readiness verification)",
       },
     });
-    return { status: response.status, ok: response.ok, type: response.headers.get("content-type") ?? "", body: await response.text() };
+    return { status: response.status, ok: response.ok, type: response.headers.get("content-type") ?? "", robots: response.headers.get("x-robots-tag") ?? "", body: await response.text() };
   } finally {
     clearTimeout(timer);
   }
@@ -256,8 +256,8 @@ if (live) {
       const robotsTxt = await get(`${siteUrl}/robots.txt`);
       if (robotsTxt.status !== 200) {
         bad(`/robots.txt returned ${robotsTxt.status}`);
-      } else if (!robotsTxt.body.includes(`Sitemap: ${siteUrl}/sitemap.xml`)) {
-        bad(`/robots.txt does not name ${siteUrl}/sitemap.xml`);
+      } else if (!robotsTxt.body.includes(`Sitemap: ${siteUrl}/sitemap-index.xml`)) {
+        bad(`/robots.txt does not name ${siteUrl}/sitemap-index.xml`);
       } else {
         ok("/robots.txt returns 200 and names the canonical sitemap");
       }
@@ -282,6 +282,25 @@ if (live) {
         if (locations.length === 0) bad("/sitemap.xml contains no <loc> entries");
         if (!/<lastmod>/.test(sitemap.body)) bad("/sitemap.xml carries no <lastmod> dates");
       }
+
+      // Verify the index and every child against the still-supported legacy
+      // URL set. Fetch only strictly validated paths on the configured origin.
+      try {
+        const idx = await get(`${siteUrl}/sitemap-index.xml`);
+        if (idx.status !== 200 || !/xml/i.test(idx.type) || /\b(?:noindex|none)\b/i.test(idx.robots)) throw new Error("index unavailable, non-XML or noindex");
+        const index = parseSitemap(idx.body, "sitemapindex");
+        const paths = index.map((item) => {
+          const url = new URL(item.loc);
+          if (url.origin !== siteUrl || !/^\/sitemaps\/[a-z-]+-[1-9]\d*\.xml$/.test(url.pathname) || url.search || url.hash) throw new Error(`invalid child ${item.loc}`);
+          return url.pathname;
+        });
+        if (new Set(paths).size !== paths.length) throw new Error("duplicate child sitemap");
+        const children = await Promise.all(paths.map((path) => get(`${siteUrl}${path}`)));
+        if (children.some((child) => child.status !== 200 || !/xml/i.test(child.type) || /\b(?:noindex|none)\b/i.test(child.robots))) throw new Error("child unavailable, non-XML or noindex");
+        const errors = compareSitemapEntries(parseSitemap(sitemap.body, "urlset"), children.flatMap((child) => parseSitemap(child.body, "urlset")));
+        if (errors.length) throw new Error(`${errors.length} legacy/index parity errors`);
+        ok(`sitemap index and ${children.length} children match the legacy sitemap; Google processing remains unverified`);
+      } catch (error) { bad(`sitemap index verification: ${error.message}`); }
 
       // The duplicate-host guard, observed from outside: the production alias
       // must answer with a permanent redirect to the same path on the apex,
@@ -344,7 +363,7 @@ if (live) {
 
 line("");
 line("Still an owner action (NOT CLAIMED by this script)");
-line("  - Search Console → Sitemaps: confirm /sitemap.xml is listed with status");
+line("  - Search Console → Sitemaps: verify /sitemap-index.xml is submitted and inspect its status");
 line("    \"Success\" and a discovered-URL count (SEARCH_CONSOLE_SETUP.md §3).");
 line("  - URL Inspection on the money pages (home, /quote/, a service, an area) →");
 line("    Request indexing where Google has not crawled them yet.");

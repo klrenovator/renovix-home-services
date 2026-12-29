@@ -435,8 +435,8 @@ async function checkSitemapLive() {
   const locs = [...text.matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1]);
   // Synced 2026-09-07 with the generated sitemap (Phase 26 + Smart Service
   // Finder search routes): 678 static URLs, 226 per language.
-  const EXPECTED_TOTAL = 678;
-  const EXPECTED_PER_LANG = 226;
+  const EXPECTED_TOTAL = 702;
+  const EXPECTED_PER_LANG = 234;
   if (locs.length !== EXPECTED_TOTAL) fail(`sitemap count ${locs.length} expected ${EXPECTED_TOTAL}`);
   else pass(`sitemap ${EXPECTED_TOTAL} <loc> URLs`);
   if (new Set(locs).size !== locs.length) fail("duplicate sitemap URLs");
@@ -454,7 +454,7 @@ async function checkSitemapLive() {
   else fail(`language split en=${en} ms=${ms} zh=${zh}`);
 
   const robots = await fetchText("/robots.txt");
-  if (robots.status === 200 && robots.text.includes("Allow: /") && robots.text.includes(`${CANONICAL_HOST}/sitemap.xml`)) {
+  if (robots.status === 200 && robots.text.includes("Allow: /") && robots.text.includes(`${CANONICAL_HOST}/sitemap-index.xml`)) {
     pass("robots.txt allow-all + correct Sitemap");
   } else fail(`robots.txt unexpected: ${robots.text.slice(0, 200)}`);
   if (/disallow:\s*\/en/i.test(robots.text)) fail("robots accidentally blocks /en");

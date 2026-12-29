@@ -62,7 +62,7 @@ export const spcVinylLaminateTileComparison: ArticleDefinition = {
         blocks: [
           {
             type: "table",
-            columns: ["", "SPC", "Vinyl", "Laminate", "Tile"],
+            columns: ["Comparison", "SPC", "Vinyl", "Laminate", "Tile"],
             rows: [
               [
                 "Core",
@@ -257,7 +257,7 @@ export const spcVinylLaminateTileComparison: ArticleDefinition = {
         blocks: [
           {
             type: "table",
-            columns: ["", "SPC", "Vinil", "Laminat", "Jubin"],
+            columns: ["Aspek perbandingan", "SPC", "Vinil", "Laminat", "Jubin"],
             rows: [
               [
                 "Teras",
@@ -449,7 +449,7 @@ export const spcVinylLaminateTileComparison: ArticleDefinition = {
         blocks: [
           {
             type: "table",
-            columns: ["", "SPC", "胶地板", "强化木地板", "瓷砖"],
+            columns: ["比较项目", "SPC", "胶地板", "强化木地板", "瓷砖"],
             rows: [
               ["芯材", "刚性石塑复合", "柔性 PVC 卷材或片材", "高密度木纤维板（HDF）", "陶瓷或瓷质砖"],
               [

@@ -1,7 +1,7 @@
 import { siteConfig } from "@/data/site";
 
 /**
- * Single source of truth for the public sitemap URL and the shared
+ * Single source of truth for the public sitemap index URL and the shared
  * `lastModified` policy. Used by `app/sitemap.ts` and `app/robots.ts` so the
  * generated sitemap and the `Sitemap:` line in robots.txt can never drift.
  *
@@ -71,7 +71,7 @@ export function contentLastModified(...evidence: (string | undefined)[]): string
   return latest;
 }
 
-/** The sitemap URL referenced from robots.txt and submitted to Google Search Console. */
+/** The sitemap index referenced from robots.txt. The original /sitemap.xml remains available. */
 export function mainSitemapUrl(): string {
-  return `${siteConfig.url}/sitemap.xml`;
+  return `${siteConfig.url}/sitemap-index.xml`;
 }
