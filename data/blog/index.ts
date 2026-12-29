@@ -24,6 +24,8 @@ import { ceilingPartitionMaterialChoice } from "./content/ceiling-partition-mate
 import { rentalPropertyMaintenanceChecklist } from "./content/rental-property-maintenance-checklist";
 import { ceramicPorcelainTileComparison } from "./content/ceramic-vs-porcelain-tiles";
 import { epoxyCementGroutComparison } from "./content/epoxy-vs-cement-grout";
+import { houseRenovationCostPlanning } from "./content/house-renovation-cost-planning";
+import { balconyLeakAssessmentBeforeRefinishing } from "./content/balcony-leak-assessment-before-refinishing";
 
 /**
  * Phase 20 Knowledge Hub registry.
@@ -49,6 +51,8 @@ export const articles: ArticleDefinition[] = [
   rentalPropertyMaintenanceChecklist,
   ceramicPorcelainTileComparison,
   epoxyCementGroutComparison,
+  houseRenovationCostPlanning,
+  balconyLeakAssessmentBeforeRefinishing,
 ];
 
 /** Category labels per language — used by the hub filter chips and the cards. */

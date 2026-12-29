@@ -1,7 +1,7 @@
 {
   "source": "Local Next.js build sitemap; not a live-site or indexing check",
-  "urlCount": 687,
-  "masterGroups": 229,
+  "urlCount": 693,
+  "masterGroups": 231,
   "records": [
     {
       "category": "site",
@@ -478,6 +478,14 @@
     {
       "category": "article",
       "paths": {
+        "en": "/en/blog/balcony-leak-assessment-before-refinishing/",
+        "ms": "/ms/blog/balcony-leak-assessment-before-refinishing/",
+        "zh": "/zh/blog/balcony-leak-assessment-before-refinishing/"
+      }
+    },
+    {
+      "category": "article",
+      "paths": {
         "en": "/en/blog/bathroom-rebuild-cost-guide/",
         "ms": "/ms/blog/bathroom-rebuild-cost-guide/",
         "zh": "/zh/blog/bathroom-rebuild-cost-guide/"
@@ -537,6 +545,14 @@
         "en": "/en/blog/house-painting-cost-by-property-type/",
         "ms": "/ms/blog/house-painting-cost-by-property-type/",
         "zh": "/zh/blog/house-painting-cost-by-property-type/"
+      }
+    },
+    {
+      "category": "article",
+      "paths": {
+        "en": "/en/blog/house-renovation-cost-planning/",
+        "ms": "/ms/blog/house-renovation-cost-planning/",
+        "zh": "/zh/blog/house-renovation-cost-planning/"
       }
     },
     {
