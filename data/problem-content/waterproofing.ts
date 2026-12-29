@@ -167,10 +167,10 @@ export const waterproofingProblems: ProblemDetail[] = [
       "Bathroom leakage in KL & Selangor — water seeping to the ceiling below, damp walls and failed membranes. Learn the causes, signs and waterproofing fixes.",
     h1: "Bathroom Leakage",
     subtitle:
-      "A bathroom leak finds its way to the room below. Renovix finds the source, re-waterproofs the wet area and stops the damage.",
+      "Dampness near a bathroom may have several causes. Arrange an assessment before choosing a repair; keep clear of damaged ceilings and water near electrical equipment.",
     whatItMeans: [
       "Bathroom leakage is water escaping from a bathroom's wet area — the floor, walls, shower or toilet — and travelling through the structure to a room below or an adjacent wall. It often appears as a stain or damp patch on the ceiling below, a soft wall, or a musty smell. Because the tiles look fine on the surface, bathroom leakage can go unnoticed until more serious damage has occurred.",
-      "Bathroom leakage is usually caused by a failed or absent waterproofing membrane, water seeping through cracked grout or a hollow tile, or a leak from a concealed pipe or fitting. In an apartment or condo, this can affect the neighbour below, which makes it important to address promptly. A proper fix involves finding the source, renewing the waterproofing and retiling or repairing the affected surface.",
+      "Possible sources include plumbing, drainage, failed waterproofing or water entering through damaged finishes. Visible signs alone do not establish the source. In a condo, inform management if a neighbouring unit or common property may be affected. Agree the repair scope after assessment.",
     ],
     commonCauses: [
       "A failed or absent waterproofing membrane beneath the bathroom tiles.",
@@ -200,7 +200,7 @@ export const waterproofingProblems: ProblemDetail[] = [
       {
         title: "Repair the tiles and grout",
         description:
-          "Damaged tiles are repaired and the grout renewed and sealed so the surface is watertight.",
+          "Depending on the assessment and agreed scope, damaged tiles and grout may be repaired or renewed. Grout and tile are not a substitute for an appropriate waterproofing system.",
       },
       {
         title: "Fix a plumbing source",
@@ -215,10 +215,10 @@ export const waterproofingProblems: ProblemDetail[] = [
       "You live in a condo and a leak may affect the unit below.",
     ],
     relatedServiceNote:
-      "Bathroom leakage is a waterproofing issue, coordinated with tiling and plumbing. Renovix handles all three through a single team.",
-    processTitle: "How We Stop Bathroom Leakage",
+      "Assessment may involve waterproofing, tiling or plumbing. Confirm the necessary work, personnel and scope in the quotation.",
+    processTitle: "How Bathroom Leakage Can Be Assessed and Repaired",
     processIntro:
-      "Stopping bathroom leakage means sealing the wet area properly. Here is the process.",
+      "The method depends on the source and site conditions. The following steps may be discussed after assessment.",
     processSteps: [
       {
         title: "Locate the leak",
@@ -228,17 +228,17 @@ export const waterproofingProblems: ProblemDetail[] = [
       {
         title: "Repair the source",
         description:
-          "We fix the failed membrane, grout, tile or the pipe causing the leak.",
+          "Discuss the identified source and suitable repair, including plumbing work where required.",
       },
       {
         title: "Re-waterproof the area",
         description:
-          "A fresh waterproofing membrane is applied across the wet area so it is watertight.",
+          "Where the assessment calls for a new waterproofing system, agree the materials, preparation, inspection and any testing before work begins.",
       },
       {
         title: "Retile and seal",
         description:
-          "Tiles are reinstalled and grouted with sealed joints to complete the fix.",
+          "Where finishes are removed, discuss reinstatement and any inspection or testing before they conceal the work.",
       },
     ],
     propertyTypesIntro:
@@ -262,7 +262,7 @@ export const waterproofingProblems: ProblemDetail[] = [
       {
         question: "Can I just reseal the grout to stop a bathroom leak?",
         answer:
-          "If the leak is through the grout, resealing can help. If the membrane has failed, it will only slow the problem, and the membrane usually needs to be renewed.",
+          "Grout is not a complete waterproofing system. A leak can have several sources; have it assessed before deciding whether grout, plumbing or waterproofing work is needed.",
       },
       {
         question: "I live in a condo — what if the leak is from the bathroom of the unit above?",
