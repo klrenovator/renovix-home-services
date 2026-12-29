@@ -20,10 +20,10 @@ export const weldingProblems: ProblemDetail[] = [
       "Rusted gates, grilles and railings in Kuala Lumpur & Selangor. Learn what causes rust in a tropical climate, which rust can be treated, when a section must be replaced, and when to call a welder.",
     h1: "Rusted Gate & Grille",
     subtitle:
-      "Rust on a mild-steel gate is normal in the Malaysian climate — what matters is whether it is surface rust or rust that has eaten through the section.",
+      "Rust, flaking metal or a sagging gate needs assessment. Keep people clear of a gate that appears unstable; do not force it or test its strength.",
     whatItMeans: [
-      "Rust is what happens when the protective coating on mild steel is breached and the bare metal is exposed to moisture and air. In Malaysia the combination of daily humidity, heavy afternoon rain and long hours of direct sun works through paint faster than in a temperate climate, so a gate that was coated five or six years ago will usually show its first rust spots at the welds, the bottom rails and anywhere water sits.",
-      "The distinction that decides the cost is depth. Surface rust is cosmetic: the steel underneath is still sound, and the fix is mechanical removal, treatment and recoating. Structural rust has thinned or perforated the metal, most often at the bottom of uprights where water collects, and no amount of paint will restore that strength — the affected section has to be cut out and a new piece welded in.",
+      "Coating damage and exposure to moisture can contribute to corrosion. Joints, lower rails and areas where water collects are worth mentioning when arranging an assessment. Visible rust alone does not establish the condition of metal underneath.",
+      "The extent of corrosion, supporting posts, joints, gate weight and access all affect the scope. Paint cannot restore metal lost to corrosion. A professional should assess whether treatment, repair or replacement is appropriate; confirm the proposed work and charges in writing.",
     ],
     commonCauses: [
       "The original paint or primer breaking down after years of sun and rain.",
@@ -36,8 +36,8 @@ export const weldingProblems: ProblemDetail[] = [
     warningSigns: [
       "Brown staining running down from a weld or joint.",
       "Paint bubbling or flaking, which usually means rust is already active underneath.",
-      "Flaking layers of metal, or a section that sounds dull and soft when tapped.",
-      "A hole, or metal that gives when pressed at the base of an upright.",
+      "Flaking metal or a visibly damaged section.",
+      "A visible hole or damage at the base of an upright.",
       "A gate that has started to sag or drag, which can mean a corroded hinge post.",
     ],
     solutions: [
@@ -59,11 +59,11 @@ export const weldingProblems: ProblemDetail[] = [
       {
         title: "Recoat and seal water traps",
         description:
-          "Open hollow ends are capped or sealed so water cannot sit inside, which is what causes the same spot to rust through again.",
+          "Discuss suitable detailing and coating with the professional; trapped moisture is one possible contributor to corrosion.",
       },
     ],
     whenToCall: [
-      "You can see a hole, or the metal flexes when you press it.",
+      "You can see a hole or metal that appears damaged; do not press or test it.",
       "The gate has begun to sag, drag on the ground or bind at the latch.",
       "Rust keeps returning to the same spot after repainting.",
       "A railing or balustrade feels loose — that is a safety issue, not a cosmetic one.",
@@ -73,12 +73,12 @@ export const weldingProblems: ProblemDetail[] = [
       "Rust treatment and section replacement are handled by our welding and metal works team. Where a full repaint of the gate is wanted afterwards, we coordinate with the painting team.",
     processTitle: "How We Repair a Rusted Gate or Grille",
     processIntro:
-      "The aim is to deal with the cause rather than cover the symptom, so the same spot does not rust through again next year.",
+      "The approach depends on the condition of the gate, its supports and the assessment. Discuss preparation, repair, coating and maintenance before agreeing the scope.",
     processSteps: [
       {
         title: "Inspect and sound the metal",
         description:
-          "We check each rusted area for depth, tapping and pressing to find where the steel has thinned.",
+          "A professional assesses the visible corrosion and the condition of the gate and supports using suitable methods.",
       },
       {
         title: "Remove rust back to clean steel",
@@ -126,17 +126,17 @@ export const weldingProblems: ProblemDetail[] = [
       {
         question: "Can a rusted gate be repaired, or does it have to be replaced?",
         answer:
-          "It depends entirely on depth. Surface rust on sound steel is treated and recoated, and the gate keeps its full life. Where the metal has thinned or holed through — usually at the base of the uprights — that section is cut out and a new piece welded in. A complete replacement is only necessary when most of the frame has gone, which is uncommon.",
+          "It depends on the condition of the gate, joints and supports, as well as access and the extent of corrosion. A professional can assess whether treatment, local repair or replacement is suitable; no remaining lifespan is guaranteed.",
       },
       {
         question: "Why does the rust keep coming back in the same place?",
         answer:
-          "Almost always because the rust was painted over instead of removed, or because water is sitting somewhere it cannot drain — inside an unsealed hollow section, or at a base plate that holds a puddle. Rust continues underneath the new paint. The fix is to grind back to clean steel and to seal or drain the water trap.",
+          "Possible reasons include inadequate surface preparation, damaged coating or trapped moisture. The source and suitable treatment should be assessed; the appropriate coating and drainage details depend on the gate and site.",
       },
       {
         question: "Is it cheaper to repaint the gate myself?",
         answer:
-          "Repainting is only worthwhile if the steel underneath is sound and you remove the rust properly first. If you paint over live rust you will be doing it again within a year. Where a section has already corroded through, painting achieves nothing structurally — it needs welding.",
+          "Costs depend on the condition and scope. Paint cannot restore metal lost to corrosion. Do not force or test an unstable gate; arrange an assessment before choosing a repair or coating.",
       },
       {
         question: "Does stainless steel avoid the problem entirely?",
