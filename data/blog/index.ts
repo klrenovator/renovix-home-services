@@ -28,6 +28,7 @@ import { houseRenovationCostPlanning } from "./content/house-renovation-cost-pla
 import { balconyLeakAssessmentBeforeRefinishing } from "./content/balcony-leak-assessment-before-refinishing";
 import { condoBathroomRenovationPlanning } from "./content/condo-bathroom-renovation-planning";
 import { occupiedOfficeMaintenancePlanning } from "./content/occupied-office-maintenance-planning";
+import { renovationHandoverChecklist } from "./content/renovation-handover-checklist";
 
 /**
  * Phase 20 Knowledge Hub registry.
@@ -57,6 +58,7 @@ export const articles: ArticleDefinition[] = [
   balconyLeakAssessmentBeforeRefinishing,
   condoBathroomRenovationPlanning,
   occupiedOfficeMaintenancePlanning,
+  renovationHandoverChecklist,
 ];
 
 /** Category labels per language — used by the hub filter chips and the cards. */
