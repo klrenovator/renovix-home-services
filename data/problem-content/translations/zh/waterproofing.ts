@@ -77,12 +77,12 @@ export const translations: ProblemTranslations = {
     name: "浴室渗漏",
     title: "Renovix Home Services | 吉隆坡与雪兰莪浴室渗漏维修",
     metaDescription:
-      "在吉隆坡与雪兰莪修复浴室渗漏，为潮湿区域重做防水。了解成因、警示迹象与解决方式。",
+      "了解吉隆坡与雪兰莪浴室附近的漏水迹象、可能来源及维修前需要讨论的事项。",
     h1: "浴室渗漏",
     subtitle:
-      "浴室渗漏总会找到路渗到楼下。Renovix 会找出源头、重做防水，止住损坏。",
+      "浴室附近潮湿可能有多种原因。选择维修前请安排评估；远离受损天花及电气设备附近的水。",
     whatItMeans: [
-      "浴室渗漏是指水从潮湿区域渗出，通常经由失效的防水层、开裂的填缝或隐蔽管路。",
+      "浴室附近的潮湿可能与管路、排水、防水或受损饰面有关。单凭可见迹象无法确定来源。",
       "最先出现的迹象，往往是在楼下房间的天花或墙面，而不是浴室本身。",
     ],
     commonCauses: [
@@ -101,7 +101,7 @@ export const translations: ProblemTranslations = {
     ],
     solutions: [
       { title: "定位渗漏", description: "判断是管路渗漏还是防水层失效。" },
-      { title: "重做湿区防水", description: "地面与湿区墙面重新施作防水层。" },
+      { title: "重做湿区防水", description: "若评估显示需要重做防水系统，请在施工范围中确认材料、基层处理和任何测试。" },
       { title: "修复瓷砖与填缝", description: "重铺瓷砖并更新填缝。" },
       { title: "修复管路源头", description: "若源头是水管，先修好再做面层。" },
     ],
@@ -113,12 +113,12 @@ export const translations: ProblemTranslations = {
     ],
     relatedServiceNote: "由防水团队负责，必要时配合瓷砖与水管工程。",
     processTitle: "我们如何修复浴室渗漏",
-    processIntro: "防水必须覆盖地面与湿区墙面，只做地面并不够。",
+    processIntro: "方法取决于来源及现场状况。评估后可讨论以下步骤。",
     processSteps: [
       { title: "定位渗漏", description: "检查管路、填缝与湿区状况。" },
-      { title: "修复源头", description: "先修好渗漏的管路或失效部位。" },
-      { title: "重做防水", description: "施作防水层并充分养护。" },
-      { title: "铺砖收口", description: "重铺瓷砖并做好接缝密封。" },
+      { title: "修复源头", description: "讨论已发现的来源和适当维修，包括需要时的管路工作。" },
+      { title: "重做防水", description: "如需要防水系统，施工前请约定材料、检查和任何测试。" },
+      { title: "铺砖收口", description: "如需拆除饰面，请讨论复原以及遮盖工作前的检查或测试。" },
     ],
     faqs: [
       { question: "做防水一定要敲掉全部瓷砖吗？", answer: "视源头而定。局部问题有时只需处理湿区；完整防水则需要打开瓷砖。" },

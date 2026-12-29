@@ -80,12 +80,12 @@ export const translations: ProblemTranslations = {
     name: "Bilik Air Bocor",
     title: "Renovix Home Services | Bilik Air Bocor di KL & Selangor",
     metaDescription:
-      "Bilik air bocor dibaiki di Kuala Lumpur & Selangor dengan kerja kalis air semula pada kawasan basah. Punca, tanda dan penyelesaian.",
+      "Tanda kebocoran bilik air di Kuala Lumpur & Selangor: fahami kemungkinan punca dan perkara yang perlu dibincangkan sebelum pembaikan.",
     h1: "Bilik Air Bocor",
     subtitle:
-      "Kebocoran bilik air akan mencari jalan ke bilik di bawah. Renovix mencari puncanya, membuat kalis air semula dan menghentikan kerosakan.",
+      "Kelembapan berhampiran bilik air mungkin mempunyai beberapa punca. Dapatkan penilaian sebelum memilih pembaikan; jauhi siling rosak dan air berhampiran peralatan elektrik.",
     whatItMeans: [
-      "Bilik air bocor bermaksud air meresap keluar dari kawasan basah, biasanya melalui lapisan kalis air yang gagal, grout yang retak atau paip tersembunyi.",
+      "Kelembapan berhampiran bilik air boleh berkaitan dengan paip, saliran, kalis air atau kemasan yang rosak. Tanda yang kelihatan sahaja tidak memastikan puncanya.",
       "Tanda pertama selalunya muncul di siling atau dinding bilik di bawah, bukan di dalam bilik air itu sendiri.",
     ],
     commonCauses: [
@@ -104,7 +104,7 @@ export const translations: ProblemTranslations = {
     ],
     solutions: [
       { title: "Kesan kebocoran", description: "Kami menentukan sama ada ia paip atau kalis air yang gagal." },
-      { title: "Kalis air semula kawasan basah", description: "Membran baharu dipasang pada lantai dan dinding basah." },
+      { title: "Kalis air semula kawasan basah", description: "Jika penilaian menunjukkan sistem kalis air perlu diperbaharui, sahkan bahan, persediaan dan sebarang ujian dalam skop." },
       { title: "Baiki jubin dan grout", description: "Jubin dipasang semula dan grout dibaharui." },
       { title: "Baiki punca paip", description: "Jika kebocoran datang daripada paip, ia dibaiki dahulu." },
     ],
@@ -117,12 +117,12 @@ export const translations: ProblemTranslations = {
     relatedServiceNote:
       "Kerja ini dikendalikan oleh pasukan kalis air kami bersama kerja jubin dan paip apabila perlu.",
     processTitle: "Cara Kami Membaiki Bilik Air Bocor",
-    processIntro: "Kalis air perlu menutup lantai dan dinding basah, bukan lantai sahaja.",
+    processIntro: "Kaedah bergantung pada punca dan keadaan tapak. Langkah berikut boleh dibincangkan selepas penilaian.",
     processSteps: [
       { title: "Kesan kebocoran", description: "Kami memeriksa paip, grout dan kawasan basah." },
-      { title: "Baiki punca", description: "Paip atau kawasan yang gagal dibaiki dahulu." },
-      { title: "Kalis air semula", description: "Membran disapu dan dibiarkan mengeras sepenuhnya." },
-      { title: "Pasang jubin dan kemas", description: "Jubin dipasang semula dan sambungan dikedap." },
+      { title: "Baiki punca", description: "Bincangkan punca yang dikenal pasti dan pembaikan yang sesuai, termasuk kerja paip jika perlu." },
+      { title: "Kalis air semula", description: "Jika sistem kalis air diperlukan, persetujui bahan, pemeriksaan dan sebarang ujian sebelum kerja bermula." },
+      { title: "Pasang jubin dan kemas", description: "Jika kemasan dibuka, bincangkan pemulihan serta pemeriksaan atau ujian sebelum kerja ditutup." },
     ],
     faqs: [
       { question: "Perlukah semua jubin dibuka untuk kerja kalis air?", answer: "Bergantung pada punca. Kadangkala hanya kawasan basah perlu dibuka, tetapi kalis air penuh memerlukan jubin dibuka." },
