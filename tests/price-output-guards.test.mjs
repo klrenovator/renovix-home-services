@@ -51,3 +51,17 @@ test('call-out waiver and bathroom package are quotation-specific in revised cop
   assert.doesNotMatch(article, /full-rebuild row covers the whole sequence|merangkumi keseluruhan urutan di atas|涵盖上述全部流程/);
   assert.match(article, /not an approved package or fixed sequence/);
 });
+
+test('AI business knowledge and llms summary do not publish historical review dates as current price review', () => {
+  const knowledge = read('lib/ai-knowledge.ts');
+  const llms = read('app/llms.txt/route.ts');
+  assert.doesNotMatch(knowledge, /PRICING_LAST_REVIEWED|pricingLastReviewed/);
+  assert.doesNotMatch(llms, /knowledge\.pricing\.lastReviewed/);
+});
+
+test('area price cards do not present a historical catalogue review date as current price verification', () => {
+  const source = read('components/area/AreaPricingSection.tsx');
+  assert.doesNotMatch(source, /rate\.lastReviewed/);
+  assert.match(source, /rate\.startingPrice/);
+  assert.match(source, /rate\.disclaimer/);
+});

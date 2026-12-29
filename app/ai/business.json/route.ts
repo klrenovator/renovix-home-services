@@ -11,8 +11,8 @@ import { getAiKnowledge } from "@/lib/ai-knowledge";
  * the visible pages render (`lib/ai-knowledge.ts`), so this feed can never
  * drift from the site.
  *
- * Prices are indicative *starting* prices with their unit, disclaimer and
- * review date attached — a consumer cannot honestly quote a number as a
+ * Prices are indicative *starting* prices with their unit and disclaimer
+ * attached — a consumer cannot honestly quote a number as a
  * final price. Nothing about reviews, ratings, coordinates, licences,
  * awards or outcomes is claimed, because the business has supplied none.
  *

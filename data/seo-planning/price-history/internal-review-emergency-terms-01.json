@@ -1,0 +1,8 @@
+{
+  "note": "Superseded source wording; owner confirmed emergency plumbing and electrical services, subject to case-by-case location and response time.",
+  "previous": {
+    "data/service-content/electrical.ts": "Fault assessment, working height and access affect the quotation. Do not assume emergency or after-hours availability.",
+    "data/service-content/translations/ms/electrical.ts": "Penilaian kerosakan, ketinggian dan akses mempengaruhi sebut harga. Jangan andaikan perkhidmatan kecemasan atau luar waktu tersedia.",
+    "data/service-content/translations/zh/electrical.ts": "故障评估、施工高度及可达性会影响报价。请勿假设提供紧急或非办公时间服务。"
+  }
+}

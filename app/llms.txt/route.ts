@@ -1,4 +1,5 @@
 import { siteConfig } from "@/data/site";
+import { getEmergencyServiceCopy } from "@/data/emergency-service";
 import { getAiKnowledge } from "@/lib/ai-knowledge";
 
 /**
@@ -27,11 +28,12 @@ export function GET() {
     ``,
     `Service area: Kuala Lumpur, Selangor and the wider Klang Valley, Malaysia. No other states are served.`,
     `Business hours: ${siteConfig.businessHours.display}.`,
+    `Emergency repairs: ${getEmergencyServiceCopy("en").availability} ${getEmergencyServiceCopy("en").fees} ${getEmergencyServiceCopy("en").electrical} ${getEmergencyServiceCopy("en").safety}`,
     `Contact: ${siteConfig.phone} (call and WhatsApp) · ${siteConfig.email}`,
     `Address: ${siteConfig.address.full}`,
     `Languages: English (canonical), Bahasa Melayu, Simplified Chinese.`,
     ``,
-    `## Services (indicative starting prices, ${knowledge.pricing.lastReviewed})`,
+    `## Services (indicative starting prices)`,
     ``,
     `All prices start from the stated amount. Final quotation is confirmed only after assessing the actual site condition.`,
     ``,

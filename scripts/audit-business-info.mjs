@@ -19,6 +19,7 @@ import { readFileSync, readdirSync, statSync } from "node:fs";
 import { join, relative } from "node:path";
 import { fileURLToPath } from "node:url";
 import { findForbiddenHoursClaims } from "../lib/qa/business-hours-claims.mjs";
+import { approvedEmergencyHoursSource } from "../lib/qa/owner-emergency-hours.mjs";
 
 const ROOT = join(fileURLToPath(new URL(".", import.meta.url)), "..");
 
@@ -221,7 +222,12 @@ for (const email of foundEmails) {
 /* ------------------------------------------------------------------ */
 for (const [file, text] of sourceText) {
   if (relative(ROOT, file) === SITE_FILE) continue; // site.ts comments only
-  for (const phrase of findForbiddenHoursClaims(text)) {
+  const scoped = approvedEmergencyHoursSource(relative(ROOT, file), text);
+  if (relative(ROOT, file) === "data/emergency-service.ts") {
+    if (scoped.approved) note("Owner-confirmed 24/7 emergency hours apply only to plumbing and electrical; location and response time are case-specific.");
+    else fail("Owner-confirmed emergency-hours scope could not be verified; the file was scanned without an exemption.");
+  }
+  for (const phrase of findForbiddenHoursClaims(scoped.source)) {
     fail(`Potential conflicting opening-hours claim "${phrase}" in ${relative(ROOT, file)}.`);
   }
 }

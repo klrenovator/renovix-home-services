@@ -102,7 +102,7 @@ export const translation: ServiceTranslation = {
     { question: "现有房间可以加装电源点吗？", answer: "可以。若负载合适，可以从邻近回路延伸；必要时也可以另拉新回路。我们会建议最整齐的走线方式。" },
     { question: "保险开关一直跳闸该怎么办？", answer: "不要使用受影响的回路，也不要反复复位断路器。不要触碰发烫、损坏或潮湿的设备。联系注册电气承包商检查；如有即时危险，请远离现场并联系紧急服务。" },
     { question: "热水器和冷气需要专用线路吗？", answer: "需要。两者负载都高，应有独立回路、正确线径的电缆、隔离开关与合适的保护装置。" },
-    { question: "暗线好还是明线好？", answer: "装修期间墙面本来就要打，暗线更美观。明线走线槽则施工更快、费用更低，日后维护与加装也更方便。" },
+    { question: "暗线好还是明线好？", answer: "线路选择取决于现场状况、通道、安装要求及所需饰面。请在评估后讨论方案、复原及费用。" },
   ],
 
   materialsIntro:
@@ -136,7 +136,7 @@ export const translation: ServiceTranslation = {
     {
       title: "线槽与穿线管",
       description:
-        "PVC 明装线槽与穿线管，用于明线或暗线 — 暗线因需开槽费用较高。",
+        "线槽及穿线管取决于评估后的线路、安装及适用要求。请在报价中确认产品、供应及费用。",
     },
   ],
   costFactorsIntro:
@@ -145,7 +145,7 @@ export const translation: ServiceTranslation = {
     {
       title: "暗线 vs 明线",
       description:
-        "明装线槽较便宜；暗线需要开槽与批灰修补，费用高出 30–50%。",
+        "明线和暗线的通道、准备及复原要求不同。请在报价中确认拟议方法及费用。",
     },
     {
       title: "点位数量",
@@ -170,7 +170,7 @@ export const translation: ServiceTranslation = {
     {
       title: "紧急与高度",
       description:
-        "故障评估、施工高度及可达性会影响报价。请勿假设提供紧急或非办公时间服务。",
+        "故障评估、施工高度及可达性会影响报价。请确认您所在地点能否安排紧急维修，以及视情况确定的响应时间。",
     },
   ],
   duration: {
@@ -209,7 +209,7 @@ export const translation: ServiceTranslation = {
     {
       question: "电力安装包含哪些内容？",
       answer:
-        "包含走线、插座与开关点位、灯具安装、风扇吊钩与平衡调整、配电箱更换（含 MCB/RCCB）以及测试。客户自备的灯具、风扇与电器本身不包含。大面积开槽、批灰与 TNB 申请另行报价。",
+        "范围取决于评估后的工作。请在书面报价中确认布线、配件、保护装置、测试、复原、任何申请、供应及费用。电气工作须由适当合格人员执行。",
     },
     {
       question: "全屋布线需要多久？",

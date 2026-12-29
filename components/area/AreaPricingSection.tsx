@@ -42,9 +42,6 @@ export function AreaPricingSection({ area, lang }: AreaPricingSectionProps) {
                   <span className="inline-flex rounded-full bg-brand/10 px-2.5 py-1 text-xs font-semibold text-brand">
                     {rate.serviceName}
                   </span>
-                  <span className="text-xs text-slate-400">
-                    {rate.lastReviewed}
-                  </span>
                 </div>
 
                 <h3 className="mt-3 text-base font-bold text-navy">
@@ -72,7 +69,7 @@ export function AreaPricingSection({ area, lang }: AreaPricingSectionProps) {
                     href={serviceHref}
                     className="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-brand transition-colors hover:text-brand-dark"
                   >
-                    {t.cta.viewService}
+                    {t.cta.viewService}: {rate.serviceName}
                     <IconArrowRight className="h-3.5 w-3.5" />
                   </Link>
                 ) : null}

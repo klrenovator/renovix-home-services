@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { EmergencyServiceSection } from "@/components/service/EmergencyServiceSection";
 import Link from "next/link";
 import { Button, WhatsAppButton } from "@/components/ui/Button";
 import { HeroBackdrop } from "@/components/ui/HeroBackdrop";
@@ -110,6 +111,8 @@ export function SubServicePage({ detail, lang }: SubServicePageProps) {
           <InlineSearch lang={lang} variant="banner" />
         </div>
       </div>
+
+      <EmergencyServiceSection service={serviceSlug} lang={lang} />
 
       {/* Real project photos for this exact sub-service (proof of work first) */}
       {subProjects.length > 0 && (

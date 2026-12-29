@@ -84,9 +84,9 @@ export function ProjectSubServicesSection({
               </div>
               <Link
                 href={entry.href}
-                className="inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap text-sm font-semibold text-brand transition-colors hover:text-navy focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                className="inline-flex min-w-0 items-center gap-1.5 text-sm font-semibold text-brand transition-colors hover:text-navy focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
               >
-                {t.cta.viewService}
+                {t.cta.viewService}: {entry.name}
                 <IconArrowRight className="h-4 w-4" aria-hidden="true" />
               </Link>
             </li>

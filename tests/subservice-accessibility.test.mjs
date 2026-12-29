@@ -11,3 +11,8 @@ test('supports localized labels and encoded names',()=>{
   assert.equal(a.count,1);assert.deepEqual(a.failures,[]);
   assert.throws(()=>checkSubserviceLinks('','ta'),/Unsupported/);
 });
+test('recognizes descriptive visible labels and still rejects empty or misleading accessible labels',()=>{
+  assert.deepEqual(checkSubserviceLinks('<a href="/">View details: Tile Repair</a>','en'),{count:1,failures:[]});
+  assert.equal(checkSubserviceLinks('<a href="/">View details: </a>','en').failures.length,1);
+  assert.equal(checkSubserviceLinks('<a aria-label="View details" href="/">View details: Tile Repair</a>','en').failures.length,1);
+});

@@ -1,0 +1,23 @@
+{
+  "note": "Superseded source expressions; unverified scope, material and comparative costs.",
+  "previous": {
+    "data/service-content/electrical.ts": [
+      "Electrical additions are priced per point — sockets, switches, lights and fans each carry their own starting rate — so a single extra socket is a small, transparent number rather than an open-ended labour bill. Whole-house rewiring and DB box work price the other way: per property and per board, where run lengths and routing dominate, and concealed chasing costs 30–50% more than exposed trunking for that reason. Anything touching the supply itself, such as a board upgrade with a TNB application, is scoped and priced separately from the wiring inside the home.",
+      "PVC casing, conduit for exposed vs concealed wiring — concealed costs more due to hacking.",
+      "Exposed casing cheaper; concealed needs wall hacking and patching, 30–50% more.",
+      "It includes cable laying, socket and switch points, light fitting installation, fan hook and balancing, DB box replacement with MCB/RCCB and testing. Light fittings, fans and appliances themselves are excluded if client-supplied. Major hacking, plaster and TNB application are quoted separately."
+    ],
+    "data/service-content/translations/ms/electrical.ts": [
+      "Casing PVC dan konduit untuk pendawaian luaran atau tersembunyi — tersembunyi lebih mahal kerana kerja hacking.",
+      "Casing luaran lebih murah; pendawaian tersembunyi perlu hacking dan tampalan dinding, 30–50% lebih mahal.",
+      "Pendawaian tersembunyi lebih kemas dan sesuai semasa renovasi kerana dinding memang akan dihack. Pendawaian permukaan menggunakan trunking lebih cepat, lebih murah dan lebih mudah diselenggara untuk kerja tambahan.",
+      "Ia termasuk pemasangan kabel, titik soket dan suis, pemasangan lampu, cangkuk kipas dan pengimbangan, penggantian kotak DB dengan MCB/RCCB serta ujian. Lampu, kipas dan peralatan itu sendiri tidak termasuk jika dibekalkan pelanggan. Hacking besar, plaster dan permohonan TNB disebut harga berasingan."
+    ],
+    "data/service-content/translations/zh/electrical.ts": [
+      "PVC 明装线槽与穿线管，用于明线或暗线 — 暗线因需开槽费用较高。",
+      "明装线槽较便宜；暗线需要开槽与批灰修补，费用高出 30–50%。",
+      "装修期间墙面本来就要打，暗线更美观。明线走线槽则施工更快、费用更低，日后维护与加装也更方便。",
+      "包含走线、插座与开关点位、灯具安装、风扇吊钩与平衡调整、配电箱更换（含 MCB/RCCB）以及测试。客户自备的灯具、风扇与电器本身不包含。大面积开槽、批灰与 TNB 申请另行报价。"
+    ]
+  }
+}

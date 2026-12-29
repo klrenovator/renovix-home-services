@@ -51,6 +51,8 @@
 import { readFileSync, readdirSync, existsSync } from "node:fs";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { hasUrgencyTerm } from "../lib/qa/authority-urgency.mjs";
+import { approvedEmergencyHoursSource } from "../lib/qa/owner-emergency-hours.mjs";
 
 const ROOT = join(fileURLToPath(new URL(".", import.meta.url)), "..");
 
@@ -97,7 +99,7 @@ const CONTENT_FILES = CONTENT_DIRS.flatMap(collectTsFiles).filter(
 
 const DICT_FILES = ["en", "ms", "zh"].map((lang) => join(ROOT, "i18n", `${lang}.ts`));
 const FAQ_FILE = join(ROOT, "data", "site-faqs.ts");
-const COPY_FILES = [...CONTENT_FILES, ...DICT_FILES, FAQ_FILE];
+const COPY_FILES = [...CONTENT_FILES, ...DICT_FILES, FAQ_FILE, join(ROOT, "data", "emergency-service.ts")];
 
 /* ------------------------------------------------------------------------ */
 /* 1. No fabricated-authority claims                                         */
@@ -127,8 +129,12 @@ const CLAIM_RULES = [
   { name: "absolute price promise", pattern: /no (hidden|extra) charges?/i },
 ];
 
+const claimsStart = failures.length;
 for (const file of COPY_FILES) {
-  const lines = readFileSync(file, "utf8").split("\n");
+  const raw = readFileSync(file, "utf8");
+  const scoped = approvedEmergencyHoursSource(short(file), raw);
+  if (short(file) === "data/emergency-service.ts" && !scoped.approved) fail("Owner-confirmed emergency-hours scope could not be verified.");
+  const lines = scoped.source.split("\n");
   lines.forEach((line, index) => {
     // Code comments and research notes are not published copy.
     if (/^\s*(\/\/|\*)/.test(line) || /researchNote/.test(line)) return;
@@ -140,7 +146,9 @@ for (const file of COPY_FILES) {
   });
 }
 
-note("No guarantee, 24/7, same-day, ranking or credential claims in published copy.");
+if (failures.length === claimsStart) {
+  note("The configured authority-claim patterns found no unallowed matches in scanned sources; this does not verify factual claims.");
+}
 
 /* ------------------------------------------------------------------------ */
 /* 2. Urgency language only where genuine                                    */
@@ -179,16 +187,16 @@ const EMERGENCY_ALLOWLIST = new Set([
   "components/area/AreaAnswerFirstSection.tsx",
 ]);
 
-const EMERGENCY_WORDS = /emergency|kecemasan|紧急|应急/i;
 // Fire-escape design context ("emergency exit route") is safety information,
 // not an urgency promise, and is allowed wherever it appears.
 const ESCAPE_CONTEXT = /exit|escape|egress|keluar kecemasan|逃生/i;
 
+const urgencyStart = failures.length;
 for (const file of [...COPY_FILES, ...collectTsxFiles(join(ROOT, "components"))]) {
   const rel = short(file);
   const lines = readFileSync(file, "utf8").split("\n");
   lines.forEach((line, index) => {
-    if (!EMERGENCY_WORDS.test(line) || ESCAPE_CONTEXT.test(line)) return;
+    if (!hasUrgencyTerm(line) || ESCAPE_CONTEXT.test(line)) return;
     if (/^\s*(\/\/|\*)/.test(line) || /researchNote/.test(line)) return;
     if (!EMERGENCY_ALLOWLIST.has(rel)) {
       fail(`${rel}:${index + 1} uses urgency language outside the audited triage contexts.`);
@@ -196,7 +204,9 @@ for (const file of [...COPY_FILES, ...collectTsxFiles(join(ROOT, "components"))]
   });
 }
 
-note("Urgency language appears only in safety-critical triage and fire-escape contexts.");
+if (failures.length === urgencyStart) {
+  note("The configured urgency patterns found no matches outside the existing allowlist; context and availability still require review.");
+}
 
 /* ------------------------------------------------------------------------ */
 /* 3. Every cross-reference resolves (orphan / broken-link audit)            */
@@ -856,7 +866,7 @@ if (reviewsUrl === null) {
   fail("data/site.ts no longer declares googleReviewsUrl — the reviews link cannot be armed");
 } else if (reviewsUrl === "") {
   note(
-    "Google reviews link: not armed (owner decision 2026-10-09 — the profile link is published on the footer social icon only; the reviews-block link stays off while the profile has no Google reviews)",
+    "Google reviews link: not armed (owner decision 2026-10-09); current profile review status and testimonial provenance are not independently verified",
   );
 } else if (
   !/^https:\/\/(www\.)?(google\.[a-z.]+\/maps|maps\.google\.[a-z.]+|g\.page|search\.google\.[a-z.]+|maps\.app\.goo\.gl|share\.google)\/?/i.test(
@@ -1186,4 +1196,4 @@ if (failures.length > 0) {
   process.exit(1);
 }
 
-console.log("\nPASS — no fabricated claims, no orphans, no duplicates, AI layer in sync.");
+console.log("\nPASS — configured automated checks passed; factual, contextual and live verification remain necessary.");
