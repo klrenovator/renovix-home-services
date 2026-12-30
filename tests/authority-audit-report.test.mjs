@@ -9,7 +9,7 @@ test('authority audit never reports a clean pattern scan when that scan has find
   const claimFinding = /makes a "[^"]+" claim:/.test(output);
   const urgencyFinding = /uses urgency language outside the audited triage contexts/.test(output);
   const claimsClean = output.includes('The configured authority-claim patterns found no unallowed matches');
-  const urgencyClean = output.includes('The configured urgency patterns found no matches outside the existing allowlist');
+  const urgencyClean = output.includes('No unreviewed urgency matches outside the legacy allowlist or exact assistant source-context review');
   assert.equal(claimsClean, !claimFinding);
   assert.equal(urgencyClean, !urgencyFinding);
   assert.doesNotMatch(output, /OK\s+No guarantee, 24\/7/);

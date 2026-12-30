@@ -22,6 +22,7 @@ import { getSubService, subServiceLanguages } from "@/data/sub-services";
 import { getAreaDetail, getAreaRegion } from "@/data/area-content";
 import { getProjectContent, getPublishedProjects } from "@/data/project-content";
 import { FloatingWhatsApp } from "@/components/whatsapp/FloatingWhatsApp";
+import { showHeroExcerpt } from "@/lib/qa/article-display.mjs";
 
 /**
  * A Knowledge Hub article.
@@ -192,9 +193,11 @@ export function ArticlePage({
             <h1 className="max-w-3xl text-4xl font-extrabold leading-[1.08] tracking-tight sm:text-5xl">
               {text.h1}
             </h1>
-            <p className="mt-6 max-w-2xl text-base leading-7 text-white/80">
-              {text.excerpt}
-            </p>
+            {showHeroExcerpt(text.excerpt, text.answer) ? (
+              <p className="mt-6 max-w-2xl text-base leading-7 text-white/80">
+                {text.excerpt}
+              </p>
+            ) : null}
             <p className="mt-6 text-xs text-white/60">
               {t.blogPage.writtenByLabel} {siteConfig.name} · {t.blogPage.publishedLabel}{" "}
               <time dateTime={article.published}>{article.published}</time>

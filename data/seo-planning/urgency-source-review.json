@@ -1,0 +1,846 @@
+{
+  "version": 1,
+  "review": "Assistant source-context triage; not independent expert approval, factual proof, or general permission for emergency claims. Any file change invalidates its entries.",
+  "allowedReasons": [
+    "safety-or-neutral-context",
+    "owner-scoped-emergency-plumbing",
+    "owner-scoped-emergency-terms"
+  ],
+  "files": {
+    "data/service-content/handyman.ts": {
+      "sha256": "1f3cf1569b18952abed2761c7e1a89a932d8f2e0f858d527426dd819d4b6f1bc",
+      "lines": [
+        {
+          "text": "answer: \"Ask about availability for your location and scope, including any necessary parts or specialist work. If the issue is urgent, explain this when enquiring; immediate danger requires appropriate emergency help rather than a routine quotation. Photos can help describe the work, but inspection may still be needed.\",",
+          "reason": "safety-or-neutral-context"
+        }
+      ]
+    },
+    "data/service-content/translations/ms/handyman.ts": {
+      "sha256": "3bb5c1e1814e7e446f808977c431344545bfcba24edd978e786d1a45646cde61",
+      "lines": [
+        {
+          "text": "{ question: \"Bagaimana merancang penyelenggaraan di pejabat yang sedang digunakan?\", answer: \"Bincangkan akses, kawasan kerja, keperluan pengurusan dan masa dengan pihak yang bertanggungjawab. Pastikan laluan keluar tidak terhalang dan jangan ubah sistem keselamatan kebakaran sebagai pembaikan tidak formal. Bahaya segera memerlukan bantuan kecemasan yang sesuai, bukan sebut harga biasa.\" },",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "\"Tanya tentang ketersediaan untuk lokasi dan skop anda, termasuk alat ganti atau kerja pakar yang diperlukan. Jika masalah mendesak, maklumkan semasa bertanya; bahaya segera memerlukan bantuan kecemasan yang sesuai, bukan sebut harga biasa. Gambar membantu menerangkan kerja tetapi pemeriksaan mungkin masih diperlukan.\",",
+          "reason": "safety-or-neutral-context"
+        }
+      ]
+    },
+    "data/service-content/translations/zh/handyman.ts": {
+      "sha256": "ad666e4bf43cc36ce47a89f8d22671457ae6925169a5bdbd83a00bd2df0a12a9",
+      "lines": [
+        {
+          "text": "{ question: \"如何安排仍在使用中的办公室维修？\", answer: \"与负责联系人讨论出入、工作区域、管理要求和时间安排。保持出口畅通，不要把消防系统改动当作一般小修。如有即时危险，应寻求适当的紧急援助，而不是等待一般报价。\" },",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "\"请询问您所在地点及所需工作的安排，包括所需配件或专业人员。如果问题紧急，请在询问时说明；如有即时危险，应寻求适当的紧急援助，而不是等待一般报价。照片有助于说明情况，但仍可能需要现场检查。\",",
+          "reason": "safety-or-neutral-context"
+        }
+      ]
+    },
+    "data/problem-content/painting.ts": {
+      "sha256": "bcc494b0e03d711ebec4937f68937c3946721002f4decfe26531ce431236a916",
+      "lines": [
+        {
+          "text": "\"Mould exposure can cause or worsen allergic and respiratory symptoms, particularly in sensitive people. For health concerns, speak to a healthcare professional; seek emergency care for severe symptoms.\",",
+          "reason": "safety-or-neutral-context"
+        }
+      ]
+    },
+    "data/problem-content/translations/ms/electrical.ts": {
+      "sha256": "a2c491bbf8d1bab2cabd908b8979f5c59071b13dc8abdac132e5aa1437b6f08e",
+      "lines": [
+        {
+          "text": "{ question: \"Apa yang patut saya buat sementara menunggu juruelektrik?\", answer: \"Elakkan menggunakan litar yang terlibat dan jangan set semula breaker berulang kali. Jangan sentuh peralatan yang panas, rosak atau basah. Hubungi kontraktor elektrik berdaftar untuk pemeriksaan; jika ada bahaya segera, jauhi kawasan itu dan hubungi perkhidmatan kecemasan.\" },",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "{ question: \"Kenapa soket saya berpercikan apabila plug dimasukkan?\", answer: \"Percikan atau bunyi berdetik boleh mempunyai beberapa punca. Jangan gunakan titik terjejas atau sentuh peralatan rosak, panas atau basah. Hubungi kontraktor elektrik berdaftar; jika ada bahaya segera, jauhi kawasan itu dan hubungi perkhidmatan kecemasan.\" },",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "{ question: \"Adakah soket yang panas berbahaya?\", answer: \"Kepanasan melampau boleh menyebabkan risiko kebakaran dan mempunyai beberapa punca. Jangan sentuh atau gunakan titik terjejas; segera hubungi kontraktor elektrik berdaftar. Jika ada bahaya segera, jauhi kawasan itu dan hubungi perkhidmatan kecemasan.\" },",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "{ question: \"Kenapa suis saya terasa panas?\", answer: \"Kepanasan melampau boleh mempunyai beberapa punca dan berbahaya. Jangan sentuh atau gunakan titik terjejas; hubungi kontraktor elektrik berdaftar. Jika ada bahaya segera, jauhi kawasan itu dan hubungi perkhidmatan kecemasan.\" },",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "{ question: \"Adakah lampu berkelip berbahaya?\", answer: \"Kelipan sahaja tidak menentukan risiko atau punca. Dapatkan penilaian; jika ada kepanasan, percikan atau bau hangus, jauhi kawasan itu. Jika ada bahaya segera, hubungi perkhidmatan kecemasan.\" },",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "{ question: \"Apa patut saya buat jika saya mengesyaki litar pintas?\", answer: \"Elakkan litar terjejas dan jangan reset breaker berulang kali. Jangan sentuh peralatan panas, rosak atau basah. Hubungi kontraktor elektrik berdaftar untuk penilaian; jika ada bahaya segera, jauhi kawasan itu dan hubungi perkhidmatan kecemasan.\" },",
+          "reason": "safety-or-neutral-context"
+        }
+      ]
+    },
+    "data/problem-content/translations/ms/painting.ts": {
+      "sha256": "d0de5317d79c2c4384ec990ddb9b6c9a2afd0e1a7fbe6276a86b9cd362d2df6e",
+      "lines": [
+        {
+          "text": "{ question: \"Adakah kulat berbahaya kepada kesihatan?\", answer: \"Pendedahan kepada kulat boleh menyebabkan atau memburukkan gejala alahan dan pernafasan, terutama bagi individu sensitif. Jika bimbang tentang kesihatan, hubungi profesional kesihatan; dapatkan rawatan kecemasan jika gejala teruk.\" },",
+          "reason": "safety-or-neutral-context"
+        }
+      ]
+    },
+    "data/problem-content/translations/ms/tiling.ts": {
+      "sha256": "ea2dd2501302627d8ddb7387c68487c8a66078aff301d8a2866742d21d294a9f",
+      "lines": [
+        {
+          "text": "{ question: \"Perlukah jubin balkoni yang retak dibaiki segera?\", answer: \"Pendedahan luar mungkin berkaitan, tetapi retak sahaja tidak membuktikan kebocoran atau tahap kecemasan. Jauhi kawasan tidak selamat dan aturkan penilaian sesuai.\" },",
+          "reason": "safety-or-neutral-context"
+        }
+      ]
+    },
+    "data/problem-content/translations/ms/waterproofing.ts": {
+      "sha256": "d4ff8bfbd15ebcd918ed8e58dffac4ac9166e123288861711051ce1fb803ffda",
+      "lines": [
+        {
+          "text": "\"Tompok boleh mempunyai beberapa punca dan mungkin perlu disiasat sebelum kerja kemasan. Jauhi siling melendut dan air berhampiran peralatan elektrik; dapatkan bantuan profesional, atau hubungi perkhidmatan kecemasan jika ada bahaya segera.\",",
+          "reason": "safety-or-neutral-context"
+        }
+      ]
+    },
+    "data/problem-content/translations/zh/electrical.ts": {
+      "sha256": "9002ee38a3de49f4a64aff2872f5576d200dfcdb2649311b331ed3a905c51f8d",
+      "lines": [
+        {
+          "text": "{ question: \"等电工来之前我该怎么做？\", answer: \"不要使用受影响的回路，也不要反复复位断路器。不要触碰发烫、损坏或潮湿的设备。联系注册电气承包商检查；如有即时危险，请远离现场并联系紧急服务。\" },",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "{ question: \"插插头时为什么会打火？\", answer: \"打火或噼啪声可能有多种原因。不要使用受影响点位，也不要触碰损坏、发烫或潮湿的设备。请联系注册电气承包商；如有即时危险，请远离现场并联系紧急服务。\" },",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "{ question: \"插座发烫危险吗？\", answer: \"过热可能带来火灾风险，且可能有多种原因。不要触碰或使用受影响点位；请及时联系注册电气承包商。如有即时危险，请远离现场并联系紧急服务。\" },",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "{ question: \"开关为什么会发烫？\", answer: \"过热可能有多种原因，也可能有危险。不要触碰或使用受影响点位；请联系注册电气承包商。如有即时危险，请远离现场并联系紧急服务。\" },",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "\"电气设备附近出现火花、过热或焦味；请远离并紧急求助。\",",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "{ question: \"灯光闪烁危险吗？\", answer: \"单凭闪烁无法确定风险或原因，请安排评估。如伴有过热、火花或焦味，应避开该区域；如有即时危险，请联系紧急服务。\" },",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "{ question: \"怀疑短路时该怎么做？\", answer: \"避免使用受影响回路，也不要反复复位断路器。不要触碰发烫、损坏或潮湿的设备。联系注册电气承包商评估；如有即时危险，请远离现场并联系紧急服务。\" },",
+          "reason": "safety-or-neutral-context"
+        }
+      ]
+    },
+    "data/problem-content/translations/zh/painting.ts": {
+      "sha256": "9445dd6d86c19e38c47693390134dfea1da0e6155d11ad87a6140ed5787ccc64",
+      "lines": [
+        {
+          "text": "{ question: \"霉菌对健康有害吗？\", answer: \"霉菌暴露可能引起或加重过敏和呼吸道症状，敏感人群尤其如此。如有健康顾虑，请咨询医疗专业人员；症状严重时请寻求紧急医疗救助。\" },",
+          "reason": "safety-or-neutral-context"
+        }
+      ]
+    },
+    "data/problem-content/translations/zh/tiling.ts": {
+      "sha256": "7c59a87dc27173fbbf257390792251794986d34aa6c0b681d312f02fd41c6ae0",
+      "lines": [
+        {
+          "text": "{ question: \"阳台瓷砖裂了要马上处理吗？\", answer: \"室外环境可能有关，但单凭裂纹不能证明渗漏或紧急程度。请远离不安全区域并安排适当评估。\" },",
+          "reason": "safety-or-neutral-context"
+        }
+      ]
+    },
+    "data/problem-content/translations/zh/waterproofing.ts": {
+      "sha256": "f51f666ace7ac4c8b7bd417870552bc107eadcdbd6c10c7c8dfd0035a7c7c0f4",
+      "lines": [
+        {
+          "text": "\"污渍可能有多种原因，翻新前可能需要调查。请远离下垂的天花板及电气设备附近的水，并寻求专业帮助；如有即时危险，请联系紧急服务。\",",
+          "reason": "safety-or-neutral-context"
+        }
+      ]
+    },
+    "data/problem-content/waterproofing.ts": {
+      "sha256": "a5f79e8e06181e74476390ebb9b2ad41b280921c75baeb42d1e60061d7954d67",
+      "lines": [
+        {
+          "text": "\"A stain may have several causes and can need investigation before refinishing. Keep clear of sagging ceilings and water near electrical equipment; seek professional help, or contact emergency services if there is immediate danger.\",",
+          "reason": "safety-or-neutral-context"
+        }
+      ]
+    },
+    "data/blog/content/bathroom-rebuild-cost-guide.ts": {
+      "sha256": "0909bc2e7fe38cff91efb5cb7ccff483e97b2e5d0de2e30c8e1b5acfe2baec2f",
+      "lines": [
+        {
+          "text": "text: \"A ceiling stain may have multiple causes. Keep away from damaged or sagging material and water near electrical fittings; arrange appropriate assessment and seek emergency help for immediate danger.\",",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "text: \"Kesan pada siling boleh mempunyai pelbagai punca. Jauhi bahan rosak atau melendut dan air berhampiran kelengkapan elektrik; aturkan penilaian sesuai dan dapatkan bantuan kecemasan jika ada bahaya segera.\",",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "text: \"天花水渍可能有多种原因。远离损坏或下垂材料及电气设备附近的水；安排适当评估，即时危险时寻求紧急帮助。\",",
+          "reason": "safety-or-neutral-context"
+        }
+      ]
+    },
+    "data/blog/content/ceiling-stain-vs-active-leak.ts": {
+      "sha256": "a776f20758bd699e0236fdce481afe629a7ebd2246e116070f6a8e893eb3127c",
+      "lines": [
+        {
+          "text": "\"A stain alone cannot confirm whether a leak is active or identify its source. Observe and photograph changes from a safe position, noting rain or water use. Keep away from sagging, bulging or shedding material and water near electrical fittings; arrange an appropriate professional assessment and contact emergency services if there is immediate danger.\",",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "rows: [[\"Changes after rain\",\"Roof, external wall or another route may be involved\",\"Arrange an assessment\"],[\"Changes with upstairs water use\",\"Plumbing, wet-area system or another source may be involved\",\"Discuss investigation and access\"],[\"Stain with no obvious pattern\",\"Concealed services or other sources may require investigation\",\"Arrange appropriate assessment\"],[\"Unchanged stain\",\"Appearance alone does not establish whether the source is resolved\",\"Discuss assessment before finishing\"],[\"Sagging, bulging or falling material\",\"Potential ceiling failure\",\"Keep people away and seek urgent help\"],[\"Water near electrical fittings\",\"Possible electrical hazard\",\"Keep away and seek qualified help; contact emergency services if there is immediate danger\"]],",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "text: \"A stain alone does not establish safety. Keep people away from sagging, bulging or shedding material and water near electrical fittings. Do not touch the ceiling or affected electrical equipment. Seek appropriate professional help; contact emergency services if there is immediate danger.\",",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "\"A stain alone cannot establish safety. Keep people away from sagging, bulging or falling material and water near electrical fittings. Do not touch affected equipment; contact emergency services if there is immediate danger and seek qualified help.\",",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "\"Kesan sahaja tidak dapat mengesahkan kebocoran aktif atau puncanya. Perhatikan dan ambil gambar perubahan dari tempat selamat, serta catat hujan atau penggunaan air. Jauhi bahan melendut, membonjol atau gugur dan air berhampiran kelengkapan elektrik; aturkan penilaian profesional yang sesuai dan hubungi perkhidmatan kecemasan jika ada bahaya segera.\",",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "rows: [[\"Berubah selepas hujan\",\"Bumbung, dinding luar atau laluan lain mungkin terlibat\",\"Aturkan penilaian\"],[\"Berubah ketika air digunakan di atas\",\"Paip, sistem kawasan basah atau punca lain mungkin terlibat\",\"Bincangkan siasatan dan akses\"],[\"Kesan tanpa corak jelas\",\"Saluran tersembunyi atau punca lain mungkin perlu disiasat\",\"Aturkan penilaian sesuai\"],[\"Kesan tidak berubah\",\"Rupa sahaja tidak membuktikan punca sudah selesai\",\"Bincangkan penilaian sebelum kemasan\"],[\"Bahan melendut, membonjol atau gugur\",\"Kemungkinan kegagalan siling\",\"Jauhkan orang dan dapatkan bantuan segera\"],[\"Air berhampiran kelengkapan elektrik\",\"Kemungkinan bahaya elektrik\",\"Jauhi dan dapatkan bantuan berkelayakan; hubungi kecemasan jika bahaya segera\"]],",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "text: \"Kesan sahaja tidak menentukan keselamatan. Jauhkan orang daripada bahan melendut, membonjol atau gugur dan air berhampiran kelengkapan elektrik. Jangan sentuh siling atau peralatan terjejas. Dapatkan bantuan profesional; hubungi perkhidmatan kecemasan jika ada bahaya segera.\",",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "\"Kesan sahaja tidak menentukan keselamatan. Jauhkan orang daripada bahan melendut, membonjol atau gugur dan air berhampiran kelengkapan elektrik. Jangan sentuh peralatan terjejas; hubungi perkhidmatan kecemasan jika ada bahaya segera dan dapatkan bantuan berkelayakan.\",",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "\"单凭水渍不能确定漏水是否持续或其来源。请在安全位置观察并拍照记录变化、降雨或用水时间。远离下垂、鼓起或掉落的材料及电气设备附近的水；安排适当专业评估，如有即时危险请联系紧急服务。\",",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "rows: [[\"雨后变化\",\"可能涉及屋顶、外墙或其他路径\",\"安排评估\"],[\"楼上用水时变化\",\"可能涉及水管、湿区系统或其他来源\",\"讨论调查及进入安排\"],[\"水渍没有明显规律\",\"可能需要调查暗藏管线或其他来源\",\"安排适当评估\"],[\"水渍没有变化\",\"单凭外观不能证明来源已解决\",\"饰面施工前讨论评估\"],[\"材料下垂、鼓起或掉落\",\"天花可能坠落\",\"让人远离并寻求紧急帮助\"],[\"水靠近电气设备\",\"可能存在电气危险\",\"远离并寻求合资格帮助；即时危险时联系紧急服务\"]],",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "text: \"单凭水渍不能确定是否安全。让人远离下垂、鼓起或掉落的材料及电气设备附近的水。不要触摸天花或受影响的电气设备。请寻求适当专业帮助；如有即时危险请联系紧急服务。\",",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "\"单凭水渍不能确定是否安全。让人远离下垂、鼓起或掉落的材料及电气设备附近的水。不要触摸受影响设备；如有即时危险请联系紧急服务并寻求合资格帮助。\",",
+          "reason": "safety-or-neutral-context"
+        }
+      ]
+    },
+    "data/blog/content/coordinate-apartment-water-leak.ts": {
+      "sha256": "d78570538e7910bdffef524aa98bfc8452bd0d5f6fd2db471ca55114f85bf498",
+      "lines": [
+        {
+          "text": "text: \"Keep people away from bulging or sagging ceilings, falling material and water near electrical fittings. Do not touch wet switches or equipment. For immediate danger, move to safety and contact building management or appropriate emergency services.\"",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "text: \"Jauhkan orang daripada siling membonjol atau melendut, bahan jatuh dan air berhampiran kelengkapan elektrik. Jangan sentuh suis atau peralatan basah. Jika bahaya segera, pergi ke tempat selamat dan hubungi pengurusan bangunan atau perkhidmatan kecemasan yang sesuai.\"",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "text: \"让人员远离鼓起或下垂的天花板、掉落材料及电气配件附近的水。不要触摸潮湿开关或设备。如有即时危险，应前往安全地点并联系管理处或适当紧急服务。\"",
+          "reason": "safety-or-neutral-context"
+        }
+      ]
+    },
+    "data/blog/content/coordinating-emergency-plumbing-visit.ts": {
+      "sha256": "f673d3cb6f132dc9d101c001522dfa7f09351d06ca27a5edfdc35f0f6cdebd55",
+      "lines": [
+        {
+          "text": "slug: \"coordinating-emergency-plumbing-visit\",",
+          "reason": "owner-scoped-emergency-plumbing"
+        },
+        {
+          "text": "title: \"Coordinating an Emergency Plumbing Visit | Renovix\",",
+          "reason": "owner-scoped-emergency-plumbing"
+        },
+        {
+          "text": "h1: \"Coordinating an Emergency Plumbing Visit\",",
+          "reason": "owner-scoped-emergency-plumbing"
+        },
+        {
+          "text": "question: \"What information should I share when requesting emergency plumbing help?\",",
+          "reason": "owner-scoped-emergency-plumbing"
+        },
+        {
+          "text": "\"Confirm the emergency inspection terms.\"",
+          "reason": "owner-scoped-emergency-plumbing"
+        },
+        {
+          "text": "text: \"If water is near electrical equipment, avoid contact and move away. Do not touch wet switches or electrical fittings, force a valve, dismantle pipework or enter an unsafe area. Seek appropriate emergency assistance when there is immediate danger.\"",
+          "reason": "owner-scoped-emergency-plumbing"
+        },
+        {
+          "text": "question: \"Is the emergency inspection free if no work proceeds?\",",
+          "reason": "owner-scoped-emergency-plumbing"
+        },
+        {
+          "text": "question: \"Does emergency availability guarantee a fixed arrival time?\",",
+          "reason": "owner-scoped-emergency-plumbing"
+        },
+        {
+          "text": "title: \"Menyelaras Lawatan Paip Kecemasan | Renovix\",",
+          "reason": "owner-scoped-emergency-plumbing"
+        },
+        {
+          "text": "h1: \"Menyelaras Lawatan Paip Kecemasan\",",
+          "reason": "owner-scoped-emergency-plumbing"
+        },
+        {
+          "text": "question: \"Maklumat apa perlu dikongsi apabila meminta bantuan paip kecemasan?\",",
+          "reason": "owner-scoped-emergency-plumbing"
+        },
+        {
+          "text": "\"Sahkan terma pemeriksaan kecemasan.\"",
+          "reason": "owner-scoped-emergency-plumbing"
+        },
+        {
+          "text": "text: \"Jika air dekat peralatan elektrik, elakkan sentuhan dan jauhi kawasan. Jangan sentuh suis atau kelengkapan elektrik basah, paksa injap, buka paip atau masuk kawasan tidak selamat. Dapatkan bantuan kecemasan sesuai apabila ada bahaya segera.\"",
+          "reason": "owner-scoped-emergency-plumbing"
+        },
+        {
+          "text": "question: \"Adakah pemeriksaan kecemasan percuma jika kerja tidak diteruskan?\",",
+          "reason": "owner-scoped-emergency-plumbing"
+        },
+        {
+          "text": "question: \"Adakah ketersediaan kecemasan menjamin masa ketibaan tetap?\",",
+          "reason": "owner-scoped-emergency-plumbing"
+        },
+        {
+          "text": "title: \"协调紧急水管上门 | Renovix\",",
+          "reason": "owner-scoped-emergency-plumbing"
+        },
+        {
+          "text": "h1: \"协调紧急水管上门\",",
+          "reason": "owner-scoped-emergency-plumbing"
+        },
+        {
+          "text": "question: \"请求紧急水管协助时应提供什么信息？\",",
+          "reason": "owner-scoped-emergency-plumbing"
+        },
+        {
+          "text": "\"确认紧急检查条款。\"",
+          "reason": "owner-scoped-emergency-plumbing"
+        },
+        {
+          "text": "text: \"如果水靠近电气设备，应避免接触并远离。不要触碰潮湿开关或电气配件、强行转动阀门、拆卸管道或进入不安全区域。存在即时危险时应寻求适当紧急帮助。\"",
+          "reason": "owner-scoped-emergency-plumbing"
+        },
+        {
+          "text": "text: \"在安全位置说明水是否扩散、哪些房间受影响，以及是否有人需要紧急通行。如果拍照不会带来危险，照片可帮助说明情况。\"",
+          "reason": "owner-scoped-emergency-plumbing"
+        },
+        {
+          "text": "question: \"不继续施工时紧急检查免费吗？\",",
+          "reason": "owner-scoped-emergency-plumbing"
+        }
+      ]
+    },
+    "data/blog/content/coordinating-repairs-with-tenants.ts": {
+      "sha256": "f3a4cef16bd53d0c8882705fcaabd2c7e4e5fe1b1d774967e21b341cb1e32f7a",
+      "lines": [
+        {
+          "text": "\"准确描述问题及紧急程度。\",",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "heading: \"了解问题和紧急程度\",",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "text: \"如果水或电气状况造成即时危险，应建议住户远离并寻求适当紧急帮助。不要要求租客打开电气设备或进行不安全维修。\"",
+          "reason": "safety-or-neutral-context"
+        }
+      ]
+    },
+    "data/blog/content/exterior-paint-peeling-assessment.ts": {
+      "sha256": "dfbb0aed6618c20fdb07476051ea1d31bb6e3543342a2bade05b47b14a7585c7",
+      "lines": [
+        {
+          "text": "text: \"不要爬上屋顶或不稳固的梯子检查。大范围位移、材料掉落或其他紧急危险应尽快由合适专业人员评估。\"",
+          "reason": "safety-or-neutral-context"
+        }
+      ]
+    },
+    "data/blog/content/gate-repair-or-replacement.ts": {
+      "sha256": "d67d80bc4a1e8060e2918cf99af1910bad5494722c4f70c8f1149607b7b046aa",
+      "lines": [
+        {
+          "text": "text: \"If there is immediate danger, move away and contact appropriate emergency help. Arrange a professional assessment rather than operating an automatic gate with a suspected fault.\"",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "text: \"Jika bahaya segera, jauhkan diri dan hubungi bantuan kecemasan yang sesuai. Aturkan penilaian profesional dan jangan kendalikan pagar automatik yang disyaki rosak.\"",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "text: \"如有即时危险，应远离并联系适当紧急服务。怀疑电动大门故障时，不要继续操作，应安排专业评估。\"",
+          "reason": "safety-or-neutral-context"
+        }
+      ]
+    },
+    "data/blog/content/living-through-home-renovation.ts": {
+      "sha256": "eb931ec6f75bb86850cd0b2c30b93e71f0f2048eafc7795d977dcab3722e755c",
+      "lines": [
+        {
+          "text": "text: \"Ask for advance notice of planned interruptions, the expected duration and who is authorised to restore services. Do not touch exposed wires, damaged fittings or unstable structures. If there is immediate danger, move to safety and contact appropriate emergency help.\"",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "text: \"Minta notis awal tentang gangguan yang dirancang, jangka masa dan siapa diberi kuasa memulihkan bekalan. Jangan sentuh wayar terdedah, kelengkapan rosak atau struktur tidak stabil. Jika ada bahaya segera, pergi ke tempat selamat dan hubungi bantuan kecemasan yang sesuai.\"",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "text: \"要求提前通知计划中的停水停电、预计时间及由谁负责恢复。不要触摸外露电线、损坏配件或不稳定结构。如有即时危险，应前往安全地点并联系适当紧急服务。\"",
+          "reason": "safety-or-neutral-context"
+        }
+      ]
+    },
+    "data/blog/content/metal-grille-maintenance-inspection.ts": {
+      "sha256": "054f99df59b4f7e01263eb5bb9e76e6b689b1e402e342c26887d0b49662fdcb1",
+      "lines": [
+        {
+          "text": "\"Bincangkan laluan kecemasan dan peraturan bangunan.\"",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "answer: \"Jangan anggap ia selamat atau dibenarkan. Pertimbangkan laluan kecemasan dan dapatkan nasihat keselamatan serta bangunan yang sesuai.\"",
+          "reason": "safety-or-neutral-context"
+        }
+      ]
+    },
+    "data/blog/content/occupied-office-maintenance-planning.ts": {
+      "sha256": "d5b622845b9af1d3c5bafb8cffe97d286f9e6b705b5c2f2efc6dbd375541b228",
+      "lines": [
+        {
+          "text": "answer: \"Record each issue, agree access with the responsible contact and clarify the proposed scope. Keep people away from immediate danger and obtain appropriate professional or emergency help when needed.\",",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "text: \"For immediate danger, keep people away where safe to do so and contact building management or emergency services as appropriate. Do not wait for a routine quotation. Leave electrical faults and suspected structural instability to suitably qualified professionals.\"",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "answer: \"Catat setiap masalah, persetujui akses dengan pihak bertanggungjawab dan jelaskan skop cadangan. Jauhkan orang daripada bahaya segera dan dapatkan bantuan profesional atau kecemasan yang sesuai apabila perlu.\",",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "text: \"Bagi bahaya segera, jauhkan orang jika selamat dan hubungi pengurusan atau perkhidmatan kecemasan yang sesuai. Jangan tunggu sebut harga biasa. Serahkan kerosakan elektrik dan ketidakstabilan struktur yang disyaki kepada profesional berkelayakan.\"",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "answer: \"逐项记录问题，与负责人约定出入并明确拟议范围。让人远离即时危险，并在需要时寻求适当专业或紧急帮助。\",",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "text: \"如有即时危险，在安全情况下让人远离，并适当联系楼宇管理方或紧急服务，不要等待一般报价。电气故障和疑似结构不稳定应交由具备适当资格的专业人员处理。\"",
+          "reason": "safety-or-neutral-context"
+        }
+      ]
+    },
+    "data/blog/content/office-partition-planning.ts": {
+      "sha256": "a8def2cd31128f311b6be4a74b23a8b407cb1994f2adb4359fab532920c54532",
+      "lines": [
+        {
+          "text": "text: \"Bincangkan kesan perubahan pada pergerakan, pintu keluar, cahaya semula jadi, kelengkapan sedia ada dan akses penyelenggaraan. Jangan halang laluan atau peralatan kecemasan; libatkan pihak bangunan dan keselamatan yang bertanggungjawab.\"",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "text: \"讨论改动对通行、出口、自然采光、现有设施及未来维修通道的影响。不要阻挡紧急通道或设备；应让负责的大楼及安全专业人员参与。\"",
+          "reason": "safety-or-neutral-context"
+        }
+      ]
+    },
+    "data/blog/content/old-house-wiring-warning-signs.ts": {
+      "sha256": "2f5ac54a972a5989d546964b27b49ef14e96304505ca434c7ad58d78be34ed78",
+      "lines": [
+        {
+          "text": "\"Electrical faults can arise with or without obvious warning. Repeated tripping on the same circuit, sockets or switch plates that feel warm, scorch marks or browning around a point, a burning smell, lights that dim when an appliance starts, and a fuse-type or heavily modified distribution board are all signs that the installation should be inspected by a competent electrician. The cause and extent of any repair or replacement require assessment; the warning signs alone do not establish the installation’s remaining life. A burning smell or visible scorching warrants prompt attention: avoid the affected area, do not touch damaged equipment and contact a registered electrical contractor. For immediate danger, move away and contact emergency services.\",",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "\"A burning smell, sparking or overheating requires prompt attention. Avoid the affected area and contact a registered electrical contractor; for immediate danger, move away and contact emergency services.\",",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "\"Avoid the affected area, do not touch damaged equipment, and contact a registered electrical contractor; for immediate danger, move away and contact emergency services\",",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "\"Do not attempt to diagnose the fault or repeatedly reset the breaker. Do not touch hot, damaged or wet equipment. Contact a registered electrical contractor; if there is immediate danger, move away and contact emergency services.\",",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "\"Kerosakan elektrik boleh berlaku dengan atau tanpa tanda amaran yang jelas. Kerap trip pada litar yang sama, soket atau penutup suis yang terasa panas, kesan hangus atau perang di sekeliling titik, bau terbakar, lampu malap apabila peralatan dihidupkan, serta papan agihan jenis fius atau yang banyak diubah suai — semuanya tanda pemasangan itu patut diperiksa oleh juruelektrik yang kompeten. Punca dan skop pembaikan atau penggantian memerlukan penilaian; tanda amaran sahaja tidak menentukan baki hayat pemasangan. Bau terbakar atau kesan hangus memerlukan perhatian segera: jauhi kawasan terjejas, jangan sentuh peralatan rosak dan hubungi kontraktor elektrik berdaftar. Jika ada bahaya segera, jauhi kawasan itu dan hubungi perkhidmatan kecemasan.\",",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "\"Bau terbakar, percikan api atau kepanasan melampau memerlukan perhatian segera. Jauhi kawasan terjejas dan hubungi kontraktor elektrik berdaftar; jika ada bahaya segera, jauhi kawasan itu dan hubungi perkhidmatan kecemasan.\",",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "\"Jauhi kawasan terjejas, jangan sentuh peralatan rosak, dan hubungi kontraktor elektrik berdaftar; jika ada bahaya segera, jauhi kawasan itu dan hubungi perkhidmatan kecemasan\",",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "\"Jangan cuba mendiagnosis kerosakan atau reset breaker berulang kali. Jangan sentuh peralatan panas, rosak atau basah. Hubungi kontraktor elektrik berdaftar; jika ada bahaya segera, jauhi kawasan itu dan hubungi perkhidmatan kecemasan.\",",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "\"电气故障可能有明显警示，也可能没有。同一回路反复跳闸、插座或开关面板发热、插座周围出现焦痕或变褐、闻到焦味、启动电器时灯光变暗，以及仍是保险丝式或被大量加装改动过的配电箱，都是应请有资格的电工检查的迹象。原因以及维修或更换的范围须经评估；单凭这些警示不能确定电气装置的剩余使用寿命。闻到焦味或看到焦痕应及时处理：避开受影响区域，不要触碰损坏设备，并联系注册电气承包商。如有即时危险，请远离现场并联系紧急服务。\",",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "\"焦味、打火花或过热需要及时处理。避开受影响区域并联系注册电气承包商；如有即时危险，请远离现场并联系紧急服务。\",",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "\"避开受影响区域，不要触碰损坏设备，并联系注册电气承包商；如有即时危险，请远离现场并联系紧急服务\",",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "\"不要自行诊断故障或反复复位断路器。不要触碰发烫、损坏或潮湿的设备。联系注册电气承包商；如有即时危险，请远离现场并联系紧急服务。\",",
+          "reason": "safety-or-neutral-context"
+        }
+      ]
+    },
+    "data/blog/content/planning-power-interruption-for-electrical-work.ts": {
+      "sha256": "4438e88c1c12aaa5cb625b5e044b8f876a11edaf3873ce378c786b2a9cf54e94",
+      "lines": [
+        {
+          "text": "text: \"Confirm the planned work, access, testing, any interruption and additional work procedure in the written quote. A planned interruption is different from an unexpected electrical emergency, which requires safe escalation.\"",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "text: \"Sahkan kerja, akses, ujian, gangguan dan prosedur kerja tambahan dalam sebut harga bertulis. Gangguan dirancang berbeza daripada kecemasan elektrik tidak dijangka yang memerlukan tindakan selamat.\"",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "text: \"告知电工依赖供电的医疗或其他重要设备、冷藏设备、安保系统、电梯或商业运营。与相关供应商或物业安排适当应急方案；不要假设承包商提供备用电源。\"",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "text: \"在书面报价中确认计划工作、进出、测试、可能的停电及额外工作流程。计划停电不同于突发电气紧急情况，后者需要安全升级处理。\"",
+          "reason": "safety-or-neutral-context"
+        }
+      ]
+    },
+    "data/blog/content/planning-renovation-waste-removal.ts": {
+      "sha256": "84621e6e15b8f73a7bd3be6fe685133186a96ae734f391f8f4f3217426039f4f",
+      "lines": [
+        {
+          "text": "text: \"Semak laluan akses, lif, parkir dan simpanan sementara dengan pengurusan bangunan jika berkaitan. Jangan halang laluan kecemasan atau kawasan bersama sementara menunggu kutipan.\"",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "text: \"适用时向物业管理核对进出路线、电梯、停车及临时存放。等待清运时不要堵塞紧急出口或公共通道。\"",
+          "reason": "safety-or-neutral-context"
+        }
+      ]
+    },
+    "data/blog/content/planning-socket-and-lighting-changes.ts": {
+      "sha256": "b50918c499dddaeed08dfc76a1b6a67be35eb7ddbf638072ecfd0542081c3a48",
+      "lines": [
+        {
+          "text": "text: \"If there are scorch marks, sparks or a burning smell, stay away from the affected area and contact a registered electrical contractor promptly. For immediate danger, move to safety and contact emergency services. Do not touch damaged equipment or repeatedly reset a tripping circuit.\"",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "text: \"Jika terdapat kesan hangus, percikan atau bau terbakar, jauhi kawasan terlibat dan segera hubungi kontraktor elektrik berdaftar. Jika bahaya segera, pergi ke tempat selamat dan hubungi perkhidmatan kecemasan. Jangan sentuh peralatan rosak atau berulang kali menghidupkan semula litar yang kerap terputus bekalan.\"",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "text: \"如有焦痕、火花或烧焦味，应远离受影响区域并及时联系注册电气承包商。如有即时危险，应前往安全地点并联系紧急服务。不要触摸损坏设备或反复重置跳闸电路。\"",
+          "reason": "safety-or-neutral-context"
+        }
+      ]
+    },
+    "data/blog/content/prepare-for-plumbing-visit.ts": {
+      "sha256": "28c4310fad1242d1b90288564d9689721595e5fe14f3c6c55065435706288123",
+      "lines": [
+        {
+          "text": "text: \"Keep people away from flooding, unstable materials and water near electrical fittings. Do not touch switches, appliances or wet electrical equipment. If there is immediate danger, move to safety and contact the appropriate emergency service or building management.\"",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "text: \"Jauhkan orang daripada banjir, bahan tidak stabil dan air berhampiran kelengkapan elektrik. Jangan sentuh suis, perkakas atau peralatan elektrik yang basah. Jika ada bahaya segera, pergi ke tempat selamat dan hubungi perkhidmatan kecemasan yang sesuai atau pengurusan bangunan.\"",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "text: \"让人员远离积水、不稳固的材料以及电气配件附近的水。不要触摸开关、电器或潮湿的电气设备。如有即时危险，应前往安全地点并联系适当的紧急服务或大楼管理处。\"",
+          "reason": "safety-or-neutral-context"
+        }
+      ]
+    },
+    "data/blog/content/prioritising-home-repairs.ts": {
+      "sha256": "4c0cd21fa17d5982ef804e78f50f6df8786080e80a31efff2cb8e92305535007",
+      "lines": [
+        {
+          "text": "answer: \"Address immediate danger first by moving to safety and contacting the appropriate emergency service. Record other issues, obtain suitable assessment and agree priorities and separate scopes with the responsible professionals.\",",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "text: \"If there is fire, sparking, a burning smell, a risk of collapse or another immediate danger, move away and contact the appropriate emergency service or building management. Do not enter floodwater or touch wet electrical fittings. The examples are not an exhaustive emergency assessment.\"",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "answer: \"Utamakan bahaya segera dengan pergi ke tempat selamat dan menghubungi perkhidmatan kecemasan sesuai. Catat masalah lain, dapatkan penilaian dan persetujui keutamaan serta skop berasingan dengan profesional bertanggungjawab.\",",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "text: \"Jika berlaku kebakaran, percikan, bau terbakar, risiko runtuhan atau bahaya segera lain, jauhkan diri dan hubungi perkhidmatan kecemasan sesuai atau pengurusan. Jangan masuk air banjir atau sentuh kelengkapan elektrik basah. Contoh ini bukan senarai lengkap penilaian kecemasan.\"",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "excerpt: \"先区分紧急危险和日常工作，再为适当专业人员准备清单。\",",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "answer: \"如有即时危险，应先前往安全地点并联系适当紧急服务。记录其他问题，取得适当评估，并与负责专业人员确认优先次序和各项范围。\",",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "text: \"如有火灾、火花、烧焦味、坍塌风险或其他即时危险，应远离并联系适当紧急服务或管理处。不要进入洪水或触摸潮湿电气配件。以上例子并非完整的紧急情况评估。\"",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "text: \"询问检查费用、优先次序、进出条件及紧急变化如何通知。合并日常工作有时较方便，但不要为了合并预约而延误危险情况。\"",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "answer: \"如果情况不安全或需要紧急评估，就不应等待。日常工作可另行讨论合并，并为每项工作安排适当合资格人员。\"",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "closing: \"有优先次序的清单有助于安排日常工作，同时将紧急安全决定分开处理。\"",
+          "reason": "safety-or-neutral-context"
+        }
+      ]
+    },
+    "data/blog/content/rainy-season-home-checklist.ts": {
+      "sha256": "a50669f9c5e2891c9169be33c6c2b2ef5c7a95225f01894371d5d5205713a59f",
+      "lines": [
+        {
+          "text": "text: \"Keep people away from standing water near electrical installations, damaged ceilings and unstable material. Do not touch wet switches, appliances or fallen wires, and do not enter floodwater to reach a switch. Contact the utility or building management as appropriate; for immediate danger move to safety and call emergency services.\"",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "answer: \"Do not touch wet switches or electrical equipment or enter water to reach them. Move away and obtain appropriate emergency or utility help.\"",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "text: \"Jauhkan orang daripada air bertakung berhampiran pepasangan elektrik, siling rosak dan bahan tidak stabil. Jangan sentuh suis basah, perkakas atau wayar jatuh dan jangan masuk ke air banjir untuk mencapai suis. Hubungi utiliti atau pengurusan bangunan mengikut keadaan; jika bahaya segera, pergi ke tempat selamat dan hubungi kecemasan.\"",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "answer: \"Jangan sentuh suis atau peralatan basah dan jangan masuk ke air untuk mencapainya. Jauhkan diri dan dapatkan bantuan kecemasan atau utiliti yang sesuai.\"",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "text: \"让人员远离电气设施附近的积水、受损天花板和不稳定材料。不要触摸潮湿开关、电器或掉落电线，也不要进入洪水去接触开关。视情况联系公用事业单位或管理处；如有即时危险，应前往安全地点并联系紧急服务。\"",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "answer: \"不要触摸潮湿开关或电气设备，也不要进入积水接触它们。应远离并寻求适当的紧急或公用事业协助。\"",
+          "reason": "safety-or-neutral-context"
+        }
+      ]
+    },
+    "data/blog/content/regrout-silicone-maintenance.ts": {
+      "sha256": "eab91726b0da5552804a354b75099c4e1cba9421938e7aabcdcfee7884326e4d",
+      "lines": [
+        {
+          "text": "\"如可从安全位置看见，请记录潮湿或污渍；远离下垂天花及电气设备附近的水。即时危险时寻求紧急帮助。\",",
+          "reason": "safety-or-neutral-context"
+        }
+      ]
+    },
+    "data/blog/content/renovation-handover-checklist.ts": {
+      "sha256": "9e211c7bd8523d3ecec65dd01fa032bab48e75375b3f802455c5b82fa4727e5d",
+      "lines": [
+        {
+          "text": "text: \"Do not open electrical equipment, test exposed wiring or attempt structural checks. Leave specialist inspection and testing to appropriately qualified personnel. If there is immediate danger, keep people away where safe and contact the appropriate emergency service or building management.\"",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "text: \"Jangan buka peralatan elektrik, uji wayar terdedah atau cuba memeriksa struktur sendiri. Serahkan pemeriksaan dan ujian khusus kepada pihak berkelayakan. Jika ada bahaya segera, jauhkan orang jika selamat dan hubungi perkhidmatan kecemasan atau pengurusan bangunan yang sesuai.\"",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "text: \"不要打开电气设备、测试裸露电线或自行检查结构。专项检查和测试应交由具备适当资格的人员。如有即时危险，在安全情况下让人远离，并联系适当的紧急服务或楼宇管理方。\"",
+          "reason": "safety-or-neutral-context"
+        }
+      ]
+    },
+    "data/blog/content/renovation-scope-change-checklist.ts": {
+      "sha256": "a026f29a86ad2f5bcb2efe001926e8d753e7bdd3cf7267d2f0eadda6ab32c85b",
+      "lines": [
+        {
+          "text": "{ type: \"paragraph\", text: \"If there is immediate danger, move to safety and contact the appropriate emergency service or building management. Do not delay urgent safety action to complete paperwork. Afterwards, record what happened and discuss further work and charges. This guide is general information, not legal advice; seek advice on disputes or contract rights.\" }",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "{ type: \"paragraph\", text: \"Jika ada bahaya segera, pergi ke tempat selamat dan hubungi perkhidmatan kecemasan yang sesuai atau pengurusan bangunan. Jangan tangguhkan tindakan keselamatan mendesak untuk melengkapkan dokumen. Selepas itu, rekodkan kejadian dan bincangkan kerja lanjut serta caj. Panduan ini ialah maklumat umum, bukan nasihat undang-undang; dapatkan nasihat tentang pertikaian atau hak kontrak.\" }",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "{ type: \"paragraph\", text: \"如有即时危险，应前往安全地点并联系适当的紧急服务或大楼管理处。不要为了填写文件而延误紧急安全措施。事后记录情况，并讨论进一步工作和费用。本文为一般资料，不构成法律意见；合同权利或争议应寻求适当意见。\" }",
+          "reason": "safety-or-neutral-context"
+        }
+      ]
+    },
+    "data/blog/content/rental-property-maintenance-checklist.ts": {
+      "sha256": "516e5857cf57142289624bfc64f295b8bb0c7f5640e4f74060d88ed0e6069a6b",
+      "lines": [
+        {
+          "text": "text: \"Treat an unsafe electrical fault, severe active leak, unstable ceiling or other immediate danger as a safety concern. Keep people away from the affected area and seek appropriate professional or emergency assistance when necessary. Contractor availability and response time depend on the circumstances.\"",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "text: \"Kerosakan elektrik yang tidak selamat, kebocoran aktif yang serius, siling tidak stabil atau bahaya segera lain memerlukan perhatian keselamatan. Jauhkan orang daripada kawasan terjejas dan dapatkan bantuan profesional atau kecemasan yang sesuai apabila perlu. Ketersediaan dan masa respons kontraktor bergantung pada keadaan.\"",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "text: \"不安全的电气故障、严重持续漏水、不稳定天花或其他即时危险应作为安全问题处理。让人远离受影响区域，并在需要时寻求适当专业或紧急帮助。承包商的可安排情况及响应时间取决于具体情况。\"",
+          "reason": "safety-or-neutral-context"
+        }
+      ]
+    },
+    "data/blog/content/toilet-cistern-leak-assessment.ts": {
+      "sha256": "4c6cb00d8ec128fa3607adc67e6055fdf22376830f6dc1a0a0e6014b25ce624c",
+      "lines": [
+        {
+          "text": "text: \"If water is spreading rapidly or may reach electrical equipment, move away and seek urgent appropriate help. The company’s emergency availability and response remain subject to the situation and location.\"",
+          "reason": "owner-scoped-emergency-plumbing"
+        },
+        {
+          "text": "text: \"Jika air merebak dengan cepat atau mungkin sampai ke peralatan elektrik, jauhi kawasan dan dapatkan bantuan segera yang sesuai. Ketersediaan kecemasan dan masa respons syarikat bergantung pada keadaan dan lokasi.\"",
+          "reason": "owner-scoped-emergency-plumbing"
+        },
+        {
+          "text": "text: \"如果水迅速扩散或可能接触电气设备，应远离并及时寻求适当帮助。公司的紧急服务可用性和响应时间仍取决于情况及地点。\"",
+          "reason": "owner-scoped-emergency-plumbing"
+        }
+      ]
+    },
+    "data/blog/content/water-heater-installation-planning.ts": {
+      "sha256": "0f0ca0ec4a0e1e1e28fb5a51e5d4f884e8a0b4a8241cc676c7c7cbced82a95a7",
+      "lines": [
+        {
+          "text": "text: \"If there is an electric shock, sparks or a burning smell, keep away from the appliance and water, do not touch wet electrical equipment, and seek urgent help from a registered electrical contractor. For immediate danger, move to safety and contact emergency services. After an electric shock, seek urgent medical assessment.\"",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "text: \"Jika berlaku renjatan, percikan atau bau terbakar, jauhi peralatan dan air, jangan sentuh peralatan elektrik basah dan segera dapatkan bantuan kontraktor elektrik berdaftar. Jika bahaya segera, pergi ke tempat selamat dan hubungi kecemasan. Selepas renjatan elektrik, dapatkan pemeriksaan perubatan segera.\"",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "text: \"如发生触电、火花或烧焦味，应远离设备和水，不要触摸潮湿电气设备，并及时联系注册电气承包商。如有即时危险，应前往安全地点并联系紧急服务。发生触电后应立即寻求医疗评估。\"",
+          "reason": "safety-or-neutral-context"
+        }
+      ]
+    },
+    "data/blog/content/waterproofing-assessment-quotation.ts": {
+      "sha256": "2f65ea4c0ce53466d7e3069dba7ea6981f2890b0ff502fc23291a07b4cfedc12",
+      "lines": [
+        {
+          "text": "text: \"If there is immediate danger from falling material, water or electricity, move to safety and contact appropriate emergency help. A quotation or warranty does not guarantee a permanent leak-free result.\"",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "text: \"Jika bahaya segera daripada bahan jatuh, air atau elektrik, pergi ke tempat selamat dan hubungi bantuan kecemasan sesuai. Sebut harga atau waranti tidak menjamin kebocoran tidak akan berulang.\"",
+          "reason": "safety-or-neutral-context"
+        },
+        {
+          "text": "text: \"如掉落材料、水或电造成即时危险，应前往安全地点并联系适当紧急服务。报价或保修不能保证以后永久不漏。\"",
+          "reason": "safety-or-neutral-context"
+        }
+      ]
+    },
+    "data/emergency-service.ts": {
+      "sha256": "8d2d3cd35a0ef99e0f2a54341d8bbf9e04b7b7236d7f0dbaa22a3cea130ff4a7",
+      "lines": [
+        {
+          "text": "electricalPersonnel: \"An appropriately qualified electrician is arranged for emergency electrical work; confirm availability for the job.\",",
+          "reason": "owner-scoped-emergency-terms"
+        },
+        {
+          "text": "title: \"Pembaikan kecemasan paip dan elektrik\",",
+          "reason": "owner-scoped-emergency-terms"
+        },
+        {
+          "text": "availability: `Pembaikan kecemasan paip dan elektrik tersedia ${emergencyService.availability}. Ketersediaan di Kuala Lumpur dan Selangor disahkan mengikut kes; masa respons bergantung pada lokasi dan keadaan.`,",
+          "reason": "owner-scoped-emergency-terms"
+        },
+        {
+          "text": "fees: `Pemeriksaan kecemasan ${fee} termasuk perjalanan. Jika anda meneruskan kerja, ${fee} itu termasuk dalam jumlah keseluruhan; jika tidak, ${fee} perlu dibayar. Caj lain bergantung pada kerja dan disahkan dalam sebut harga.`,",
+          "reason": "owner-scoped-emergency-terms"
+        },
+        {
+          "text": "electrical: \"Untuk kerja elektrik kecemasan, juruelektrik yang berkelayakan akan diatur; sahkan ketersediaan untuk kerja anda.\",",
+          "reason": "owner-scoped-emergency-terms"
+        },
+        {
+          "text": "safety: \"Jika ada bahaya segera, jauhi kawasan itu dan hubungi perkhidmatan kecemasan yang sesuai.\",",
+          "reason": "owner-scoped-emergency-terms"
+        },
+        {
+          "text": "title: \"紧急水管及电气维修\",",
+          "reason": "owner-scoped-emergency-terms"
+        },
+        {
+          "text": "availability: `紧急水管及电气维修 ${emergencyService.availability} 提供。吉隆坡及雪兰莪的服务按个案确认；响应时间取决于地点及情况。`,",
+          "reason": "owner-scoped-emergency-terms"
+        },
+        {
+          "text": "fees: `紧急检查费 ${fee} 包含交通费。如继续进行维修，该 ${fee} 包含在总费用内；如不继续，须支付 ${fee} 检查费。其他费用取决于工作，并在报价中确认。`,",
+          "reason": "owner-scoped-emergency-terms"
+        },
+        {
+          "text": "electrical: \"紧急电气工作将安排具备适当资格的电工；请确认具体工作的可安排情况。\",",
+          "reason": "owner-scoped-emergency-terms"
+        },
+        {
+          "text": "safety: \"如有即时危险，请远离现场并联系适当的公共紧急服务。\",",
+          "reason": "owner-scoped-emergency-terms"
+        },
+        {
+          "text": "title: \"Emergency plumbing and electrical repairs\",",
+          "reason": "owner-scoped-emergency-terms"
+        },
+        {
+          "text": "availability: `${emergencyService.availability} emergency plumbing and electrical repairs are available. Kuala Lumpur and Selangor availability is confirmed case by case; response time depends on location and circumstances.`,",
+          "reason": "owner-scoped-emergency-terms"
+        },
+        {
+          "text": "fees: `The ${fee} emergency inspection fee includes travel. If you proceed with the work, the ${fee} is included in the total; otherwise, ${fee} is payable for the inspection. Other charges depend on the job and are confirmed in the quotation.`,",
+          "reason": "owner-scoped-emergency-terms"
+        },
+        {
+          "text": "safety: \"If there is immediate danger, move away and contact the appropriate emergency services.\",",
+          "reason": "owner-scoped-emergency-terms"
+        }
+      ]
+    }
+  }
+}

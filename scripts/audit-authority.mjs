@@ -53,6 +53,8 @@ import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { hasUrgencyTerm } from "../lib/qa/authority-urgency.mjs";
 import { approvedEmergencyHoursSource } from "../lib/qa/owner-emergency-hours.mjs";
+import { stripGuaranteeDisclaimers } from "../lib/qa/guarantee-disclaimers.mjs";
+import { reviewedUrgencyLine, validateUrgencyReviewManifest } from "../lib/qa/reviewed-urgency.mjs";
 
 const ROOT = join(fileURLToPath(new URL(".", import.meta.url)), "..");
 
@@ -109,7 +111,6 @@ const CLAIM_RULES = [
   {
     name: "guaranteed outcome",
     pattern: /guaranteed/i,
-    allow: /do not guarantee|does not guarantee|never guarantee/i,
   },
   { name: "24/7 availability", pattern: /24\/7/ },
   { name: "24-hour availability", pattern: /24-hour/i },
@@ -139,7 +140,10 @@ for (const file of COPY_FILES) {
     // Code comments and research notes are not published copy.
     if (/^\s*(\/\/|\*)/.test(line) || /researchNote/.test(line)) return;
     for (const rule of CLAIM_RULES) {
-      if (rule.pattern.test(line) && !(rule.allow && rule.allow.test(line))) {
+      // Only strip narrowly specified negative phrases, then still scan the rest
+      // of the line so a positive claim alongside a disclaimer cannot hide.
+      const candidate = rule.name === "guaranteed outcome" ? stripGuaranteeDisclaimers(line) : line;
+      if (rule.pattern.test(candidate) && !(rule.allow && rule.allow.test(candidate))) {
         fail(`${short(file)}:${index + 1} makes a "${rule.name}" claim: ${line.trim().slice(0, 120)}`);
       }
     }
@@ -192,11 +196,17 @@ const EMERGENCY_ALLOWLIST = new Set([
 const ESCAPE_CONTEXT = /exit|escape|egress|keluar kecemasan|逃生/i;
 
 const urgencyStart = failures.length;
+const urgencyReview = JSON.parse(readFileSync(join(ROOT, "data/seo-planning/urgency-source-review.json"), "utf8"));
+if (!validateUrgencyReviewManifest(urgencyReview)) {
+  fail("data/seo-planning/urgency-source-review.json is malformed; exact-line urgency review cannot be applied.");
+}
 for (const file of [...COPY_FILES, ...collectTsxFiles(join(ROOT, "components"))]) {
   const rel = short(file);
-  const lines = readFileSync(file, "utf8").split("\n");
+  const source = readFileSync(file, "utf8");
+  const lines = source.split("\n");
   lines.forEach((line, index) => {
     if (!hasUrgencyTerm(line) || ESCAPE_CONTEXT.test(line)) return;
+    if (reviewedUrgencyLine(rel, source, line, urgencyReview)) return;
     if (/^\s*(\/\/|\*)/.test(line) || /researchNote/.test(line)) return;
     if (!EMERGENCY_ALLOWLIST.has(rel)) {
       fail(`${rel}:${index + 1} uses urgency language outside the audited triage contexts.`);
@@ -205,7 +215,7 @@ for (const file of [...COPY_FILES, ...collectTsxFiles(join(ROOT, "components"))]
 }
 
 if (failures.length === urgencyStart) {
-  note("The configured urgency patterns found no matches outside the existing allowlist; context and availability still require review.");
+  note("No unreviewed urgency matches outside the legacy allowlist or exact assistant source-context review; lexical checks are not factual, safety or professional verification.");
 }
 
 /* ------------------------------------------------------------------------ */
@@ -1084,8 +1094,8 @@ if (/^\s*host:\s*\S/im.test(robotsSource)) {
 }
 
 const sitemapLibSource = readFileSync(join(ROOT, "lib/sitemap.ts"), "utf8");
-if (/return `\$\{siteConfig\.url\}\/sitemap\.xml`;/.test(sitemapLibSource)) {
-  note("the submitted sitemap URL is built from the single business source (data/site.ts).");
+if (/return `\$\{siteConfig\.url\}\/sitemap-index\.xml`;/.test(sitemapLibSource)) {
+  note("the submitted sitemap index URL is built from the single business source (data/site.ts).");
 } else {
   fail("lib/sitemap.ts no longer builds mainSitemapUrl() from siteConfig.url");
 }
@@ -1112,7 +1122,7 @@ if (searchConsoleGuide === null) {
     ["troubleshooting", /Troubleshooting/],
     ["the record conflict (plan PENDING vs the 2026-09-06 note)", /Where the record stands/],
     ["the draft/production sitemap facts (lastmod, hreflang)", /hreflang/],
-    ["the no-second-property rule", /do not create a second property|Do not create a second property/i],
+    ["the no-second-property rule", /do not create a (?:second|duplicate) property/i],
   ]) {
     if (pattern.test(searchConsoleGuide)) {
       note(`SEARCH_CONSOLE_SETUP.md covers ${topic}.`);

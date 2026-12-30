@@ -183,7 +183,7 @@ export const translations: ProblemTranslations = {
     faqs: [
       { question: "Berapa tinggi rod langsir patut dipasang?", answer: "Ia bergantung pada ketinggian siling dan rupa yang anda mahu. Kami akan mencadangkan kedudukan yang sesuai semasa memasang." },
       { question: "Kenapa braket langsir tertanggal?", answer: "Selalunya kerana pengikat tidak sesuai dengan jenis dinding, atau beban langsir melebihi sokongan yang ada." },
-      { question: "Boleh langsir dipasang pada dinding papan gipsum?", answer: "Boleh, tetapi ia memerlukan pengikat khas atau sokongan tambahan di sebalik papan." },
+      { question: "Boleh langsir dipasang pada dinding papan gipsum?", answer: "Bergantung pada keadaan dinding, utiliti tersembunyi, sistem pemasangan dan beban langsir. Dapatkan penilaian; sokongan tambahan atau lokasi lain mungkin diperlukan dan pemasangan tidak semestinya sesuai." },
       { question: "Perlukah rod tambahan untuk langsir panjang?", answer: "Rod yang panjang memerlukan sokongan tengah supaya ia tidak kendur." },
     ],
   },
@@ -237,7 +237,7 @@ export const translations: ProblemTranslations = {
       { title: "Kemas kabel", description: "Kabel disusun dan kawasan kerja dibersihkan." },
     ],
     faqs: [
-      { question: "Bolehkah TV dipasang pada dinding papan gipsum?", answer: "Boleh, tetapi ia memerlukan pengikat khas atau sokongan di sebalik papan, bergantung pada berat TV." },
+      { question: "Bolehkah TV dipasang pada dinding papan gipsum?", answer: "Bergantung pada keadaan dinding, utiliti tersembunyi, braket dan beban TV. Dapatkan penilaian; sokongan tambahan atau lokasi lain mungkin diperlukan dan pemasangan tidak semestinya sesuai." },
       { question: "Berapa tinggi TV patut dipasang?", answer: "Biasanya pada aras mata semasa duduk. Kami akan mencadangkan ketinggian yang sesuai untuk ruang anda." },
       { question: "Bolehkah kabel disorok dalam dinding?", answer: "Dalam sesetengah keadaan boleh, tetapi ia bergantung pada jenis dinding dan lokasi soket." },
       { question: "Perlukah soket baharu berhampiran TV?", answer: "Jika tiada soket berdekatan, pasukan elektrik kami boleh memasang satu supaya kabel tidak berjuntai." },
@@ -294,7 +294,7 @@ export const translations: ProblemTranslations = {
     ],
     faqs: [
       { question: "Berapa berat yang boleh ditanggung rak dinding?", answer: "Ia bergantung pada jenis dinding, pengikat dan jarak braket. Kami akan menasihatkan had yang munasabah." },
-      { question: "Boleh rak dipasang pada dinding papan gipsum?", answer: "Boleh, dengan pengikat khas. Untuk beban berat, sokongan tambahan di sebalik papan diperlukan." },
+      { question: "Boleh rak dipasang pada dinding papan gipsum?", answer: "Bergantung pada keadaan dinding, utiliti tersembunyi, reka bentuk rak dan beban. Dapatkan penilaian; sokongan tambahan atau lokasi lain mungkin diperlukan dan pemasangan tidak semestinya sesuai." },
       { question: "Kenapa rak saya melentur?", answer: "Biasanya kerana jarak antara braket terlalu jauh untuk panjang dan beban rak itu." },
       { question: "Boleh rak dipasang tanpa braket kelihatan?", answer: "Rak jenis tersembunyi boleh dipasang, tetapi ia memerlukan pengikat yang lebih kukuh di dalam dinding." },
     ],
