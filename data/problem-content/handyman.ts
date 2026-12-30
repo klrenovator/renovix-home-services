@@ -366,7 +366,7 @@ export const handymanProblems: ProblemDetail[] = [
       {
         question: "Can you install curtains onto a hollow plasterboard wall?",
         answer:
-          "Yes, but it needs the right fixing to hold the weight. We choose fixings suited to the wall type so the rod does not pull out.",
+          "It depends on the wall, concealed services, mounting system and curtain load. Arrange an assessment; additional support or a different location may be needed, and installation is not always suitable.",
       },
       {
         question: "What height should a curtain rod be installed at?",
@@ -490,7 +490,7 @@ export const handymanProblems: ProblemDetail[] = [
       {
         question: "Which wall is safe to mount a TV on?",
         answer:
-          "A solid wall such as brick, block or a stud-framed wall with a suitable fixing. We assess the wall and use the right hardware so the bracket holds.",
+          "Suitability depends on the wall condition, support, bracket, TV load and concealed services. Arrange a site assessment; an alternative location or additional support may be needed.",
       },
       {
         question: "What height should a TV be mounted?",
@@ -500,7 +500,7 @@ export const handymanProblems: ProblemDetail[] = [
       {
         question: "How do I hide the TV cables?",
         answer:
-          "We can run cables inside the wall with a neat cover, or channel them and coordinate a socket. For a clean finish, we plan the power and cable routing before mounting.",
+          "Discuss cable routing after the wall and concealed services are assessed. Any electrical work must be handled by appropriately qualified personnel, subject to site suitability and the agreed scope.",
       },
       {
         question: "Is TV mounting safe for a rental apartment?",
@@ -609,7 +609,7 @@ export const handymanProblems: ProblemDetail[] = [
       {
         question: "Can shelves be installed on a plasterboard wall?",
         answer:
-          "Yes, but they need the correct fixings or support to hold the weight. We choose the hardware so the shelf is secure.",
+          "It depends on the wall, concealed services, shelf design and intended load. Arrange an assessment; additional support or a different location may be needed, and installation is not always suitable.",
       },
       {
         question: "Why is my shelf not level?",

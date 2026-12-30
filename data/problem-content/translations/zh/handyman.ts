@@ -178,7 +178,7 @@ export const translations: ProblemTranslations = {
     faqs: [
       { question: "窗帘杆该装多高？", answer: "取决于层高与您想要的效果，我们会在现场给出建议。" },
       { question: "支架为什么会脱落？", answer: "多半是固定件与墙体不匹配，或窗帘重量超出支撑能力。" },
-      { question: "石膏板墙可以装窗帘吗？", answer: "可以，但需要专用固定件，或在板后加装支撑。" },
+      { question: "石膏板墙可以装窗帘吗？", answer: "取决于墙体状况、隐藏管线、安装系统及窗帘负荷。应先评估；可能需要额外支撑或另选位置，并非所有情况都适合安装。" },
       { question: "长窗帘需要额外支撑吗？", answer: "需要。杆子较长时，中间应加支撑以免下垂。" },
     ],
   },
@@ -231,7 +231,7 @@ export const translations: ProblemTranslations = {
       { title: "整理线材", description: "理顺线材并清理现场。" },
     ],
     faqs: [
-      { question: "石膏板墙能挂电视吗？", answer: "可以，但要用专用固定件或在板后加支撑，具体看电视重量。" },
+      { question: "石膏板墙能挂电视吗？", answer: "取决于墙体状况、隐藏管线、支架及电视负荷。应先评估；可能需要额外支撑或另选位置，并非所有情况都适合安装。" },
       { question: "电视该挂多高？", answer: "一般以就座时的视线高度为准，我们会按您的空间给出建议。" },
       { question: "线材可以藏进墙里吗？", answer: "部分情况可以，取决于墙体类型与插座位置。" },
       { question: "电视旁需要新增插座吗？", answer: "若附近没有插座，我们的电气团队可以加装，避免线材外露。" },
@@ -287,7 +287,7 @@ export const translations: ProblemTranslations = {
     ],
     faqs: [
       { question: "挂墙架能承受多重？", answer: "取决于墙体、固定件与支架间距，我们会给出合理的建议上限。" },
-      { question: "石膏板墙可以装架子吗？", answer: "可以，需使用专用固定件；承重较大时要在板后加支撑。" },
+      { question: "石膏板墙可以装架子吗？", answer: "取决于墙体状况、隐藏管线、层架设计及负荷。应先评估；可能需要额外支撑或另选位置，并非所有情况都适合安装。" },
       { question: "架子为什么会下弯？", answer: "多半是支架间距相对于长度与荷载来说太宽了。" },
       { question: "可以做隐藏支架的层板吗？", answer: "可以，但墙内需要更结实的固定方式。" },
     ],

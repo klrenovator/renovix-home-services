@@ -29,6 +29,75 @@ import { balconyLeakAssessmentBeforeRefinishing } from "./content/balcony-leak-a
 import { condoBathroomRenovationPlanning } from "./content/condo-bathroom-renovation-planning";
 import { occupiedOfficeMaintenancePlanning } from "./content/occupied-office-maintenance-planning";
 import { renovationHandoverChecklist } from "./content/renovation-handover-checklist";
+import { prepareOccupiedHomeForPainting } from "./content/prepare-occupied-home-for-painting";
+import { prepareForPlumbingVisit } from "./content/prepare-for-plumbing-visit";
+import { tileLayoutPlanning } from "./content/tile-layout-planning";
+import { renovationScopeChangeChecklist } from "./content/renovation-scope-change-checklist";
+import { planningSocketAndLightingChanges } from "./content/planning-socket-and-lighting-changes";
+import { rainySeasonHomeChecklist } from "./content/rainy-season-home-checklist";
+import { livingThroughHomeRenovation } from "./content/living-through-home-renovation";
+import { coordinateApartmentWaterLeak } from "./content/coordinate-apartment-water-leak";
+import { waterHeaterInstallationPlanning } from "./content/water-heater-installation-planning";
+import { flooringInstallationDayPlanning } from "./content/flooring-installation-day-planning";
+import { gateRepairOrReplacement } from "./content/gate-repair-or-replacement";
+import { officePartitionPlanning } from "./content/office-partition-planning";
+import { selectingBathroomFloorTiles } from "./content/selecting-bathroom-floor-tiles";
+import { ownerSuppliedRenovationMaterials } from "./content/owner-supplied-renovation-materials";
+import { waterproofingAssessmentQuotation } from "./content/waterproofing-assessment-quotation";
+import { doorRepairOrReplacement } from "./content/door-repair-or-replacement";
+import { interiorPaintFinishChoice } from "./content/interior-paint-finish-choice";
+import { planningAccessibleBathroomRenovation } from "./content/planning-accessible-bathroom-renovation";
+import { kitchenBacksplashPlanning } from "./content/kitchen-backsplash-planning";
+import { prioritisingHomeRepairs } from "./content/prioritising-home-repairs";
+import { choosingInteriorPaintColours } from "./content/choosing-interior-paint-colours";
+import { planningFloorSkirting } from "./content/planning-floor-skirting";
+import { planningCeilingAccessPanels } from "./content/planning-ceiling-access-panels";
+import { planningReplacementWaterTaps } from "./content/planning-replacement-water-taps";
+import { comparingRenovationQuotes } from "./content/comparing-renovation-quotes";
+import { flooringTransitionPlanning } from "./content/flooring-transition-planning";
+import { planningMetalGateRepainting } from "./content/planning-metal-gate-repainting";
+import { planningBathroomSinkReplacement } from "./content/planning-bathroom-sink-replacement";
+import { renovationDustContainmentPlanning } from "./content/renovation-dust-containment-planning";
+import { bathroomFloorDrainageAssessment } from "./content/bathroom-floor-drainage-assessment";
+import { exteriorPaintPeelingAssessment } from "./content/exterior-paint-peeling-assessment";
+import { planningKitchenSinkPlumbing } from "./content/planning-kitchen-sink-plumbing";
+import { planningCeilingFanReplacement } from "./content/planning-ceiling-fan-replacement";
+import { toiletCisternLeakAssessment } from "./content/toilet-cistern-leak-assessment";
+import { planningBathroomExhaustFan } from "./content/planning-bathroom-exhaust-fan";
+import { metalGrilleMaintenanceInspection } from "./content/metal-grille-maintenance-inspection";
+import { planningSoundPrivacyPartitions } from "./content/planning-sound-privacy-partitions";
+import { planningPaintTouchUp } from "./content/planning-paint-touch-up";
+import { planningRenovationPaymentMilestones } from "./content/planning-renovation-payment-milestones";
+import { planningWallMountedStorage } from "./content/planning-wall-mounted-storage";
+import { windowCondensationOrWaterLeak } from "./content/window-condensation-or-water-leak";
+import { waterproofingHandoverAndCare } from "./content/waterproofing-handover-and-care";
+import { choosingFlooringForHomesWithPets } from "./content/choosing-flooring-for-homes-with-pets";
+import { coordinatingEmergencyPlumbingVisit } from "./content/coordinating-emergency-plumbing-visit";
+import { planningRenovationWasteRemoval } from "./content/planning-renovation-waste-removal";
+import { planningBuildingWaterShutoff } from "./content/planning-building-water-shutoff";
+import { planningTiledStairFinishes } from "./content/planning-tiled-stair-finishes";
+import { planningPowerInterruptionForElectricalWork } from "./content/planning-power-interruption-for-electrical-work";
+import { matchingReplacementFloorTiles } from "./content/matching-replacement-floor-tiles";
+import { planningOutdoorPowerPoint } from "./content/planning-outdoor-power-point";
+import { planningPartitionRemoval } from "./content/planning-partition-removal";
+import { renovationPlanningForPetOwners } from "./content/renovation-planning-for-pet-owners";
+import { planningLightFixtureReplacement } from "./content/planning-light-fixture-replacement";
+import { choosingOutdoorFloorTiles } from "./content/choosing-outdoor-floor-tiles";
+import { coordinatingRepairsWithTenants } from "./content/coordinating-repairs-with-tenants";
+import { planningMaintenanceForVacantHome } from "./content/planning-maintenance-for-vacant-home";
+import { planningRenovationNoise } from "./content/planning-renovation-noise";
+import { planningShowerFittingReplacement } from "./content/planning-shower-fitting-replacement";
+import { balconyRailingConditionAssessment } from "./content/balcony-railing-condition-assessment";
+import { organisingRenovationRecords } from "./content/organising-renovation-records";
+import { planningOldTileRemoval } from "./content/planning-old-tile-removal";
+import { planningBathroomShowerScreen } from "./content/planning-bathroom-shower-screen";
+import { choosingPaintForHumidRooms } from "./content/choosing-paint-for-humid-rooms";
+import { restoringRoomsAfterWaterLeak } from "./content/restoring-rooms-after-water-leak";
+import { planningPreRenovationConditionSurvey } from "./content/planning-pre-renovation-condition-survey";
+import { planningCurtainAndBlindTracks } from "./content/planning-curtain-and-blind-tracks";
+import { planningKitchenWorktopReplacement } from "./content/planning-kitchen-worktop-replacement";
+import { planningFloorLevelDifferences } from "./content/planning-floor-level-differences";
+import { planningWindowLatchAndHandleRepair } from "./content/planning-window-latch-and-handle-repair";
 
 /**
  * Phase 20 Knowledge Hub registry.
@@ -59,6 +128,75 @@ export const articles: ArticleDefinition[] = [
   condoBathroomRenovationPlanning,
   occupiedOfficeMaintenancePlanning,
   renovationHandoverChecklist,
+  prepareOccupiedHomeForPainting,
+  prepareForPlumbingVisit,
+  tileLayoutPlanning,
+  renovationScopeChangeChecklist,
+  planningSocketAndLightingChanges,
+  rainySeasonHomeChecklist,
+  livingThroughHomeRenovation,
+  coordinateApartmentWaterLeak,
+  waterHeaterInstallationPlanning,
+  flooringInstallationDayPlanning,
+  gateRepairOrReplacement,
+  officePartitionPlanning,
+  selectingBathroomFloorTiles,
+  ownerSuppliedRenovationMaterials,
+  waterproofingAssessmentQuotation,
+  doorRepairOrReplacement,
+  interiorPaintFinishChoice,
+  planningAccessibleBathroomRenovation,
+  kitchenBacksplashPlanning,
+  prioritisingHomeRepairs,
+  choosingInteriorPaintColours,
+  planningFloorSkirting,
+  planningCeilingAccessPanels,
+  planningReplacementWaterTaps,
+  comparingRenovationQuotes,
+  flooringTransitionPlanning,
+  planningMetalGateRepainting,
+  planningBathroomSinkReplacement,
+  renovationDustContainmentPlanning,
+  bathroomFloorDrainageAssessment,
+  exteriorPaintPeelingAssessment,
+  planningKitchenSinkPlumbing,
+  planningCeilingFanReplacement,
+  toiletCisternLeakAssessment,
+  planningBathroomExhaustFan,
+  metalGrilleMaintenanceInspection,
+  planningSoundPrivacyPartitions,
+  planningPaintTouchUp,
+  planningRenovationPaymentMilestones,
+  planningWallMountedStorage,
+  windowCondensationOrWaterLeak,
+  waterproofingHandoverAndCare,
+  choosingFlooringForHomesWithPets,
+  coordinatingEmergencyPlumbingVisit,
+  planningRenovationWasteRemoval,
+  planningBuildingWaterShutoff,
+  planningTiledStairFinishes,
+  planningPowerInterruptionForElectricalWork,
+  matchingReplacementFloorTiles,
+  planningOutdoorPowerPoint,
+  planningPartitionRemoval,
+  renovationPlanningForPetOwners,
+  planningLightFixtureReplacement,
+  choosingOutdoorFloorTiles,
+  coordinatingRepairsWithTenants,
+  planningMaintenanceForVacantHome,
+  planningRenovationNoise,
+  planningShowerFittingReplacement,
+  balconyRailingConditionAssessment,
+  organisingRenovationRecords,
+  planningOldTileRemoval,
+  planningBathroomShowerScreen,
+  choosingPaintForHumidRooms,
+  restoringRoomsAfterWaterLeak,
+  planningPreRenovationConditionSurvey,
+  planningCurtainAndBlindTracks,
+  planningKitchenWorktopReplacement,
+  planningFloorLevelDifferences,
+  planningWindowLatchAndHandleRepair,
 ];
 
 /** Category labels per language — used by the hub filter chips and the cards. */
