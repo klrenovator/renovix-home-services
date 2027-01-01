@@ -188,6 +188,69 @@ live, because the provider script is deliberately injected after hydration
 provider code runs). Use DevTools → **Network** (filter `googletagmanager`) or
 `npm run verify:analytics:live` instead.
 
+### 2.2 Live record — 2027-01-01: the deployed build reports to a *different* ID
+
+The owner asked on **2027-01-01** whether GA4 is on the live site and supplied
+a Measurement ID to standardise on. Two read-only checks of production, both
+run at **16:25 UTC that day**, answer the first half and explain the second.
+(The two ID values live where they belong — the Vercel dashboard and
+`PROJECT_OWNER_PENDING.md`'s 2027-01-01 record. They are deliberately not
+printed here: the audit allows only documented placeholders in this guide, so
+that the repository can never pin the site to one property.)
+
+1. **The served headers of `/en/`** carry
+   `script-src … https://www.googletagmanager.com https://www.clarity.ms` and
+   `connect-src … https://www.google-analytics.com https://*.google-analytics.com
+   https://*.analytics.google.com https://*.google.com https://www.clarity.ms
+   https://*.clarity.ms`, with no `frame-src` and no
+   `googleadservices`/`doubleclick` origin. Read against
+   `analyticsCspSources()`: **GA4 direct-tag route configured, GTM not
+   configured, Google Ads not configured — and Microsoft Clarity is now
+   configured too**, which supersedes the 2026-10-06 note above.
+2. **A headless-Chrome (Lighthouse) load of the same page** records the actual
+   tag request:
+
+   ```
+   https://www.googletagmanager.com/gtag/js?id=G-…
+   ```
+
+   The `id` in that request is **not** the ID the owner wants to standardise
+   on: production reports to a different, older GA4 stream (both values are
+   public identifiers — they already ship to every visitor's browser). This is
+   the concrete cause behind the "Realtime shows nothing" report in
+   `PROJECT_OWNER_PENDING.md`: the dashboard being watched and the stream the
+   site feeds were two different properties. `npm run verify:analytics:live`
+   prints the exact ID production uses; the 2027-01-01 record in
+   `PROJECT_OWNER_PENDING.md` names both values.
+
+**Decision (owner, 2027-01-01): the newly supplied ID is official — switch the
+site to it.**
+
+The switch is **PENDING**, and it cannot be made from this repository:
+
+- `NEXT_PUBLIC_GA4_MEASUREMENT_ID` is a dashboard value. A committed `.env`
+  file cannot override it — a real environment variable wins over any `.env*`
+  file at build time — and §2 keeps IDs out of git on purpose. So the only
+  route is **Vercel → Project → Settings → Environment Variables →
+  `NEXT_PUBLIC_GA4_MEASUREMENT_ID` = the official `G-…` → Production → Save**,
+  then **Deployments → ⋯ → Redeploy** (the value is inlined at build time).
+- The connected Vercel integration could not do it either: it validates the
+  account (`klrenovator`, default team `team_chCwViXnEI1ur4tQeOGnDejV`) but
+  answers **"Access denied"** for project listing, environment-variable reads
+  and environment-variable writes (`"limited": true`). Re-authorising it with
+  project scope, or the manual dashboard change above, unblocks it.
+
+Then confirm, in this order:
+
+```bash
+npm run verify:analytics:live -- --expect G-…   # prints the ID production reports to
+```
+
+and GA4 → **Admin → Data streams** for that property, keeping Realtime open
+while browsing the site (§6.1 if it stays empty). Until the command prints the
+official ID, the site is measuring — just into the old stream — and this line
+stays **NOT LIVE-VERIFIED** for the new one.
+
 ## 3. Step-by-step activation
 
 ### Step 1 — Create the GA4 property and web data stream

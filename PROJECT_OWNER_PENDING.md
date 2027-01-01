@@ -22,6 +22,34 @@ wording where it conflicts.
   are uploaded to the Google Business Profile (Task 3.1 row 4 DONE;
   `LOCAL_SEO_SETUP.md` §10).
 
+### Latest owner decisions (2027-01-01)
+
+- **GA4 — live ID does not match the owner's ID; switch approved.** Read-only
+  checks of production on 2027-01-01 (served headers of `/en/` plus a
+  headless-Chrome load of the same page) show the deployed build requesting
+  `https://www.googletagmanager.com/gtag/js?id=G-2WL18J81QC`. Production
+  therefore reports to **`G-2WL18J81QC`**, *not* to the ID the owner supplied
+  that day, `G-R0RP1PH4X8`. The owner chose **`G-R0RP1PH4X8` as official**.
+  The switch is **PENDING** and is a hosting-dashboard change only: Vercel →
+  Settings → Environment Variables → `NEXT_PUBLIC_GA4_MEASUREMENT_ID` =
+  `G-R0RP1PH4X8` → Production → **Redeploy** (`NEXT_PUBLIC_*` is inlined at
+  build time, and a dashboard variable outranks any `.env` file, so nothing
+  in this repository can make the switch — `ANALYTICS_SETUP.md` §2 forbids
+  pinning an ID in git on purpose). The connected Vercel token validates the
+  account but returns "Access denied" for project and environment-variable
+  reads *and* writes, so it cannot be done from here either. Record and
+  verification command: `ANALYTICS_SETUP.md` §2.2.
+- **This is the concrete cause of the "Realtime shows nothing" report** kept
+  further down: the dashboard being watched and the stream the site feeds were
+  two different GA4 properties. NOT LIVE-VERIFIED for `G-R0RP1PH4X8` until
+  `npm run verify:analytics:live -- --expect G-R0RP1PH4X8` prints it **and**
+  Realtime shows a session.
+- **Microsoft Clarity is now configured in production** — the served CSP of
+  2027-01-01 carries `https://www.clarity.ms` in `script-src` and
+  `https://*.clarity.ms` in `connect-src`, so the Phase 24 heading below and
+  the 2026-10-06 record are stale on that single point. Ads/GTM remain
+  unconfigured (no `googleadservices`/`doubleclick` origin, no `frame-src`).
+
 > **Update 2026-12-09:** At the owner's request, the 28 previously approximate project tags are preserved in the working tree as internal `legacyLocationHint` data. They are not verified per-job locations and are not displayed as local project proof in the working-tree build pending evidence. The historic October status below is superseded; see `docs/enterprise-seo/PROJECT_LOCATION_REVIEW.md`. Production remains unchanged until deployed.
 
 ### Latest owner decisions (2026-10-10; historical)
@@ -41,7 +69,11 @@ wording where it conflicts.
 - **Content dates:** `CONTENT_LAST_MODIFIED` bumped to 2026-10-09 (Phase 49
   item 1 decided).
 - **GA4 Realtime:** still showing nothing — owner-side diagnosis open
-  (`ANALYTICS_SETUP.md` §6.1). NOT LIVE-VERIFIED.
+  (`ANALYTICS_SETUP.md` §6.1). NOT LIVE-VERIFIED. *(Cause identified
+  2027-01-01: the deployed build reports to `G-2WL18J81QC`, while the owner's
+  official ID is `G-R0RP1PH4X8` — two different properties, so the watched
+  dashboard never received the site's traffic. Switch pending in Vercel; see
+  the 2027-01-01 decisions at the top and `ANALYTICS_SETUP.md` §2.2.)*
 - **4 citation listings:** still not done (reconfirmed 2026-10-09).
 
 ### Latest owner decisions (2026-09-24)
@@ -356,6 +388,18 @@ correctly with only the data that exists.
 > have no visitors yet. The zero-install browser-console snippet is in §6.1.
 > **NOT LIVE-VERIFIED** until Realtime shows a session; nothing in this
 > repository can read the GA4 dashboard.
+
+> **Update 2027-01-01 — the ID question is answered, and it is not a code
+> problem.** Production was read twice that day: the served CSP shows the GA4
+> direct-tag route **and** Microsoft Clarity configured (Clarity was open on
+> 2026-10-06 and has since been activated), with GTM and Google Ads still
+> absent; a headless-Chrome load of `/en/` records the actual tag request,
+> `https://www.googletagmanager.com/gtag/js?id=G-2WL18J81QC`. The owner's
+> official ID is `G-R0RP1PH4X8`, so the site has been measuring into a
+> different property all along — which is exactly why the watched dashboard
+> stayed empty. The switch is a Vercel environment-variable change plus a
+> redeploy (`ANALYTICS_SETUP.md` §2.2) and is **pending**; this checkout stays
+> OWNER-PENDING for IDs and nothing here may hardcode one.
 
 The measurement system is fully coded (`PHASE_24_ANALYTICS.md`). In this
 checkout no IDs are configured, and with none set **no analytics script loads
